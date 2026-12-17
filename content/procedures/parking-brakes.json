@@ -1,0 +1,922 @@
+[
+ {
+  "slug": "parking-brake-system-location-index",
+  "title": "Parking Brake System Location Index",
+  "group": "parking-brakes",
+  "system": "brakes",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/parking_brakes",
+    "sourceYears": "2006-2007",
+    "title": "Parking Brake System Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Parking Brake System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Parking Brake System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index showing where the parking brake system components sit on the 2006-2007 MX-5 (NC). Fig. 1 shows the parking brake lever (1) and the parking brake switch (2) on the center console. It also shows the parking brake cables running from the lever to both rear brake calipers. There are no procedure steps in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 = parking brake lever, 2 = parking brake switch. The rear calipers and cable routing appear in the figure but have no callout numbers."
+    },
+    "hash": "806191aa548385eb"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/parking_brakes",
+    "sourceYears": "2008-2009",
+    "title": "Parking Brake System Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Parking Brake System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Parking Brake System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index showing where the parking brake system components sit on the 2006-2007 MX-5 (NC). Fig. 1 shows the parking brake lever (1) and the parking brake switch (2) on the center console. It also shows the parking brake cables running from the lever to both rear brake calipers. There are no procedure steps in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 = parking brake lever, 2 = parking brake switch. The rear calipers and cable routing appear in the figure but have no callout numbers."
+    },
+    "hash": "806191aa548385eb"
+   }
+  }
+ },
+ {
+  "slug": "parking-brake-lever-inspection",
+  "title": "Parking Brake Lever Inspection",
+  "group": "parking-brakes",
+  "system": "brakes",
+  "order": 1,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/parking_brakes",
+    "sourceYears": "2006-2007",
+    "title": "Parking Brake Lever Inspection",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "STROKE INSPECTION",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Depress the brake pedal several times.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the parking brake lever 2-3 times.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the parking brake stroke by slowly pulling at point A 50 mm {1.97 in} from the end of the parking brake lever with a force of 98 N {10 kgf, 22 lbf} and counting the number of notches (clicking sound).",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, adjust the parking brake lever.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Parking brake lever stroke when pulled at 98 N {10 kgf, 22 lbf}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "1-3 notches",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Inspecting Parking Brake Stroke",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Inspecting Parking Brake Stroke",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks parking brake lever stroke (notch count) under a specified pull force to confirm the parking brake is correctly adjusted. Perform after rear brake/parking brake work or when parking brake holding is in question.",
+     "removeFirst": [],
+     "specialTools": [
+      "Spring scale / force gauge capable of measuring 98 N {10 kgf, 22 lbf} (implied by the specified pull force)"
+     ],
+     "steps": [
+      "Depress the brake pedal several times.",
+      "Pull the parking brake lever 2-3 times.",
+      "Slowly pull the lever at point A, 50 mm {1.97 in} from the end of the lever, with a force of 98 N {10 kgf, 22 lbf}, counting the notches (clicks).",
+      "Specification: 1-3 notches at 98 N {10 kgf, 22 lbf}. If out of spec, adjust the parking brake lever (see PARKING BRAKE LEVER ADJUSTMENT)."
+     ],
+     "cautions": [],
+     "notes": "Apply the force at the specified point (50 mm from the lever end) for an accurate notch count. If adjustment is needed, the following procedure has you remove the lever boot and turn the adjusting nut, then confirm the warning light comes on at one notch and the rear brakes do not drag."
+    },
+    "hash": "617ad1b1f6787efb"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/parking_brakes",
+    "sourceYears": "2008-2009",
+    "title": "Parking Brake Lever Inspection",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "STROKE INSPECTION",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Depress the brake pedal several times.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the parking brake lever 2-3 times.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the parking brake stroke by slowly pulling at point A 50 mm {1.97 in} from the end of the parking brake lever with a force of 98 N {10 kgf, 22 lbf} and counting the number of notches (clicking sound).",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, adjust the parking brake lever.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Parking brake lever stroke when pulled at 98 N {10 kgf, 22 lbf}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "1-3 notches",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Inspecting Parking Brake Stroke",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Inspecting Parking Brake Stroke",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks parking brake lever stroke (notch count) under a specified pull force to confirm the parking brake is correctly adjusted. Perform after rear brake/parking brake work or when parking brake holding is in question.",
+     "removeFirst": [],
+     "specialTools": [
+      "Spring scale / force gauge capable of measuring 98 N {10 kgf, 22 lbf} (implied by the specified pull force)"
+     ],
+     "steps": [
+      "Depress the brake pedal several times.",
+      "Pull the parking brake lever 2-3 times.",
+      "Slowly pull the lever at point A, 50 mm {1.97 in} from the end of the lever, with a force of 98 N {10 kgf, 22 lbf}, counting the notches (clicks).",
+      "Specification: 1-3 notches at 98 N {10 kgf, 22 lbf}. If out of spec, adjust the parking brake lever (see PARKING BRAKE LEVER ADJUSTMENT)."
+     ],
+     "cautions": [],
+     "notes": "Apply the force at the specified point (50 mm from the lever end) for an accurate notch count. If adjustment is needed, the following procedure has you remove the lever boot and turn the adjusting nut, then confirm the warning light comes on at one notch and the rear brakes do not drag."
+    },
+    "hash": "617ad1b1f6787efb"
+   }
+  }
+ },
+ {
+  "slug": "parking-brake-lever-adjustment",
+  "title": "Parking Brake Lever Adjustment",
+  "group": "parking-brakes",
+  "system": "brakes",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/parking_brakes",
+    "sourceYears": "2006-2007",
+    "title": "Parking Brake Lever Adjustment",
+    "pageStart": 2,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Depress the brake pedal several times.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the parking brake lever boot.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the adjusting nut and adjust the parking brake lever.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "After adjustment, pull the parking brake lever one notch and verify that the parking brake warning light illuminates.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the rear brakes do not drag.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Parking Brake Lever Adjusting Nut",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Parking Brake Lever Adjusting Nut",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Sets parking brake lever stroke by turning the adjusting nut at the base of the lever under the boot. Use it when the parking brake stroke inspection shows the lever travel is out of specification.",
+     "removeFirst": [
+      "Parking brake lever boot"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Depress the brake pedal several times. This seats the rear pads and self-adjusters before you set the cable.",
+      "Remove the parking brake lever boot to expose the adjusting nut on the lever (see Fig. 3).",
+      "Turn the adjusting nut to adjust the parking brake lever stroke to specification.",
+      "Pull the lever one notch and verify that the parking brake warning light illuminates.",
+      "With the lever released, verify that the rear brakes do not drag.",
+      "Reinstall the lever boot."
+     ],
+     "cautions": [
+      "Confirm the rear brakes do not drag after adjustment. An over-tightened cable causes drag, heat and premature wear."
+     ],
+     "notes": "This excerpt does not give a stroke value. Use the specified notch count from the Parking Brake Stroke Inspection (Fig. 2, dimension A). The adjusting nut sits on the cable rod at the base of the lever inside the console opening (Fig. 3)."
+    },
+    "hash": "d067506e6777179e"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/parking_brakes",
+    "sourceYears": "2008-2009",
+    "title": "Parking Brake Lever Adjustment",
+    "pageStart": 2,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Depress the brake pedal several times.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the parking brake lever boot.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the adjusting nut and adjust the parking brake lever.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "After adjustment, pull the parking brake lever one notch and verify that the parking brake warning light illuminates.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the rear brakes do not drag.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Parking Brake Lever Adjusting Nut",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Parking Brake Lever Adjusting Nut",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Sets parking brake lever stroke by turning the adjusting nut at the base of the lever under the boot. Use it when the parking brake stroke inspection shows the lever travel is out of specification.",
+     "removeFirst": [
+      "Parking brake lever boot"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Depress the brake pedal several times. This seats the rear pads and self-adjusters before you set the cable.",
+      "Remove the parking brake lever boot to expose the adjusting nut on the lever (see Fig. 3).",
+      "Turn the adjusting nut to adjust the parking brake lever stroke to specification.",
+      "Pull the lever one notch and verify that the parking brake warning light illuminates.",
+      "With the lever released, verify that the rear brakes do not drag.",
+      "Reinstall the lever boot."
+     ],
+     "cautions": [
+      "Confirm the rear brakes do not drag after adjustment. An over-tightened cable causes drag, heat and premature wear."
+     ],
+     "notes": "This excerpt does not give a stroke value. Use the specified notch count from the Parking Brake Stroke Inspection (Fig. 2, dimension A). The adjusting nut sits on the cable rod at the base of the lever inside the console opening (Fig. 3)."
+    },
+    "hash": "d067506e6777179e"
+   }
+  }
+ },
+ {
+  "slug": "parking-brake-lever-removal-installation",
+  "title": "Parking Brake Lever Removal/Installation",
+  "group": "parking-brakes",
+  "system": "brakes",
+  "order": 3,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/parking_brakes",
+    "sourceYears": "2006-2007",
+    "title": "Parking Brake Lever Removal/Installation",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the middle pipe. (See EXHAUST SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the propeller shaft. (See PROPELLER SHAFT REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the console. (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in the table.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "After installation, inspect the parking brake stroke and adjust if necessary.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Parking Brake Lever Removing/Installing Steps (With Torque Specifications)",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "PARKING BRAKE LEVER REMOVAL NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Partially peel back the floor mat and remove the bolt shown in Fig. 5 .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the two bolts.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the parking brake lever.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Removing Bolt",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Parking Brake Lever Removing/Installing Steps (With Torque Specifications)",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Removing Bolt",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Exhaust System Removal/Installation [LF]",
+      "slug": "exhaust-system-removal-installation"
+     },
+     {
+      "text": "Propeller Shaft Removal/Installation",
+      "slug": "propeller-shaft-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Parking brake lever mounting bolt (left side of lever, near callout 3)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Parking brake lever mounting bolt (right side of lever, near callout 2)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Rear parking brake cable bracket bolts (upper cable run near callout 7, RH)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Rear parking brake cable bracket bolt (near callout 6, LH)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Front parking brake cable bracket bolt (near callout 8)",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the center-console parking brake lever. The same exploded view also covers the parking brake switch, the rear parking brake cables (LH/RH) and the front parking brake cable. Use it when replacing the lever, switch or cables.",
+     "removeFirst": [
+      "Middle pipe (see EXHAUST SYSTEM REMOVAL/INSTALLATION [LF])",
+      "Propeller shaft (see PROPELLER SHAFT REMOVAL/INSTALLATION)",
+      "Console (see CONSOLE REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the middle pipe, propeller shaft and console.",
+      "Disconnect the parking brake switch connector.",
+      "Remove the adjusting nut from the lever's cable rod.",
+      "Remove the parking brake lever. Partially peel back the floor mat and remove the bolt next to the passenger's seat (Fig. 5). Remove the two remaining lever bolts, then lift out the lever.",
+      "Remove the parking brake switch from the lever.",
+      "Remove the clips at the rear calipers and at the cable routing points. The clips are replacement parts (marked R).",
+      "Remove the rear parking brake cable (LH). Unclip it from the brackets and the shared retaining clips with the RH cable, and remove its bracket bolt (18.6-25.5 N·m on reinstall).",
+      "Remove the rear parking brake cable (RH) the same way, including its bracket bolts (18.6-25.5 N·m on reinstall).",
+      "Remove the front parking brake cable. Its bracket bolt is 7.8-10.8 N·m on reinstall.",
+      "Install in the reverse order of removal. Use new clips. Torque the lever mounting bolts to 18.6-25.5 N·m.",
+      "After installation, inspect the parking brake lever stroke and adjust with the adjusting nut if necessary."
+     ],
+     "cautions": [
+      "Clips (callout 5, marked R) are one-time-use; replace them with new ones.",
+      "Verify parking brake stroke/operation after installation before returning the vehicle to service."
+     ],
+     "notes": "Fig. 5 shows one lever bolt under the floor mat beside the passenger's seat; it is easy to miss. Route the LH and RH rear cables through the shared retaining clips as shown in the Fig. 4 insets. Fig. 4 torque legend is N·m {kgf·m, ft·lbf}, except the front cable value, which is printed in N·m {kgf·cm, in·lbf}."
+    },
+    "hash": "9dd4d472d9f112be"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/parking_brakes",
+    "sourceYears": "2008-2009",
+    "title": "Parking Brake Lever Removal/Installation",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the middle pipe. (See EXHAUST SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the propeller shaft. (See PROPELLER SHAFT REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the console. (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in the table.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "After installation, inspect the parking brake stroke and adjust if necessary.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Parking Brake Lever Removing/Installing Steps (With Torque Specifications)",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "PARKING BRAKE LEVER REMOVAL NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Partially peel back the floor mat and remove the bolt shown in Fig. 5 .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the two bolts.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the parking brake lever.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Locating Bolt",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Parking Brake Lever Removing/Installing Steps (With Torque Specifications)",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Locating Bolt",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Exhaust System Removal/Installation [LF]",
+      "slug": "exhaust-system-removal-installation"
+     },
+     {
+      "text": "Propeller Shaft Removal/Installation",
+      "slug": "propeller-shaft-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Parking brake lever mounting bolt (near callout 3, lever front)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Parking brake lever mounting bolt (near callout 2, lever rear)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Rear parking brake cable (RH) bracket bolts (upper, near callout 7)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Rear parking brake cable (LH) bracket bolt (near callout 6)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Front parking brake cable bolt (near callout 8)",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the parking brake lever, along with its switch and the front and rear parking brake cables, for replacement or access. The parking brake stroke must be checked afterward.",
+     "removeFirst": [
+      "Middle pipe (see EXHAUST SYSTEM REMOVAL/INSTALLATION [LF])",
+      "Propeller shaft (see PROPELLER SHAFT REMOVAL/INSTALLATION)",
+      "Console (see CONSOLE REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the middle pipe, propeller shaft and console.",
+      "Disconnect the parking brake switch connector.",
+      "Remove the adjusting nut.",
+      "Remove the parking brake lever: partially peel back the floor mat and remove the bolt on the passenger-seat side of the tunnel (Fig. 5). Remove the two other lever bolts, then lift out the lever.",
+      "Remove the parking brake switch.",
+      "Remove the clips at the rear calipers and the cable mounts. Replace them on reassembly.",
+      "Remove the rear parking brake cable (LH), the rear parking brake cable (RH) and the front parking brake cable.",
+      "Install in the reverse order of removal using new clips. Torque the lever bolts and the rear cable bracket bolts to 18.6-25.5 N·m, and the front cable bolt to 7.8-10.8 N·m.",
+      "Inspect the parking brake lever stroke and adjust at the adjusting nut if necessary."
+     ],
+     "cautions": [],
+     "notes": "Clips (callout 5) are marked 'R' in Fig. 4: replace them with new ones. Route rear cables LH/RH through the clip-type holders as shown in the Fig. 4 detail views. Figure 4 does not clearly identify which fastener each torque value belongs to, so the fastener names in the torque list are inferred from position."
+    },
+    "hash": "81e667677cc08561"
+   }
+  }
+ },
+ {
+  "slug": "parking-brake-switch-inspection",
+  "title": "Parking Brake Switch Inspection",
+  "group": "parking-brakes",
+  "system": "brakes",
+  "order": 4,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/parking_brakes",
+    "sourceYears": "2006-2007",
+    "title": "Parking Brake Switch Inspection",
+    "pageStart": 5,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the parking brake switch connector.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the continuity is as indicated in Fig. 6 .",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 6 , replace the parking brake switch.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Parking Brake Switch Continuity Reference Table",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Parking Brake Switch Connector",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Parking Brake Switch Continuity Reference Table",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Parking Brake Switch Connector",
+      "page": 7
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the parking brake switch (which drives the brake warning light) for correct operation by measuring continuity between the switch connector terminal and body ground with the lever pulled and released.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter / multimeter (continuity check)"
+     ],
+     "steps": [
+      "Disconnect the parking brake switch connector (single-terminal connector, terminal A; see Fig. 7).",
+      "Lever pulled: check continuity between switch terminal A and body ground. There should be continuity.",
+      "Lever released: check again between terminal A and body ground. There should be no continuity.",
+      "If either result is wrong, replace the parking brake switch."
+     ],
+     "cautions": [],
+     "notes": "The switch is a single-terminal ground-type switch: it grounds terminal A through the body when the lever is applied."
+    },
+    "hash": "500e187819fb1a8c"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/parking_brakes",
+    "sourceYears": "2008-2009",
+    "title": "Parking Brake Switch Inspection",
+    "pageStart": 5,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the parking brake switch connector.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the continuity is as indicated in Fig. 6 .",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 6 , replace the parking brake switch.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Parking Brake Switch Continuity Reference Table",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Parking Brake Switch Connector",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Parking Brake Switch Continuity Reference Table",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Parking Brake Switch Connector",
+      "page": 7
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the parking brake switch (which drives the brake warning light) for correct operation by measuring continuity between the switch connector terminal and body ground with the lever pulled and released.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter / multimeter (continuity check)"
+     ],
+     "steps": [
+      "Disconnect the parking brake switch connector (single-terminal connector, terminal A; see Fig. 7).",
+      "Lever pulled: check continuity between switch terminal A and body ground. There should be continuity.",
+      "Lever released: check again between terminal A and body ground. There should be no continuity.",
+      "If either result is wrong, replace the parking brake switch."
+     ],
+     "cautions": [],
+     "notes": "The switch is a single-terminal ground-type switch: it grounds terminal A through the body when the lever is applied."
+    },
+    "hash": "500e187819fb1a8c"
+   }
+  }
+ }
+]

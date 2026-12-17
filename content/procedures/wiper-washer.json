@@ -1,0 +1,1234 @@
+[
+ {
+  "slug": "wiper-washer-system-location-index",
+  "title": "Wiper/Washer System Location Index",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Wiper/Washer System Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Wiper/Washer System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Wiper/Washer System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only: Fig. 1 identifies where the wiper/washer system components sit on the NC MX-5. It shows the washer tank (standard and large types) with the washer motor at its base, the washer hose running along the hood to the washer nozzles, the wiper arms and blades, the wiper motor at the cowl, and the wiper and washer switch on the steering column. There are no procedure steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 legend: 1 Washer tank (standard or large type); 2 Washer motor (bottom of tank); 3 Washer hose; 4 Wiper arm and blade; 5 Wiper motor; 6 Wiper and washer switch (right side of the steering column); 7 Washer nozzle."
+    },
+    "hash": "52ca231e93fcdb2d"
+   }
+  }
+ },
+ {
+  "slug": "wiper-arm-and-blade-removal-installation",
+  "title": "Wiper Arm and Blade Removal/Installation",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Wiper Arm and Blade Removal/Installation",
+    "pageStart": 2,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 2.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Removing/Installing Wiper Arm & Blade (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Adjust the wiper arm and blade. (See WIPER ARM AND BLADE ADJUSTMENT .)",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "WIPER ARM INSTALLATION NOTE",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Clean the wiper arm connector shafts using a wire brush before installing the wiper arms.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Cleaning Wiper Arm Connector Shafts Using Wire Brush",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Removing/Installing Wiper Arm & Blade (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Cleaning Wiper Arm Connector Shafts Using Wire Brush",
+      "page": 3
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Wiper Arm and Blade Adjustment",
+      "slug": "wiper-arm-and-blade-adjustment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Wiper arm nut (driver side, callout 2)",
+      "nm": "23.5-27.4",
+      "kgf": "2.4-2.8 kgf·m",
+      "ftlbf": "17-20 ft·lbf",
+      "nmMin": 23.5,
+      "nmMax": 27.4,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Wiper arm nut (passenger side, callout 2)",
+      "nm": "23.5-27.4",
+      "kgf": "2.4-2.8 kgf·m",
+      "ftlbf": "17-20 ft·lbf",
+      "nmMin": 23.5,
+      "nmMax": 27.4,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the windshield wiper arms and blades, including blade rubber (brush) and backing plates. Needed when replacing arms, blades, or refills, or when servicing the wiper linkage/cowl.",
+     "removeFirst": [],
+     "specialTools": [
+      "Wire brush (for cleaning wiper arm connector shafts)"
+     ],
+     "steps": [
+      "Remove in the order shown in Fig. 2: 1) cap, 2) nut, 3) wiper arm, 4) wiper blade, 5) rubber brush, 6) backing plates.",
+      "Before installing the arms, clean the serrated wiper arm connector shafts with a wire brush.",
+      "Install in the reverse order of removal. Torque the wiper arm nuts to 23.5-27.4 N·m {2.4-2.8 kgf·m, 17-20 ft·lbf}, then refit the caps.",
+      "Adjust the wiper arm and blade per WIPER ARM AND BLADE ADJUSTMENT. Park the wipers by running them and switching off. Slide the arm on the serrations so the blade end lines up with the clear dot in the black ceramic coating on the inside of the windshield."
+     ],
+     "cautions": [],
+     "notes": "If the clear (hollowed) dot in the ceramic coating cannot be found, set blade position by measuring from the cowl grille end line. Each blade uses two backing plates with the rubber brush."
+    },
+    "hash": "ce26bd41546ca739"
+   }
+  }
+ },
+ {
+  "slug": "wiper-arm-and-blade-adjustment",
+  "title": "Wiper Arm and Blade Adjustment",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Wiper Arm and Blade Adjustment",
+    "pageStart": 3,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Operate the wipers, and then turn off the wiper motor to set the wipers in the park position.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Slide the serrated connecting part and adjust the wiper arm and blade so that its end is aligned with the clear dot in the black ceramic coating on the inside of the windshield.",
+      "page": 3
+     },
+     {
+      "kind": "note",
+      "text": "• If the hollowed mark in the ceramic coating cannot be located, measure the distance from the cowl grille end line, and adjust the wiper arm and blade.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Wiper Arm & Blade Slide Area",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Wiper Arm & Blade Slide Area",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Sets the park position of the windshield wiper arms and blades so the blade tips sit at the factory reference marks on the windshield. Do this after reinstalling or replacing the wiper arms/blades, or whenever the park position is wrong.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Run the wipers, then switch them off so the wiper motor stops them in the park position.",
+      "Slide the arm on its serrated connection (shaft spline) and set each arm/blade so the blade end lines up with the clear dot in the black ceramic coating on the inside of the windshield.",
+      "If the clear dot cannot be found, measure from the cowl grille end line instead. Fig. 4 shows 20 mm {0.79 in} for both arms, measured from the cowl grille end line at each blade end.",
+      "Tighten the arm and recheck the park position after cycling the wipers."
+     ],
+     "cautions": [],
+     "notes": "Reference marks are the clear (hollowed) dots in the black ceramic band at the lower edge of the windshield. Fallback dimension per Fig. 4 is 20 mm {0.79 in} from the cowl grille end line. This section gives no arm nut torque; see WIPER ARM AND BLADE REMOVAL/INSTALLATION."
+    },
+    "hash": "8221e2fa82f5a6fc"
+   }
+  }
+ },
+ {
+  "slug": "wiper-motor-removal-installation",
+  "title": "Wiper Motor Removal/Installation",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Wiper Motor Removal/Installation",
+    "pageStart": 4,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the wiper arm and blade. (See WIPER ARM AND BLADE REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the cowl grille. (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the connector.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the bolts.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the nut.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Removing/Installing Wiper Motor (With Torque Specifications)",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Removing/Installing Wiper Motor (With Torque Specifications)",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Wiper Arm and Blade Removal/Installation",
+      "slug": "wiper-arm-and-blade-removal-installation"
+     },
+     {
+      "text": "Cowl Grille Removal/Installation",
+      "slug": "cowl-grille-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Wiper motor/linkage mounting bolt",
+      "nm": "3.9-6.8",
+      "kgf": "39-69 kgf·cm",
+      "inlbf": "34-60 in·lbf",
+      "nmMin": 3.9,
+      "nmMax": 6.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Wiper motor mounting nut",
+      "nm": "3.9-6.8",
+      "kgf": "39-69 kgf·cm",
+      "inlbf": "34-60 in·lbf",
+      "nmMin": 3.9,
+      "nmMax": 6.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the windshield wiper motor/linkage assembly from the cowl area, for motor or linkage replacement or for access.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Wiper arm and blade (see WIPER ARM AND BLADE REMOVAL/INSTALLATION)",
+      "Cowl grille (see COWL GRILLE REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the wiper arms and blades, then remove the cowl grille.",
+      "Disconnect the wiper motor connector.",
+      "Remove the two linkage mounting bolts (one at each end of the linkage frame).",
+      "Remove the nut at the motor mount and lift out the wiper motor/linkage assembly.",
+      "Install in the reverse order of removal. Torque the bolts and the nut to 3.9-6.8 N·m {39-69 kgf·cm, 34-60 in·lbf}."
+     ],
+     "cautions": [],
+     "notes": "When the wiper arms are reinstalled, set them to the correct rest position per WIPER ARM AND BLADE REMOVAL/INSTALLATION. Fig. 4 at the top of the excerpt belongs to that previous procedure, not to this one."
+    },
+    "hash": "eff6eb0068ff293a"
+   }
+  }
+ },
+ {
+  "slug": "wiper-motor-disassembly-assembly",
+  "title": "Wiper Motor Disassembly/Assembly",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Wiper Motor Disassembly/Assembly",
+    "pageStart": 5,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 6 .",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Disassembling/Assembling Wiper Motor (With Torque Specifications)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "BALL JOINT ASSEMBLY NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Use a clean rag to protect the link, and squeeze using pliers.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Ball Joint Assembly",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "WIPER MOTOR ASSEMBLY NOTE",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the wiper motor to the vehicle wiring harness connector, operate the wipers, and then stop them at the auto-stop position.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Adjust the motor crank, wiper link No.1 and wiper link No.2 so that they are parallel as shown in Fig. 8 .",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Assemble the wiper motor.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Propper Wiper Link Adjustment",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Disassembling/Assembling Wiper Motor (With Torque Specifications)",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Ball Joint Assembly",
+      "page": 7
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Propper Wiper Link Adjustment",
+      "page": 8
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Separates the wiper motor from the wiper linkage (link No.1, link No.2, main link) for replacement of the motor or link parts, then reassembles it with the motor crank correctly indexed at the auto-stop position.",
+     "removeFirst": [
+      "Wiper motor/linkage assembly removed from the vehicle (Wiper Motor Removal/Installation)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disassemble in the Fig. 6 order: (1) motor mounting bolts, (2) wiper motor, (3) wiper link No.1, (4) wiper link No.2, (5) main link.",
+      "Assemble in the reverse order of disassembly. Apply grease to the ball-joint and pivot points marked in Fig. 6.",
+      "Ball joints: protect the link with a clean rag and squeeze the link socket onto the ball joint with pliers.",
+      "Before fitting the motor, plug it into the vehicle wiring harness connector. Run the wipers, then switch off so the motor stops at the auto-stop position.",
+      "With the motor at auto-stop, set the motor crank, wiper link No.1 and wiper link No.2 parallel to each other (Fig. 8). Then bolt the wiper motor to the linkage."
+     ],
+     "cautions": [
+      "Protect the links with a rag when pressing ball joints together with pliers to avoid damaging them.",
+      "The motor must be at the auto-stop position, with the crank and links parallel, when it is assembled. Otherwise the wiper park position will be wrong."
+     ],
+     "notes": "Fig. 6 is labeled 'With Torque Specifications' but no torque values are legible in the figure for the motor-to-link bolts. The 3.9-6.8 N·m values in Fig. 5 belong to the vehicle removal/installation procedure, not this one."
+    },
+    "hash": "e777c8a5e0bcbd87"
+   }
+  }
+ },
+ {
+  "slug": "wiper-motor-inspection",
+  "title": "Wiper Motor Inspection",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Wiper Motor Inspection",
+    "pageStart": 8,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the wiper motor connector.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect battery positive voltage to wiper motor terminal A or C, and ground to terminal F, then verify that the wipers operate as shown in Fig. 9 .",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Wiper Motor Circuit",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If the wipers do not operate as indicated in Fig. 9 , replace the wiper motor.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Operate the wipers, disconnect battery positive voltage from terminal C, and then verify that the wipers stop.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect wiper motor terminals E and A, and apply battery positive voltage to terminal B.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Operate the wipers at low speed, and verify that they stop in the park position.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the wiper motor.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Wiper Operation Condition Table",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Wiper Motor Circuit",
+      "page": 9
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Wiper Operation Condition Table",
+      "page": 10
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench/on-car electrical check of the wiper motor: verifies LO and HI speed operation, stopping when power is removed, and auto-stop (park) function using direct battery voltage at the motor connector terminals.",
+     "removeFirst": [
+      "Wiper motor connector (disconnect)"
+     ],
+     "specialTools": [
+      "Fused jumper leads / battery positive voltage source and ground"
+     ],
+     "steps": [
+      "Disconnect the wiper motor connector.",
+      "Apply battery positive voltage to terminal A (LO) or terminal C (HI), ground terminal F, and verify the wipers run at the matching speed: A = LO, C = HI (Fig. 9/Fig. 10). If not, replace the wiper motor.",
+      "With the wipers running, disconnect battery positive voltage from terminal C and verify the wipers stop.",
+      "Jumper terminals E and A together, and apply battery positive voltage to terminal B.",
+      "Operate the wipers at low speed and verify they stop in the park position (auto-stop function). If there is any malfunction, replace the wiper motor."
+     ],
+     "cautions": [],
+     "notes": "Connector terminal layout (viewed from the harness side per Fig. 9): top row E-C-A, bottom row F-*-B. F = ground, A = LO, C = HI, B/E = auto-stop switch circuit. Motor has an internal circuit breaker."
+    },
+    "hash": "63743a7b27113a75"
+   }
+  }
+ },
+ {
+  "slug": "washer-tank-removal-installation",
+  "title": "Washer Tank Removal/Installation",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Washer Tank Removal/Installation",
+    "pageStart": 10,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the washer hose from joint pipe A.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the bolt and nut, then remove the washer tank.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the washer motor connector.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Washer Tank (With Torque Specifications)",
+      "page": 11
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Washer Tank (With Torque Specifications)",
+      "page": 11
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Washer tank mounting nut",
+      "nm": "4.9-6.8",
+      "kgf": "50-69 kgf·cm",
+      "inlbf": "44-60 in·lbf",
+      "nmMin": 4.9,
+      "nmMax": 6.8,
+      "source": "figure",
+      "page": 11,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Washer tank mounting bolt",
+      "nm": "4.9-6.8",
+      "kgf": "50-69 kgf·cm",
+      "inlbf": "44-60 in·lbf",
+      "nmMin": 4.9,
+      "nmMax": 6.8,
+      "source": "figure",
+      "page": 11,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the windshield washer fluid tank, located in the engine compartment next to the battery, for tank replacement or for access to the washer motor.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the washer hose from joint pipe A.",
+      "Remove the mounting bolt and nut, then lift out the washer tank.",
+      "Disconnect the washer motor connector.",
+      "Install in the reverse order of removal. Torque the tank bolt and nut to 4.9-6.8 N·m {50-69 kgf·cm, 44-60 in·lbf}."
+     ],
+     "cautions": [],
+     "notes": "Have a container or rag ready for any remaining washer fluid when the hose comes off joint pipe A. Refill and check for leaks after installation."
+    },
+    "hash": "632688a9876bcac2"
+   }
+  }
+ },
+ {
+  "slug": "washer-motor-removal-installation",
+  "title": "Washer Motor Removal/Installation",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Washer Motor Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the washer tank. (See WASHER TANK REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the washer motor, then remove the grommet.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Washer Motor & Grommet",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Washer Motor & Grommet",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Washer Tank Removal/Installation",
+      "slug": "washer-tank-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the windshield washer motor and its grommet. The motor is mounted in the washer tank, so the tank must come out first. Use this when replacing a failed washer motor or a leaking grommet.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Washer tank (see WASHER TANK REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover.",
+      "Disconnect the negative battery cable.",
+      "Remove the washer tank (see WASHER TANK REMOVAL/INSTALLATION).",
+      "Pull the washer motor out of the tank, then remove the grommet from the tank hole (Fig. 12).",
+      "Install in the reverse order of removal: fit the grommet into the tank hole first, then press the washer motor into the grommet."
+     ],
+     "cautions": [],
+     "notes": "This section lists no torque values. Use the washer tank nut and bolt torque from the WASHER TANK REMOVAL/INSTALLATION procedure when refitting the tank. To bench-test the motor, see WASHER MOTOR INSPECTION: apply battery positive to terminal A, ground terminal B, and check that the motor runs."
+    },
+    "hash": "5e1f3ef19ee9498b"
+   }
+  }
+ },
+ {
+  "slug": "washer-motor-inspection",
+  "title": "Washer Motor Inspection",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Washer Motor Inspection",
+    "pageStart": 12,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect battery positive voltage to washer motor terminal A and terminal B to ground.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the washer motor operates normally.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the washer motor.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Identifying Washer Motor Connector",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Identifying Washer Motor Connector",
+      "page": 13
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the windshield washer motor: apply battery voltage across its two connector terminals and confirm it runs. Use this when the washer does not spray and you need to tell whether the motor or the circuit is at fault.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Identify the washer motor connector terminals per Fig. 13. Viewed from the terminal side, B is on the left and A is on the right.",
+      "Connect battery positive voltage to terminal A and ground terminal B.",
+      "Verify that the washer motor operates normally.",
+      "If there is any malfunction, replace the washer motor."
+     ],
+     "cautions": [],
+     "notes": "Applying voltage with the polarity reversed is not part of the manual check (A = positive, B = ground). The motor mounts to the reservoir through a rubber grommet (Fig. 12)."
+    },
+    "hash": "b1d98d28f9dc132c"
+   }
+  }
+ },
+ {
+  "slug": "washer-nozzle-removal-installation",
+  "title": "Washer Nozzle Removal/Installation",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Washer Nozzle Removal/Installation",
+    "pageStart": 13,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the cowl grille. (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the washer hose from the washer nozzle.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Squeeze the tabs of the washer nozzle.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pull the washer nozzle out to remove it.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Removing/Installing Washer Nozzle",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Removing/Installing Washer Nozzle",
+      "page": 14
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Cowl Grille Removal/Installation",
+      "slug": "cowl-grille-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of a windshield washer nozzle, which snaps into the cowl area and is fed by the washer hose. Done when a nozzle is damaged, clogged beyond cleaning, or needs replacing.",
+     "removeFirst": [
+      "Cowl grille (see COWL GRILLE REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the cowl grille.",
+      "Disconnect the washer hose from the washer nozzle.",
+      "Squeeze the two retaining tabs on the nozzle (see Fig. 14).",
+      "Pull the nozzle out to remove it.",
+      "Install in the reverse order of removal: push the nozzle in until the tabs lock, then reconnect the washer hose to the nozzle before refitting the cowl grille."
+     ],
+     "cautions": []
+    },
+    "hash": "bfd3dfd571938410"
+   }
+  }
+ },
+ {
+  "slug": "washer-hose-removal-installation",
+  "title": "Washer Hose Removal/Installation",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Washer Hose Removal/Installation",
+    "pageStart": 14,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the wiper arm and blade. (See WIPER ARM AND BLADE REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect joint pipe A, then remove washer hose A from clip.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the cowl grille. (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove clip.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect joint pipe B, then remove washer hose A.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Disconnect washer hose B from the washer nozzle, then remove washer hose B.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disconnect joint pipe C, then remove washer hose C.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove washer hose D from clips.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Disconnect washer hose D from the washer nozzle, then remove washer hose D.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Install in the reverse order of removal.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Removing/Installing Washer Hose",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "Removing/Installing Washer Hose",
+      "page": 15
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Wiper Arm and Blade Removal/Installation",
+      "slug": "wiper-arm-and-blade-removal-installation"
+     },
+     {
+      "text": "Cowl Grille Removal/Installation",
+      "slug": "cowl-grille-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the windshield washer hoses (A through D) and joint pipes running from the engine compartment along the cowl to the washer nozzles, e.g. for a leaking or damaged hose.",
+     "removeFirst": [
+      "Wiper arm and blade (see WIPER ARM AND BLADE REMOVAL/INSTALLATION)",
+      "Cowl grille (see COWL GRILLE REMOVAL/INSTALLATION), removed after joint pipe A is disconnected"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the wiper arm and blade.",
+      "Disconnect joint pipe A, then remove washer hose A from its clip.",
+      "Remove the cowl grille.",
+      "Remove the clip.",
+      "Disconnect joint pipe B, then remove washer hose A.",
+      "Disconnect washer hose B from the washer nozzle and remove washer hose B.",
+      "Disconnect joint pipe C and remove washer hose C.",
+      "Remove washer hose D from its clips, disconnect it from the washer nozzle and remove washer hose D.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Fig. 15 shows the hose routing: hose A runs through clips in the engine compartment to joint pipe A. Hoses B, C and D, joint pipes B and C, and the clips run along the cowl. The figure also shows a washer hose E, which the steps do not cover. On reassembly, refit all hoses into their clips in the original routing and seat each joint pipe and nozzle connection fully so there are no leaks."
+    },
+    "hash": "9dff027b2eb32eaf"
+   }
+  }
+ },
+ {
+  "slug": "wiper-and-washer-switch-removal-installation",
+  "title": "Wiper and Washer Switch Removal/Installation",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Wiper and Washer Switch Removal/Installation",
+    "pageStart": 15,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the column cover. (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the wiper and washer switch connector.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the screws, then remove the wiper and washer switch.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Removing Wiper & Washer Switch",
+      "page": 16
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 16",
+      "caption": "Removing Wiper & Washer Switch",
+      "page": 16
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the wiper and washer switch (right-hand combination switch stalk) on the steering column, e.g. for replacement after a failed continuity inspection.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Column cover (see COLUMN COVER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the column cover.",
+      "Disconnect the wiper and washer switch connector.",
+      "Remove the screws (Fig. 16), then slide the wiper and washer switch off the column.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given for the switch screws. Refer to WIPER AND WASHER SWITCH INSPECTION (continuity per Fig. 17) to confirm the switch is faulty before replacing it."
+    },
+    "hash": "4d83696e56b21865"
+   }
+  }
+ },
+ {
+  "slug": "wiper-and-washer-switch-inspection",
+  "title": "Wiper and Washer Switch Inspection",
+  "group": "wiper-washer",
+  "system": "electrical",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/wiper_washer",
+    "sourceYears": "2006-2007",
+    "title": "Wiper and Washer Switch Inspection",
+    "pageStart": 16,
+    "pageEnd": 18,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the wiper and washer switch is as indicated in Fig. 17 .",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 17 , replace the wiper and washer switch.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Wiper/Washer Switch Continuity Table",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Wiper & Washer Switch Circuit",
+      "page": 18
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Wiper/Washer Switch Continuity Table",
+      "page": 17
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Wiper & Washer Switch Circuit",
+      "page": 18
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Continuity check of the windshield wiper and washer combination switch (steering column stalk). Use it to confirm switch condition when the wipers or washer misbehave. If continuity at any switch position does not match the continuity table (Fig. 17), the switch is replaced.",
+     "removeFirst": [
+      "Wiper and washer switch (remove from steering column and disconnect the wiper and washer switch connector; see Fig. 16 / preceding removal procedure)"
+     ],
+     "specialTools": [
+      "Ohmmeter / multimeter (continuity)"
+     ],
+     "steps": [
+      "With the switch removed, check continuity at the switch-side connector terminals (A, C, E, K, O, M) per the terminal layout in Fig. 18.",
+      "Wiper switch OFF, one-touch (mist) switch OFF: C–K continuity.",
+      "Wiper switch OFF, one-touch (mist) switch ON: E–K continuity.",
+      "Wiper switch INT: C–K continuity.",
+      "Wiper switch 1 (low): E–K continuity.",
+      "Wiper switch 2 (high): E–O continuity.",
+      "Washer switch ON: A–E continuity.",
+      "If any result differs from the table, replace the wiper and washer switch."
+     ],
+     "cautions": [],
+     "notes": "Terminal layout viewed from the switch connector side (Fig. 18): top row O, M, K, (blank), E, C, A. Terminal M is ground. The INT relay is built into the switch, so a C–K check at INT only confirms the switch path."
+    },
+    "hash": "e527a5a110cba031"
+   }
+  }
+ }
+]

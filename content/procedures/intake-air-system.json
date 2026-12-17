@@ -1,0 +1,4042 @@
+[
+ {
+  "slug": "intake-air-system-hose-routing-diagram",
+  "title": "Intake Air System Hose Routing Diagram [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 0,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Intake Air System Hose Routing Diagram [LF]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Intake Air System Hose Routing Diagram",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Intake Air System Hose Routing Diagram",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference diagram (Fig. 1) showing how the intake air system and related vacuum/ventilation hoses are routed on the LF engine. No procedure steps. Components shown: ventilation hose, PCV valve, the hose to the dynamic chamber, the variable intake air solenoid valve, the variable intake air shutter valve actuator, and the purge solenoid valve. Use it to verify hose routing and connections during diagnosis or reassembly.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Diagram only. It contains no torque values, fluids, or one-time-use parts."
+    },
+    "hash": "bafc7b5766c79c29"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Intake Air System Hose Routing Diagram [LF]",
+    "pageStart": 2,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Intake Air System Hose Routing Diagram",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Intake Air System Hose Routing Diagram",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference diagram (Fig. 3) showing the routing of the intake-side vacuum and ventilation hoses on the LF engine. No procedure steps. It shows the ventilation hose, PCV valve, hose to the dynamic chamber, variable tumble solenoid valve (AT), variable intake air solenoid valve, variable tumble shutter valve actuator (AT), variable intake air shutter valve actuator and purge solenoid valve. Use it to confirm correct hose connections when reinstalling or diagnosing vacuum leaks.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Components marked (AT) appear on automatic-transmission vehicles only. The diagram is not dimensioned and gives no torque values."
+    },
+    "hash": "308f5121f94617ad"
+   }
+  }
+ },
+ {
+  "slug": "intake-air-system-location-index",
+  "title": "Intake Air System Location Index [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 1,
+  "status": "differs",
+  "diffKind": "text",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Intake Air System Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Intake Air System Components",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Intake Air System Components",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only (no procedure steps). Fig. 2 shows where the LF engine's intake-air system components sit in the engine bay: air cleaner, fresh-air duct, variable intake air solenoid valve, variable intake air shutter valve actuator, throttle body, dynamic chamber, intake manifold and accelerator pedal.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 2 callouts: 1 Intake-air system (overall), 2 Air cleaner, 3 Fresh-air duct, 4 Variable intake air solenoid valve, 5 Variable intake air shutter valve actuator, 6 Throttle body, 7 Dynamic chamber, 8 Intake manifold, 9 Accelerator pedal. No torque specifications are given in this section."
+    },
+    "hash": "18b1affc5384dd16"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Intake Air System Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Intake Air System Components",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Intake Air System Location Index [LF]",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "1 Intake-air system",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "2 Air cleaner",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "3 Fresh-air duct",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "4 Variable intake air solenoid valve",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "5 Variable intake air shutter valve actuator",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "6 Variable tumble solenoid valve (AT)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "7 Variable tumble shutter valve actuator (AT)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "8 Throttle body",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "9 Dynamic chamber",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "10 Intake manifold",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "11 Accelerator pedal",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Intake Air System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only (no procedure steps): Fig. 1 shows where the LF engine intake-air system components sit in the engine bay, with a legend identifying each callout. Callouts: 1 Intake-air system, 2 Air cleaner, 3 Fresh-air duct, 4 Variable intake air solenoid valve, 5 Variable intake air shutter valve actuator, 6 Variable tumble solenoid valve (AT), 7 Variable tumble shutter valve actuator (AT), 8 Throttle body, 9 Dynamic chamber, 10 Intake manifold, 11 Accelerator pedal.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "The variable tumble solenoid valve and variable tumble shutter valve actuator are fitted to automatic-transmission (AT) vehicles only. The legend continues onto page 2 (callouts 6-11)."
+    },
+    "hash": "52019a9c1af971f8"
+   }
+  }
+ },
+ {
+  "slug": "intake-air-system-diagram",
+  "title": "Intake Air System Diagram [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 2,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Intake Air System Diagram [LF]",
+    "pageStart": 2,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Intake Air System Diagram",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Intake Air System Diagram",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference schematic (Fig. 3) of the LF engine intake air path and the variable intake air system; there are no work steps. Air flows from the fresh-air duct through the air cleaner and the throttle body (electronic throttle valve actuator) into the dynamic chamber and intake manifold. The variable intake air shutter valve in the intake manifold is opened and closed by its actuator. The actuator is fed from a vacuum chamber through a check valve and the variable intake air solenoid valve.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Items marked * in the diagram are wired to the PCM. These include the variable intake air solenoid valve and the sensor on the dynamic chamber. The throttle valve actuator/throttle body and the sensor on the air-cleaner outlet are marked ** (the legend for ** is not shown in the excerpt). Use this layout to trace vacuum and air leaks, for example when an intake manifold vacuum check reads below the -60 kPa {-450 mmHg, -17.7 inHg} standard."
+    },
+    "hash": "b77067bb53d3c120"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Intake Air System Diagram [LF]",
+    "pageStart": 2,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Intake Air System Diagram",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Intake Air System Diagram",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference diagram (Fig. 2) showing the layout of the LF engine intake air system and the PCM-controlled devices in it. It is not a work procedure. It shows the air path from the fresh-air duct through the air cleaner, throttle body (with throttle valve actuator), dynamic chamber and intake manifold. It also shows the variable intake air shutter valve and actuator, the variable intake air solenoid valve, the vacuum chamber and check valve, and on AT models the variable tumble solenoid valve, shutter valve actuator and shutter valve.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Items marked * in the diagram connect to the PCM: the throttle valve actuator, the sensors on the dynamic chamber, throttle body and air cleaner, and the solenoid valves. The variable tumble components are fitted to AT models only. Use the diagram to trace the vacuum path, which runs from the intake through the check valve to the vacuum chamber and then through the solenoid valves to the shutter valve actuators. There are no torque values in this section."
+    },
+    "hash": "a62b776e3c2396a8"
+   }
+  }
+ },
+ {
+  "slug": "intake-manifold-vacuum-inspection",
+  "title": "Intake Manifold Vacuum Inspection [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 3,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Intake Manifold Vacuum Inspection [LF]",
+    "pageStart": 3,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the intake air hoses are installed securely.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the vacuum hose connecting the intake manifold and the purge solenoid valve (purge solenoid valve side) and install the vacuum gauge.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Warm up the engine.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the intake manifold vacuum while idling (no load) using the vacuum gauge.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, perform the following inspections.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Compression pressure (See COMPRESSION INSPECTION [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Air intake",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Each hose installation part",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle body installation part",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Fuel injector installation part",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• PCV valve installation part",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Dynamic chamber installation port",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Intake manifold installation part",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "-60 kPa {-450 mmHg, -17.7 inHg} or more",
+      "page": 3
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Compression Inspection [LF]",
+      "slug": "compression-inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks intake manifold vacuum at warm idle with a vacuum gauge to detect compression problems or intake air leaks on the LF engine.",
+     "removeFirst": [],
+     "specialTools": [
+      "Vacuum gauge"
+     ],
+     "steps": [
+      "Verify that the intake air hoses are installed securely.",
+      "Disconnect the vacuum hose between the intake manifold and the purge solenoid valve at the purge solenoid valve side, and connect the vacuum gauge.",
+      "Warm up the engine.",
+      "Measure intake manifold vacuum at idle with no load. Standard: -60 kPa {-450 mmHg, -17.7 inHg} or more.",
+      "If out of specification, check compression pressure (see COMPRESSION INSPECTION [LF]).",
+      "Also check for air leaks at each hose connection and at the installation points of the throttle body, fuel injectors, PCV valve, dynamic chamber and intake manifold."
+     ],
+     "cautions": [],
+     "notes": "After the test, reconnect the purge solenoid valve vacuum hose."
+    },
+    "hash": "22265150c086eb86"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Intake Manifold Vacuum Inspection [LF]",
+    "pageStart": 3,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the intake air hoses are installed securely.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the vacuum hose connecting the intake manifold and the purge solenoid valve (purge solenoid valve side) and install the vacuum gauge.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Warm up the engine.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the intake manifold vacuum while idling (no load) using the vacuum gauge.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, perform the following inspections.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Compression pressure (See COMPRESSION INSPECTION [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Air intake",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Each hose installation part",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle body installation part",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Fuel injector installation part",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• PCV valve installation part",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Dynamic chamber installation port",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Intake manifold installation part",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "-60 kPa {-450 mmHg, -17.7 inHg} or more",
+      "page": 4
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Compression Inspection [LF]",
+      "slug": "compression-inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks intake manifold vacuum at warm idle with a vacuum gauge to detect compression problems or intake air leaks on the LF engine.",
+     "removeFirst": [],
+     "specialTools": [
+      "Vacuum gauge"
+     ],
+     "steps": [
+      "Verify that the intake air hoses are installed securely.",
+      "Disconnect the vacuum hose between the intake manifold and the purge solenoid valve at the purge solenoid valve side, and connect the vacuum gauge.",
+      "Warm up the engine.",
+      "Measure intake manifold vacuum at idle with no load. Standard: -60 kPa {-450 mmHg, -17.7 inHg} or more.",
+      "If out of specification, check compression pressure (see COMPRESSION INSPECTION [LF]).",
+      "Also check for air leaks at each hose connection and at the installation points of the throttle body, fuel injectors, PCV valve, dynamic chamber and intake manifold."
+     ],
+     "cautions": [],
+     "notes": "After the test, reconnect the purge solenoid valve vacuum hose."
+    },
+    "hash": "22265150c086eb86"
+   }
+  }
+ },
+ {
+  "slug": "intake-air-system-removal-installation",
+  "title": "Intake Air System Removal/Installation [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 4,
+  "status": "differs",
+  "diffKind": "text",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Intake Air System Removal/Installation [LF]",
+    "pageStart": 3,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• A hot engine and intake air system can cause severe burns. Turn off the engine and wait until they are cool before removing the intake-air system.\n• Fuel line spills and leakage from the pressurized fuel system are dangerous. Fuel can ignite and cause serious injury or death and damage. Fuel can also irritate skin and eyes. To prevent this, always complete the \"Fuel Line Safety Procedure\", while referring to the",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "\"BEFORE SERVICE PRECAUTION [LF] \".",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in the table.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Removal Order Of Intake-Air System (Step 1) (With Torque Specifications)",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Removal Order Of Intake-Air System (Step 2) (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "AIR CLEANER COVER REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the MAF/IAT Sensor. (See MASS AIR FLOW (MAF)/INTAKE AIR TEMPERATURE (IAT) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "AIR HOSE REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Move the purge solenoid valve slightly out of the way. (See PURGE SOLENOID VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "FRESH-AIR DUCT REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front bumper. (See FRONT BUMPER REMOVAL/INSTALLATION .)",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "THROTTLE BODY REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "DYNAMIC CHAMBER REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Follow \"BEFORE SERVICE PRECAUTION\" before performing any work operations to prevent fuel from spilling from the fuel system. (See BEFORE SERVICE PRECAUTION [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the service hole cover.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front suspension tower bar (joint), (right side) and (left side). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wiper arm. (See WIPER ARM AND BLADE REMOVAL/INSTALLATION .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the cowl grille. (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the side cowl grille. (See SIDE COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Move the cooler pipe No.3 and heater pipe slightly out of the way.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the service hole cover. (See EGR VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Moving Cooler Pipe No.3 & Heater Pipe",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the heater hose and move the heater pipe slightly out of the way.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Disconnecting Heater Hose",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the heater hose and move the heater pipe slightly out of the way.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Moving Heater Pipe",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the harness bracket.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Removing Harness Bracket",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the under cover. (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Disconnect the variable intake air solenoid valve connector, EGR valve connector, CMP sensor connector and PSP switch connector.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Disconnect the ignition coil connector and fuel injector connector and move the harness slightly out of the way.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Disconnect the quick release connector from the fuel distributor. (See QUICK RELEASE CONNECTOR (FUEL SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the fuel distributor. (See FUEL INJECTOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Disconnect the water hose from the EGR valve.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Disconnect two water hoses from the thermostat.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Remove the heater hose and heater pipe from the dynamic chamber.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Remove the variable intake air solenoid valve. (See VARIABLE INTAKE AIR SOLENOID VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Remove the dynamic chamber installation bolts.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing Heater Hose & Heater Pipe From Dynamic Chamber",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Remove the EGR pipe.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying EGR Pipe (With Torque Specifications)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Disconnect the connector from the A/C compressor.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Disconnect the knock sensor connector.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Move the vacuum hose between the purge solenoid valve and the charcoal canister slightly out of the way.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Move the clutch release cylinder slightly out of the way. (MT) (See CLUTCH RELEASE CYLINDER REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 22,
+      "text": "Disconnect the evaporative hose with the dynamic chamber raised.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Disconnecting Evaporative Hose",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 23,
+      "text": "Remove the dynamic chamber.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 24,
+      "text": "Remove the variable intake air shutter valve actuator. (See VARIABLE INTAKE AIR SHUTTER VALVE ACTUATOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 25,
+      "text": "Remove the MAP sensor. (See MANIFOLD ABSOLUTE PRESSURE (MAP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "THROTTLE BODY INSTALLATION NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten the bolts in the order as shown in Fig. 13 .",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Throttle body tightening torque 8.0-11.5 N.m {82-110 kgf.cm, 71-100 in.lbf}",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Identifying Tightening Sequence Of Throttle Body Bolts",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Removal Order Of Intake-Air System (Step 1) (With Torque Specifications)",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Removal Order Of Intake-Air System (Step 2) (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Moving Cooler Pipe No.3 & Heater Pipe",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Disconnecting Heater Hose",
+      "page": 7
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Moving Heater Pipe",
+      "page": 8
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Removing Harness Bracket",
+      "page": 9
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Removing Heater Hose & Heater Pipe From Dynamic Chamber",
+      "page": 10
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying EGR Pipe (With Torque Specifications)",
+      "page": 11
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Disconnecting Evaporative Hose",
+      "page": 12
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Identifying Tightening Sequence Of Throttle Body Bolts",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Mass Air Flow (MAF)/Intake Air Temperature (IAT) Sensor Removal/Installation [LF]",
+      "slug": "mass-air-flow-maf-intake-air-temperature-iat-sensor-removal-installation"
+     },
+     {
+      "text": "Purge Solenoid Valve Removal/Installation [LF]",
+      "slug": "purge-solenoid-valve-removal-installation"
+     },
+     {
+      "text": "Front Bumper Removal/Installation",
+      "slug": "front-bumper-removal-installation"
+     },
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Before Service Precaution [LF]",
+      "slug": "before-service-precaution"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Wiper Arm and Blade Removal/Installation",
+      "slug": "wiper-arm-and-blade-removal-installation"
+     },
+     {
+      "text": "Cowl Grille Removal/Installation",
+      "slug": "cowl-grille-removal-installation"
+     },
+     {
+      "text": "Side Cowl Grille Removal/Installation",
+      "slug": "side-cowl-grille-removal-installation"
+     },
+     {
+      "text": "EGR Valve Removal/Installation [LF]",
+      "slug": "egr-valve-removal-installation"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Fuel System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-fuel-system-removal-installation"
+     },
+     {
+      "text": "Fuel Injector Removal/Installation [LF]",
+      "slug": "fuel-injector-removal-installation"
+     },
+     {
+      "text": "Variable Intake Air Solenoid Valve Removal/Installation [LF]",
+      "slug": "variable-intake-air-solenoid-valve-removal-installation"
+     },
+     {
+      "text": "Clutch Release Cylinder Removal/Installation",
+      "slug": "clutch-release-cylinder-removal-installation"
+     },
+     {
+      "text": "Variable Intake Air Shutter Valve Actuator Removal/Installation [LF]",
+      "slug": "variable-intake-air-shutter-valve-actuator-removal-installation"
+     },
+     {
+      "text": "Manifold Absolute Pressure (Map) Sensor Removal/Installation [LF]",
+      "slug": "manifold-absolute-pressure-map-sensor-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Throttle body bolts (sequence 1-2-3-4 per Fig. 13)",
+      "nm": "8.0-11.5",
+      "kgf": "82-110 kgf.cm",
+      "inlbf": "71-100 in.lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "text",
+      "page": 12
+     },
+     {
+      "fastener": "Air hose clamps",
+      "nm": "2.5-3.4",
+      "kgf": "26-34 kgf·cm",
+      "inlbf": "23-30 in·lbf",
+      "nmMin": 2.5,
+      "nmMax": 3.4,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Air cleaner case / fresh-air duct mounting nut and bolt",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "70-95 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Dynamic chamber installation bolts",
+      "nm": "16-20",
+      "kgf": "1.7-2.0 kgf·m",
+      "ftlbf": "12-14 ft·lbf",
+      "nmMin": 16,
+      "nmMax": 20,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Intake manifold installation bolts/nuts",
+      "nm": "15-25",
+      "kgf": "1.6-2.5 kgf·m",
+      "ftlbf": "12-18 ft·lbf",
+      "nmMin": 15,
+      "nmMax": 25,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Throttle body bolts",
+      "nm": "8.0-11.5",
+      "kgf": "82-110 kgf·cm",
+      "inlbf": "71-100 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "EGR pipe fitting nut (EGR valve side)",
+      "nm": "50-60",
+      "kgf": "5.1-6.1 kgf·m",
+      "ftlbf": "37-44 ft·lbf",
+      "nmMin": 50,
+      "nmMax": 60,
+      "source": "figure",
+      "page": 11,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "EGR pipe flange bolt",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "79-110 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 11,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the LF engine intake air system: air cleaner assembly, air hose, fresh-air duct, throttle body, dynamic chamber (upper intake) and intake manifold. Used when servicing any of these parts or gaining access to the cylinder head intake side.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "MAF/IAT sensor (before air cleaner cover)",
+      "Front bumper (before fresh-air duct)",
+      "Drain engine coolant (before throttle body)",
+      "Plug hole plate, fuel line safety procedure, front suspension tower bar, wiper arm, cowl grille, side cowl grille, service hole cover, under cover, fuel distributor, EGR pipe, variable intake air solenoid valve (before dynamic chamber)"
+     ],
+     "specialTools": [
+      "Vacuum gauge / none specific for this procedure"
+     ],
+     "steps": [
+      "Let engine cool. Perform Fuel Line Safety Procedure (BEFORE SERVICE PRECAUTION [LF]).",
+      "Remove battery cover; disconnect negative battery cable.",
+      "Remove in order (Fig. 4): 1 air cleaner cover (remove MAF/IAT sensor first), 2 air cleaner element, 3 air cleaner case, 4 quick release connector (Type B), 5 air hose (move purge solenoid valve slightly aside first), 6 fresh-air duct (remove front bumper first).",
+      "Remove in order (Fig. 5): 1 throttle body (drain engine coolant first), 2 quick release connector (Type A), 3 dynamic chamber, 4 intake manifold.",
+      "Dynamic chamber prep: remove plug hole plate; follow fuel BEFORE SERVICE PRECAUTION; remove front suspension tower bar (joint, RH, LH), wiper arms, cowl grille, side cowl grille; move cooler pipe No.3 and heater pipe slightly aside; remove service hole cover.",
+      "Disconnect heater hoses and move heater pipe slightly aside (Figs. 7-8); remove harness bracket; remove under cover.",
+      "Disconnect variable intake air solenoid valve, EGR valve, CMP sensor and PSP switch connectors; disconnect ignition coil and fuel injector connectors and move harness aside.",
+      "Disconnect fuel quick release connector from fuel distributor; remove fuel distributor.",
+      "Disconnect water hose from EGR valve and two water hoses from thermostat; remove heater hose and heater pipe from dynamic chamber.",
+      "Remove variable intake air solenoid valve; remove dynamic chamber installation bolts; remove EGR pipe (Fig. 11).",
+      "Disconnect A/C compressor connector and knock sensor connector; move purge solenoid-to-charcoal canister vacuum hose aside; (MT) move clutch release cylinder aside.",
+      "Raise dynamic chamber and disconnect evaporative hose (to PCV valve); remove dynamic chamber.",
+      "Remove variable intake air shutter valve actuator and MAP sensor from dynamic chamber if required.",
+      "Install in reverse order of removal, replacing gaskets marked R.",
+      "Throttle body: tighten bolts in sequence 1-2-3-4 (Fig. 13) to 8.0-11.5 N·m {82-110 kgf·cm, 71-100 in·lbf}.",
+      "Refill engine coolant, reconnect battery and check for leaks."
+     ],
+     "cautions": [
+      "Hot engine and intake system can cause severe burns: turn engine off and let it cool before removal.",
+      "Pressurized fuel system: always complete the Fuel Line Safety Procedure (BEFORE SERVICE PRECAUTION [LF]) before disconnecting fuel lines to avoid fire, injury or death."
+     ],
+     "notes": "Parts marked R are one-time use: intake manifold gaskets, dynamic chamber gasket, throttle body gasket/O-ring and EGR pipe gasket. Engine coolant must be drained before throttle body removal and refilled after. Clutch release cylinder only needs moving on MT vehicles."
+    },
+    "hash": "521a3d5d7fb7e563"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Intake Air System Removal/Installation [LF]",
+    "pageStart": 4,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• A hot engine and intake air system can cause severe burns. Turn off the engine and wait until they are cool before removing the intake-air system.\n• Fuel line spills and leakage from the pressurized fuel system are dangerous. Fuel can ignite and cause serious injury or death and damage. Fuel can also irritate skin and eyes. To prevent this, always complete the \"Fuel Line Safety Procedure\", while referring to the \"BEFORE SERVICE PRECAUTION [LF] \".",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in the table.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Removal Order Of Intake-Air System (Step 1) (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Removal Order Of Intake-Air System (Step 2) (With Torque Specifications)",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "AIR CLEANER COVER REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the MAF/IAT Sensor. (See MASS AIR FLOW (MAF)/INTAKE AIR TEMPERATURE (IAT) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "AIR HOSE REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Move the purge solenoid valve slightly out of the way. (See PURGE SOLENOID VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "FRESH-AIR DUCT REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front bumper. (See FRONT BUMPER REMOVAL/INSTALLATION .)",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "THROTTLE BODY REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "DYNAMIC CHAMBER REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Follow \"BEFORE SERVICE PRECAUTION\" before performing any work operations to prevent fuel from spilling from the fuel system. (See BEFORE SERVICE PRECAUTION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the service hole cover.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front suspension tower bar (joint), (right side) and (left side). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wiper arm. (See WIPER ARM AND BLADE REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the cowl grille. (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the side cowl grille. (See SIDE COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Move the cooler pipe No.3 and heater pipe slightly out of the way.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the service hole cover. (See EGR VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: View Of Cooler Pipe No.3 & Heater Pipe",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the heater hose and move the heater pipe slightly out of the way.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: View Of Heater Hose",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the heater hose and move the heater pipe slightly out of the way.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Moving Heater Pipe",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the harness bracket.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: View Of Harness Bracket",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the under cover. (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Disconnect the variable intake air solenoid valve connector, EGR valve connector, CMP sensor connector and PSP switch connector.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Disconnect the ignition coil connector and fuel injector connector and move the harness slightly out of the way.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Disconnect the quick release connector from the fuel distributor. (See QUICK RELEASE CONNECTOR (FUEL SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the fuel distributor. (See FUEL INJECTOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Disconnect the water hose from the EGR valve.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Disconnect two water hoses from the thermostat.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Remove the heater hose and heater pipe from the dynamic chamber.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Remove the variable intake air solenoid valve. (See VARIABLE INTAKE AIR SOLENOID VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Remove the variable tumble solenoid valve. (See VARIABLE TUMBLE SOLENOID VALVE REMOVAL/INSTALLATION [LF].)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Remove the dynamic chamber installation bolts.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: View Of Heater Hose & Heater Pipe On Dynamic Chamber",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Remove the EGR pipe.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying EGR Pipe (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Disconnect the connector from the A/C compressor.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Disconnect the knock sensor connector.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Move the vacuum hose between the purge solenoid valve and the charcoal canister slightly out of the way.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 22,
+      "text": "Move the clutch release cylinder slightly out of the way. (MT) (See CLUTCH RELEASE CYLINDER REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 23,
+      "text": "Disconnect the evaporative hose with the dynamic chamber raised.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Disconnecting Evaporative Hose",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 24,
+      "text": "Remove the dynamic chamber.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 25,
+      "text": "Remove the variable intake air shutter valve actuator. (See VARIABLE INTAKE AIR SHUTTER VALVE ACTUATOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 26,
+      "text": "Remove the MAP sensor. (See MANIFOLD ABSOLUTE PRESSURE (MAP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "INTAKE MANIFOLD REMOVAL NOTE (AT)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the intake manifold.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the variable tumble shutter valve actuator. (See VARIABLE TUMBLE SHUTTER VALVE ACTUATOR REMOVAL/INSTALLATION [LF].)",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "THROTTLE BODY INSTALLATION NOTE",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten the bolts in the order as shown in Fig. 13 .",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Throttle body tightening torque 8.0-11.5 N.m {82-110 kgf.cm, 71-100 in.lbf}",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Identifying Tightening Sequence Of Throttle Body Bolts",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Removal Order Of Intake-Air System (Step 1) (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Removal Order Of Intake-Air System (Step 2) (With Torque Specifications)",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "View Of Cooler Pipe No.3 & Heater Pipe",
+      "page": 7
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "View Of Heater Hose",
+      "page": 8
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Moving Heater Pipe",
+      "page": 9
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "View Of Harness Bracket",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "View Of Heater Hose & Heater Pipe On Dynamic Chamber",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying EGR Pipe (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Disconnecting Evaporative Hose",
+      "page": 13
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Identifying Tightening Sequence Of Throttle Body Bolts",
+      "page": 14
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Mass Air Flow (MAF)/Intake Air Temperature (IAT) Sensor Removal/Installation [LF]",
+      "slug": "mass-air-flow-maf-intake-air-temperature-iat-sensor-removal-installation"
+     },
+     {
+      "text": "Purge Solenoid Valve Removal/Installation [LF]",
+      "slug": "purge-solenoid-valve-removal-installation"
+     },
+     {
+      "text": "Front Bumper Removal/Installation",
+      "slug": "front-bumper-removal-installation"
+     },
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Before Service Precaution [LF]",
+      "slug": "before-service-precaution"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Wiper Arm and Blade Removal/Installation",
+      "slug": "wiper-arm-and-blade-removal-installation"
+     },
+     {
+      "text": "Cowl Grille Removal/Installation",
+      "slug": "cowl-grille-removal-installation"
+     },
+     {
+      "text": "Side Cowl Grille Removal/Installation",
+      "slug": "side-cowl-grille-removal-installation"
+     },
+     {
+      "text": "EGR Valve Removal/Installation [LF]",
+      "slug": "egr-valve-removal-installation"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Fuel System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-fuel-system-removal-installation"
+     },
+     {
+      "text": "Fuel Injector Removal/Installation [LF]",
+      "slug": "fuel-injector-removal-installation"
+     },
+     {
+      "text": "Variable Intake Air Solenoid Valve Removal/Installation [LF]",
+      "slug": "variable-intake-air-solenoid-valve-removal-installation"
+     },
+     {
+      "text": "Variable Tumble Solenoid Valve Removal/Installation [LF]"
+     },
+     {
+      "text": "Clutch Release Cylinder Removal/Installation",
+      "slug": "clutch-release-cylinder-removal-installation"
+     },
+     {
+      "text": "Variable Intake Air Shutter Valve Actuator Removal/Installation [LF]",
+      "slug": "variable-intake-air-shutter-valve-actuator-removal-installation"
+     },
+     {
+      "text": "Manifold Absolute Pressure (Map) Sensor Removal/Installation [LF]",
+      "slug": "manifold-absolute-pressure-map-sensor-removal-installation"
+     },
+     {
+      "text": "Variable Tumble Shutter Valve Actuator Removal/Installation [LF]",
+      "slug": "variable-tumble-shutter-valve-actuator-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Throttle body bolts (sequence per Fig. 13)",
+      "nm": "8.0-11.5",
+      "kgf": "82-110 kgf.cm",
+      "inlbf": "71-100 in.lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "text",
+      "page": 13
+     },
+     {
+      "fastener": "Air hose clamps (callout 5)",
+      "nm": "2.5-3.4",
+      "kgf": "26-34 kgf·cm",
+      "inlbf": "23-30 in·lbf",
+      "nmMin": 2.5,
+      "nmMax": 3.4,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Air cleaner case / fresh-air duct mounting bolt and nut",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "70-95 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Dynamic chamber installation bolt",
+      "nm": "16-20",
+      "kgf": "1.7-2.0 kgf·m",
+      "ftlbf": "12-14 ft·lbf",
+      "nmMin": 16,
+      "nmMax": 20,
+      "source": "figure",
+      "page": 6,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Intake manifold installation bolt (cylinder head side)",
+      "nm": "15-25",
+      "kgf": "1.6-2.5 kgf·m",
+      "ftlbf": "12-18 ft·lbf",
+      "nmMin": 15,
+      "nmMax": 25,
+      "source": "figure",
+      "page": 6,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Throttle body bolts",
+      "nm": "8.0-11.5",
+      "kgf": "82-110 kgf·cm",
+      "inlbf": "71-100 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 6,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "EGR pipe nut at EGR valve",
+      "nm": "50-60",
+      "kgf": "5.1-6.1 kgf·m",
+      "ftlbf": "37-44 ft·lbf",
+      "nmMin": 50,
+      "nmMax": 60,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "EGR pipe flange bolts",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "79-110 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the LF (2.0L) intake air system: air cleaner assembly, air hose, fresh-air duct, throttle body, dynamic chamber (upper intake) and intake manifold. Work only as far as the component you need; the dynamic chamber and intake manifold require extensive preparatory teardown.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (BATTERY REMOVAL/INSTALLATION [LF])",
+      "Air cleaner cover: MAF/IAT sensor",
+      "Air hose: move purge solenoid valve slightly aside",
+      "Fresh-air duct: front bumper",
+      "Throttle body: drain engine coolant (ENGINE COOLANT REPLACEMENT [LF])",
+      "Dynamic chamber: plug hole plate, Fuel Line Safety Procedure, front suspension tower bar (joint, RH, LH), wiper arms, cowl grille, side cowl grille, service hole cover, under cover (see steps)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Let the engine and intake system cool. Remove the battery cover and disconnect the negative battery cable.",
+      "Step 1 group (Fig. 4), in order: air cleaner cover (remove MAF/IAT sensor first), air cleaner element, air cleaner case, quick release connector (Type B), air hose (move purge solenoid valve aside first), fresh-air duct (front bumper must be off).",
+      "Step 2 group (Fig. 5), in order: throttle body (drain coolant first), quick release connector (Type A), dynamic chamber, intake manifold.",
+      "Dynamic chamber prep: remove plug hole plate. Perform BEFORE SERVICE PRECAUTION (Fuel Line Safety Procedure).",
+      "Remove the service hole cover. To reach it, remove the front suspension tower bar (joint, RH and LH), wiper arms, cowl grille and side cowl grille. Move cooler pipe No.3 and the heater pipe slightly aside, then remove the service hole cover.",
+      "Disconnect the heater hoses and move the heater pipe aside (Figs. 7, 8). Remove the harness bracket. Remove the under cover.",
+      "Disconnect connectors: variable intake air solenoid valve, EGR valve, CMP sensor, PSP switch. Disconnect the ignition coil and fuel injector connectors and move the harness aside.",
+      "Disconnect the fuel quick release connector at the fuel distributor and remove the fuel distributor.",
+      "Disconnect the water hose from the EGR valve and the two water hoses from the thermostat. Remove the heater hose and heater pipe from the dynamic chamber.",
+      "Remove the variable intake air solenoid valve and variable tumble solenoid valve. Remove the dynamic chamber installation bolts.",
+      "Remove the EGR pipe (Fig. 11). Replace its gasket on reassembly.",
+      "Disconnect the A/C compressor connector and knock sensor connector. Move aside the purge solenoid-to-charcoal canister vacuum hose. On MT, move the clutch release cylinder aside.",
+      "Raise the dynamic chamber, disconnect the evaporative hose (to PCV valve), then remove the dynamic chamber. Remove the variable intake air shutter valve actuator and MAP sensor from it as needed.",
+      "Intake manifold (AT): remove the intake manifold, then the variable tumble shutter valve actuator.",
+      "Install in reverse order of removal. Replace all gaskets marked R: intake manifold gaskets, throttle body gasket, EGR pipe gasket.",
+      "Throttle body: tighten the bolts in the Fig. 13 sequence 1-2-3-4 (diagonal pattern) to 8.0-11.5 N·m {82-110 kgf·cm, 71-100 in·lbf}.",
+      "Refill engine coolant. Check for fuel, coolant and vacuum leaks."
+     ],
+     "cautions": [
+      "A hot engine and intake system can cause severe burns. Turn off the engine and let it cool before removal.",
+      "Spilled fuel and leaks from the pressurized fuel system can ignite and cause serious injury, death or damage, and irritate skin and eyes. Always perform the Fuel Line Safety Procedure (BEFORE SERVICE PRECAUTION [LF]) before disconnecting fuel lines."
+     ],
+     "notes": "Gaskets marked R in Figs. 5 and 11 (intake manifold, throttle body, EGR pipe) are replace-on-removal parts. The throttle body is coolant-heated, so drain coolant before removing it. The Fig. 11 EGR pipe bolt value is printed as 79-110 in·lbf and is recorded as printed. The Fig. 4 torques are in N·m {kgf·cm, in·lbf}; the Fig. 5 torques are in N·m {kgf·m, ft·lbf} unless marked otherwise."
+    },
+    "hash": "7041f7737897578e"
+   }
+  }
+ },
+ {
+  "slug": "air-cleaner-element-inspection",
+  "title": "Air Cleaner Element Inspection [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 5,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Air Cleaner Element Inspection [LF]",
+    "pageStart": 13,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the air cleaner element. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the following items:",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any abnormality, clean or replace the air cleaner element.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Has the replacement interval come?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Is the air cleaner element soiled, damaged, or bent?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Are the air cleaner case and the air cleaner element correctly sealed?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Is the correct air cleaner element installed?",
+      "page": 13
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Visual inspection of the air cleaner element on the LF (2.0L) engine to decide whether it needs cleaning or replacement.",
+     "removeFirst": [
+      "Air cleaner element (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the air cleaner element (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF]).",
+      "Inspect the element: has the replacement interval been reached; is it soiled, damaged, or bent; are the air cleaner case and element sealing correctly; is the correct element installed.",
+      "If any abnormality is found, clean or replace the air cleaner element."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given for this procedure. Fig. 13 (throttle body bolt tightening sequence) at the top of the page belongs to the previous procedure."
+    },
+    "hash": "b65cf42d7c5666bc"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Air Cleaner Element Inspection [LF]",
+    "pageStart": 14,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the air cleaner element. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the following items:",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any abnormality, clean or replace the air cleaner element.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Has the replacement interval come?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is the air cleaner element soiled, damaged, or bent?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Are the air cleaner case and the air cleaner element correctly sealed?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is the correct air cleaner element installed?",
+      "page": 14
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Visual inspection of the air cleaner element on the LF (2.0L) engine to decide whether it needs cleaning or replacement.",
+     "removeFirst": [
+      "Air cleaner element (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the air cleaner element (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF]).",
+      "Inspect the element: has the replacement interval been reached; is it soiled, damaged, or bent; are the air cleaner case and element sealing correctly; is the correct element installed.",
+      "If any abnormality is found, clean or replace the air cleaner element."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given for this procedure. Fig. 13 (throttle body bolt tightening sequence) at the top of the page belongs to the previous procedure."
+    },
+    "hash": "b65cf42d7c5666bc"
+   }
+  }
+ },
+ {
+  "slug": "throttle-body-inspection",
+  "title": "Throttle Body Inspection [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 6,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Throttle Body Inspection [LF]",
+    "pageStart": 13,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• Perform the following inspection only when directed.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "RESISTANCE INSPECTION",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the throttle body connector.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the resistance between throttle actuator terminals A and B.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the throttle body. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If as specified, carry out the Circuit Open/Short Inspection .",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Specification",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "AMBIENT TEMPERATURE SPECIFICATION",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Ambient temperature (°C {°F}) Resistance (ohm)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Approx. 20 {68} 0.3-100",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Identifying Throttle Actuator Connector Terminals",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "CIRCUIT OPEN/SHORT INSPECTION",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the PCM connector. (See PCM REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the following wiring harnesses for open or short (continuity check).",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Identifying Throttle Valve Actuator & PCM Connector Terminals",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Open Circuit",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no continuity, the circuit is open. Repair or replace the wiring harness.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal A and PCM terminal 2B",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal B and PCM terminal 2A",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Short Circuit",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, the circuit is shorted. Repair or replace the wiring harness.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal A and power supply",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal A and ground",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal B and power supply",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal B and ground",
+      "page": 16
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Identifying Throttle Actuator Connector Terminals",
+      "page": 14
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Identifying Throttle Valve Actuator & PCM Connector Terminals",
+      "page": 15
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "PCM Removal/Installation [LF]",
+      "slug": "pcm-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical inspection of the electronic throttle body (LF engine): checks the throttle valve actuator motor resistance at the throttle body connector, then checks the actuator-to-PCM wiring for opens and shorts. Perform only when directed (e.g., by DTC diagnosis).",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Ohmmeter / DMM for resistance and continuity checks"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the throttle body connector.",
+      "Resistance inspection: measure resistance between throttle actuator terminals A and B. Spec at approx. 20 °C {68 °F}: 0.3-100 ohm.",
+      "If not within spec, replace the throttle body (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF]). If within spec, continue with the circuit open/short inspection.",
+      "Disconnect the PCM connector (see PCM REMOVAL/INSTALLATION [LF]).",
+      "Open circuit check (continuity must exist): actuator terminal A to PCM terminal 2B; actuator terminal B to PCM terminal 2A. No continuity = open; repair or replace the harness.",
+      "Short circuit check (no continuity allowed): actuator terminal A to power supply and to ground; actuator terminal B to power supply and to ground. Continuity = short; repair or replace the harness.",
+      "Reconnect the connectors and the negative battery cable, then install the battery cover."
+     ],
+     "cautions": [],
+     "notes": "Perform this inspection only when directed. Terminal IDs are from harness-side connector views (Fig. 14/15): throttle actuator connector terminals A-F, PCM connector terminals 2A-2BH."
+    },
+    "hash": "2fa84ae819e9150b"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Throttle Body Inspection [LF]",
+    "pageStart": 14,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• Perform the following inspection only when directed.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "RESISTANCE INSPECTION",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the throttle body connector.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the resistance between throttle actuator terminals A and B.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the throttle body. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If as specified, carry out the Circuit Open/Short Inspection .",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Specification",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "AMBIENT TEMPERATURE SPECIFICATION",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Ambient temperature (°C {°F}) Resistance (ohm)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Approx. 20 {68} 0.3-100",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Identifying Throttle Actuator Connector Terminals",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "CIRCUIT OPEN/SHORT INSPECTION",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the PCM connector. (See PCM REMOVAL/INSTALLATION [LF] .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the following wiring harnesses for open or short (continuity check).",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Identifying Throttle Valve Actuator & PCM Connector Terminals",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Open Circuit",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no continuity, the circuit is open. Repair or replace the wiring harness.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal A and PCM terminal 2B",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal B and PCM terminal 2A",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Short Circuit",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, the circuit is shorted. Repair or replace the wiring harness.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal A and power supply",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal A and ground",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal B and power supply",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Throttle valve actuator terminal B and ground",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Identifying Throttle Actuator Connector Terminals",
+      "page": 15
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Identifying Throttle Valve Actuator & PCM Connector Terminals",
+      "page": 16
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "PCM Removal/Installation [LF]",
+      "slug": "pcm-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical inspection of the electronic throttle body (LF engine): checks the throttle valve actuator motor resistance at the throttle body connector, then checks the actuator-to-PCM wiring for opens and shorts. Perform only when directed (e.g., by DTC diagnosis).",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Ohmmeter / DMM for resistance and continuity checks"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the throttle body connector.",
+      "Resistance inspection: measure resistance between throttle actuator terminals A and B. Spec at approx. 20 °C {68 °F}: 0.3-100 ohm.",
+      "If not within spec, replace the throttle body (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF]). If within spec, continue with the circuit open/short inspection.",
+      "Disconnect the PCM connector (see PCM REMOVAL/INSTALLATION [LF]).",
+      "Open circuit check (continuity must exist): actuator terminal A to PCM terminal 2B; actuator terminal B to PCM terminal 2A. No continuity = open; repair or replace the harness.",
+      "Short circuit check (no continuity allowed): actuator terminal A to power supply and to ground; actuator terminal B to power supply and to ground. Continuity = short; repair or replace the harness.",
+      "Reconnect the connectors and the negative battery cable, then install the battery cover."
+     ],
+     "cautions": [],
+     "notes": "Perform this inspection only when directed. Terminal IDs are from harness-side connector views (Fig. 14/15): throttle actuator connector terminals A-F, PCM connector terminals 2A-2BH."
+    },
+    "hash": "2fa84ae819e9150b"
+   }
+  }
+ },
+ {
+  "slug": "variable-intake-air-solenoid-valve-removal-installation",
+  "title": "Variable Intake Air Solenoid Valve Removal/Installation [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 7,
+  "status": "differs",
+  "diffKind": "text",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Variable Intake Air Solenoid Valve Removal/Installation [LF]",
+    "pageStart": 16,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery cover.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 16 .",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Identifying Removal Order Of Variable Intake Air Solenoid Valve (With Torque",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Specifications)",
+      "page": 16
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 16",
+      "caption": "Identifying Removal Order Of Variable Intake Air Solenoid Valve (With Torque",
+      "page": 16
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Variable intake air solenoid valve mounting bolt",
+      "nm": "8.0-11.5",
+      "kgf": "82-110 kgf·cm",
+      "inlbf": "70-95 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 16"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the variable intake air solenoid valve on the LF engine, which switches vacuum to the variable intake air (dynamic chamber) system. Needed when replacing a faulty solenoid valve or for access.",
+     "removeFirst": [
+      "Plug hole plate (see PLUG HOLE PLATE REMOVAL/INSTALLATION [LF])",
+      "Battery cover",
+      "Negative battery cable (disconnect; see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the plug hole plate.",
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the solenoid valve connector (1).",
+      "Disconnect the vacuum hose (2), the one routed to the dynamic chamber.",
+      "Remove the mounting bolt and the variable intake air solenoid valve (3).",
+      "Install in the reverse order of removal. Tighten the solenoid valve mounting bolt to 8.0-11.5 N·m {82-110 kgf·cm, 70-95 in·lbf}. Reconnect the vacuum hose to the dynamic chamber side and plug in the connector."
+     ],
+     "cautions": [],
+     "notes": "Make sure the vacuum hose is fully seated on the correct port (dynamic chamber side) when reinstalling so the variable intake system does not leak vacuum."
+    },
+    "hash": "cf49725ab58629db"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Variable Intake Air Solenoid Valve Removal/Installation [LF]",
+    "pageStart": 17,
+    "pageEnd": 18,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery cover.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Move the variable tumble solenoid valve (AT), slightly out of the way. (See VARIABLE TUMBLE SOLENOID VALVE REMOVAL/INSTALLATION [LF].)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in the table. .",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Identifying Removal Order Of Variable Intake Air Solenoid Valve (With Torque",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Specifications)",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Removal Order Of Variable Intake Air Solenoid Valve",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "1 Connector",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "2 Vacuum hose",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "3 Variable Intake air solenoid valve",
+      "page": 18
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 16",
+      "caption": "Identifying Removal Order Of Variable Intake Air Solenoid Valve (With Torque",
+      "page": 17
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Variable Tumble Solenoid Valve Removal/Installation [LF]"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Variable intake air solenoid valve mounting bolts (pair at valve, Fig. 16 upper callout)",
+      "nm": "8.0—11.5",
+      "kgf": "82—110 kgf·cm",
+      "inlbf": "70—95 in·lbf",
+      "nmMin": 8,
+      "nmMax": 8,
+      "source": "figure",
+      "page": 17,
+      "figure": "Fig. 16"
+     },
+     {
+      "fastener": "Single bolt on left side of manifold (Fig. 16 left callout; exact component not labeled)",
+      "nm": "8.0—11.5",
+      "kgf": "82—110 kgf·cm",
+      "inlbf": "70—95 in·lbf",
+      "nmMin": 8,
+      "nmMax": 8,
+      "source": "figure",
+      "page": 17,
+      "figure": "Fig. 16"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the variable intake air solenoid valve on the LF engine intake manifold. Done when replacing the valve or when another procedure (such as the valve airflow inspection) requires it to be removed.",
+     "removeFirst": [
+      "Plug hole plate",
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Variable tumble solenoid valve (AT): move slightly out of the way, do not remove"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the plug hole plate.",
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "AT: move the variable tumble solenoid valve slightly out of the way.",
+      "Disconnect the variable intake air solenoid valve connector.",
+      "Disconnect the vacuum hose (the line that runs to the intake manifold).",
+      "Remove the mounting bolts and the variable intake air solenoid valve.",
+      "Install in the reverse order of removal. Tighten the bolts to 8.0–11.5 N·m {82–110 kgf·cm, 70–95 in·lbf}.",
+      "Reconnect the vacuum hose to the correct port, then reconnect the connector and the negative battery cable."
+     ],
+     "cautions": [],
+     "notes": "Fig. 16 prints the same torque, 8.0–11.5 N·m, on all bolts shown. One callout covers the pair of bolts at the valve body and a separate callout covers a single bolt on the left side of the manifold."
+    },
+    "hash": "d224f0bc3ce227b9"
+   }
+  }
+ },
+ {
+  "slug": "variable-intake-air-solenoid-valve-inspection",
+  "title": "Variable Intake Air Solenoid Valve Inspection [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 8,
+  "status": "differs",
+  "diffKind": "text",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Variable Intake Air Solenoid Valve Inspection [LF]",
+    "pageStart": 16,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• Perform the following inspection only when directed.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AIRFLOW INSPECTION",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the variable intake air solenoid valve. (See VARIABLE INTAKE AIR SOLENOID VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Inspect airflow between the ports under the following conditions.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the variable intake air solenoid valve.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If as specified, carry out the Circuit Open/Short Inspection .",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Variable Intake Air Solenoid Valve Continuity Check Table",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Variable Intake Air Solenoid Valve Ports",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "CIRCUIT OPEN/SHORT INSPECTION",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the PCM connector. (See PCM REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the following wiring harness for open or short (continuity check).",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Identifying Variable Intake Air Solenoid Valve, Main Relay & PCM Connector Terminals",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Open Circuit",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no continuity, the circuit is open. Repair or replace the wiring harness.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Variable intake air solenoid valve terminal B and PCM terminal 2J",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Variable intake air solenoid valve terminal A and main relay",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Short Circuit",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, the circuit is shorted. Repair or replace the wiring harness.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Variable intake air solenoid valve terminal B and power supply",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Variable intake air solenoid valve terminal B and body ground",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Variable intake air solenoid valve terminal A and body ground",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Variable Intake Air Solenoid Valve Continuity Check Table",
+      "page": 17
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Variable Intake Air Solenoid Valve Ports",
+      "page": 18
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Identifying Variable Intake Air Solenoid Valve, Main Relay & PCM Connector Terminals",
+      "page": 19
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Variable Intake Air Solenoid Valve Removal/Installation [LF]",
+      "slug": "variable-intake-air-solenoid-valve-removal-installation"
+     },
+     {
+      "text": "PCM Removal/Installation [LF]",
+      "slug": "pcm-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Bench/circuit check of the variable intake air solenoid valve (VIS vacuum solenoid) on the LF engine: an airflow check across the valve ports with and without battery voltage applied, followed by an open/short continuity check of its wiring to the PCM and main relay. Perform only when directed by diagnostics.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Variable intake air solenoid valve (see VARIABLE INTAKE AIR SOLENOID VALVE REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Airflow inspection: remove battery cover, disconnect negative battery cable, remove the variable intake air solenoid valve.",
+      "Step 1 (de-energized, terminals A and B not powered): air must flow between port B and port C (Fig. 17/18).",
+      "Step 2 (energized: B+ to terminal A, ground to terminal B): air must flow between port A and port B.",
+      "If airflow is not as specified, replace the variable intake air solenoid valve. If as specified, go to the circuit open/short inspection.",
+      "Circuit open/short inspection: disconnect the PCM connector (see PCM REMOVAL/INSTALLATION [LF]).",
+      "Open circuit check (no continuity = open, repair/replace harness): solenoid valve harness terminal B to PCM terminal 2J; solenoid valve terminal A to main relay (main fuse block).",
+      "Short circuit check (continuity = short, repair/replace harness): solenoid terminal B to power supply; terminal B to body ground; terminal A to body ground.",
+      "Reinstall the solenoid valve (8.0-11.5 N·m bolt per removal/installation procedure), reconnect PCM connector and negative battery cable, install battery cover."
+     ],
+     "cautions": [
+      "Perform this inspection only when directed by the diagnostic procedure."
+     ],
+     "notes": "Port identification (Fig. 18): port A is the side nipple, port B the upper nipple, port C the open end opposite port A. Connector terminals: A = main relay (power) side, B = PCM terminal 2J (ground-side control)."
+    },
+    "hash": "5184b9d38e0ee472"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Variable Intake Air Solenoid Valve Inspection [LF]",
+    "pageStart": 18,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• Perform the following inspection only when directed.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AIRFLOW INSPECTION",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the variable intake air solenoid valve. (See VARIABLE INTAKE AIR SOLENOID VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Inspect airflow between the ports under the following conditions.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the variable intake air solenoid valve.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If as specified, carry out the Circuit Open/Short Inspection .",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Variable Intake Air Solenoid Valve Continuity Check Table",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Variable Intake Air Solenoid Valve Ports",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "CIRCUIT OPEN/SHORT INSPECTION",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the PCM connector. (See PCM REMOVAL/INSTALLATION [LF] .)",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the following wiring harness for open or short (continuity check).",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Identifying Variable Intake Air Solenoid Valve, Main Relay & PCM Connector Terminals",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Open Circuit",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no continuity, the circuit is open. Repair or replace the wiring harness.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Variable intake air solenoid valve terminal B and PCM terminal 2J",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Variable intake air solenoid valve terminal A and main relay",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Short Circuit",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, the circuit is shorted. Repair or replace the wiring harness.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Variable tumble solenoid valve terminal B and power supply",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Variable tumble solenoid valve terminal B and body ground",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Variable tumble solenoid valve terminal A and body ground",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Variable Intake Air Solenoid Valve Continuity Check Table",
+      "page": 18
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Variable Intake Air Solenoid Valve Ports",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Identifying Variable Intake Air Solenoid Valve, Main Relay & PCM Connector Terminals",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Variable Intake Air Solenoid Valve Removal/Installation [LF]",
+      "slug": "variable-intake-air-solenoid-valve-removal-installation"
+     },
+     {
+      "text": "PCM Removal/Installation [LF]",
+      "slug": "pcm-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Bench and circuit check of the LF engine's variable intake air solenoid valve. Use it only when a diagnostic procedure directs you here. The valve is checked for airflow between its ports with and without power, and then its wiring to the PCM and main relay is checked for opens and shorts.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Variable intake air solenoid valve (see VARIABLE INTAKE AIR SOLENOID VALVE REMOVAL/INSTALLATION [LF]): connector, vacuum hose, then the valve"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the variable intake air solenoid valve: disconnect the connector, disconnect the vacuum hose, then remove the valve.",
+      "Identify the valve terminals A and B on the connector and the ports A, B and C on the valve body (Fig. 18).",
+      "Step 1, valve not energized: terminals A and B must show continuity, and air must flow between ports B and C.",
+      "Step 2, apply B+ to terminal A and ground terminal B: air must flow between ports A and B (as read from Fig. 17).",
+      "If the valve does not meet the spec, replace it. If it does, go on to the circuit open/short inspection.",
+      "Disconnect the PCM connector (see PCM REMOVAL/INSTALLATION [LF]).",
+      "Open circuit check: there must be continuity between valve harness terminal B and PCM terminal 2J, and between valve terminal A and the main relay (main fuse block). If there is no continuity, repair or replace the wiring harness.",
+      "Short circuit check: there must be no continuity between terminal B and the power supply, between terminal B and body ground, or between terminal A and body ground. If there is continuity, repair or replace the wiring harness."
+     ],
+     "cautions": [
+      "Perform this inspection only when a diagnostic procedure directs you to."
+     ],
+     "notes": "The short circuit list in the manual names the 'variable tumble solenoid valve' terminals. This appears to be a carry-over error in the manual; apply the checks to the variable intake air solenoid valve harness terminals A and B. The port airflow assignments (Step 1: B–C, Step 2: A–B) were read from the Fig. 17 chart. Fig. 19 shows the terminal layout for the valve harness connector, the main fuse block (main relay) and the PCM harness connector."
+    },
+    "hash": "8dfd62ff2c2152be"
+   }
+  }
+ },
+ {
+  "slug": "variable-tumble-shutter-valve-actuator-inspection",
+  "title": "Variable Tumble Shutter Valve Actuator Inspection [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Variable Tumble Shutter Valve Actuator Inspection [LF]",
+    "pageStart": 21,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the service hole cover. (See EGR VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the vacuum hose from the variable tumble solenoid valve.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Connect a vacuum pump to the vacuum hose.",
+      "page": 21
+     },
+     {
+      "kind": "note",
+      "text": "• Verify that the variable tumble shutter valve actuator rod moves using a mirror.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Apply vacuum and verify that the rod moves.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• If the rod does not move, replace the variable tumble shutter valve actuator. (See VARIABLE TUMBLE SHUTTER VALVE ACTUATOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: View Of Variable Tumble Solenoid Valve & Actuator",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "VARIABLE INTAKE AIR SHUTTER VALVE ACTUATOR ROD OPERATION REFERENCE",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Vacuum kPa {mmHg, inHg} Rod movement",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Below -2.7 {-21, -0.9} Not operate",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Above -33.4 {-251, -9.89} Fully pulled",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "View Of Variable Tumble Solenoid Valve & Actuator",
+      "page": 22
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "EGR Valve Removal/Installation [LF]",
+      "slug": "egr-valve-removal-installation"
+     },
+     {
+      "text": "Variable Tumble Shutter Valve Actuator Removal/Installation [LF]",
+      "slug": "variable-tumble-shutter-valve-actuator-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Bench-free, on-car check of the variable tumble shutter valve actuator (LF engine; Fig. 20 labels it AT models). Vacuum is applied to the actuator hose to confirm the actuator rod moves. Do it when diagnosing the variable tumble system or after a fault in the solenoid circuit has been ruled out.",
+     "removeFirst": [
+      "Service hole cover (see EGR VALVE REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Hand vacuum pump",
+      "Inspection mirror"
+     ],
+     "steps": [
+      "Remove the service hole cover (see EGR VALVE REMOVAL/INSTALLATION [LF]).",
+      "Disconnect the vacuum hose from the variable tumble solenoid valve.",
+      "Connect a vacuum pump to that vacuum hose, which runs to the actuator.",
+      "Apply vacuum and use a mirror to verify the variable tumble shutter valve actuator rod moves.",
+      "Reference values from the table that follows this procedure: the rod should not operate below -2.7 kPa {-21 mmHg, -0.9 inHg}. It should be fully pulled above -33.4 kPa {-251 mmHg, -9.89 inHg}.",
+      "If the rod does not move, replace the variable tumble shutter valve actuator (see VARIABLE TUMBLE SHUTTER VALVE ACTUATOR REMOVAL/INSTALLATION [LF]).",
+      "Reconnect the vacuum hose to the solenoid valve and reinstall the service hole cover."
+     ],
+     "cautions": [],
+     "notes": "The actuator rod can't be seen directly, so use a mirror. Fig. 20 shows where the parts sit near the dynamic chamber: the variable tumble solenoid valve (AT), the variable tumble shutter valve actuator (AT), the variable intake air solenoid valve and actuator, the PCV valve, and the purge solenoid valve. The vacuum/rod-movement reference table in the excerpt is titled for the 'variable intake air shutter valve actuator', but it is printed within this procedure. Treat its values as a reference only."
+    },
+    "hash": "9d9dad6670066449"
+   }
+  }
+ },
+ {
+  "slug": "variable-tumble-shutter-valve-actuator-removal-installation",
+  "title": "Variable Tumble Shutter Valve Actuator Removal/Installation [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Variable Tumble Shutter Valve Actuator Removal/Installation [LF]",
+    "pageStart": 22,
+    "pageEnd": 26,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• A hot engine and intake-air system can cause severe burns. Turn off the engine and wait until they are cool before removing the intake-air system.\n• Fuel line spills and leakage from the pressurized fuel system are dangerous. Fuel can ignite and cause serious injury or death and damage. Fuel can also irritate skin and eyes. To prevent this, always complete the \"Fuel Line Safety Procedure\", while referring to the",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "\"BEFORE SERVICE PRECAUTION [LF] \".",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the throttle body. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the quick release connector (Type A) (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the service hole cover.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front suspension tower bar (joint), (right side) and (left side). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wiper arm. (See WIPER ARM AND BLADE REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the cowl grille. (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the side cowl grille. (See SIDE COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the service hole cover. (See EGR VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the harness bracket.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Identifying Harness Bracket",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Follow \"BEFORE SERVICE PRECAUTION\" before performing any work operations to prevent fuel from spilling from the fuel system. (See BEFORE SERVICE PRECAUTION [LF] .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the under cover. (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Disconnect the quick release connector from the fuel distributor. (See QUICK RELEASE CONNECTOR (FUEL SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the fuel distributor. (See FUEL INJECTOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Move the clutch release cylinder slightly out of the way. (MT) (See CLUTCH RELEASE CYLINDER REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: View Of Harness Bracket",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Remove the dynamic chamber. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Remove in the order indicated in the table. .",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Identifying Removal Order Of Variable Intake Air Shutter Valve Actuator (With Torque",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "Specifications)",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "Removal Order Of Variable Intake Air Shutter Valve Actuator (With Torque Specifications)",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "1 Vacuum Hose",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "2 Variable Tumble Shutter Valve Actuator",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Install in the reverse order of removal.",
+      "page": 25
+     },
+     {
+      "kind": "heading",
+      "text": "VARIABLE TUMBLE SHUTTER VALVE ACTUATOR REMOVAL NOTE",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disengage the variable tumble shutter valve actuator rod from the dynamic chamber on the opposite side using a suitable screwdriver or equivalent tool as shown in the figure. .",
+      "page": 25
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not remove the lever, otherwise the variable tumble shutter valve opening angle will deviate. To prevent removal of the lever when removing the variable intake shutter valve actuator, press the lever firmly to the dynamic chamber side by hand.",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Disengaging Variable Intake Air Shutter Valve Actuator Rod From Dynamic Chamber",
+      "page": 26
+     },
+     {
+      "kind": "heading",
+      "text": "VARIABLE INTAKE AIR SHUTTER VALVE ACTUATOR INSTALLATION NOTE",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the variable tumble shutter valve actuator rod into the dynamic chamber on the opposite side until a click is heard, and install it.",
+      "page": 26
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 21",
+      "caption": "Identifying Harness Bracket",
+      "page": 23
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "View Of Harness Bracket",
+      "page": 24
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Identifying Removal Order Of Variable Intake Air Shutter Valve Actuator (With Torque",
+      "page": 25
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Disengaging Variable Intake Air Shutter Valve Actuator Rod From Dynamic Chamber",
+      "page": 26
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Emission System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-emission-system-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Wiper Arm and Blade Removal/Installation",
+      "slug": "wiper-arm-and-blade-removal-installation"
+     },
+     {
+      "text": "Cowl Grille Removal/Installation",
+      "slug": "cowl-grille-removal-installation"
+     },
+     {
+      "text": "Side Cowl Grille Removal/Installation",
+      "slug": "side-cowl-grille-removal-installation"
+     },
+     {
+      "text": "EGR Valve Removal/Installation [LF]",
+      "slug": "egr-valve-removal-installation"
+     },
+     {
+      "text": "Before Service Precaution [LF]",
+      "slug": "before-service-precaution"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Fuel System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-fuel-system-removal-installation"
+     },
+     {
+      "text": "Fuel Injector Removal/Installation [LF]",
+      "slug": "fuel-injector-removal-installation"
+     },
+     {
+      "text": "Clutch Release Cylinder Removal/Installation",
+      "slug": "clutch-release-cylinder-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Variable tumble shutter valve actuator mounting bolts/nuts",
+      "nm": "3.9-5.9",
+      "kgf": "40-60 kgf·cm",
+      "inlbf": "35-52 in·lbf",
+      "nmMin": 3.9,
+      "nmMax": 5.9,
+      "source": "figure",
+      "page": 25,
+      "figure": "Fig. 23"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the variable tumble shutter valve actuator (AT models) mounted on the intake manifold/dynamic chamber of the LF engine. Done when the actuator is faulty or must come off for other intake work. The dynamic chamber has to come off to reach it.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable",
+      "Throttle body",
+      "Quick release connector (Type A, emission system)",
+      "Plug hole plate",
+      "Service hole cover (front suspension tower bar joint/RH/LH, wiper arm, cowl grille, side cowl grille, then service hole cover)",
+      "Harness bracket",
+      "Fuel Line Safety Procedure (BEFORE SERVICE PRECAUTION [LF])",
+      "Under cover",
+      "Quick release connector at fuel distributor",
+      "Fuel distributor",
+      "Clutch release cylinder moved aside (MT)",
+      "Dynamic chamber"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the throttle body. Disconnect the Type A quick release connector (emission system). Remove the plug hole plate.",
+      "To remove the service hole cover, first remove the front suspension tower bar (joint, RH and LH), the wiper arms, the cowl grille and the side cowl grille. Then remove the service hole cover.",
+      "Remove the harness bracket.",
+      "Perform the Fuel Line Safety Procedure per BEFORE SERVICE PRECAUTION [LF].",
+      "Remove the under cover. Disconnect the quick release connector from the fuel distributor and remove the fuel distributor.",
+      "MT: move the clutch release cylinder slightly out of the way.",
+      "Remove the dynamic chamber.",
+      "Disconnect the vacuum hose (goes to the variable tumble solenoid valve).",
+      "Remove the variable tumble shutter valve actuator. Use a screwdriver to disengage the actuator rod from the shutter lever on the opposite side of the dynamic chamber. While doing this, press the lever firmly toward the dynamic chamber by hand so the lever does not come off.",
+      "Install in reverse order. Press the actuator rod onto the lever on the opposite side of the dynamic chamber until it clicks. Tighten the actuator fasteners to 3.9-5.9 N·m {40-60 kgf·cm, 35-52 in·lbf}."
+     ],
+     "cautions": [
+      "A hot engine and intake-air system can cause severe burns. Let them cool before working.",
+      "Fuel spills and leaks from the pressurized fuel system can ignite and cause serious injury or death. Always complete the Fuel Line Safety Procedure before disconnecting fuel lines.",
+      "Do not remove the shutter valve lever, or the tumble shutter valve opening angle will deviate. Hold the lever firmly toward the dynamic chamber when disengaging the actuator rod."
+     ],
+     "notes": "The actuator is fitted to AT models. Reference rod operation: below -2.7 kPa {-21 mmHg, -0.9 inHg} vacuum the rod does not move; above -33.4 kPa {-251 mmHg, -9.89 inHg} it is fully pulled."
+    },
+    "hash": "cf9fe6e1ce5fdb8d"
+   }
+  }
+ },
+ {
+  "slug": "variable-intake-air-shutter-valve-actuator-inspection",
+  "title": "Variable Intake Air Shutter Valve Actuator Inspection [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Variable Intake Air Shutter Valve Actuator Inspection [LF]",
+    "pageStart": 20,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the service hole cover. (See EGR VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the vacuum hose from the variable intake air solenoid valve.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Connect a vacuum pump to the vacuum hose.",
+      "page": 20
+     },
+     {
+      "kind": "note",
+      "text": "• Verify that the variable intake air shutter valve actuator rod moves using a mirror.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Apply vacuum and verify that the rod moves.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If the rod does not move, replace the variable intake air shutter valve actuator. (See VARIABLE INTAKE AIR SHUTTER VALVE ACTUATOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Identifying Variable Intake Air Solenoid Valve & Variable Intake Air Shutter Valve",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Actuator",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "VARIABLE INTAKE AIR SHUTTER VALVE ACTUATOR ROD OPERATION REFERENCE",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Vacuum kPa {mmHg, inHg} Rod movement",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Below -2.7 {-21, -0.9} Not operate",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Above -33.4 {-251, -9.89} Fully pulled",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Identifying Variable Intake Air Solenoid Valve & Variable Intake Air Shutter Valve",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "EGR Valve Removal/Installation [LF]",
+      "slug": "egr-valve-removal-installation"
+     },
+     {
+      "text": "Variable Intake Air Shutter Valve Actuator Removal/Installation [LF]",
+      "slug": "variable-intake-air-shutter-valve-actuator-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks that the variable intake air shutter valve actuator (vacuum diaphragm on the LF intake manifold) pulls its rod when vacuum is applied. Use when diagnosing variable intake air system faults; replace the actuator if the rod does not move.",
+     "removeFirst": [
+      "Service hole cover (see EGR VALVE REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Hand vacuum pump",
+      "Inspection mirror"
+     ],
+     "steps": [
+      "Remove the service hole cover (see EGR VALVE REMOVAL/INSTALLATION [LF]).",
+      "Disconnect the vacuum hose from the variable intake air solenoid valve.",
+      "Connect a vacuum pump to that vacuum hose (it runs to the shutter valve actuator).",
+      "Apply vacuum and use a mirror to confirm the actuator rod moves. Reference: below -2.7 kPa {-21 mmHg, -0.9 inHg} the rod does not move; above -33.4 kPa {-251 mmHg, -9.89 inHg} the rod is fully pulled.",
+      "If the rod does not move, replace the variable intake air shutter valve actuator (see VARIABLE INTAKE AIR SHUTTER VALVE ACTUATOR REMOVAL/INSTALLATION [LF]).",
+      "Reconnect the vacuum hose to the solenoid valve and refit the service hole cover."
+     ],
+     "cautions": [],
+     "notes": "The actuator rod is hard to see directly, so the manual specifies checking its movement with a mirror. Removing the service hole cover first requires removing the front suspension tower bar, wiper arms, cowl grille and side cowl grilles. The last step (reconnect and refit) is not printed in the manual and is added here."
+    },
+    "hash": "0eb6b137ed2adc75"
+   }
+  }
+ },
+ {
+  "slug": "variable-intake-air-shutter-valve-actuator-removal-installation",
+  "title": "Variable Intake Air Shutter Valve Actuator Removal/Installation [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Variable Intake Air Shutter Valve Actuator Removal/Installation [LF]",
+    "pageStart": 21,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• A hot engine and intake-air system can cause severe burns. Turn off the engine and wait until they are cool before removing the intake-air system.\n• Fuel line spills and leakage from the pressurized fuel system are dangerous. Fuel can ignite and cause serious injury or death and damage. Fuel can also irritate skin and eyes. To prevent this, always complete the \"Fuel Line Safety Procedure\", while referring to the \"BEFORE SERVICE PRECAUTION [LF] \".",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the throttle body. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the quick release connector (Type A) (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Follow \"BEFORE SERVICE PRECAUTION\" before performing any work operations to prevent fuel from spilling from the fuel system. (See BEFORE SERVICE PRECAUTION [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the service hole cover.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front suspension tower bar (joint), (right side) and (left side). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wiper arm. (See WIPER ARM AND BLADE REMOVAL/INSTALLATION .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the cowl grille. (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the side cowl grille. (See SIDE COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the service hole cover. (See EGR VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the harness bracket.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Identifying Harness Bracket",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the under cover. (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Disconnect the quick release connector from the fuel distributor. (See QUICK RELEASE CONNECTOR (FUEL SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the fuel distributor. (See FUEL INJECTOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Move the clutch release cylinder slightly out of the way. (MT) (See CLUTCH RELEASE CYLINDER REMOVAL/INSTALLATION .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Remove the dynamic chamber. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Remove in the order indicated in Fig. 22 .",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Identifying Removal Order Of Variable Intake Air Shutter Valve Actuator (With Torque",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Specifications)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Install in the reverse order of removal.",
+      "page": 23
+     },
+     {
+      "kind": "heading",
+      "text": "VARIABLE INTAKE AIR SHUTTER VALVE ACTUATOR REMOVAL NOTE",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disengage the variable intake air shutter valve actuator rod from the dynamic chamber on the opposite side using a suitable screwdriver or equivalent tool as shown in Fig. 23 .",
+      "page": 23
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not remove the lever, otherwise the variable intake air shutter valve opening angle will deviate. To prevent removal of the lever when removing the variable intake shutter valve actuator, press the lever firmly to the dynamic chamber side by hand.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Disengaging Variable Intake Air Shutter Valve Actuator Rod From Dynamic Chamber",
+      "page": 24
+     },
+     {
+      "kind": "heading",
+      "text": "VARIABLE INTAKE AIR SHUTTER VALVE ACTUATOR INSTALLATION NOTE",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the variable intake air shutter valve actuator rod into the dynamic chamber on the opposite side until a click is heard, and install it.",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 21",
+      "caption": "Identifying Harness Bracket",
+      "page": 22
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Identifying Removal Order Of Variable Intake Air Shutter Valve Actuator (With Torque",
+      "page": 23
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Disengaging Variable Intake Air Shutter Valve Actuator Rod From Dynamic Chamber",
+      "page": 24
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Emission System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-emission-system-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Before Service Precaution [LF]",
+      "slug": "before-service-precaution"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Wiper Arm and Blade Removal/Installation",
+      "slug": "wiper-arm-and-blade-removal-installation"
+     },
+     {
+      "text": "Cowl Grille Removal/Installation",
+      "slug": "cowl-grille-removal-installation"
+     },
+     {
+      "text": "Side Cowl Grille Removal/Installation",
+      "slug": "side-cowl-grille-removal-installation"
+     },
+     {
+      "text": "EGR Valve Removal/Installation [LF]",
+      "slug": "egr-valve-removal-installation"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Fuel System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-fuel-system-removal-installation"
+     },
+     {
+      "text": "Fuel Injector Removal/Installation [LF]",
+      "slug": "fuel-injector-removal-installation"
+     },
+     {
+      "text": "Clutch Release Cylinder Removal/Installation",
+      "slug": "clutch-release-cylinder-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Variable intake air shutter valve actuator mounting screws",
+      "nm": "2.8-3.8",
+      "kgf": "29-38 kgf·cm",
+      "inlbf": "25-33 in·lbf",
+      "nmMin": 2.8,
+      "nmMax": 3.8,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 22"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the vacuum-operated variable intake air shutter valve actuator mounted on the dynamic chamber (intake manifold) of the LF 2.0L engine. Most of the work is gaining access: the throttle body, fuel distributor and dynamic chamber have to come off before the actuator can be unbolted.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable",
+      "Throttle body",
+      "Quick release connector (Type A) (emission system)",
+      "Plug hole plate",
+      "Fuel Line Safety Procedure (BEFORE SERVICE PRECAUTION [LF])",
+      "Front suspension tower bar (joint, right and left sides)",
+      "Wiper arm",
+      "Cowl grille",
+      "Side cowl grille",
+      "Service hole cover",
+      "Harness bracket",
+      "Under cover",
+      "Quick release connector at the fuel distributor",
+      "Fuel distributor",
+      "Clutch release cylinder moved slightly aside (MT)",
+      "Dynamic chamber"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Let the engine cool. Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the throttle body and disconnect the quick release connector (Type A, emission system). Remove the plug hole plate.",
+      "Perform the BEFORE SERVICE PRECAUTION (Fuel Line Safety Procedure) to relieve fuel pressure.",
+      "Remove the service hole cover: remove the front suspension tower bar (joint, RH and LH), wiper arm, cowl grille and side cowl grille, then the service hole cover.",
+      "Remove the harness bracket (Fig. 21) and the under cover.",
+      "Disconnect the quick release connector from the fuel distributor and remove the fuel distributor.",
+      "MT: move the clutch release cylinder slightly out of the way.",
+      "Remove the dynamic chamber.",
+      "Disconnect the vacuum hose (1) that runs to the variable intake air solenoid valve.",
+      "Remove the variable intake air shutter valve actuator (2): remove the 3 screws, then pry the actuator rod off the dynamic chamber on the opposite side with a screwdriver (Fig. 23). Hold the lever firmly against the dynamic chamber by hand while doing this.",
+      "Installation is the reverse of removal. Press the actuator rod onto the dynamic chamber on the opposite side until it clicks. Tighten the actuator screws to 2.8-3.8 N·m {29-38 kgf·cm, 25-33 in·lbf}."
+     ],
+     "cautions": [
+      "A hot engine and intake-air system can cause severe burns. Turn off the engine and wait until it is cool before working.",
+      "Fuel spills and leaks from the pressurized fuel system can ignite and cause serious injury or death, and fuel irritates skin and eyes. Always complete the Fuel Line Safety Procedure (BEFORE SERVICE PRECAUTION [LF]) first.",
+      "Do not remove the lever on the dynamic chamber, or the shutter valve opening angle will be thrown off. Press the lever firmly toward the dynamic chamber by hand while removing the actuator."
+     ],
+     "notes": "Actuator rod operation reference: no movement at vacuum below -2.7 kPa {-21 mmHg, -0.9 inHg}; rod fully pulled at vacuum above -33.4 kPa {-251 mmHg, -9.89 inHg}."
+    },
+    "hash": "d0d51e4348eb85ee"
+   }
+  }
+ },
+ {
+  "slug": "accelerator-pedal-removal-installation",
+  "title": "Accelerator Pedal Removal/Installation [LF]",
+  "group": "intake-air-system",
+  "system": "fuel-emissions",
+  "order": 13,
+  "status": "differs",
+  "diffKind": "text",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/intake_air",
+    "sourceYears": "2006-2007",
+    "title": "Accelerator Pedal Removal/Installation [LF]",
+    "pageStart": 24,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in Fig. 24 .",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Identifying Removal Order Of Accelerator Pedal (With Torque Specifications)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 24",
+      "caption": "Identifying Removal Order Of Accelerator Pedal (With Torque Specifications)",
+      "page": 25
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Accelerator pedal installation bolt",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "70-95 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 25,
+      "figure": "Fig. 24"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the accelerator pedal assembly (with integrated pedal position sensor connector) on the LF engine NC MX-5. Needed for pedal or accelerator position sensor replacement.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the accelerator pedal connector (1).",
+      "Remove the accelerator pedal installation bolts (2).",
+      "Remove the accelerator pedal (3).",
+      "Install in the reverse order of removal; tighten the installation bolts to 7.8-10.8 N·m {80-110 kgf·cm, 70-95 in·lbf} and reconnect the connector.",
+      "Reconnect the negative battery cable and install the battery cover."
+     ],
+     "cautions": [],
+     "notes": "Torque is specified in in·lbf (low value); use an appropriate inch-pound torque wrench to avoid over-tightening the bolts in the pedal bracket."
+    },
+    "hash": "0d3fe239af743c07"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/intake_air_system",
+    "sourceYears": "2008-2009",
+    "title": "Accelerator Pedal Removal/Installation [LF]",
+    "pageStart": 26,
+    "pageEnd": 27,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in Fig. 25 .",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Identifying Removal Order Of Accelerator Pedal (With Torque Specifications)",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 27
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Identifying Removal Order Of Accelerator Pedal (With Torque Specifications)",
+      "page": 27
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Accelerator pedal installation bolt",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "70-95 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 25"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the accelerator pedal assembly (drive-by-wire pedal with integrated position sensor) on the LF engine, e.g. for pedal or accelerator pedal position sensor replacement.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the accelerator pedal connector.",
+      "Remove the accelerator pedal installation bolts.",
+      "Remove the accelerator pedal.",
+      "Install in the reverse order of removal; tighten installation bolts to 7.8-10.8 N·m {80-110 kgf·cm, 70-95 in·lbf}."
+     ],
+     "cautions": []
+    },
+    "hash": "1abad8a0e10edb3a"
+   }
+  }
+ }
+]

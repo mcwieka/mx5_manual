@@ -1,0 +1,5821 @@
+[
+ {
+  "slug": "steering-location-index",
+  "title": "Steering Location Index",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Steering Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Steering Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Steering Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the NC MX-5 power steering system (Fig. 1). It shows where the main steering components sit on the car and gives no removal or installation steps. Components shown: (1) power steering fluid tank, (2) steering wheel and column, (3) steering shaft, (4) steering gear and linkage, (5) power steering oil pump.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Reference only, with no torque values or procedures. See each component's own section for service. The excerpt ends at the start of the next section, AIR BLEEDING."
+    },
+    "hash": "0077250ad5016c62"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Steering Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Steering Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Steering Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the NC MX-5 power steering system (Fig. 1). It shows where the main steering components sit on the car and gives no removal or installation steps. Components shown: (1) power steering fluid tank, (2) steering wheel and column, (3) steering shaft, (4) steering gear and linkage, (5) power steering oil pump.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Reference only, with no torque values or procedures. See each component's own section for service. The excerpt ends at the start of the next section, AIR BLEEDING."
+    },
+    "hash": "0077250ad5016c62"
+   }
+  }
+ },
+ {
+  "slug": "air-bleeding-power-steering",
+  "title": "Air Bleeding",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 1,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Air Bleeding",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Do not turn the steering wheel during the fluid level inspection, otherwise the fluid level changes and cannot be inspected correctly.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the fluid level. (See POWER STEERING FLUID INSPECTION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Jack up the front of the vehicle and support it on safety stands.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the steering wheel fully to the left and right several times with the engine not running.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Reinspect the fluid level.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• If it has dropped, add fluid.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Repeat Steps 3 and 4 until the fluid level stabilizes.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Lower the vehicle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Start the engine and let it idle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Turn the steering wheel fully to the left and right several times.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Verify that the fluid is not foamy and that the fluid level has not dropped.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• If the fluid level has dropped, add fluid as necessary and repeat Steps 8 and 9.",
+      "page": 2
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Power Steering Fluid Inspection",
+      "slug": "power-steering-fluid-inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Bleeds air from the power steering hydraulic system by cycling the steering lock-to-lock, first with the engine off and then at idle, topping up fluid until the level stabilizes and the fluid is free of foam. Needed after any work that opens the PS system or after the fluid is replaced.",
+     "removeFirst": [],
+     "specialTools": [
+      "Jack and safety stands"
+     ],
+     "steps": [
+      "Check the power steering fluid level and top up if needed (see POWER STEERING FLUID INSPECTION). Use ATF M-III or equivalent (e.g. Dexron RII). Approximate capacity is 1.19 L {1.25 US qt, 1.04 Imp qt}.",
+      "Jack up the front of the vehicle and support it on safety stands.",
+      "With the engine NOT running, turn the steering wheel fully left and right several times.",
+      "Recheck the fluid level and add fluid if it has dropped.",
+      "Repeat the lock-to-lock turning and level check until the fluid level stabilizes.",
+      "Lower the vehicle.",
+      "Start the engine and let it idle.",
+      "Turn the steering wheel fully left and right several times.",
+      "Verify the fluid is not foamy and the level has not dropped. If the level has dropped, add fluid and repeat the turning and checking until it is stable and free of foam."
+     ],
+     "cautions": [
+      "Do not turn the steering wheel while you are actually reading the fluid level. Turning changes the level, so the reading will be wrong.",
+      "Do not hold the wheel at full lock for more than 5 seconds. Fluid temperature rises excessively and can damage the oil pump."
+     ],
+     "notes": "The 5-second full-lock caution is printed under FLUID LEAKAGE INSPECTION, but it applies equally to the engine-running bleed steps."
+    },
+    "hash": "1234f52a2d2fc6c6"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Air Bleeding",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Do not turn the steering wheel during the fluid level inspection, otherwise the fluid level changes and cannot be inspected correctly.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the fluid level. (See POWER STEERING FLUID INSPECTION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Jack up the front of the vehicle and support it on safety stands.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the steering wheel fully to the left and right several times with the engine not running.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Reinspect the fluid level.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• If it has dropped, add fluid.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Repeat Steps 3 and 4 until the fluid level stabilizes.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Lower the vehicle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Start the engine and let it idle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Turn the steering wheel fully to the left and right several times.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Verify that the fluid is not foamy and that the fluid level has not dropped.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• If the fluid level has dropped, add fluid as necessary and repeat Steps 8 and 9.",
+      "page": 2
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Power Steering Fluid Inspection",
+      "slug": "power-steering-fluid-inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Bleeds air from the power steering hydraulic system by cycling the steering lock-to-lock, first with the engine off and then at idle, topping up fluid until the level stabilizes and the fluid is free of foam. Needed after any work that opens the PS system or after the fluid is replaced.",
+     "removeFirst": [],
+     "specialTools": [
+      "Jack and safety stands"
+     ],
+     "steps": [
+      "Check the power steering fluid level and top up if needed (see POWER STEERING FLUID INSPECTION). Use ATF M-III or equivalent (e.g. Dexron RII). Approximate capacity is 1.19 L {1.25 US qt, 1.04 Imp qt}.",
+      "Jack up the front of the vehicle and support it on safety stands.",
+      "With the engine NOT running, turn the steering wheel fully left and right several times.",
+      "Recheck the fluid level and add fluid if it has dropped.",
+      "Repeat the lock-to-lock turning and level check until the fluid level stabilizes.",
+      "Lower the vehicle.",
+      "Start the engine and let it idle.",
+      "Turn the steering wheel fully left and right several times.",
+      "Verify the fluid is not foamy and the level has not dropped. If the level has dropped, add fluid and repeat the turning and checking until it is stable and free of foam."
+     ],
+     "cautions": [
+      "Do not turn the steering wheel while you are actually reading the fluid level. Turning changes the level, so the reading will be wrong.",
+      "Do not hold the wheel at full lock for more than 5 seconds. Fluid temperature rises excessively and can damage the oil pump."
+     ],
+     "notes": "The 5-second full-lock caution is printed under FLUID LEAKAGE INSPECTION, but it applies equally to the engine-running bleed steps."
+    },
+    "hash": "1234f52a2d2fc6c6"
+   }
+  }
+ },
+ {
+  "slug": "power-steering-fluid-inspection",
+  "title": "Power Steering Fluid Inspection",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Power Steering Fluid Inspection",
+    "pageStart": 2,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "FLUID LEVEL INSPECTION",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the power steering fluid level.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Add fluid to the specified level as necessary.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Power steering fluid type",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "ATF M-III or equivalent (e.g. Dexron®RII)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Power steering fluid capacity (approximate quantity)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "19 L {1.25 US qt, 1.04 Imp qt}",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "FLUID LEAKAGE INSPECTION",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Start the engine and let it idle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the steering wheel fully to the left and right to apply fluid pressure.",
+      "page": 2
+     },
+     {
+      "kind": "caution",
+      "text": "• If the steering wheel is kept in the fully turned position for more than 5 seconds, the fluid temperature will rise excessively and adversely affect the oil pump.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect for fluid leakage.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• If fluid leakage is found, replace related pipe or hose.",
+      "page": 2
+     },
+     {
+      "kind": "note",
+      "text": "• The points where fluid leakage may occur are indicated in the figure.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Fluid Leakage Points",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "FLUID PRESSURE INSPECTION",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the SSTs as shown in Fig. 3 .",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Assembling SSTs",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the pressure pipe from the oil pump, and connect the SSTs .",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 29,
+      "text": "4-44.1 N.m {3.00-4.49 kgf.m, 21.7-32.5 ft.lbf}",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Connecting SSTs",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Bleed the air from the system. (See AIR BLEEDING .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Open the gauge valve fully.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Start the engine and turn the steering wheel fully left and right to raise the fluid temperature to 50-60°C {122-140°F} .",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Close the gauge valve completely.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Increase the engine speed to 1,000-1,500 rpm and measure the fluid pressure generated by the oil pump.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If the pressure is not within the specification, repair or replace the oil pump component.",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• If the valve is left closed for more than 5 seconds, the fluid temperature will rise excessively and adversely affect the oil pump.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Oil pump fluid pressure",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "2",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "55-8.05 MPa {77.0-82.0 kgf/cm, 1095-1167 psi}",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Inspecting Fluid Pressure (Valve Closed)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Open the gauge valve fully and increase the engine speed to 1,000-1,500 rpm .",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Turn the steering wheel fully to the left and right, then measure the fluid pressure generated at the gear housing.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If the pressure is not within the specification, repair or replace the steering gear component.",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• If the steering wheel is kept in the fully turned position for more than 5 seconds, the fluid temperature will rise excessively and adversely affect the oil pump.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Gear housing fluid pressure",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "2",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "55-8.05 MPa {77.0-82.0 kgf/cm,1095-1167 psi}",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Inspecting Fluid Pressure (Valve Open)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the SSTs . Install and tighten the pressure pipe to the specified torque.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 29,
+      "text": "4-44.1 N.m {3.00-4.49 kgf.m, 21.7-32.5 ft.lbf}",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Bleed the air from the system.",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Fluid Leakage Points",
+      "page": 3
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Assembling SSTs",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Connecting SSTs",
+      "page": 5
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Inspecting Fluid Pressure (Valve Closed)",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Inspecting Fluid Pressure (Valve Open)",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Air Bleeding",
+      "slug": "air-bleeding-power-steering"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "POWER STEERING FLUID INSPECTION",
+      "nm": "4-44.1",
+      "kgf": "3.00-4.49 kgf.m",
+      "ftlbf": "21.7-32.5 ft.lbf",
+      "nmMin": 4,
+      "nmMax": 44.1,
+      "source": "text",
+      "page": 4
+     },
+     {
+      "fastener": "POWER STEERING FLUID INSPECTION",
+      "nm": "4-44.1",
+      "kgf": "3.00-4.49 kgf.m",
+      "ftlbf": "21.7-32.5 ft.lbf",
+      "nmMin": 4,
+      "nmMax": 44.1,
+      "source": "text",
+      "page": 7
+     },
+     {
+      "fastener": "Pressure pipe to oil pump (reinstallation)",
+      "nm": "29.4-44.1",
+      "kgf": "3.00-4.49 kgf·m",
+      "ftlbf": "21.7-32.5 ft·lbf",
+      "nmMin": 29.4,
+      "nmMax": 44.1,
+      "source": "text",
+      "page": 4
+     }
+    ],
+    "summary": {
+     "overview": "Checks the power steering system: fluid level, fluid leaks, and fluid pressure at the oil pump and at the steering gear housing. Use it for routine service or to diagnose heavy or uneven steering, pump noise, or fluid loss.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 1232 670B (pressure gauge with valve)",
+      "SST 49 H002 671 (gauge hoses, 2 pcs)",
+      "SST 49 G032 3A4A (adapter at oil pump pressure port)",
+      "Thermometer (to measure fluid temperature)"
+     ],
+     "steps": [
+      "Fluid level: check the reservoir level and top up to the specified level as needed. Fluid is ATF M-III or equivalent (e.g. Dexron RII); system capacity is approx. 1.19 L {1.25 US qt, 1.04 Imp qt}.",
+      "Leakage: start the engine and let it idle. Turn the steering wheel fully left and right to build pressure, holding full lock no more than 5 s.",
+      "Inspect the hose and pipe connections, pump and gear housing for leaks (points shown in Fig. 2). If a leak is found, replace the related pipe or hose.",
+      "Pressure test: assemble SST 49 1232 670B with the two SST 49 H002 671 hoses as shown in Fig. 3.",
+      "Disconnect the pressure pipe from the oil pump and connect the SSTs using adapter 49 G032 3A4A. Torque the fitting to 29.4-44.1 N·m.",
+      "Bleed air from the system (see AIR BLEEDING).",
+      "Open the gauge valve fully. Start the engine and turn the wheel lock to lock until the fluid reaches 50-60°C {122-140°F}.",
+      "Close the gauge valve completely (no more than 5 s). Raise engine speed to 1,000-1,500 rpm and read the oil pump pressure. Spec is 7.55-8.05 MPa {77.0-82.0 kgf/cm2, 1095-1167 psi}; if out of spec, repair or replace the oil pump component.",
+      "Open the gauge valve fully and hold 1,000-1,500 rpm. Turn the wheel fully left and right (no more than 5 s at lock) and read the gear housing pressure. Spec is 7.55-8.05 MPa {77.0-82.0 kgf/cm2, 1095-1167 psi}; if out of spec, repair or replace the steering gear component.",
+      "Remove the SSTs. Reinstall the pressure pipe on the oil pump and torque to 29.4-44.1 N·m.",
+      "Bleed air from the system again."
+     ],
+     "cautions": [
+      "Do not hold the steering wheel at full lock for more than 5 seconds. Fluid temperature will rise excessively and damage the oil pump.",
+      "Do not leave the gauge valve closed for more than 5 seconds, for the same reason (overheating fluid, oil pump damage)."
+     ],
+     "notes": "Both pressure readings must be taken with the fluid at 50-60°C {122-140°F} and the engine at 1,000-1,500 rpm. A low reading with the valve closed points to the pump. A low reading only with the valve open and the wheel at lock points to the steering gear. Always bleed the system after opening the pressure line."
+    },
+    "hash": "edfe34233d770e95"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Power Steering Fluid Inspection",
+    "pageStart": 2,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "FLUID LEVEL INSPECTION",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the power steering fluid level.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Add fluid to the specified level as necessary.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Power steering fluid type",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "ATF M-III or equivalent (e.g. Dexron®RII)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Power steering fluid capacity (approximate quantity)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "19 L {1.25 US qt, 1.04 Imp qt}",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "FLUID LEAKAGE INSPECTION",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Start the engine and let it idle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the steering wheel fully to the left and right to apply fluid pressure.",
+      "page": 2
+     },
+     {
+      "kind": "caution",
+      "text": "• If the steering wheel is kept in the fully turned position for more than 5 seconds, the fluid temperature will rise excessively and adversely affect the oil pump.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect for fluid leakage.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• If fluid leakage is found, replace related pipe or hose.",
+      "page": 2
+     },
+     {
+      "kind": "note",
+      "text": "• The points where fluid leakage may occur are indicated in the figure.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Fluid Leakage Points",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "FLUID PRESSURE INSPECTION",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the SSTs as shown in Fig. 3 .",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Assembling SSTs",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the pressure pipe from the oil pump, and connect the SSTs .",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 29,
+      "text": "4-44.1 N.m {3.00-4.49 kgf.m, 21.7-32.5 ft.lbf}",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Connecting SSTs",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Bleed the air from the system. (See AIR BLEEDING .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Open the gauge valve fully.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Start the engine and turn the steering wheel fully left and right to raise the fluid temperature to 50-60°C {122-140°F} .",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Close the gauge valve completely.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Increase the engine speed to 1,000-1,500 rpm and measure the fluid pressure generated by the oil pump.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If the pressure is not within the specification, repair or replace the oil pump component.",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• If the valve is left closed for more than 5 seconds, the fluid temperature will rise excessively and adversely affect the oil pump.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Oil pump fluid pressure",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "2",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "55-8.05 MPa {77.0-82.0 kgf/cm, 1095-1167 psi}",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Inspecting Fluid Pressure (Valve Closed)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Open the gauge valve fully and increase the engine speed to 1,000-1,500 rpm .",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Turn the steering wheel fully to the left and right, then measure the fluid pressure generated at the gear housing.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If the pressure is not within the specification, repair or replace the steering gear component.",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• If the steering wheel is kept in the fully turned position for more than 5 seconds, the fluid temperature will rise excessively and adversely affect the oil pump.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Gear housing fluid pressure",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "2",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "55-8.05 MPa {77.0-82.0 kgf/cm,1095-1167 psi}",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Inspecting Fluid Pressure (Valve Open)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the SSTs . Install and tighten the pressure pipe to the specified torque.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 29,
+      "text": "4-44.1 N.m {3.00-4.49 kgf.m, 21.7-32.5 ft.lbf}",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Bleed the air from the system.",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Fluid Leakage Points",
+      "page": 3
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Assembling SSTs",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Connecting SSTs",
+      "page": 5
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Inspecting Fluid Pressure (Valve Closed)",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Inspecting Fluid Pressure (Valve Open)",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Air Bleeding",
+      "slug": "air-bleeding-power-steering"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "POWER STEERING FLUID INSPECTION",
+      "nm": "4-44.1",
+      "kgf": "3.00-4.49 kgf.m",
+      "ftlbf": "21.7-32.5 ft.lbf",
+      "nmMin": 4,
+      "nmMax": 44.1,
+      "source": "text",
+      "page": 4
+     },
+     {
+      "fastener": "POWER STEERING FLUID INSPECTION",
+      "nm": "4-44.1",
+      "kgf": "3.00-4.49 kgf.m",
+      "ftlbf": "21.7-32.5 ft.lbf",
+      "nmMin": 4,
+      "nmMax": 44.1,
+      "source": "text",
+      "page": 7
+     },
+     {
+      "fastener": "Pressure pipe to oil pump (reinstallation)",
+      "nm": "29.4-44.1",
+      "kgf": "3.00-4.49 kgf·m",
+      "ftlbf": "21.7-32.5 ft·lbf",
+      "nmMin": 29.4,
+      "nmMax": 44.1,
+      "source": "text",
+      "page": 4
+     }
+    ],
+    "summary": {
+     "overview": "Checks the power steering system: fluid level, fluid leaks, and fluid pressure at the oil pump and at the steering gear housing. Use it for routine service or to diagnose heavy or uneven steering, pump noise, or fluid loss.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 1232 670B (pressure gauge with valve)",
+      "SST 49 H002 671 (gauge hoses, 2 pcs)",
+      "SST 49 G032 3A4A (adapter at oil pump pressure port)",
+      "Thermometer (to measure fluid temperature)"
+     ],
+     "steps": [
+      "Fluid level: check the reservoir level and top up to the specified level as needed. Fluid is ATF M-III or equivalent (e.g. Dexron RII); system capacity is approx. 1.19 L {1.25 US qt, 1.04 Imp qt}.",
+      "Leakage: start the engine and let it idle. Turn the steering wheel fully left and right to build pressure, holding full lock no more than 5 s.",
+      "Inspect the hose and pipe connections, pump and gear housing for leaks (points shown in Fig. 2). If a leak is found, replace the related pipe or hose.",
+      "Pressure test: assemble SST 49 1232 670B with the two SST 49 H002 671 hoses as shown in Fig. 3.",
+      "Disconnect the pressure pipe from the oil pump and connect the SSTs using adapter 49 G032 3A4A. Torque the fitting to 29.4-44.1 N·m.",
+      "Bleed air from the system (see AIR BLEEDING).",
+      "Open the gauge valve fully. Start the engine and turn the wheel lock to lock until the fluid reaches 50-60°C {122-140°F}.",
+      "Close the gauge valve completely (no more than 5 s). Raise engine speed to 1,000-1,500 rpm and read the oil pump pressure. Spec is 7.55-8.05 MPa {77.0-82.0 kgf/cm2, 1095-1167 psi}; if out of spec, repair or replace the oil pump component.",
+      "Open the gauge valve fully and hold 1,000-1,500 rpm. Turn the wheel fully left and right (no more than 5 s at lock) and read the gear housing pressure. Spec is 7.55-8.05 MPa {77.0-82.0 kgf/cm2, 1095-1167 psi}; if out of spec, repair or replace the steering gear component.",
+      "Remove the SSTs. Reinstall the pressure pipe on the oil pump and torque to 29.4-44.1 N·m.",
+      "Bleed air from the system again."
+     ],
+     "cautions": [
+      "Do not hold the steering wheel at full lock for more than 5 seconds. Fluid temperature will rise excessively and damage the oil pump.",
+      "Do not leave the gauge valve closed for more than 5 seconds, for the same reason (overheating fluid, oil pump damage)."
+     ],
+     "notes": "Both pressure readings must be taken with the fluid at 50-60°C {122-140°F} and the engine at 1,000-1,500 rpm. A low reading with the valve closed points to the pump. A low reading only with the valve open and the wheel at lock points to the steering gear. Always bleed the system after opening the pressure line."
+    },
+    "hash": "edfe34233d770e95"
+   }
+  }
+ },
+ {
+  "slug": "steering-wheel-and-column-inspection",
+  "title": "Steering Wheel and Column Inspection",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 3,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Steering Wheel and Column Inspection",
+    "pageStart": 7,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "STEERING WHEEL PLAY INSPECTION",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "With the wheels in the straight-ahead position, gently turn the steering wheel to the left and right and verify that the play is within the specification.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If the play exceeds the specification, either the steering joints are worn or the backlash of the steering gear is excessive. Correct as necessary.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Steering wheel play",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "0-30 mm {0-1.18 in}",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "STEERING WHEEL LOOSENESS INSPECTION",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Move the steering wheel as shown in Fig. 7 to inspect for column bearing wear, steering shaft joint play, steering wheel looseness, and column looseness.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Repair or replace as necessary.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Inspecting Steering Wheel Play",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "STEERING WHEEL EFFORT INSPECTION",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following points:",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Tire size and tire pressure",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Fluid level",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Drive belt deflection",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "With the vehicle on a hard, level surface, put the wheels in the straight-ahead position.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the air bag module.",
+      "page": 8
+     },
+     {
+      "kind": "warning",
+      "text": "• Handling the air bag module improperly can accidentally deploy the air bag module, which may seriously injure you. Read AIR BAG SYSTEM WARNINGS before handling the air bag module. (See AIR BAG SYSTEM SERVICE WARNINGS .) (See AIR BAG SYSTEM SERVICE CAUTIONS .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Start the engine and warm the power steering fluid to 50-60°C {122-140°F} .",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the steering wheel effort using a torque wrench.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, verify the following:",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• No air in steering system",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• No fluid leakage at hose or connectors",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Function of oil pump and steering gear",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Steering wheel effort",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "8 N.m {80 kgf.cm, 58 in.lbf} max.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Measuring Steering Wheel Effort Using Torque Wrench",
+      "page": 9
+     },
+     {
+      "kind": "note",
+      "text": "• To determine whether the steering effort is satisfactory or not, perform the inspection on another vehicle of the same model and under the same conditions, and compare the results.\n• The steering wheel effort varies with conditions as shown below.\n• Road conditions, such as dry or wet, and asphalt or concrete.\n• Tire conditions, such as brand, wear, and tire pressure.",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 7",
+      "caption": "Inspecting Steering Wheel Play",
+      "page": 8
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Measuring Steering Wheel Effort Using Torque Wrench",
+      "page": 9
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Air Bag System Service Warnings",
+      "slug": "air-bag-system-service-warnings"
+     },
+     {
+      "text": "Air Bag System Service Cautions",
+      "slug": "air-bag-system-service-cautions"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "STEERING WHEEL AND COLUMN INSPECTION",
+      "nm": "8",
+      "kgf": "80 kgf.cm",
+      "inlbf": "58 in.lbf",
+      "nmMin": 8,
+      "nmMax": 8,
+      "source": "text",
+      "page": 9
+     }
+    ],
+    "summary": {
+     "overview": "Checks the steering wheel and column for excessive free play, looseness or wear (column bearings, shaft joints, mounting), and measures the steering wheel turning effort with the engine running and the power steering fluid warm. Use it when diagnosing loose, sloppy or heavy steering.",
+     "removeFirst": [
+      "Air bag module (only for the steering wheel effort inspection)"
+     ],
+     "specialTools": [
+      "Torque wrench that fits the steering wheel nut (to measure steering wheel effort)"
+     ],
+     "steps": [
+      "Steering wheel play: with the wheels straight ahead, gently turn the steering wheel left and right. The play must be 0-30 mm {0-1.18 in}. If it is excessive, either the steering joints are worn or the steering gear backlash is excessive; correct as needed.",
+      "Steering wheel looseness: push and pull the wheel up/down, left/right and in/out along the column axis (Fig. 7). Check for column bearing wear, steering shaft joint play, steering wheel looseness and column looseness. Repair or replace as needed.",
+      "Steering wheel effort, preliminary checks: verify tire size and tire pressure, power steering fluid level, and drive belt deflection.",
+      "Put the vehicle on a hard, level surface with the wheels straight ahead.",
+      "Remove the air bag module, following the air bag system service warnings and cautions.",
+      "Start the engine and warm the power steering fluid to 50-60°C {122-140°F}.",
+      "Put a torque wrench on the steering wheel nut and measure the turning effort (Fig. 8). Spec: 7.8 N·m {80 kgf·cm, 58 in·lbf} max.",
+      "If the effort is out of spec, check for air in the system, fluid leaks at hoses or connectors, and the function of the oil pump and steering gear."
+     ],
+     "cautions": [
+      "Improper handling of the air bag module can deploy it accidentally and cause serious injury. Read the AIR BAG SYSTEM SERVICE WARNINGS and CAUTIONS before removing or handling it."
+     ],
+     "notes": "To judge whether the steering effort is acceptable, repeat the test on another vehicle of the same model under the same conditions and compare. The 7.8 N·m figure is a maximum turning effort, not a tightening torque. The pressure pipe torque at the top of the excerpt belongs to the previous procedure (fluid pressure inspection)."
+    },
+    "hash": "1580225d6cf4e076"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Steering Wheel and Column Inspection",
+    "pageStart": 7,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "STEERING WHEEL PLAY INSPECTION",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "With the wheels in the straight-ahead position, gently turn the steering wheel to the left and right and verify that the play is within the specification.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If the play exceeds the specification, either the steering joints are worn or the backlash of the steering gear is excessive. Correct as necessary.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Steering wheel play",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "0-30 mm {0-1.18 in}",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "STEERING WHEEL LOOSENESS INSPECTION",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Move the steering wheel as shown in Fig. 7 to inspect for column bearing wear, steering shaft joint play, steering wheel looseness, and column looseness.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Repair or replace as necessary.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Inspecting Steering Wheel Play",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "STEERING WHEEL EFFORT INSPECTION",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following points:",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Tire size and tire pressure",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Fluid level",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Drive belt deflection",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "With the vehicle on a hard, level surface, put the wheels in the straight-ahead position.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the air bag module.",
+      "page": 8
+     },
+     {
+      "kind": "warning",
+      "text": "• Handling the air bag module improperly can accidentally deploy the air bag module, which may seriously injure you. Read AIR BAG SYSTEM WARNINGS before handling the air bag module. (See AIR BAG SYSTEM SERVICE WARNINGS .) (See AIR BAG SYSTEM SERVICE CAUTIONS .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Start the engine and warm the power steering fluid to 50-60°C {122-140°F} .",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the steering wheel effort using a torque wrench.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, verify the following:",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• No air in steering system",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• No fluid leakage at hose or connectors",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Function of oil pump and steering gear",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Steering wheel effort",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "8 N.m {80 kgf.cm, 58 in.lbf} max.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Measuring Steering Wheel Effort Using Torque Wrench",
+      "page": 9
+     },
+     {
+      "kind": "note",
+      "text": "• To determine whether the steering effort is satisfactory or not, perform the inspection on another vehicle of the same model and under the same conditions, and compare the results.\n• The steering wheel effort varies with conditions as shown below.\n• Road conditions, such as dry or wet, and asphalt or concrete.\n• Tire conditions, such as brand, wear, and tire pressure.",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 7",
+      "caption": "Inspecting Steering Wheel Play",
+      "page": 8
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Measuring Steering Wheel Effort Using Torque Wrench",
+      "page": 9
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Air Bag System Service Warnings",
+      "slug": "air-bag-system-service-warnings"
+     },
+     {
+      "text": "Air Bag System Service Cautions",
+      "slug": "air-bag-system-service-cautions"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "STEERING WHEEL AND COLUMN INSPECTION",
+      "nm": "8",
+      "kgf": "80 kgf.cm",
+      "inlbf": "58 in.lbf",
+      "nmMin": 8,
+      "nmMax": 8,
+      "source": "text",
+      "page": 9
+     }
+    ],
+    "summary": {
+     "overview": "Checks the steering wheel and column for excessive free play, looseness or wear (column bearings, shaft joints, mounting), and measures the steering wheel turning effort with the engine running and the power steering fluid warm. Use it when diagnosing loose, sloppy or heavy steering.",
+     "removeFirst": [
+      "Air bag module (only for the steering wheel effort inspection)"
+     ],
+     "specialTools": [
+      "Torque wrench that fits the steering wheel nut (to measure steering wheel effort)"
+     ],
+     "steps": [
+      "Steering wheel play: with the wheels straight ahead, gently turn the steering wheel left and right. The play must be 0-30 mm {0-1.18 in}. If it is excessive, either the steering joints are worn or the steering gear backlash is excessive; correct as needed.",
+      "Steering wheel looseness: push and pull the wheel up/down, left/right and in/out along the column axis (Fig. 7). Check for column bearing wear, steering shaft joint play, steering wheel looseness and column looseness. Repair or replace as needed.",
+      "Steering wheel effort, preliminary checks: verify tire size and tire pressure, power steering fluid level, and drive belt deflection.",
+      "Put the vehicle on a hard, level surface with the wheels straight ahead.",
+      "Remove the air bag module, following the air bag system service warnings and cautions.",
+      "Start the engine and warm the power steering fluid to 50-60°C {122-140°F}.",
+      "Put a torque wrench on the steering wheel nut and measure the turning effort (Fig. 8). Spec: 7.8 N·m {80 kgf·cm, 58 in·lbf} max.",
+      "If the effort is out of spec, check for air in the system, fluid leaks at hoses or connectors, and the function of the oil pump and steering gear."
+     ],
+     "cautions": [
+      "Improper handling of the air bag module can deploy it accidentally and cause serious injury. Read the AIR BAG SYSTEM SERVICE WARNINGS and CAUTIONS before removing or handling it."
+     ],
+     "notes": "To judge whether the steering effort is acceptable, repeat the test on another vehicle of the same model under the same conditions and compare. The 7.8 N·m figure is a maximum turning effort, not a tightening torque. The pressure pipe torque at the top of the excerpt belongs to the previous procedure (fluid pressure inspection)."
+    },
+    "hash": "1580225d6cf4e076"
+   }
+  }
+ },
+ {
+  "slug": "steering-shaft-inspection",
+  "title": "Steering Shaft Inspection",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 4,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Steering Shaft Inspection",
+    "pageStart": 10,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Column bearing for damage",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Steering shaft length",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Replace the steering shaft component as necessary.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Steering shaft length",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "247.3 mm {9.736 in}",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Steering Shaft Length",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the tilt operation.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the adjusting lever moves smoothly from unlock position to lock position.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the steering shaft is fixed firmly when the adjusting lever is locked.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Replace the steering shaft component as necessary.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Inspecting Tilt Operation",
+      "page": 11
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Steering Shaft Length",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Inspecting Tilt Operation",
+      "page": 11
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the removed steering column/shaft assembly: check the column bearing, measure the steering shaft length against specification, and verify the tilt mechanism locks and unlocks correctly. Used to decide whether the steering shaft component must be replaced (e.g., after a collision or when play or tilt faults are found).",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect the column bearing for damage; replace the steering shaft component if damaged.",
+      "Measure the steering shaft length as shown in Fig. 9. Specification: 247.3 mm {9.736 in}. Replace the steering shaft component if out of specification.",
+      "Inspect tilt operation: verify the adjusting lever moves smoothly from the unlock position to the lock position.",
+      "With the adjusting lever locked, verify the steering shaft is held firmly. Replace the steering shaft component if it is not."
+     ],
+     "cautions": [],
+     "notes": "A shaft length that is out of specification usually means the collapsible shaft has been compressed, for example in a collision. The steering shaft is serviced only as a complete component, so replace the assembly if any check fails. The source gives no measurement tolerance for the 247.3 mm length."
+    },
+    "hash": "b3fa5b7d78833968"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Steering Shaft Inspection",
+    "pageStart": 10,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Column bearing for damage",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Steering shaft length",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Replace the steering shaft component as necessary.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Steering shaft length",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "247.3 mm {9.736 in}",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Steering Shaft Length",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the tilt operation.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the adjusting lever moves smoothly from unlock position to lock position.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the steering shaft is fixed firmly when the adjusting lever is locked.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Replace the steering shaft component as necessary.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Inspecting Tilt Operation",
+      "page": 11
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Steering Shaft Length",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Inspecting Tilt Operation",
+      "page": 11
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the removed steering column/shaft assembly: check the column bearing, measure the steering shaft length against specification, and verify the tilt mechanism locks and unlocks correctly. Used to decide whether the steering shaft component must be replaced (e.g., after a collision or when play or tilt faults are found).",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect the column bearing for damage; replace the steering shaft component if damaged.",
+      "Measure the steering shaft length as shown in Fig. 9. Specification: 247.3 mm {9.736 in}. Replace the steering shaft component if out of specification.",
+      "Inspect tilt operation: verify the adjusting lever moves smoothly from the unlock position to the lock position.",
+      "With the adjusting lever locked, verify the steering shaft is held firmly. Replace the steering shaft component if it is not."
+     ],
+     "cautions": [],
+     "notes": "A shaft length that is out of specification usually means the collapsible shaft has been compressed, for example in a collision. The steering shaft is serviced only as a complete component, so replace the assembly if any check fails. The source gives no measurement tolerance for the 247.3 mm length."
+    },
+    "hash": "b3fa5b7d78833968"
+   }
+  }
+ },
+ {
+  "slug": "steering-wheel-and-column-removal-installation",
+  "title": "Steering Wheel and Column Removal/Installation",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 5,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Steering Wheel and Column Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Handling the air bag module improperly can accidentally deploy the air bag module, which may seriously injure you. Read AIR BAG SYSTEM WARNINGS before handling the air bag module. (See AIR BAG SYSTEM SERVICE WARNINGS .) (See AIR BAG SYSTEM SERVICE CAUTIONS .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 11.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If the steering lock component of a vehicle equipped with the advanced keyless system is replaced, perform the following procedure after installation.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Without immobilizer system",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Steering lock unit programming (See STEERING LOCK UNIT ID CODE REGISTRATION[ADVANCED KEYLESS SYSTEM] .)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• With immobilizer system",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Immobilizer system resetting (See IMMOBILIZER SYSTEM COMPONENT REPLACEMENT/KEY ADDITION AND CLEARING[ADVANCED KEYLESS",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "SYSTEM] .)",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Removing & Installing Steering Wheel & Column (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING WHEEL REMOVAL NOTE",
+      "page": 12
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not try to remove the steering wheel by hitting the shaft with a hammer. The column will collapse.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the vehicle in the straight-ahead position.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the steering wheel using a suitable puller.",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING LOCK MOUNTING BOLTS REMOVAL NOTE",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Make a groove in the heads of the steering lock mounting bolts using a chisel and a hammer.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the bolts using a screwdriver.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disassemble the steering lock component.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Removing Bolts Using Screwdriver",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING LOCK MOUNTING BOLTS INSTALLATION NOTE",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the steering lock component to the steering shaft.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the lock operates correctly.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install new steering lock mounting bolts.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten the bolts until the heads break off.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Installing Steering Lock Mounting Bolts",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING SHAFT INSTALLATION NOTE",
+      "page": 14
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not apply a shock in the axial direction of the shaft.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lock the tilt lever.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten nut A.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten nut B.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten bolt C.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Steering Shaft Nuts",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING WHEEL INSTALLATION NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Make sure the wheels in the straight-ahead position, and install the steering wheel.",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Removing & Installing Steering Wheel & Column (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Removing Bolts Using Screwdriver",
+      "page": 13
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Installing Steering Lock Mounting Bolts",
+      "page": 14
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Steering Shaft Nuts",
+      "page": 15
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Air Bag System Service Warnings",
+      "slug": "air-bag-system-service-warnings"
+     },
+     {
+      "text": "Air Bag System Service Cautions",
+      "slug": "air-bag-system-service-cautions"
+     },
+     {
+      "text": "Steering Lock Unit ID Code Registration [Advanced Keyless System]",
+      "slug": "steering-lock-unit-id-code-registration-advanced-keyless-system"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Steering wheel locknut (callout 2, replace)",
+      "nm": "39.2-49.0",
+      "kgf": "4.00-4.99 kgf·m",
+      "ftlbf": "29.0-36.1 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 49,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Air bag module mounting bolt (on steering wheel)",
+      "nm": "7.8-10.8",
+      "kgf": "79.6-110.1 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Steering shaft/column upper mounting nut (nut B)",
+      "nm": "15.7-22.5",
+      "kgf": "1.61-2.29 kgf·m",
+      "ftlbf": "11.6-16.5 ft·lbf",
+      "nmMin": 15.7,
+      "nmMax": 22.5,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Steering shaft/column lower mounting nut (nut A)",
+      "nm": "15.7-22.5",
+      "kgf": "1.61-2.29 kgf·m",
+      "ftlbf": "11.6-16.5 ft·lbf",
+      "nmMin": 15.7,
+      "nmMax": 22.5,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Dust cover nuts (callout 10)",
+      "nm": "2.0-5.9",
+      "kgf": "21-60 kgf·cm",
+      "inlbf": "18-52 in·lbf",
+      "nmMin": 2,
+      "nmMax": 5.9,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Steering shaft lower universal joint yoke bolt (bolt C)",
+      "nm": "17.6-26.5",
+      "kgf": "1.80-2.70 kgf·m",
+      "ftlbf": "13.0-19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.5,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the steering wheel, column covers, clock spring, combination switch, steering shaft (column) and steering lock component. Use it when replacing the column or steering lock, or when column-mounted parts need to come off. If the steering lock on an advanced keyless vehicle is replaced, it must be programmed or reset afterward.",
+     "removeFirst": [
+      "Air bag module (follow AIR BAG SYSTEM SERVICE WARNINGS/CAUTIONS)"
+     ],
+     "specialTools": [
+      "Suitable steering wheel puller",
+      "Chisel and hammer (to groove the break-off steering lock bolt heads)"
+     ],
+     "steps": [
+      "Removal order (Fig. 11): air bag module → locknut → steering wheel → column cover → clock spring → combination switch → lower panel → knee bolster → steering shaft → dust cover → steering lock mounting bolts → steering lock component.",
+      "Steering wheel removal: set the wheels straight ahead, then pull the wheel with a suitable puller. Never hammer the shaft.",
+      "Steering lock bolt removal: cut a groove in each break-off bolt head with a chisel and hammer, back the bolts out with a screwdriver, then take off the steering lock component.",
+      "Installation is the reverse of removal.",
+      "Steering lock installation: fit the lock component to the steering shaft and confirm the lock works. Install NEW steering lock mounting bolts and tighten until the heads shear off.",
+      "Steering shaft installation: lock the tilt lever. Then tighten in this order: nut A (lower column nut), nut B (upper column nut), then bolt C (lower yoke bolt). Nuts A and B take 15.7–22.5 N·m; bolt C takes 17.6–26.5 N·m. Do not shock the shaft axially.",
+      "Steering wheel installation: confirm the wheels are straight ahead, then install the wheel. Use a NEW locknut and torque to 39.2–49.0 N·m. Torque the air bag module bolts to 7.8–10.8 N·m.",
+      "Advanced keyless vehicles where the steering lock component was replaced: without immobilizer, perform STEERING LOCK UNIT ID CODE REGISTRATION. With immobilizer, perform IMMOBILIZER SYSTEM COMPONENT REPLACEMENT/KEY ADDITION AND CLEARING (system reset)."
+     ],
+     "cautions": [
+      "Mishandling the air bag module can deploy it and cause serious injury. Read the AIR BAG SYSTEM SERVICE WARNINGS and CAUTIONS first.",
+      "Do not hammer on the shaft to remove the steering wheel; the collapsible column will collapse.",
+      "Do not apply shock in the axial direction of the steering shaft during installation."
+     ],
+     "notes": "The steering wheel locknut and the steering lock mounting bolts are marked R (replace) in Fig. 11. The lock bolts are break-off shear bolts, so they have no torque value. Keep the wheels straight ahead during removal and installation to keep the clock spring and wheel centered."
+    },
+    "hash": "7b009ebecee8cfe6"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Steering Wheel and Column Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Handling the air bag module improperly can accidentally deploy the air bag module, which may seriously injure you. Read AIR BAG SYSTEM WARNINGS before handling the air bag module. (See AIR BAG SYSTEM SERVICE WARNINGS .) (See AIR BAG SYSTEM SERVICE CAUTIONS .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 11.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If the steering lock component of a vehicle equipped with the advanced keyless system is replaced, perform the following procedure after installation.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Without immobilizer system",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Steering lock unit programming (See STEERING LOCK UNIT ID CODE REGISTRATION[ADVANCED KEYLESS SYSTEM] .)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• With immobilizer system",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Immobilizer system resetting (See IMMOBILIZER SYSTEM COMPONENT REPLACEMENT/KEY ADDITION AND CLEARING[ADVANCED KEYLESS",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "SYSTEM] .)",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Steering Wheel & Column Components (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING WHEEL REMOVAL NOTE",
+      "page": 12
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not try to remove the steering wheel by hitting the shaft with a hammer. The column will collapse.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the vehicle in the straight-ahead position.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the steering wheel using a suitable puller.",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING LOCK MOUNTING BOLTS REMOVAL NOTE",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Make a groove in the heads of the steering lock mounting bolts using a chisel and a hammer.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the bolts using a screwdriver.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disassemble the steering lock component.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Removing Bolts Using Screwdriver",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING LOCK MOUNTING BOLTS INSTALLATION NOTE",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the steering lock component to the steering shaft.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the lock operates correctly.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install new steering lock mounting bolts.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten the bolts until the heads break off.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Installing Steering Lock Mounting Bolts",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING SHAFT INSTALLATION NOTE",
+      "page": 14
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not apply a shock in the axial direction of the shaft.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lock the tilt lever.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten nut A.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten nut B.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten bolt C.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Steering Shaft Nuts",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING WHEEL INSTALLATION NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Make sure the wheels in the straight-ahead position, and install the steering wheel.",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Steering Wheel & Column Components (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Removing Bolts Using Screwdriver",
+      "page": 13
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Installing Steering Lock Mounting Bolts",
+      "page": 14
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Steering Shaft Nuts",
+      "page": 15
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Air Bag System Service Warnings",
+      "slug": "air-bag-system-service-warnings"
+     },
+     {
+      "text": "Air Bag System Service Cautions",
+      "slug": "air-bag-system-service-cautions"
+     },
+     {
+      "text": "Steering Lock Unit ID Code Registration [Advanced Keyless System]",
+      "slug": "steering-lock-unit-id-code-registration-advanced-keyless-system"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Steering wheel locknut (callout 2, replace)",
+      "nm": "39.2-49.0",
+      "kgf": "4.00-4.99 kgf·m",
+      "ftlbf": "29.0-36.1 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 49,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Bolt at side of steering wheel (likely air bag module mounting bolt)",
+      "nm": "7.8-10.8",
+      "kgf": "79.6-110.1 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Steering shaft/column upper mounting nut (nut B, column bracket)",
+      "nm": "15.7-22.5",
+      "kgf": "1.61-2.29 kgf·m",
+      "ftlbf": "11.6-16.5 ft·lbf",
+      "nmMin": 15.7,
+      "nmMax": 22.5,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Steering shaft/column lower mounting nut (nut A)",
+      "nm": "15.7-22.5",
+      "kgf": "1.61-2.29 kgf·m",
+      "ftlbf": "11.6-16.5 ft·lbf",
+      "nmMin": 15.7,
+      "nmMax": 22.5,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Dust cover nuts (callout 10)",
+      "nm": "2.0-5.9",
+      "kgf": "21-60 kgf·cm",
+      "inlbf": "18-52 in·lbf",
+      "nmMin": 2,
+      "nmMax": 5.9,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Steering shaft universal joint bolt (bolt C)",
+      "nm": "17.6-26.5",
+      "kgf": "1.80-2.70 kgf·m",
+      "ftlbf": "13.0-19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.5,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the steering wheel, steering column/shaft and steering lock component (with dust cover, clock spring and combination switch). Use it for column, shaft or steering lock replacement, or for access to the switches and clock spring.",
+     "removeFirst": [
+      "Review AIR BAG SYSTEM SERVICE WARNINGS/CAUTIONS before touching the air bag module",
+      "Set the vehicle wheels in the straight-ahead position"
+     ],
+     "specialTools": [
+      "Suitable steering wheel puller",
+      "Chisel and hammer, plus a screwdriver (to remove the shear-head steering lock bolts)"
+     ],
+     "steps": [
+      "Remove the parts in the Fig. 11 order: (1) air bag module, (2) locknut, (3) steering wheel, (4) column cover, (5) clock spring, (6) combination switch, (7) lower panel, (8) knee bolster, (9) steering shaft, (10) dust cover, (11) steering lock mounting bolts, (12) steering lock component.",
+      "Steering wheel removal: with the wheels straight ahead, pull the wheel off with a suitable puller. Never hammer on the shaft.",
+      "Steering lock bolt removal: cut a groove in each shear-bolt head with a chisel and hammer. Unscrew the bolts with a screwdriver, then separate the steering lock component.",
+      "Install in the reverse order of removal.",
+      "Steering lock installation: assemble the steering lock component to the steering shaft and verify that the lock operates correctly. Install NEW steering lock mounting bolts and tighten them until the heads break off.",
+      "Steering shaft installation: lock the tilt lever first. Then tighten nut A (lower column nut), nut B (upper column bracket nut) and finally bolt C (intermediate/universal joint bolt). Nuts A/B are 15.7-22.5 N·m and bolt C is 17.6-26.5 N·m. Do not shock the shaft axially.",
+      "Tighten the dust cover nuts to 2.0-5.9 N·m.",
+      "Steering wheel installation: confirm the wheels are straight ahead, then install the steering wheel. Use a NEW locknut and torque it to 39.2-49.0 N·m.",
+      "Install the air bag module (fasteners 7.8-10.8 N·m), then the remaining trim.",
+      "If the steering lock component was replaced on a car with the advanced keyless system: without immobilizer, do STEERING LOCK UNIT ID CODE REGISTRATION; with immobilizer, do IMMOBILIZER SYSTEM COMPONENT REPLACEMENT/KEY ADDITION AND CLEARING (reset)."
+     ],
+     "cautions": [
+      "Improper handling of the air bag module can deploy it and cause serious injury. Follow the air bag service warnings and cautions.",
+      "Do not remove the steering wheel by hitting the shaft with a hammer, or the collapsible column will collapse.",
+      "Do not apply shock in the axial direction of the steering shaft during installation."
+     ],
+     "notes": "Steering wheel locknut and steering lock mounting bolts are marked 'R' (replace) and are one-time-use. The lock bolts are shear-head bolts tightened until the heads snap off. Steering lock reprogramming or immobilizer reset is required on advanced keyless vehicles if the lock component is replaced."
+    },
+    "hash": "6f3b0ec64ee502be"
+   }
+  }
+ },
+ {
+  "slug": "steering-gear-and-linkage-removal-installation",
+  "title": "Steering Gear and Linkage Removal/Installation",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 6,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Steering Gear and Linkage Removal/Installation",
+    "pageStart": 15,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled by mistake while servicing the vehicle.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the ABS wheel-speed sensor. (See FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the front stabilizer. (See FRONT STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in Fig. 15.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After installation, adjust the total toe-in. (See FRONT WHEEL ALIGNMENT .)",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Removing & Installing Steering Gear & Linkage (With Torque Specifications)",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "BOLT (INTERMEDIATE SHAFT) REMOVAL NOTE",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Mark the pinion shaft and gear housing for proper installation.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Locating Mark On Pinion Shaft & Gear Housing",
+      "page": 17
+     },
+     {
+      "kind": "heading",
+      "text": "TIE-ROD END BALL JOINT REMOVAL NOTE",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the tie-rod nut.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Separate the tie-rod end from the steering knuckle using the SSTs .",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Separating Tie-Rod End From Steering Knuckle Using SSTs",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING GEAR AND LINKAGE REMOVAL NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the steering gear and linkage by pulling it from the right side.",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING GEAR AND LINKAGE INSTALLATION NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten bolts loosely.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble the mounting bracket with the mark on the bracket facing the vehicle rear.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Locating Mark On Bracket",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten the mounting bracket bolts to the specified torque in the order shown.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 74,
+      "text": "4-104.8 N.m {7.587-10.68 kgf.m, 54.88-77.29 ft.lbf}",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Mounting Bracket Bolts Tightening Order",
+      "page": 20
+     },
+     {
+      "kind": "heading",
+      "text": "BOLT (INTERMEDIATE SHAFT) INSTALLATION NOTE",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the marks and install the intermediate shaft and bolt.",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "Removing & Installing Steering Gear & Linkage (With Torque Specifications)",
+      "page": 16
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Locating Mark On Pinion Shaft & Gear Housing",
+      "page": 17
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Separating Tie-Rod End From Steering Knuckle Using SSTs",
+      "page": 18
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Locating Mark On Bracket",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Mounting Bracket Bolts Tightening Order",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front ABS Wheel-Speed Sensor Removal/Installation",
+      "slug": "front-abs-wheel-speed-sensor-removal-installation"
+     },
+     {
+      "text": "Front Stabilizer Removal/Installation",
+      "slug": "front-stabilizer-removal-installation"
+     },
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "STEERING GEAR AND LINKAGE INSTALLATION",
+      "nm": "4-104.8",
+      "kgf": "7.587-10.68 kgf.m",
+      "ftlbf": "54.88-77.29 ft.lbf",
+      "nmMin": 4,
+      "nmMax": 104.8,
+      "source": "text",
+      "page": 19
+     },
+     {
+      "fastener": "Bolt (intermediate shaft) (1)",
+      "nm": "17.6-26.5",
+      "kgf": "1.80-2.70 kgf·m",
+      "ftlbf": "13.0-19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.5,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Pressure pipe (6) fitting bolt at top (R-marked washers)",
+      "nm": "29.4-44.1",
+      "kgf": "3.00-4.49 kgf·m",
+      "ftlbf": "21.7-32.5 ft·lbf",
+      "nmMin": 29.4,
+      "nmMax": 44.1,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Nuts (tie-rod end ball joint) (3)",
+      "nm": "47.0-59.0",
+      "kgf": "4.80-6.01 kgf·m",
+      "ftlbf": "34.7-43.5 ft·lbf",
+      "nmMin": 47,
+      "nmMax": 59,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Small pipe bracket/clamp bolt (near reference A on pressure pipe; exact fastener uncertain)",
+      "nm": "7.8-10.8",
+      "kgf": "79.6-110.1 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Pipe fitting at steering gear valve housing (near return pipe 9; exact fastener uncertain)",
+      "nm": "27.5-39.2",
+      "kgf": "2.81-3.99 kgf·m",
+      "ftlbf": "20.3-28.9 ft·lbf",
+      "nmMin": 27.5,
+      "nmMax": 39.2,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Steering gear mounting bracket bolts",
+      "nm": "74.4-104.8",
+      "kgf": "7.59-10.68 kgf·m",
+      "ftlbf": "54.9-77.2 ft·lbf",
+      "nmMin": 74.4,
+      "nmMax": 104.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Lower mounting rubber bracket (5) bolt",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.9-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Mounting bracket bolts (tighten in order 1-2-3-4)",
+      "nm": "74.4-104.8",
+      "kgf": "7.587-10.68 kgf·m",
+      "ftlbf": "54.88-77.29 ft·lbf",
+      "nmMin": 74.4,
+      "nmMax": 104.8,
+      "source": "text",
+      "page": 19
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the power steering rack (steering gear and linkage) on the NC MX-5, together with its pressure pipe, return pipe and return hose. Use it when replacing or overhauling the rack, or when it has to come out for other front-end work. Total toe-in must be adjusted afterward.",
+     "removeFirst": [
+      "ABS wheel-speed sensor, axle side (see FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION); secure it out of the way",
+      "Front stabilizer (see FRONT STABILIZER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, tie-rod end separation)"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensors (axle side) and secure them where the harness cannot be pulled.",
+      "Remove the front stabilizer.",
+      "Mark the pinion shaft and the gear housing for reassembly alignment. Then remove the intermediate shaft bolt (1).",
+      "Remove the cotter pins (2) and the tie-rod end ball joint nuts (3).",
+      "Separate the tie-rod end ball joints (4) from the steering knuckles with SST 49 T028 3A0.",
+      "Remove the lower mounting rubber bracket (5).",
+      "Remove the pressure pipe (6) and the return hose (7).",
+      "Remove the steering gear and linkage (8) by pulling it out from the right side.",
+      "Remove the return pipe (9) from the gear.",
+      "Install in the reverse order of removal.",
+      "Fit the steering gear mounting bracket with the mark on the bracket facing the vehicle rear.",
+      "Snug all gear mounting bolts loosely first.",
+      "Torque the mounting bracket bolts in sequence 1-2-3-4 to 74.4-104.8 N·m. Bolts 1 and 3 are on the pinion (right) side, top then bottom; bolts 2 and 4 are on the left side, top then bottom.",
+      "Align the pinion shaft and housing marks, then install the intermediate shaft and its bolt at 17.6-26.5 N·m.",
+      "Torque the tie-rod end nuts to 47.0-59.0 N·m and install new cotter pins.",
+      "Torque the lower mounting rubber bracket bolt to 18.6-25.5 N·m.",
+      "Torque the pressure pipe fitting, using new washers, to 29.4-44.1 N·m. Tighten the remaining pipe fittings and clamps to their figure values.",
+      "Adjust the total toe-in (see FRONT WHEEL ALIGNMENT)."
+     ],
+     "cautions": [
+      "Remove the axle-side ABS wheel-speed sensor and secure it before starting. If the harness is pulled by mistake it can be broken (open circuit)."
+     ],
+     "notes": "Parts marked R in Fig. 15 must be replaced: the cotter pins (2) and the pressure pipe (6) fitting washers/gaskets. The pinion-to-housing alignment marks are essential to keep the steering wheel centered. Toe-in adjustment is required after installation. Fluid refill and air bleeding are not covered in this excerpt; refer to the power steering fluid procedures."
+    },
+    "hash": "bad293a7ff73e0dc"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Steering Gear and Linkage Removal/Installation",
+    "pageStart": 15,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled by mistake while servicing the vehicle.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the ABS wheel-speed sensor. (See FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the front stabilizer. (See FRONT STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in Fig. 15.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After installation, adjust the total toe-in. (See FRONT WHEEL ALIGNMENT .)",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: View Of Steering Gear & Linkage Components (With Torque Specifications)",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "BOLT (INTERMEDIATE SHAFT) REMOVAL NOTE",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Mark the pinion shaft and gear housing for proper installation.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Locating Mark On Pinion Shaft & Gear Housing",
+      "page": 17
+     },
+     {
+      "kind": "heading",
+      "text": "TIE-ROD END BALL JOINT REMOVAL NOTE",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the tie-rod nut.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Separate the tie-rod end from the steering knuckle using the SSTs .",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Separating Tie-Rod End From Steering Knuckle Using SSTs",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING GEAR AND LINKAGE REMOVAL NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the steering gear and linkage by pulling it from the right side.",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING GEAR AND LINKAGE INSTALLATION NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten bolts loosely.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble the mounting bracket with the mark on the bracket facing the vehicle rear.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Locating Mark On Bracket",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten the mounting bracket bolts to the specified torque in the order shown.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 74,
+      "text": "4-104.8 N.m {7.587-10.68 kgf.m, 54.88-77.29 ft.lbf}",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Mounting Bracket Bolts Tightening Order",
+      "page": 20
+     },
+     {
+      "kind": "heading",
+      "text": "BOLT (INTERMEDIATE SHAFT) INSTALLATION NOTE",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the marks and install the intermediate shaft and bolt.",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "View Of Steering Gear & Linkage Components (With Torque Specifications)",
+      "page": 16
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Locating Mark On Pinion Shaft & Gear Housing",
+      "page": 17
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Separating Tie-Rod End From Steering Knuckle Using SSTs",
+      "page": 18
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Locating Mark On Bracket",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Mounting Bracket Bolts Tightening Order",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front ABS Wheel-Speed Sensor Removal/Installation",
+      "slug": "front-abs-wheel-speed-sensor-removal-installation"
+     },
+     {
+      "text": "Front Stabilizer Removal/Installation",
+      "slug": "front-stabilizer-removal-installation"
+     },
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "STEERING GEAR AND LINKAGE INSTALLATION",
+      "nm": "4-104.8",
+      "kgf": "7.587-10.68 kgf.m",
+      "ftlbf": "54.88-77.29 ft.lbf",
+      "nmMin": 4,
+      "nmMax": 104.8,
+      "source": "text",
+      "page": 19
+     },
+     {
+      "fastener": "Bolt (intermediate shaft)",
+      "nm": "17.6-26.5",
+      "kgf": "1.80-2.70 kgf·m",
+      "ftlbf": "13.0-19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.5,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Pressure pipe union bolt with replaceable washers (callout 6, upper end)",
+      "nm": "29.4-44.1",
+      "kgf": "3.00-4.49 kgf·m",
+      "ftlbf": "21.7-32.5 ft·lbf",
+      "nmMin": 29.4,
+      "nmMax": 44.1,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Nuts (tie-rod end ball joint)",
+      "nm": "47.0-59.0",
+      "kgf": "4.80-6.01 kgf·m",
+      "ftlbf": "34.7-43.5 ft·lbf",
+      "nmMin": 47,
+      "nmMax": 59,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Pipe bracket bolt on steering gear (small bolt near pressure pipe, position uncertain)",
+      "nm": "7.8-10.8",
+      "kgf": "79.6-110.1 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Pressure/return pipe fittings at gear housing (position uncertain)",
+      "nm": "27.5-39.2",
+      "kgf": "2.81-3.99 kgf·m",
+      "ftlbf": "20.3-28.9 ft·lbf",
+      "nmMin": 27.5,
+      "nmMax": 39.2,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Steering gear mounting bracket bolts",
+      "nm": "74.4-104.8",
+      "kgf": "7.59-10.68 kgf·m",
+      "ftlbf": "54.9-77.2 ft·lbf",
+      "nmMin": 74.4,
+      "nmMax": 104.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Lower mounting rubber bracket bolt",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.9-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Mounting bracket bolts (tighten in order 1-4, Fig. 19)",
+      "nm": "74.4-104.8",
+      "kgf": "7.587-10.68 kgf·m",
+      "ftlbf": "54.88-77.29 ft·lbf",
+      "nmMin": 74.4,
+      "nmMax": 104.8,
+      "source": "text",
+      "page": 19
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the power steering rack (steering gear and linkage) with its tie-rod ends, pressure/return lines and mounting brackets. Needed for rack replacement or overhaul, or for access to parts behind it.",
+     "removeFirst": [
+      "Front ABS wheel-speed sensor (axle side); secure it out of the way (see FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION)",
+      "Front stabilizer (see FRONT STABILIZER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (tie-rod end ball joint separator)"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it so the harness cannot be pulled. Remove the front stabilizer.",
+      "Mark the pinion shaft and gear housing for reassembly, then remove the intermediate shaft bolt (1).",
+      "Remove the cotter pins (2) and the tie-rod end ball joint nuts (3). Separate the tie-rod end ball joints (4) from the steering knuckles using SST 49 T028 3A0.",
+      "Remove the lower mounting rubber bracket (5).",
+      "Disconnect the pressure pipe (6) and the return hose (7).",
+      "Remove the steering gear and linkage (8) by pulling it out from the right side.",
+      "Remove the return pipe (9) from the gear.",
+      "Install in the reverse order of removal.",
+      "Install the gear mounting bolts loosely first. Fit each mounting bracket with the mark on the bracket facing the vehicle rear.",
+      "Tighten the mounting bracket bolts in sequence 1-2-3-4 per Fig. 19 to 74.4-104.8 N·m {7.587-10.68 kgf·m, 54.88-77.29 ft·lbf}.",
+      "Align the marks on the pinion shaft and gear housing, install the intermediate shaft and torque its bolt to 17.6-26.5 N·m.",
+      "Torque the tie-rod end nuts to 47.0-59.0 N·m and fit new cotter pins.",
+      "Torque the pressure pipe fittings with new washers, the pipe fittings and the bracket bolts to the figure values.",
+      "After installation, adjust the total toe-in (see FRONT WHEEL ALIGNMENT)."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it before starting. If the sensor harness is pulled by mistake it can open-circuit."
+     ],
+     "notes": "Cotter pins and the pressure pipe sealing washers are marked R (replace) in Fig. 15: use new parts. The rack comes out toward the right side of the vehicle. Some fitting torques in Fig. 15 are assigned by arrow position only, so verify against the figure."
+    },
+    "hash": "047cd66d7f6f26f5"
+   }
+  }
+ },
+ {
+  "slug": "steering-gear-and-linkage-disassembly",
+  "title": "Steering Gear and Linkage Disassembly",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 7,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Steering Gear and Linkage Disassembly",
+    "pageStart": 20,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Place copper plates, rag, or similar material in a vise, when securing the mounting bracket portion of the steering gear.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 20.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Exploded View Of Steering Gear & Linkage",
+      "page": 21
+     },
+     {
+      "kind": "heading",
+      "text": "TIE ROD DISASSEMBLY NOTE",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Unclamp the washer.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the tie rod.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Removing Tie Rod",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "PINION PLUG, PINION SHAFT COMPONENT DISASSEMBLY NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the clip and the dust cover, then remove the pinion plug using the SST .",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Removing Pinion Plug Using SST",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the pinion shaft component from the gear housing.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Removing Pinion Shaft Component From Gear Housing",
+      "page": 24
+     },
+     {
+      "kind": "heading",
+      "text": "HOLDER DISASSEMBLY NOTE",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the crimp from the holder and cylinder ends using a hacksaw.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Removing Crimp From Holder & Cylinder Ends Using Hacksaw",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the holder using the SST .",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Removing Holder Using SST",
+      "page": 26
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING RACK, OIL SEAL (HOLDER SIDE) DISASSEMBLY NOTE",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the SST to the gear housing.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the steering rack and oil seal (holder side) using a press.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the oil seal (holder side) from the steering rack.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Removing Steering Rack, Oil Seal (Holder Side)",
+      "page": 27
+     },
+     {
+      "kind": "heading",
+      "text": "OIL SEAL (GEAR HOUSING SIDE), INNER GUIDE DISASSEMBLY NOTE",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the SSTs as shown.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the SST to the gear housing.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the oil seal (gear housing side) and inner guide using a press.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Disassembling Oil Seal (Gear Housing Side)",
+      "page": 28
+     },
+     {
+      "kind": "heading",
+      "text": "MOUNTING RUBBER DISASSEMBLY NOTE",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Press the mounting rubber out from the gear housing using the SSTs and a press.",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Disassembling Mounting Rubber",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Exploded View Of Steering Gear & Linkage",
+      "page": 21
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Removing Tie Rod",
+      "page": 22
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Removing Pinion Plug Using SST",
+      "page": 23
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Removing Pinion Shaft Component From Gear Housing",
+      "page": 24
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Removing Crimp From Holder & Cylinder Ends Using Hacksaw",
+      "page": 25
+     },
+     {
+      "label": "Fig. 25",
+      "caption": "Removing Holder Using SST",
+      "page": 26
+     },
+     {
+      "label": "Fig. 26",
+      "caption": "Removing Steering Rack, Oil Seal (Holder Side)",
+      "page": 27
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Disassembling Oil Seal (Gear Housing Side)",
+      "page": 28
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Disassembling Mounting Rubber",
+      "page": 29
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench disassembly of the power steering gear (rack and pinion) and linkage after it has been removed from the vehicle. It is done to replace the rack, pinion, seals, boots, tie rods or mounting rubbers.",
+     "removeFirst": [
+      "Steering gear and linkage (removed from vehicle)"
+     ],
+     "specialTools": [
+      "SST 49 KKV4 810540 (pinion plug removal)",
+      "SST 49 F017 1A0 (holder removal)",
+      "SST 49 H032 338 (rack/oil seal press-out; also part of the oil seal/inner guide press set)",
+      "SST 49 F032 303 + 49 H032 338 + 49 N032 303 (assembled set for pressing out oil seal (gear housing side) and inner guide)",
+      "SST 49 B032 317 and 49 T028 301 (mounting rubber press-out)",
+      "Hydraulic press",
+      "Hacksaw",
+      "Vise with copper plates or rags"
+     ],
+     "steps": [
+      "Clamp the gear in a vise by the mounting bracket portion, using copper plates or rags on the jaws.",
+      "Remove the parts in the order of Fig. 20: oil pipe, tie-rod end, locknut, boot clamp, boot band, boot, tie rod, lock washer and O-ring, locknut (adjusting cover), adjusting cover, yoke spring, washer, support yoke, clip, dust cover, pinion plug, O-ring, pinion shaft component, mounting bracket, mounting rubber, holder, steering rack, oil seal (holder side), inner guide, oil seal (gear housing side), gear housing, mounting rubber.",
+      "Tie rod: unclamp the lock washer, then unscrew the tie rod from the rack.",
+      "Pinion: remove the clip and dust cover. Remove the pinion plug with SST 49 KKV4 810540, then pull the pinion shaft component out of the gear housing.",
+      "Holder: cut away the crimp at the holder/cylinder end with a hacksaw. Unscrew the holder with SST 49 F017 1A0.",
+      "Steering rack / oil seal (holder side): install SST 49 H032 338 to the gear housing and press out the rack together with the oil seal (holder side). Then remove the oil seal from the rack.",
+      "Oil seal (gear housing side) / inner guide: assemble SSTs 49 F032 303, 49 H032 338 and 49 N032 303 as shown. Install the SST to the gear housing and press out the oil seal and inner guide.",
+      "Mounting rubber: press the mounting rubber out of the gear housing using SSTs 49 B032 317 and 49 T028 301 with a press."
+     ],
+     "cautions": [
+      "Protect the mounting bracket portion of the steering gear with copper plates, rags or similar material when clamping it in a vise."
+     ],
+     "notes": "No tightening torques appear in this section. When sawing off the holder crimp, remove only the crimped material. Inspect the rack after disassembly; runout limits are given in the following inspection section."
+    },
+    "hash": "fecf51512c198871"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Steering Gear and Linkage Disassembly",
+    "pageStart": 20,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Place copper plates, rag, or similar material in a vise, when securing the mounting bracket portion of the steering gear.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 20.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Exploded View Of Steering Gear & Linkage",
+      "page": 21
+     },
+     {
+      "kind": "heading",
+      "text": "TIE ROD DISASSEMBLY NOTE",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Unclamp the washer.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the tie rod.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Removing Tie Rod",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "PINION PLUG, PINION SHAFT COMPONENT DISASSEMBLY NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the clip and the dust cover, then remove the pinion plug using the SST .",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Removing Pinion Plug Using SST",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the pinion shaft component from the gear housing.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Removing Pinion Shaft Component From Gear Housing",
+      "page": 24
+     },
+     {
+      "kind": "heading",
+      "text": "HOLDER DISASSEMBLY NOTE",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the crimp from the holder and cylinder ends using a hacksaw.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Removing Crimp From Holder & Cylinder Ends Using Hacksaw",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the holder using the SST .",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Removing Holder Using SST",
+      "page": 26
+     },
+     {
+      "kind": "heading",
+      "text": "STEERING RACK, OIL SEAL (HOLDER SIDE) DISASSEMBLY NOTE",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the SST to the gear housing.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the steering rack and oil seal (holder side) using a press.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the oil seal (holder side) from the steering rack.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Removing Steering Rack, Oil Seal (Holder Side)",
+      "page": 27
+     },
+     {
+      "kind": "heading",
+      "text": "OIL SEAL (GEAR HOUSING SIDE), INNER GUIDE DISASSEMBLY NOTE",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the SSTs as shown.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the SST to the gear housing.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the oil seal (gear housing side) and inner guide using a press.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Disassembling Oil Seal (Gear Housing Side)",
+      "page": 28
+     },
+     {
+      "kind": "heading",
+      "text": "MOUNTING RUBBER DISASSEMBLY NOTE",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Press the mounting rubber out from the gear housing using the SSTs and a press.",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Disassembling Mounting Rubber",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Exploded View Of Steering Gear & Linkage",
+      "page": 21
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Removing Tie Rod",
+      "page": 22
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Removing Pinion Plug Using SST",
+      "page": 23
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Removing Pinion Shaft Component From Gear Housing",
+      "page": 24
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Removing Crimp From Holder & Cylinder Ends Using Hacksaw",
+      "page": 25
+     },
+     {
+      "label": "Fig. 25",
+      "caption": "Removing Holder Using SST",
+      "page": 26
+     },
+     {
+      "label": "Fig. 26",
+      "caption": "Removing Steering Rack, Oil Seal (Holder Side)",
+      "page": 27
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Disassembling Oil Seal (Gear Housing Side)",
+      "page": 28
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Disassembling Mounting Rubber",
+      "page": 29
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench disassembly of the power steering gear (rack and pinion) and linkage after it has been removed from the vehicle. It is done to replace the rack, pinion, seals, boots, tie rods or mounting rubbers.",
+     "removeFirst": [
+      "Steering gear and linkage (removed from vehicle)"
+     ],
+     "specialTools": [
+      "SST 49 KKV4 810540 (pinion plug removal)",
+      "SST 49 F017 1A0 (holder removal)",
+      "SST 49 H032 338 (rack/oil seal press-out; also part of the oil seal/inner guide press set)",
+      "SST 49 F032 303 + 49 H032 338 + 49 N032 303 (assembled set for pressing out oil seal (gear housing side) and inner guide)",
+      "SST 49 B032 317 and 49 T028 301 (mounting rubber press-out)",
+      "Hydraulic press",
+      "Hacksaw",
+      "Vise with copper plates or rags"
+     ],
+     "steps": [
+      "Clamp the gear in a vise by the mounting bracket portion, using copper plates or rags on the jaws.",
+      "Remove the parts in the order of Fig. 20: oil pipe, tie-rod end, locknut, boot clamp, boot band, boot, tie rod, lock washer and O-ring, locknut (adjusting cover), adjusting cover, yoke spring, washer, support yoke, clip, dust cover, pinion plug, O-ring, pinion shaft component, mounting bracket, mounting rubber, holder, steering rack, oil seal (holder side), inner guide, oil seal (gear housing side), gear housing, mounting rubber.",
+      "Tie rod: unclamp the lock washer, then unscrew the tie rod from the rack.",
+      "Pinion: remove the clip and dust cover. Remove the pinion plug with SST 49 KKV4 810540, then pull the pinion shaft component out of the gear housing.",
+      "Holder: cut away the crimp at the holder/cylinder end with a hacksaw. Unscrew the holder with SST 49 F017 1A0.",
+      "Steering rack / oil seal (holder side): install SST 49 H032 338 to the gear housing and press out the rack together with the oil seal (holder side). Then remove the oil seal from the rack.",
+      "Oil seal (gear housing side) / inner guide: assemble SSTs 49 F032 303, 49 H032 338 and 49 N032 303 as shown. Install the SST to the gear housing and press out the oil seal and inner guide.",
+      "Mounting rubber: press the mounting rubber out of the gear housing using SSTs 49 B032 317 and 49 T028 301 with a press."
+     ],
+     "cautions": [
+      "Protect the mounting bracket portion of the steering gear with copper plates, rags or similar material when clamping it in a vise."
+     ],
+     "notes": "No tightening torques appear in this section. When sawing off the holder crimp, remove only the crimped material. Inspect the rack after disassembly; runout limits are given in the following inspection section."
+    },
+    "hash": "fecf51512c198871"
+   }
+  }
+ },
+ {
+  "slug": "steering-gear-and-linkage-inspection",
+  "title": "Steering Gear and Linkage Inspection",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 8,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Steering Gear and Linkage Inspection",
+    "pageStart": 29,
+    "pageEnd": 32,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "RACK INSPECTION",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the rack for cracking, damage, and tooth wear. Replace it if necessary.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the runout of the rack.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Steering rack runout",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Near point A: 0.08 mm {0.003 in} max.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Near point B: 0.15 mm {0.006 in} max.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If not within the specification, replace the rack.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Measuring Rack Runout",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "TIE-ROD END INSPECTION",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the tie-rod end for damage and boot cracks. Replace it if necessary.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the ball joint for looseness. Replace the tie-rod end if necessary.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Rotate the ball joint five times.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the rotation torque of the ball joint using the SST and a pull scale.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "Tie-rod end rotational torque",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4-3.0 N.m {3.5-30.5 kgf.cm, 3.1-26.5 in.lbf}",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "[Pull scale reading: 3.5-29.9 N {0.35-3.05 kgf, 0.8-6.7 lbf}]",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "If not within the specification, replace the tie-rod end.",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Measuring Rotational Torque Of Ball Joint",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "TIE ROD INSPECTION",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the tie rod for bending and damage. Replace it if necessary.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the ball joint for looseness. Replace the tie rod if necessary.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Swing the tie rod five times.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the swinging torque using a pull scale.",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "Tie-rod swing torque",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "1-4.1 N.m {1.1-41.8 kgf.cm, 1.0-36.2 in.lbf}",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "[Pull scale reading: 0.6-24.4 N {0.06-2.49 kgf, 0.2-5.4 lbf}]",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "If not within the specification, replace the tie rod.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Measuring Swinging Torque",
+      "page": 32
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 29",
+      "caption": "Measuring Rack Runout",
+      "page": 30
+     },
+     {
+      "label": "Fig. 30",
+      "caption": "Measuring Rotational Torque Of Ball Joint",
+      "page": 31
+     },
+     {
+      "label": "Fig. 31",
+      "caption": "Measuring Swinging Torque",
+      "page": 32
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "STEERING GEAR AND LINKAGE INSPECTION",
+      "nm": "4-3.0",
+      "kgf": "3.5-30.5 kgf.cm",
+      "inlbf": "3.1-26.5 in.lbf",
+      "nmMin": 3,
+      "nmMax": 4,
+      "source": "text",
+      "page": 30
+     },
+     {
+      "fastener": "STEERING GEAR AND LINKAGE INSPECTION",
+      "nm": "1-4.1",
+      "kgf": "1.1-41.8 kgf.cm",
+      "inlbf": "1.0-36.2 in.lbf",
+      "nmMin": 1,
+      "nmMax": 4.1,
+      "source": "text",
+      "page": 31
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the disassembled power steering gear components: checking the rack for damage and runout, the tie-rod end ball joint for looseness and rotational torque, and the inner tie rod ball joint for looseness and swing torque. Replace any part out of specification.",
+     "removeFirst": [
+      "Steering gear and linkage (removed from vehicle and disassembled)"
+     ],
+     "specialTools": [
+      "SST 49 0180 510B (ball joint rotational torque adapter, used with pull scale)",
+      "Pull scale",
+      "Dial indicator and V-blocks (rack runout)"
+     ],
+     "steps": [
+      "Rack: inspect for cracking, damage and tooth wear; replace if necessary.",
+      "Support the rack in V-blocks and measure runout with a dial indicator: near point A (plain shaft end) 0.08 mm {0.003 in} max.; near point B (toothed section) 0.15 mm {0.006 in} max. Replace the rack if out of spec.",
+      "Tie-rod end: inspect for damage and boot cracks, and check the ball joint for looseness; replace the tie-rod end if necessary.",
+      "Rotate the tie-rod end ball joint five times, then measure rotational torque with SST 49 0180 510B and a pull scale: 0.4-3.0 N·m {3.5-30.5 kgf·cm, 3.1-26.5 in·lbf} (pull scale reading 3.5-29.9 N {0.35-3.05 kgf, 0.8-6.7 lbf}). Replace the tie-rod end if out of spec.",
+      "Tie rod: inspect for bending and damage, and check the ball joint for looseness; replace the tie rod if necessary.",
+      "Swing the tie rod five times, then measure swing torque with a pull scale hooked 100 mm {3.9 in} from the ball joint: 0.1-4.1 N·m {1.1-41.8 kgf·cm, 1.0-36.2 in·lbf} (pull scale reading 0.6-24.4 N {0.06-2.49 kgf, 0.2-5.4 lbf}). Replace the tie rod if out of spec."
+     ],
+     "cautions": [],
+     "notes": "The rotational and swing torque values are inspection specs for the ball joints, not fastener tightening torques. Pull scale readings assume the SST lever for the tie-rod end and a 100 mm {3.9 in} lever arm for the tie rod."
+    },
+    "hash": "796a608f99881cde"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Steering Gear and Linkage Inspection",
+    "pageStart": 29,
+    "pageEnd": 32,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "RACK INSPECTION",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the rack for cracking, damage, and tooth wear. Replace it if necessary.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the runout of the rack.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Steering rack runout",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Near point A: 0.08 mm {0.003 in} max.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Near point B: 0.15 mm {0.006 in} max.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If not within the specification, replace the rack.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Measuring Rack Runout",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "TIE-ROD END INSPECTION",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the tie-rod end for damage and boot cracks. Replace it if necessary.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the ball joint for looseness. Replace the tie-rod end if necessary.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Rotate the ball joint five times.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the rotation torque of the ball joint using the SST and a pull scale.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "Tie-rod end rotational torque",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4-3.0 N.m {3.5-30.5 kgf.cm, 3.1-26.5 in.lbf}",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "[Pull scale reading: 3.5-29.9 N {0.35-3.05 kgf, 0.8-6.7 lbf}]",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "If not within the specification, replace the tie-rod end.",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Measuring Rotational Torque Of Ball Joint",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "TIE ROD INSPECTION",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the tie rod for bending and damage. Replace it if necessary.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the ball joint for looseness. Replace the tie rod if necessary.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Swing the tie rod five times.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the swinging torque using a pull scale.",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "Tie-rod swing torque",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "1-4.1 N.m {1.1-41.8 kgf.cm, 1.0-36.2 in.lbf}",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "[Pull scale reading: 0.6-24.4 N {0.06-2.49 kgf, 0.2-5.4 lbf}]",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "If not within the specification, replace the tie rod.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Measuring Swinging Torque",
+      "page": 32
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 29",
+      "caption": "Measuring Rack Runout",
+      "page": 30
+     },
+     {
+      "label": "Fig. 30",
+      "caption": "Measuring Rotational Torque Of Ball Joint",
+      "page": 31
+     },
+     {
+      "label": "Fig. 31",
+      "caption": "Measuring Swinging Torque",
+      "page": 32
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "STEERING GEAR AND LINKAGE INSPECTION",
+      "nm": "4-3.0",
+      "kgf": "3.5-30.5 kgf.cm",
+      "inlbf": "3.1-26.5 in.lbf",
+      "nmMin": 3,
+      "nmMax": 4,
+      "source": "text",
+      "page": 30
+     },
+     {
+      "fastener": "STEERING GEAR AND LINKAGE INSPECTION",
+      "nm": "1-4.1",
+      "kgf": "1.1-41.8 kgf.cm",
+      "inlbf": "1.0-36.2 in.lbf",
+      "nmMin": 1,
+      "nmMax": 4.1,
+      "source": "text",
+      "page": 31
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the disassembled power steering gear components: checking the rack for damage and runout, the tie-rod end ball joint for looseness and rotational torque, and the inner tie rod ball joint for looseness and swing torque. Replace any part out of specification.",
+     "removeFirst": [
+      "Steering gear and linkage (removed from vehicle and disassembled)"
+     ],
+     "specialTools": [
+      "SST 49 0180 510B (ball joint rotational torque adapter, used with pull scale)",
+      "Pull scale",
+      "Dial indicator and V-blocks (rack runout)"
+     ],
+     "steps": [
+      "Rack: inspect for cracking, damage and tooth wear; replace if necessary.",
+      "Support the rack in V-blocks and measure runout with a dial indicator: near point A (plain shaft end) 0.08 mm {0.003 in} max.; near point B (toothed section) 0.15 mm {0.006 in} max. Replace the rack if out of spec.",
+      "Tie-rod end: inspect for damage and boot cracks, and check the ball joint for looseness; replace the tie-rod end if necessary.",
+      "Rotate the tie-rod end ball joint five times, then measure rotational torque with SST 49 0180 510B and a pull scale: 0.4-3.0 N·m {3.5-30.5 kgf·cm, 3.1-26.5 in·lbf} (pull scale reading 3.5-29.9 N {0.35-3.05 kgf, 0.8-6.7 lbf}). Replace the tie-rod end if out of spec.",
+      "Tie rod: inspect for bending and damage, and check the ball joint for looseness; replace the tie rod if necessary.",
+      "Swing the tie rod five times, then measure swing torque with a pull scale hooked 100 mm {3.9 in} from the ball joint: 0.1-4.1 N·m {1.1-41.8 kgf·cm, 1.0-36.2 in·lbf} (pull scale reading 0.6-24.4 N {0.06-2.49 kgf, 0.2-5.4 lbf}). Replace the tie rod if out of spec."
+     ],
+     "cautions": [],
+     "notes": "The rotational and swing torque values are inspection specs for the ball joints, not fastener tightening torques. Pull scale readings assume the SST lever for the tie-rod end and a 100 mm {3.9 in} lever arm for the tie rod."
+    },
+    "hash": "796a608f99881cde"
+   }
+  }
+ },
+ {
+  "slug": "steering-gear-and-linkage-assembly",
+  "title": "Steering Gear and Linkage Assembly",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 9,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Steering Gear and Linkage Assembly",
+    "pageStart": 32,
+    "pageEnd": 46,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Place copper plates, rag, or similar material in a vise, when securing the mounting bracket portion of the steering gear.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble in the order indicated in Fig. 32 .",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Assembling Steering Gear & Linkage (With Torque Specifications)",
+      "page": 33
+     },
+     {
+      "kind": "heading",
+      "text": "MOUNTING RUBBER ASSEMBLY NOTE",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the mounting rubber so that two notches of mounting rubber are aligned to the steering rack.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply soapy water to the rubber part of the mounting rubber.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Aligning Notches Of Mounting Rubber",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Press the mounting rubber until the mounting rubber end comes out completely from the gear housing using the SSTs and a press.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Installing Mounting Rubber",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Reverse the gear housing, then press the mounting rubber until the mounting rubber end comes out completely from the other side. At this time, the mounting rubber end and steel pipe are aligned.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Aligning Mounting Rubber End & Steel Pipe",
+      "page": 36
+     },
+     {
+      "kind": "heading",
+      "text": "STEELING RACK, OIL SEAL (GEAR HOUSING SIDE), INNER GUIDE ASSEMBLY NOTE",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply multi-purpose grease to the oil seal (gear housing side) and Inner guide.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the plastic bag to the steering rack teeth so as not to damage the oil seal (gear housing side) and the inner guide, and install the oil seal (gear housing side) and the inner guide to the seal. Move the oil seal (gear housing side) and the inner guide together with the plastic bag so that they pass the steering rack teeth, then remove the plastic bag.",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Installing Plastic Bag To Steering Rack Teeth",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Put the steering rack into the gear housing.",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Putting Steering Rack Into Gear Housing",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Using a press, press-in the oil seal (gear housing side) and inner guide until the press-in force increases rapidly.",
+      "page": 38
+     },
+     {
+      "kind": "heading",
+      "text": "OIL SEAL (HOLDER SIDE), HOLDER ASSEMBLY NOTE",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply multi-purpose grease to the oil seal holder side)",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the plastic bag to the steering rack end so as not to damage the oil seal (holder side) and install the oil seal (holder side) to the seal. Move the oil seal (holder side) together with the plastic bag so that they pass the steering rack end, then remove the plastic bag.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the holder and move the steering rack until it contacts the housing.",
+      "page": 38
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Identifying Oil Seal (Holder Side), Plastic Bag And Holder",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten the holder to the specified torque using the SST .",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 58,
+      "text": "9-73.5 N.m {6.00-7.49 kgf.m, 43.4-54.2 ft.lbf}",
+      "page": 39
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Tightening Holder To Specified Torque",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After tightening the holder, crimp the cylinder end as shown in Fig. 40 using a flathead screwdriver so that the holder does not loosen.",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 40: Crimping Cylinder End Using Flathead Screwdriver",
+      "page": 41
+     },
+     {
+      "kind": "heading",
+      "text": "PINION PLUG ASSEMBLY NOTE",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten the pinion plug using the SST .",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-44.1 N.m {4.00-4.49 kgf.m, 29.0-32.5 ft.lbf}",
+      "page": 41
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 41: Tightening Pinion Plug Using SST",
+      "page": 42
+     },
+     {
+      "kind": "heading",
+      "text": "ADJUSTING COVER ASSEMBLY NOTE",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the rack to the center position.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the adjusting cover to 20 N.m {2.0 kgf.m, 15 ft.lbf} .",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Rotate the pinion shaft thoroughly three times to make sure that the pinion shaft and the rack engage smoothly, then loosen the adjusting cover.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Retighten the adjusting cover to 4.9 N.m {0.5 kgf.m, 3.6 ft.lbf} , then loosen it about 0 to 15° using the SST .",
+      "page": 42
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 42: Tightening Adjusting Cover",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the rotation torque in the range +/-90+/- from the pinion gear neutral point using a SST and a pull-scale.",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, repeat Steps 2 - 4 .",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Pinion shaft rotation torque",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Center of rack +/-90+/-: 0.98-1.38 N.m {10.0-14.0 kgf.cm, 8.7-12.2 in.lbf}",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "[Pull scale reading: 9.8-13.8 N {1.00-1.40 kgf, 2.21-3.10 lbf}]",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Except center of rack +/-90+/-: Less than 1.87 N.m {19.1 kgf.cm, 16.6 in.lbf}",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "[Pull scale reading: Less than 19.5 N {1.99 kgf, 4.38 lbf}]",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Apply sealant to the thread of the locknut.",
+      "page": 43
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 43: Measuring Rotation Torque From Pinion Gear",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Hold the adjusting cover so as not to rotate and tighten the locknut.",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 40,
+      "text": "0-58.0 N.m {4.08-5.91 kgf.m, 29.5-42.7 ft.lbf}",
+      "page": 44
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 44: Tightening Locknut",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "HERMETIC SEALING INSPECTION",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the SSTs to the power cylinder section of the gear housing.",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply 53.3 kPa {400 mmHg, 15.7 inHg} vacuum with a vacuum pump and verify that it is held for at least 30 seconds .",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If the vacuum is not held, replace the oil seal.",
+      "page": 45
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 45: Inspecting Hermetic Sealing",
+      "page": 46
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 32",
+      "caption": "Assembling Steering Gear & Linkage (With Torque Specifications)",
+      "page": 33
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Aligning Notches Of Mounting Rubber",
+      "page": 34
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Installing Mounting Rubber",
+      "page": 35
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Aligning Mounting Rubber End & Steel Pipe",
+      "page": 36
+     },
+     {
+      "label": "Fig. 36",
+      "caption": "Installing Plastic Bag To Steering Rack Teeth",
+      "page": 37
+     },
+     {
+      "label": "Fig. 37",
+      "caption": "Putting Steering Rack Into Gear Housing",
+      "page": 38
+     },
+     {
+      "label": "Fig. 38",
+      "caption": "Identifying Oil Seal (Holder Side), Plastic Bag And Holder",
+      "page": 39
+     },
+     {
+      "label": "Fig. 39",
+      "caption": "Tightening Holder To Specified Torque",
+      "page": 40
+     },
+     {
+      "label": "Fig. 40",
+      "caption": "Crimping Cylinder End Using Flathead Screwdriver",
+      "page": 41
+     },
+     {
+      "label": "Fig. 41",
+      "caption": "Tightening Pinion Plug Using SST",
+      "page": 42
+     },
+     {
+      "label": "Fig. 42",
+      "caption": "Tightening Adjusting Cover",
+      "page": 43
+     },
+     {
+      "label": "Fig. 43",
+      "caption": "Measuring Rotation Torque From Pinion Gear",
+      "page": 44
+     },
+     {
+      "label": "Fig. 44",
+      "caption": "Tightening Locknut",
+      "page": 45
+     },
+     {
+      "label": "Fig. 45",
+      "caption": "Inspecting Hermetic Sealing",
+      "page": 46
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "OIL SEAL (HOLDER SIDE), HOLDER ASSEMBLY",
+      "nm": "9-73.5",
+      "kgf": "6.00-7.49 kgf.m",
+      "ftlbf": "43.4-54.2 ft.lbf",
+      "nmMin": 9,
+      "nmMax": 73.5,
+      "source": "text",
+      "page": 39
+     },
+     {
+      "fastener": "PINION PLUG ASSEMBLY",
+      "nm": "2-44.1",
+      "kgf": "4.00-4.49 kgf.m",
+      "ftlbf": "29.0-32.5 ft.lbf",
+      "nmMin": 2,
+      "nmMax": 44.1,
+      "source": "text",
+      "page": 41
+     },
+     {
+      "fastener": "Adjusting cover (initial seating)",
+      "nm": "20",
+      "kgf": "2.0 kgf.m",
+      "ftlbf": "15 ft.lbf",
+      "nmMin": 20,
+      "nmMax": 20,
+      "source": "text",
+      "page": 42
+     },
+     {
+      "fastener": "Adjusting cover (retighten, then loosen 0-15°)",
+      "nm": "4.9",
+      "kgf": "0.5 kgf.m",
+      "ftlbf": "3.6 ft.lbf",
+      "nmMin": 4.9,
+      "nmMax": 4.9,
+      "source": "text",
+      "page": 42
+     },
+     {
+      "fastener": "Center of rack +/-90+/-",
+      "nm": "0.98-1.38",
+      "kgf": "10.0-14.0 kgf.cm",
+      "inlbf": "8.7-12.2 in.lbf",
+      "nmMin": 0.98,
+      "nmMax": 1.38,
+      "source": "text",
+      "page": 43
+     },
+     {
+      "fastener": "Less than",
+      "nm": "1.87",
+      "kgf": "19.1 kgf.cm",
+      "inlbf": "16.6 in.lbf",
+      "nmMin": 1.87,
+      "nmMax": 1.87,
+      "source": "text",
+      "page": 43
+     },
+     {
+      "fastener": "Pinion plug",
+      "nm": "39.2—44.1",
+      "kgf": "4.00—4.49 kgf·m",
+      "ftlbf": "29.0—32.5 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 39.2,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Oil pipe flare nuts",
+      "nm": "19.7—26.4",
+      "kgf": "2.01—2.69 kgf·m",
+      "ftlbf": "14.6—19.4 ft·lbf",
+      "nmMin": 19.7,
+      "nmMax": 19.7,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Tie rod to steering rack (both sides)",
+      "nm": "79—98",
+      "kgf": "8.1—9.9 kgf·m",
+      "ftlbf": "59—72 ft·lbf",
+      "nmMin": 79,
+      "nmMax": 79,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Tie-rod end locknut (both sides)",
+      "nm": "68.6—98.0",
+      "kgf": "7.00—9.99 kgf·m",
+      "ftlbf": "50.6—72.2 ft·lbf",
+      "nmMin": 68.6,
+      "nmMax": 68.6,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Locknut (adjusting cover)",
+      "nm": "40.0—58.0",
+      "kgf": "4.08—5.91 kgf·m",
+      "ftlbf": "29.5—42.7 ft·lbf",
+      "nmMin": 40,
+      "nmMax": 40,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Holder",
+      "nm": "58.9—73.5",
+      "kgf": "6.00—7.49 kgf·m",
+      "ftlbf": "43.4—54.2 ft·lbf",
+      "nmMin": 58.9,
+      "nmMax": 58.9,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Holder (with SST)",
+      "nm": "58.9-73.5",
+      "kgf": "6.00-7.49 kgf·m",
+      "ftlbf": "43.4-54.2 ft·lbf",
+      "nmMin": 58.9,
+      "nmMax": 73.5,
+      "source": "text",
+      "page": 39
+     },
+     {
+      "fastener": "Pinion plug (with SST)",
+      "nm": "39.2-44.1",
+      "kgf": "4.00-4.49 kgf·m",
+      "ftlbf": "29.0-32.5 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 44.1,
+      "source": "text",
+      "page": 41
+     },
+     {
+      "fastener": "Locknut (adjusting cover)",
+      "nm": "40.0-58.0",
+      "kgf": "4.08-5.91 kgf·m",
+      "ftlbf": "29.5-42.7 ft·lbf",
+      "nmMin": 40,
+      "nmMax": 58,
+      "source": "text",
+      "page": 44
+     }
+    ],
+    "summary": {
+     "overview": "Bench reassembly of the power steering gear and linkage (rack and pinion) after disassembly: fit new mounting rubber, rack seals and holder, pinion, and yoke/adjusting cover with preload set by pinion rotation torque, then tie rods, boots, tie-rod ends and oil pipes. Finish with a vacuum check of the power cylinder seals.",
+     "removeFirst": [
+      "Steering gear and linkage removed from vehicle and disassembled"
+     ],
+     "specialTools": [
+      "SST 49 B032 317 and SST 49 T028 301 (mounting rubber installation, with press)",
+      "SST 49 F017 1A0 (holder tightening)",
+      "SST 49 KKV4 810540 (pinion plug socket)",
+      "SST 49 D032 316 (used on adjusting cover, Fig. 42)",
+      "SST 49 0180 510B (pinion rotation torque measurement, with pull scale)",
+      "SST 49 G032 317 and SST 49 G032 319 (hermetic sealing inspection adapters)",
+      "Hydraulic press, vacuum pump with gauge, pull scale, plastic bag, vise with copper plates/rag"
+     ],
+     "steps": [
+      "Assemble in Fig. 32 order: gear housing, mounting rubber, oil seal (gear housing side), inner guide, steering rack, oil seal (holder side), holder, pinion shaft component, O-ring, pinion plug, support yoke, washer, yoke spring, adjusting cover, adjusting cover locknut, washer and O-ring, tie rod, boot, boot band, boot clamp, locknut, tie-rod end, oil pipe, mounting rubber, mounting bracket, dust cover, clip.",
+      "Mounting rubber: align its two notches with the steering rack axis. Apply soapy water to the rubber. Using SSTs 49 B032 317 / 49 T028 301 and a press, press it in until its end comes fully out of the gear housing. Flip the housing and press from the other side until the rubber end is flush with the steel pipe.",
+      "Rack seal (gear housing side) and inner guide: grease both with multi-purpose grease. Cover the rack teeth with a plastic bag, slide the seal and guide over the teeth on the bag, then remove the bag. Insert the rack into the housing. Press the seal and inner guide in until press-in force rises sharply.",
+      "Oil seal (holder side) and holder: grease the seal and slide it over the rack end on a plastic bag, then remove the bag. Install the holder and move the rack until it contacts the housing. Tighten the holder with SST 49 F017 1A0 to 58.9-73.5 N·m. Crimp the cylinder end with a flathead screwdriver so the holder cannot loosen.",
+      "Install the pinion shaft component with a new greased O-ring. Tighten the pinion plug with SST 49 KKV4 810540 to 39.2-44.1 N·m. Fit the dust cover and clip.",
+      "Install the support yoke, washer, yoke spring and adjusting cover. Center the rack and tighten the adjusting cover to 20 N·m. Turn the pinion fully three times to confirm smooth engagement, then loosen the cover.",
+      "Retighten the adjusting cover to 4.9 N·m, then back it off about 0-15° using the SST.",
+      "Measure pinion rotation torque with SST 49 0180 510B and a pull scale. Within ±90° of rack center: 0.98-1.38 N·m (pull scale 9.8-13.8 N). Outside ±90°: less than 1.87 N·m (pull scale less than 19.5 N). If out of spec, repeat the adjusting cover tightening steps.",
+      "Apply sealant to the locknut threads. Hold the adjusting cover still and tighten the locknut to 40.0-58.0 N·m.",
+      "Install new washers and O-rings, tie rods (79-98 N·m), boots with new boot bands and boot clamps, locknuts and tie-rod ends (locknut 68.6-98.0 N·m), oil pipes (19.7-26.4 N·m), mounting rubber and mounting bracket.",
+      "Hermetic sealing inspection: connect SSTs 49 G032 317 and 49 G032 319 to the power cylinder section of the gear housing. Apply 53.3 kPa {400 mmHg, 15.7 inHg} vacuum and confirm it holds for at least 30 seconds. If it does not hold, replace the oil seal."
+     ],
+     "cautions": [
+      "When clamping the steering gear mounting bracket in a vise, protect it with copper plates, a rag or similar material.",
+      "Always use a plastic bag over the rack teeth and rack end when installing seals, or the seals will be damaged.",
+      "Crimp the cylinder end after tightening the holder so the holder cannot loosen."
+     ],
+     "notes": "Replace parts marked R in Fig. 32: mounting rubber (gear housing), oil seal (gear housing side), inner guide, oil seal (holder side), O-ring (pinion plug), washer and O-ring (tie rod), boot band and boot clamp. Grease the oil seals, inner guide and O-ring with multi-purpose grease. Apply sealant to the adjusting cover locknut threads. Set the rack to center before adjusting the yoke preload."
+    },
+    "hash": "d6978ffd0e3c0b0c"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Steering Gear and Linkage Assembly",
+    "pageStart": 32,
+    "pageEnd": 46,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Place copper plates, rag, or similar material in a vise, when securing the mounting bracket portion of the steering gear.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble in the order indicated in Fig. 32 .",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: View Of Steering Gear & Linkage Components (With Torque Specifications)",
+      "page": 33
+     },
+     {
+      "kind": "heading",
+      "text": "MOUNTING RUBBER ASSEMBLY NOTE",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the mounting rubber so that two notches of mounting rubber are aligned to the steering rack.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply soapy water to the rubber part of the mounting rubber.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Aligning Notches Of Mounting Rubber",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Press the mounting rubber until the mounting rubber end comes out completely from the gear housing using the SSTs and a press.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Installing Mounting Rubber",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Reverse the gear housing, then press the mounting rubber until the mounting rubber end comes out completely from the other side. At this time, the mounting rubber end and steel pipe are aligned.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Aligning Mounting Rubber End & Steel Pipe",
+      "page": 36
+     },
+     {
+      "kind": "heading",
+      "text": "STEELING RACK, OIL SEAL (GEAR HOUSING SIDE), INNER GUIDE ASSEMBLY NOTE",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply multi-purpose grease to the oil seal (gear housing side) and Inner guide.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the plastic bag to the steering rack teeth so as not to damage the oil seal (gear housing side) and the inner guide, and install the oil seal (gear housing side) and the inner guide to the seal. Move the oil seal (gear housing side) and the inner guide together with the plastic bag so that they pass the steering rack teeth, then remove the plastic bag.",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Installing Plastic Bag To Steering Rack Teeth",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Put the steering rack into the gear housing.",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Putting Steering Rack Into Gear Housing",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Using a press, press-in the oil seal (gear housing side) and inner guide until the press-in force increases rapidly.",
+      "page": 38
+     },
+     {
+      "kind": "heading",
+      "text": "OIL SEAL (HOLDER SIDE), HOLDER ASSEMBLY NOTE",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply multi-purpose grease to the oil seal holder side)",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the plastic bag to the steering rack end so as not to damage the oil seal (holder side) and install the oil seal (holder side) to the seal. Move the oil seal (holder side) together with the plastic bag so that they pass the steering rack end, then remove the plastic bag.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the holder and move the steering rack until it contacts the housing.",
+      "page": 38
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Identifying Oil Seal (Holder Side), Plastic Bag And Holder",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten the holder to the specified torque using the SST .",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 58,
+      "text": "9-73.5 N.m {6.00-7.49 kgf.m, 43.4-54.2 ft.lbf}",
+      "page": 39
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Tightening Holder To Specified Torque",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After tightening the holder, crimp the cylinder end as shown in Fig. 40 using a flathead screwdriver so that the holder does not loosen.",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 40: Crimping Cylinder End Using Flathead Screwdriver",
+      "page": 41
+     },
+     {
+      "kind": "heading",
+      "text": "PINION PLUG ASSEMBLY NOTE",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten the pinion plug using the SST .",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-44.1 N.m {4.00-4.49 kgf.m, 29.0-32.5 ft.lbf}",
+      "page": 41
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 41: Tightening Pinion Plug Using SST",
+      "page": 42
+     },
+     {
+      "kind": "heading",
+      "text": "ADJUSTING COVER ASSEMBLY NOTE",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the rack to the center position.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the adjusting cover to 20 N.m {2.0 kgf.m, 15 ft.lbf} .",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Rotate the pinion shaft thoroughly three times to make sure that the pinion shaft and the rack engage smoothly, then loosen the adjusting cover.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Retighten the adjusting cover to 4.9 N.m {0.5 kgf.m, 3.6 ft.lbf} , then loosen it about 0 to 15° using the SST .",
+      "page": 42
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 42: Tightening Adjusting Cover",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the rotation torque in the range +/-90+/- from the pinion gear neutral point using a SST and a pull-scale.",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, repeat Steps 2 - 4 .",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Pinion shaft rotation torque",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Center of rack +/-90+/-: 0.98-1.38 N.m {10.0-14.0 kgf.cm, 8.7-12.2 in.lbf}",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "[Pull scale reading: 9.8-13.8 N {1.00-1.40 kgf, 2.21-3.10 lbf}]",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Except center of rack +/-90+/-: Less than 1.87 N.m {19.1 kgf.cm, 16.6 in.lbf}",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "[Pull scale reading: Less than 19.5 N {1.99 kgf, 4.38 lbf}]",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Apply sealant to the thread of the locknut.",
+      "page": 43
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 43: Measuring Rotation Torque From Pinion Gear",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Hold the adjusting cover so as not to rotate and tighten the locknut.",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 40,
+      "text": "0-58.0 N.m {4.08-5.91 kgf.m, 29.5-42.7 ft.lbf}",
+      "page": 44
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 44: Tightening Locknut",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "HERMETIC SEALING INSPECTION",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the SSTs to the power cylinder section of the gear housing.",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply 53.3 kPa {400 mmHg, 15.7 inHg} vacuum with a vacuum pump and verify that it is held for at least 30 seconds .",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If the vacuum is not held, replace the oil seal.",
+      "page": 45
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 45: Inspecting Hermetic Sealing",
+      "page": 46
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 32",
+      "caption": "View Of Steering Gear & Linkage Components (With Torque Specifications)",
+      "page": 33
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Aligning Notches Of Mounting Rubber",
+      "page": 34
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Installing Mounting Rubber",
+      "page": 35
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Aligning Mounting Rubber End & Steel Pipe",
+      "page": 36
+     },
+     {
+      "label": "Fig. 36",
+      "caption": "Installing Plastic Bag To Steering Rack Teeth",
+      "page": 37
+     },
+     {
+      "label": "Fig. 37",
+      "caption": "Putting Steering Rack Into Gear Housing",
+      "page": 38
+     },
+     {
+      "label": "Fig. 38",
+      "caption": "Identifying Oil Seal (Holder Side), Plastic Bag And Holder",
+      "page": 39
+     },
+     {
+      "label": "Fig. 39",
+      "caption": "Tightening Holder To Specified Torque",
+      "page": 40
+     },
+     {
+      "label": "Fig. 40",
+      "caption": "Crimping Cylinder End Using Flathead Screwdriver",
+      "page": 41
+     },
+     {
+      "label": "Fig. 41",
+      "caption": "Tightening Pinion Plug Using SST",
+      "page": 42
+     },
+     {
+      "label": "Fig. 42",
+      "caption": "Tightening Adjusting Cover",
+      "page": 43
+     },
+     {
+      "label": "Fig. 43",
+      "caption": "Measuring Rotation Torque From Pinion Gear",
+      "page": 44
+     },
+     {
+      "label": "Fig. 44",
+      "caption": "Tightening Locknut",
+      "page": 45
+     },
+     {
+      "label": "Fig. 45",
+      "caption": "Inspecting Hermetic Sealing",
+      "page": 46
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "OIL SEAL (HOLDER SIDE), HOLDER ASSEMBLY",
+      "nm": "9-73.5",
+      "kgf": "6.00-7.49 kgf.m",
+      "ftlbf": "43.4-54.2 ft.lbf",
+      "nmMin": 9,
+      "nmMax": 73.5,
+      "source": "text",
+      "page": 39
+     },
+     {
+      "fastener": "PINION PLUG ASSEMBLY",
+      "nm": "2-44.1",
+      "kgf": "4.00-4.49 kgf.m",
+      "ftlbf": "29.0-32.5 ft.lbf",
+      "nmMin": 2,
+      "nmMax": 44.1,
+      "source": "text",
+      "page": 41
+     },
+     {
+      "fastener": "Adjusting cover (initial seating, then loosen)",
+      "nm": "20",
+      "kgf": "2.0 kgf.m",
+      "ftlbf": "15 ft.lbf",
+      "nmMin": 20,
+      "nmMax": 20,
+      "source": "text",
+      "page": 42
+     },
+     {
+      "fastener": "Adjusting cover (retighten, then back off 0-15°)",
+      "nm": "4.9",
+      "kgf": "0.5 kgf.m",
+      "ftlbf": "3.6 ft.lbf",
+      "nmMin": 4.9,
+      "nmMax": 4.9,
+      "source": "text",
+      "page": 42
+     },
+     {
+      "fastener": "Center of rack +/-90+/-",
+      "nm": "0.98-1.38",
+      "kgf": "10.0-14.0 kgf.cm",
+      "inlbf": "8.7-12.2 in.lbf",
+      "nmMin": 0.98,
+      "nmMax": 1.38,
+      "source": "text",
+      "page": 43
+     },
+     {
+      "fastener": "Less than",
+      "nm": "1.87",
+      "kgf": "19.1 kgf.cm",
+      "inlbf": "16.6 in.lbf",
+      "nmMin": 1.87,
+      "nmMax": 1.87,
+      "source": "text",
+      "page": 43
+     },
+     {
+      "fastener": "Holder (7)",
+      "nm": "58.9—73.5",
+      "kgf": "6.00—7.49 kgf·m",
+      "ftlbf": "43.4—54.2 ft·lbf",
+      "nmMin": 58.9,
+      "nmMax": 58.9,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Holder",
+      "nm": "58.9-73.5",
+      "kgf": "6.00-7.49 kgf·m",
+      "ftlbf": "43.4-54.2 ft·lbf",
+      "nmMin": 58.9,
+      "nmMax": 73.5,
+      "source": "text",
+      "page": 39
+     },
+     {
+      "fastener": "Pinion plug (10)",
+      "nm": "39.2—44.1",
+      "kgf": "4.00—4.49 kgf·m",
+      "ftlbf": "29.0—32.5 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 39.2,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Pinion plug",
+      "nm": "39.2-44.1",
+      "kgf": "4.00-4.49 kgf·m",
+      "ftlbf": "29.0-32.5 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 44.1,
+      "source": "text",
+      "page": 41
+     },
+     {
+      "fastener": "Locknut (adjusting cover) (15)",
+      "nm": "40.0—58.0",
+      "kgf": "4.08—5.91 kgf·m",
+      "ftlbf": "29.5—42.7 ft·lbf",
+      "nmMin": 40,
+      "nmMax": 40,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Locknut (adjusting cover)",
+      "nm": "40.0-58.0",
+      "kgf": "4.08-5.91 kgf·m",
+      "ftlbf": "29.5-42.7 ft·lbf",
+      "nmMin": 40,
+      "nmMax": 58,
+      "source": "text",
+      "page": 44
+     },
+     {
+      "fastener": "Tie rod (17) to steering rack (both sides)",
+      "nm": "79—98",
+      "kgf": "8.1—9.9 kgf·m",
+      "ftlbf": "59—72 ft·lbf",
+      "nmMin": 79,
+      "nmMax": 79,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Tie-rod end locknut (21) (both sides)",
+      "nm": "68.6—98.0",
+      "kgf": "7.00—9.99 kgf·m",
+      "ftlbf": "50.6—72.2 ft·lbf",
+      "nmMin": 68.6,
+      "nmMax": 68.6,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     },
+     {
+      "fastener": "Oil pipe (23) flare nuts",
+      "nm": "19.7—26.4",
+      "kgf": "2.01—2.69 kgf·m",
+      "ftlbf": "14.6—19.4 ft·lbf",
+      "nmMin": 19.7,
+      "nmMax": 19.7,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 32"
+     }
+    ],
+    "summary": {
+     "overview": "Reassembly of the power steering gear (rack-and-pinion) and linkage on the bench: mounting rubber, rack and seals, holder, pinion, support yoke/adjusting cover preload, tie rods, boots, tie-rod ends, oil pipe and mounting bracket. It finishes with a vacuum check of the power cylinder seals.",
+     "removeFirst": [
+      "Steering gear and linkage removed from vehicle and disassembled (preceding disassembly procedure)"
+     ],
+     "specialTools": [
+      "SST 49 B032 317 (mounting rubber installer)",
+      "SST 49 T028 301 (mounting rubber press support)",
+      "SST 49 F017 1A0 (holder wrench)",
+      "SST 49 KKV4 810540 (pinion plug socket)",
+      "SST 49 D032 316 (gauge used for adjusting cover back-off angle)",
+      "SST 49 0180 510B (pinion rotation torque adapter)",
+      "SST 49 G032 317 and 49 G032 319 (hermetic seal test adapters)",
+      "Hydraulic press",
+      "Pull scale",
+      "Vacuum pump with gauge",
+      "Vise with copper plates or rags"
+     ],
+     "steps": [
+      "Assemble in the Fig. 32 order: gear housing, mounting rubber, oil seal (gear housing side), inner guide, steering rack, oil seal (holder side), holder, pinion shaft component, O-ring, pinion plug, support yoke, washer, yoke spring, adjusting cover, locknut (adjusting cover), washer and O-ring, tie rod, boot, boot band, boot clamp, locknut, tie-rod end, oil pipe, mounting rubber, mounting bracket, dust cover, clip.",
+      "Mounting rubber (housing): align the two notches of the new mounting rubber with the steering rack axis and coat the rubber with soapy water. Using SSTs 49 B032 317 / 49 T028 301 and a press, press it in until its end comes completely out of the gear housing.",
+      "Flip the housing and press from the other side until the end comes out there too. The mounting rubber end must end up flush with the steel pipe.",
+      "Rack seal / inner guide: grease the new oil seal (gear housing side) and inner guide with multi-purpose grease. Wrap the rack teeth in a plastic bag, slide the seal and guide over the teeth on the bag, then remove the bag.",
+      "Insert the rack into the gear housing. Press the oil seal (gear housing side) and inner guide in until the press-in force rises sharply.",
+      "Holder: grease the new oil seal (holder side) and slide it over the rack end on a plastic bag, then remove the bag. Install the holder and move the rack until it contacts the housing.",
+      "Tighten the holder with SST 49 F017 1A0 to 58.9-73.5 N·m. Crimp the cylinder end with a flathead screwdriver and hammer so the holder cannot loosen.",
+      "Pinion: install the pinion shaft component with a new greased O-ring. Tighten the pinion plug with SST 49 KKV4 810540 to 39.2-44.1 N·m.",
+      "Adjusting cover preload: install the support yoke, washer, yoke spring and adjusting cover, then set the rack to center.",
+      "Tighten the adjusting cover to 20 N·m. Rotate the pinion three full turns to confirm smooth engagement, then loosen the cover.",
+      "Retighten the adjusting cover to 4.9 N·m, then back it off about 0-15° using the SST.",
+      "Measure pinion rotation torque with SST 49 0180 510B and a pull scale. Within ±90° of rack center the spec is 0.98-1.38 N·m (pull scale 9.8-13.8 N). Outside ±90° it must be less than 1.87 N·m (pull scale less than 19.5 N). If out of spec, repeat the adjusting cover steps.",
+      "Apply sealant to the adjusting cover locknut threads. Hold the adjusting cover so it cannot turn and tighten the locknut to 40.0-58.0 N·m.",
+      "Tie rods: install a new washer and O-ring and tighten each tie rod to the rack to 79-98 N·m.",
+      "Install the boots with new boot bands and boot clamps. Install the locknuts and tie-rod ends; tie-rod end locknuts are 68.6-98.0 N·m.",
+      "Install the oil pipe (flare nuts 19.7-26.4 N·m), then the mounting rubber, mounting bracket, dust cover and clip.",
+      "Hermetic seal check: connect SSTs 49 G032 317 / 49 G032 319 to the power cylinder section of the gear housing. Apply 53.3 kPa {400 mmHg, 15.7 inHg} vacuum and confirm it holds for at least 30 seconds. If it does not hold, replace the oil seal."
+     ],
+     "cautions": [
+      "When clamping the gear's mounting bracket portion in a vise, protect it with copper plates, rags or similar.",
+      "Always cover the rack teeth or rack end with a plastic bag when sliding seals and the inner guide over them, or the seal lips will be damaged.",
+      "Hold the adjusting cover stationary while tightening its locknut, or the preload setting will change."
+     ],
+     "notes": "Replace with new parts (marked R in Fig. 32): mounting rubber (2), oil seal gear housing side (3), inner guide (4), oil seal holder side (6), O-ring (9), washer and O-ring (16), boot band (19) and boot clamp (20). Apply multi-purpose grease to the oil seals, inner guide and O-ring. Apply sealant to the adjusting cover locknut threads. Mounting rubber notches must align with the rack axis, and its end must finish flush with the steel pipe. If the tie-rod ends were separated, check toe after installing the gear in the vehicle."
+    },
+    "hash": "1718997d93197ee5"
+   }
+  }
+ },
+ {
+  "slug": "power-steering-oil-pump-removal-installation",
+  "title": "Power Steering Oil Pump Removal/Installation",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 10,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Power Steering Oil Pump Removal/Installation",
+    "pageStart": 46,
+    "pageEnd": 47,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 46 .",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 46: Removing & Installing Power Steering Oil Pump (With Torque Specifications)",
+      "page": 47
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 46",
+      "caption": "Removing & Installing Power Steering Oil Pump (With Torque Specifications)",
+      "page": 47
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Pressure pipe union (banjo) bolt at pump",
+      "nm": "29.4-44.1",
+      "kgf": "3.00-4.49 kgf·m",
+      "ftlbf": "21.7-32.5 ft·lbf",
+      "nmMin": 29.4,
+      "nmMax": 44.1,
+      "source": "figure",
+      "page": 47,
+      "figure": "Fig. 46"
+     },
+     {
+      "fastener": "Power steering oil pump mounting bolts (upper, 2)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 47,
+      "figure": "Fig. 46"
+     },
+     {
+      "fastener": "Power steering oil pump mounting bolt (lower)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 47,
+      "figure": "Fig. 46"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the power steering oil pump on the LF engine, for pump replacement or access. The drive belt comes off first, then the pressure pipe and return hose are disconnected and the pump is unbolted.",
+     "removeFirst": [
+      "Drive belt (see DRIVE BELT REPLACEMENT [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the drive belt (see DRIVE BELT REPLACEMENT [LF]).",
+      "Disconnect the pressure switch connector.",
+      "Remove the pressure pipe union (banjo) bolt and disconnect the pressure pipe. Discard the two sealing washers.",
+      "Release the hose band and disconnect the return hose from the pump. Cap or plug the open lines and ports.",
+      "Remove the three pump mounting bolts and remove the power steering oil pump.",
+      "Install in the reverse order of removal. Tighten the pump mounting bolts to 18.6-25.5 N·m {1.90-2.60 kgf·m, 13.7-18.8 ft·lbf}.",
+      "Fit new sealing washers on both sides of the pressure pipe fitting and tighten the union bolt to 29.4-44.1 N·m {3.00-4.49 kgf·m, 21.7-32.5 ft·lbf}.",
+      "Reinstall the drive belt and reconnect the pressure switch connector."
+     ],
+     "cautions": [],
+     "notes": "The two pressure-pipe sealing washers are marked 'R' and must be replaced. This excerpt does not cover fluid refilling or air bleeding: top up the reservoir and bleed the system per the power steering fluid/air bleeding procedure, then check for leaks."
+    },
+    "hash": "1773e148485005c2"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Power Steering Oil Pump Removal/Installation",
+    "pageStart": 46,
+    "pageEnd": 47,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 46 .",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 46: View Of Power Steering Oil Pump Components (With Torque Specifications)",
+      "page": 47
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 46",
+      "caption": "View Of Power Steering Oil Pump Components (With Torque Specifications)",
+      "page": 47
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Pressure pipe union bolt",
+      "nm": "29.4-44.1",
+      "kgf": "3.00-4.49 kgf·m",
+      "ftlbf": "21.7-32.5 ft·lbf",
+      "nmMin": 29.4,
+      "nmMax": 44.1,
+      "source": "figure",
+      "page": 47,
+      "figure": "Fig. 46"
+     },
+     {
+      "fastener": "Power steering oil pump mounting bolts (upper, 2)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 47,
+      "figure": "Fig. 46"
+     },
+     {
+      "fastener": "Power steering oil pump mounting bolt (lower)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 47,
+      "figure": "Fig. 46"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the engine-driven power steering oil pump (LF engine) for pump replacement or access. The pump is unbolted from the engine after the drive belt and the hoses/pipe are disconnected.",
+     "removeFirst": [
+      "Drive belt (see DRIVE BELT REPLACEMENT [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the drive belt (see DRIVE BELT REPLACEMENT [LF]).",
+      "Disconnect the pressure switch connector at the pump.",
+      "Remove the union bolt and disconnect the pressure pipe from the pump; discard the two sealing washers.",
+      "Release the hose band and disconnect the return hose from the pump.",
+      "Remove the three pump mounting bolts (two upper, one lower) and remove the power steering oil pump.",
+      "Install in the reverse order of removal. Torque the pump mounting bolts to 18.6-25.5 N·m {1.90-2.60 kgf·m, 13.7-18.8 ft·lbf}.",
+      "Fit new sealing washers on both sides of the pressure pipe fitting and torque the union bolt to 29.4-44.1 N·m {3.00-4.49 kgf·m, 21.7-32.5 ft·lbf}.",
+      "Reinstall the return hose with its hose band and reconnect the pressure switch connector, then reinstall the drive belt."
+     ],
+     "cautions": [],
+     "notes": "The pressure pipe sealing washers (marked R in Fig. 46) are one-time-use and must be replaced. Fluid refill and air bleeding are not covered in this excerpt; refer to the power steering fluid and air bleeding procedures."
+    },
+    "hash": "e77dd49b4ce642d3"
+   }
+  }
+ },
+ {
+  "slug": "power-steering-oil-pump-disassembly-assembly",
+  "title": "Power Steering Oil Pump Disassembly/Assembly",
+  "group": "power-steering",
+  "system": "suspension-steering",
+  "order": 11,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_steering",
+    "sourceYears": "2006-2007",
+    "title": "Power Steering Oil Pump Disassembly/Assembly",
+    "pageStart": 47,
+    "pageEnd": 52,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• The following procedure is for replacement of the O-ring and oil seal only. Replace the pump component if other repairs are necessary.",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 47 .",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 47
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 47: Exploded View Of Power Steering Oil Pump (With Torque Specifications)",
+      "page": 48
+     },
+     {
+      "kind": "heading",
+      "text": "POWER STEERING OIL PUMP COMPONENT DISASSEMBLY NOTE",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Secure the power pressure oil pump using the SST .",
+      "page": 48
+     },
+     {
+      "kind": "caution",
+      "text": "• Use the SST to prevent damage to the pump when securing it in a vise.",
+      "page": 48
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 48: Securing Power Pressure Oil Pump Using SST",
+      "page": 49
+     },
+     {
+      "kind": "heading",
+      "text": "OIL SEAL ASSEMBLY NOTE",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the oil seal in the front pump body using the SST and plastic hammer.",
+      "page": 49
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 49: Installing Oil Seal In Front Pump Body Using SST & Hammer",
+      "page": 50
+     },
+     {
+      "kind": "heading",
+      "text": "VANE ASSEMBLY NOTE",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place the vanes in the rotor with the rounded edges contacting the cam.",
+      "page": 50
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 50: Placing Vanes In Rotor With Rounded Edges Contacting Cam",
+      "page": 51
+     },
+     {
+      "kind": "heading",
+      "text": "CAM RING ASSEMBLY NOTE",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the cam ring in the front pump body with the mark facing upward.",
+      "page": 51
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 51: Installing Cam Ring In Front Pump Body",
+      "page": 52
+     },
+     {
+      "kind": "heading",
+      "text": "REAR PUMP BODY ASSEMBLY NOTE",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "After installing the rear body, manually turn the shaft to verify that it rotates smoothly.",
+      "page": 52
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 47",
+      "caption": "Exploded View Of Power Steering Oil Pump (With Torque Specifications)",
+      "page": 48
+     },
+     {
+      "label": "Fig. 48",
+      "caption": "Securing Power Pressure Oil Pump Using SST",
+      "page": 49
+     },
+     {
+      "label": "Fig. 49",
+      "caption": "Installing Oil Seal In Front Pump Body Using SST & Hammer",
+      "page": 50
+     },
+     {
+      "label": "Fig. 50",
+      "caption": "Placing Vanes In Rotor With Rounded Edges Contacting Cam",
+      "page": 51
+     },
+     {
+      "label": "Fig. 51",
+      "caption": "Installing Cam Ring In Front Pump Body",
+      "page": 52
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Pressure switch component",
+      "nm": "18.7-22.5",
+      "kgf": "1.91-2.29 kgf·m",
+      "ftlbf": "13.8-16.5 ft·lbf",
+      "nmMin": 18.7,
+      "nmMax": 22.5,
+      "source": "figure",
+      "page": 48,
+      "figure": "Fig. 47"
+     },
+     {
+      "fastener": "Pressure pipe fitting",
+      "nm": "69.1-78.9",
+      "kgf": "7.05-8.04 kgf·m",
+      "ftlbf": "51.0-58.1 ft·lbf",
+      "nmMin": 69.1,
+      "nmMax": 78.9,
+      "source": "figure",
+      "page": 48,
+      "figure": "Fig. 47"
+     },
+     {
+      "fastener": "Rear pump body bolts",
+      "nm": "15.35-20.05",
+      "kgf": "1.566-2.044 kgf·m",
+      "ftlbf": "11.33-14.78 ft·lbf",
+      "nmMin": 15.35,
+      "nmMax": 20.05,
+      "source": "figure",
+      "page": 48,
+      "figure": "Fig. 47"
+     },
+     {
+      "fastener": "Suction pipe bolt",
+      "nm": "13.35-18.05",
+      "kgf": "1.362-1.840 kgf·m",
+      "ftlbf": "9.85-13.31 ft·lbf",
+      "nmMin": 13.35,
+      "nmMax": 18.05,
+      "source": "figure",
+      "page": 48,
+      "figure": "Fig. 47"
+     }
+    ],
+    "summary": {
+     "overview": "Bench disassembly and reassembly of the power steering oil pump, only to replace its O-rings, gasket and oil seal. If any other repair is needed, replace the pump component as an assembly.",
+     "removeFirst": [
+      "Power steering oil pump (remove from vehicle per Power Steering Oil Pump Removal/Installation)"
+     ],
+     "specialTools": [
+      "SST 49 F032 301 (pump holding fixture for vise)",
+      "SST 49 G033 102 (oil seal installer handle)",
+      "SST 49 G033 106 (oil seal installer attachment)",
+      "Plastic hammer",
+      "Vise"
+     ],
+     "steps": [
+      "Clamp the pump in a vise using SST 49 F032 301.",
+      "Disassemble in this order (Fig. 47): pressure switch component (with O-ring), pressure pipe fitting, O-ring, control valve, spring, suction pipe, O-ring, rear pump body, gasket, clip, cam ring, rotor, vanes, side plate, O-rings, shaft component, oil seal, front pump body.",
+      "Assemble in the reverse order. Fit new O-rings, gasket, clip and oil seal, and coat the O-rings, oil seal, control valve, cam ring, rotor and vanes with ATF as shown in the figure.",
+      "Drive the new oil seal into the front pump body with SST 49 G033 102 / 49 G033 106 and a plastic hammer.",
+      "Install the side plate, rotor and vanes. Fit the vanes in the rotor with their rounded edges facing out, toward the cam.",
+      "Install the cam ring in the front pump body with its mark facing up.",
+      "Install the new gasket and the rear pump body, then tighten the bolts to 15.35-20.05 N·m {1.566-2.044 kgf·m, 11.33-14.78 ft·lbf}. Turn the shaft by hand and confirm it rotates smoothly.",
+      "Install the suction pipe with a new O-ring and tighten its bolt to 13.35-18.05 N·m {1.362-1.840 kgf·m, 9.85-13.31 ft·lbf}.",
+      "Install the spring, the control valve and the pressure pipe fitting with a new O-ring. Tighten the fitting to 69.1-78.9 N·m {7.05-8.04 kgf·m, 51.0-58.1 ft·lbf}.",
+      "Install the pressure switch component with a new O-ring and tighten it to 18.7-22.5 N·m {1.91-2.29 kgf·m, 13.8-16.5 ft·lbf}."
+     ],
+     "cautions": [
+      "Always hold the pump with the SST when clamping it in a vise, or the pump can be damaged."
+     ],
+     "notes": "Replace every part marked R in Fig. 47: the pressure switch O-ring, the O-rings (4, 8, 16), the gasket, the clip and the oil seal. Lubricate the internal parts and seals with ATF on assembly. The cam ring orientation mark must face up, and the vanes go in with their rounded edges toward the cam."
+    },
+    "hash": "3438e6f81defd886"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/power_steering",
+    "sourceYears": "2008-2009",
+    "title": "Power Steering Oil Pump Disassembly/Assembly",
+    "pageStart": 47,
+    "pageEnd": 52,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• The following procedure is for replacement of the O-ring and oil seal only. Replace the pump component if other repairs are necessary.",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 47 .",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 47
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 47: Exploded View Of Power Steering Oil Pump (With Torque Specifications)",
+      "page": 48
+     },
+     {
+      "kind": "heading",
+      "text": "POWER STEERING OIL PUMP COMPONENT DISASSEMBLY NOTE",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Secure the power pressure oil pump using the SST .",
+      "page": 48
+     },
+     {
+      "kind": "caution",
+      "text": "• Use the SST to prevent damage to the pump when securing it in a vise.",
+      "page": 48
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 48: Securing Power Pressure Oil Pump Using SST",
+      "page": 49
+     },
+     {
+      "kind": "heading",
+      "text": "OIL SEAL ASSEMBLY NOTE",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the oil seal in the front pump body using the SST and plastic hammer.",
+      "page": 49
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 49: Installing Oil Seal In Front Pump Body Using SST & Hammer",
+      "page": 50
+     },
+     {
+      "kind": "heading",
+      "text": "VANE ASSEMBLY NOTE",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place the vanes in the rotor with the rounded edges contacting the cam.",
+      "page": 50
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 50: Placing Vanes In Rotor With Rounded Edges Contacting Cam",
+      "page": 51
+     },
+     {
+      "kind": "heading",
+      "text": "CAM RING ASSEMBLY NOTE",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the cam ring in the front pump body with the mark facing upward.",
+      "page": 51
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 51: Installing Cam Ring In Front Pump Body",
+      "page": 52
+     },
+     {
+      "kind": "heading",
+      "text": "REAR PUMP BODY ASSEMBLY NOTE",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "After installing the rear body, manually turn the shaft to verify that it rotates smoothly.",
+      "page": 52
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 47",
+      "caption": "Exploded View Of Power Steering Oil Pump (With Torque Specifications)",
+      "page": 48
+     },
+     {
+      "label": "Fig. 48",
+      "caption": "Securing Power Pressure Oil Pump Using SST",
+      "page": 49
+     },
+     {
+      "label": "Fig. 49",
+      "caption": "Installing Oil Seal In Front Pump Body Using SST & Hammer",
+      "page": 50
+     },
+     {
+      "label": "Fig. 50",
+      "caption": "Placing Vanes In Rotor With Rounded Edges Contacting Cam",
+      "page": 51
+     },
+     {
+      "label": "Fig. 51",
+      "caption": "Installing Cam Ring In Front Pump Body",
+      "page": 52
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Pressure switch component",
+      "nm": "18.7-22.5",
+      "kgf": "1.91-2.29 kgf·m",
+      "ftlbf": "13.8-16.5 ft·lbf",
+      "nmMin": 18.7,
+      "nmMax": 22.5,
+      "source": "figure",
+      "page": 48,
+      "figure": "Fig. 47"
+     },
+     {
+      "fastener": "Pressure pipe fitting",
+      "nm": "69.1-78.9",
+      "kgf": "7.05-8.04 kgf·m",
+      "ftlbf": "51.0-58.1 ft·lbf",
+      "nmMin": 69.1,
+      "nmMax": 78.9,
+      "source": "figure",
+      "page": 48,
+      "figure": "Fig. 47"
+     },
+     {
+      "fastener": "Rear pump body bolts",
+      "nm": "15.35-20.05",
+      "kgf": "1.566-2.044 kgf·m",
+      "ftlbf": "11.33-14.78 ft·lbf",
+      "nmMin": 15.35,
+      "nmMax": 20.05,
+      "source": "figure",
+      "page": 48,
+      "figure": "Fig. 47"
+     },
+     {
+      "fastener": "Suction pipe bolt",
+      "nm": "13.35-18.05",
+      "kgf": "1.362-1.840 kgf·m",
+      "ftlbf": "9.85-13.31 ft·lbf",
+      "nmMin": 13.35,
+      "nmMax": 18.05,
+      "source": "figure",
+      "page": 48,
+      "figure": "Fig. 47"
+     }
+    ],
+    "summary": {
+     "overview": "Bench disassembly and reassembly of the power steering oil pump, only to replace its O-rings, gasket and oil seal. If any other repair is needed, replace the pump component as an assembly.",
+     "removeFirst": [
+      "Power steering oil pump (remove from vehicle per Power Steering Oil Pump Removal/Installation)"
+     ],
+     "specialTools": [
+      "SST 49 F032 301 (pump holding fixture for vise)",
+      "SST 49 G033 102 (oil seal installer handle)",
+      "SST 49 G033 106 (oil seal installer attachment)",
+      "Plastic hammer",
+      "Vise"
+     ],
+     "steps": [
+      "Clamp the pump in a vise using SST 49 F032 301.",
+      "Disassemble in this order (Fig. 47): pressure switch component (with O-ring), pressure pipe fitting, O-ring, control valve, spring, suction pipe, O-ring, rear pump body, gasket, clip, cam ring, rotor, vanes, side plate, O-rings, shaft component, oil seal, front pump body.",
+      "Assemble in the reverse order. Fit new O-rings, gasket, clip and oil seal, and coat the O-rings, oil seal, control valve, cam ring, rotor and vanes with ATF as shown in the figure.",
+      "Drive the new oil seal into the front pump body with SST 49 G033 102 / 49 G033 106 and a plastic hammer.",
+      "Install the side plate, rotor and vanes. Fit the vanes in the rotor with their rounded edges facing out, toward the cam.",
+      "Install the cam ring in the front pump body with its mark facing up.",
+      "Install the new gasket and the rear pump body, then tighten the bolts to 15.35-20.05 N·m {1.566-2.044 kgf·m, 11.33-14.78 ft·lbf}. Turn the shaft by hand and confirm it rotates smoothly.",
+      "Install the suction pipe with a new O-ring and tighten its bolt to 13.35-18.05 N·m {1.362-1.840 kgf·m, 9.85-13.31 ft·lbf}.",
+      "Install the spring, the control valve and the pressure pipe fitting with a new O-ring. Tighten the fitting to 69.1-78.9 N·m {7.05-8.04 kgf·m, 51.0-58.1 ft·lbf}.",
+      "Install the pressure switch component with a new O-ring and tighten it to 18.7-22.5 N·m {1.91-2.29 kgf·m, 13.8-16.5 ft·lbf}."
+     ],
+     "cautions": [
+      "Always hold the pump with the SST when clamping it in a vise, or the pump can be damaged."
+     ],
+     "notes": "Replace every part marked R in Fig. 47: the pressure switch O-ring, the O-rings (4, 8, 16), the gasket, the clip and the oil seal. Lubricate the internal parts and seals with ATF on assembly. The cam ring orientation mark must face up, and the vanes go in with their rounded edges toward the cam."
+    },
+    "hash": "3438e6f81defd886"
+   }
+  }
+ }
+]

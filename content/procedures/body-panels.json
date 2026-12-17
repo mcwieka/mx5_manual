@@ -1,0 +1,2106 @@
+[
+ {
+  "slug": "body-panels-location-index",
+  "title": "Body Panels Location Index",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Body Panels Location Index",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Body Panel Components",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Body Panel Components",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only (no procedure steps). Fig. 1 shows where the main body panel components sit on the car so you can find the matching removal/installation procedure: 1 Hood, 3 Front bumper, 4 Front fender panel, 5 Fuel-filler lid, 6 Trunk lid, 7 Rear bumper reinforcement, 8 Rear bumper, 9 Seat back crossmember assembly.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Callout 2 (front bumper reinforcement area, shown dashed behind the front bumper) appears in the figure but is not listed in the legend. No torque values are given in this section."
+    },
+    "hash": "c1e2e0afbbdb4c7d"
+   }
+  }
+ },
+ {
+  "slug": "fuel-filler-lid-removal-installation",
+  "title": "Fuel-Filler Lid Removal/Installation",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Fuel-Filler Lid Removal/Installation",
+    "pageStart": 3,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the bolts.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the fuel-filler lid.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Adjust the fuel-filler lid. (See FUEL-FILLER LID ADJUSTMENT .)",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Removing Fuel-Filler Lid (With Torque Specifications)",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Removing Fuel-Filler Lid (With Torque Specifications)",
+      "page": 3
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Fuel-Filler Lid Adjustment",
+      "slug": "fuel-filler-lid-adjustment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Fuel-filler lid bolt",
+      "nm": "3.9-5.9",
+      "kgf": "39.8-60.1 kgf·cm",
+      "inlbf": "34.6-52.2 in·lbf",
+      "nmMin": 3.9,
+      "nmMax": 5.9,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the fuel-filler lid (fuel door) from the body, e.g. for replacement or bodywork. After installation, the lid must be adjusted for gap and flushness.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the two fuel-filler lid bolts (at the hinge inside the filler pocket).",
+      "Remove the fuel-filler lid.",
+      "Install in the reverse order of removal; tighten the bolts to 3.9-5.9 N·m {39.8-60.1 kgf·cm, 34.6-52.2 in·lbf}.",
+      "Adjust the fuel-filler lid (see FUEL-FILLER LID ADJUSTMENT): measure the gap and height difference to the body, loosen the installation bolts and reposition the lid to standard clearance, then retighten."
+     ],
+     "cautions": [],
+     "notes": "Fuel-filler lid adjustment standard clearances (from the following procedure): a. 1.7-3.7 mm {0.07-0.14 in}; b. -0.5-1.5 mm {-0.02-0.05 in}; c. -1.0-1.0 mm; d. -0.75-1.25 mm {-0.03-0.04 in}. The measurement locations a-d are shown in the manual's adjustment figure, which is not included in this excerpt."
+    },
+    "hash": "8e002f6797a3f1e4"
+   }
+  }
+ },
+ {
+  "slug": "fuel-filler-lid-adjustment",
+  "title": "Fuel-Filler Lid Adjustment",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Fuel-Filler Lid Adjustment",
+    "pageStart": 3,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the gap and height difference between the fuel-filler lid and the body.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Loosen the fuel-filler lid installation bolts, and adjust the fuel-filler lid.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Standard clearance",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "a. 1.7-3.7 mm {0.07-0.14 in}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "b. -0.5 -1.5 mm {-0.02-0.05 in}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "c. -1.0-1.0 mm {0.04-0.03 in}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "d. -0.75-1.25 mm {-0.03-0.04 in}",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten the bolts.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Gap & Height Difference Between Fuel-Filler Lid & Body",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Gap & Height Difference Between Fuel-Filler Lid & Body",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks and corrects the fit of the fuel-filler lid in the body opening, covering the gap and flush (height difference). Do this after installing the lid, or whenever it sits unevenly or out of flush with the quarter panel.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Measure the gap and height difference between the fuel-filler lid and the body at the points shown in Fig. 3. Section A-A and Section B-B are cut across the lid.",
+      "Loosen the fuel-filler lid installation bolts and shift the lid until it is within standard clearance.",
+      "Gap a (all around the lid, at the edges of both sections): 1.7-3.7 mm {0.07-0.14 in}.",
+      "Height difference b (one end of Sec. A-A): -0.5 -1.5 mm {-0.02-0.05 in}.",
+      "Height difference c (other end of Sec. A-A): -1.0-1.0 mm {0.04-0.03 in}, as printed.",
+      "Height difference d (both ends of Sec. B-B): -0.75-1.25 mm {-0.03-0.04 in}.",
+      "Tighten the bolts, then recheck the gap and flush."
+     ],
+     "cautions": [],
+     "notes": "This procedure gives no torque value for the bolts. The same lid bolts are shown at 3.9-5.9 N·m {39.8-60.1 kgf·cm, 34.6-52.2 in·lbf} in Fig. 2 of the preceding Fuel-Filler Lid Removal/Installation procedure. Some of the printed clearance values have inconsistent inch conversions (e.g., c reads '-1.0-1.0 mm {0.04-0.03 in}'); the mm values are recorded exactly as printed, so treat the inch conversions with caution."
+    },
+    "hash": "f74a7fa0fc342e2b"
+   }
+  }
+ },
+ {
+  "slug": "front-bumper-removal-installation",
+  "title": "Front Bumper Removal/Installation",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Front Bumper Removal/Installation",
+    "pageStart": 4,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the front fog light connectors for vehicles with front fog lights.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the side marker light connectors.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 4 .",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Removing/Installing Front Bumper (With Torque Specifications)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Adjust the front fog light aiming for vehicles with the front fog lights. (See FRONT FOG LIGHT AIMING .)",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Removing/Installing Front Bumper (With Torque Specifications)",
+      "page": 6
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Front Fog Light Aiming",
+      "slug": "front-fog-light-aiming"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Bolt A (callout 4, front bumper lower/grille area)",
+      "nm": "7.8-11.8",
+      "kgf": "80-120 kgf·cm",
+      "inlbf": "70-104 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 11.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Nut (callout 5, bumper side at fender)",
+      "nm": "6.9-9.8",
+      "kgf": "70-100 kgf·cm",
+      "inlbf": "61-86 in·lbf",
+      "nmMin": 6.9,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Bolt B (callout 6, bumper side at fender)",
+      "nm": "4.9-7.9",
+      "kgf": "50-80 kgf·cm",
+      "inlbf": "43-69 in·lbf",
+      "nmMin": 4.9,
+      "nmMax": 7.9,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Bolt C (callout 7, bumper upper)",
+      "nm": "7.8-11.8",
+      "kgf": "80-120 kgf·cm",
+      "inlbf": "70-104 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 11.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the front bumper fascia, e.g. for bumper replacement, collision repair, or access to components behind it.",
+     "removeFirst": [
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Front fog light connectors (vehicles with front fog lights)",
+      "Side marker light connectors"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Disconnect the front fog light connectors (if equipped) and the side marker light connectors.",
+      "Remove in Fig. 4 order: screw A (undercover); fastener A (wheel well/lower side); cover; bolt A (under the grille opening); nut (upper side, at fender); bolt B (upper side, at fender); bolt C (top of bumper); front bumper.",
+      "Install in the reverse order of removal. Torque: bolt A 7.8-11.8 N·m; nut 6.9-9.8 N·m; bolt B 4.9-7.9 N·m; bolt C 7.8-11.8 N·m.",
+      "On vehicles with front fog lights, adjust fog light aiming (see FRONT FOG LIGHT AIMING)."
+     ],
+     "cautions": [],
+     "notes": "Fig. 4 torques are in N·m {kgf·cm, in·lbf}. These are low values, so use an in·lbf or small N·m torque wrench."
+    },
+    "hash": "05c1f2f32e879139"
+   }
+  }
+ },
+ {
+  "slug": "front-bumper-disassembly-assembly",
+  "title": "Front Bumper Disassembly/Assembly",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Front Bumper Disassembly/Assembly",
+    "pageStart": 6,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "To disassemble the front bumper, remove the following parts:",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Front fog lights (Vehicles with the front fog lights) (See FRONT FOG LIGHT REMOVAL/INSTALLATION .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Front side marker light. (See FRONT SIDE MARKER LIGHT REMOVAL/INSTALLATION .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disassemble in the order indicated in Fig. 5 .",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Disassembling/Assembling Front Bumper",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Disassembling/Assembling Front Bumper",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Fog Light Removal/Installation",
+      "slug": "front-fog-light-removal-installation"
+     },
+     {
+      "text": "Front Side Marker Light Removal/Installation",
+      "slug": "front-side-marker-light-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Strips the removed front bumper assembly down to the bare fascia (set plates, energy absorbing form, mesh, air dam skirts, lamp hole covers, ornament, license plate holder) for replacement of the fascia or individual components, then reassembles it.",
+     "removeFirst": [
+      "Front bumper (removed from vehicle per FRONT BUMPER REMOVAL/INSTALLATION)",
+      "Front fog lights (vehicles with front fog lights) (See FRONT FOG LIGHT REMOVAL/INSTALLATION)",
+      "Front side marker lights (See FRONT SIDE MARKER LIGHT REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Rivet gun (set plates and license plate holder are retained with rivets that must be replaced)"
+     ],
+     "steps": [
+      "Remove the front fog lights (if equipped) and the front side marker lights from the bumper.",
+      "Remove the fasteners (1) securing the set plates.",
+      "Remove set plate RH (2), set plate CTR (3) and set plate LH (4); drill out/remove the rivets as needed.",
+      "Remove the clips (5) and the energy absorbing form (6).",
+      "Release the tabs (A) and remove the front bumper mesh (7).",
+      "Remove the screws and the air dam skirts (8), LH and RH.",
+      "Remove the lamp hole covers: (9) on vehicles without front fog lights (released at tabs B), or (10) on vehicles with front fog lights (screws).",
+      "Remove the ornament (11).",
+      "Remove the rivet/screws and the license plate holder (12), leaving the front bumper fascia (13).",
+      "Assemble in the reverse order of disassembly, installing new rivets where marked and engaging all tabs (A, B) fully."
+     ],
+     "cautions": [],
+     "notes": "Rivets marked 'R' in Fig. 5 (set plates and license plate holder) are replacement parts — use new rivets on assembly. No torque specifications are given for this procedure. If fog lights are reinstalled, check fog light aiming after the bumper is refitted."
+    },
+    "hash": "07e3477f801fa04d"
+   }
+  }
+ },
+ {
+  "slug": "front-bumper-reinforcement-removal-installation",
+  "title": "Front Bumper Reinforcement Removal/Installation",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Front Bumper Reinforcement Removal/Installation",
+    "pageStart": 7,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the front bumper. (See FRONT BUMPER REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the front combination light. (See FRONT COMBINATION LIGHT REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the fresh air duct. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the horn. (See HORN REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove in the order indicated in Fig. 6.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Removing/Installing Front Bumper Reinforcement (With Torque Specifications)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Removing/Installing Front Bumper Reinforcement (With Torque Specifications)",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Front Bumper Removal/Installation",
+      "slug": "front-bumper-removal-installation"
+     },
+     {
+      "text": "Front Combination Light Removal/Installation",
+      "slug": "front-combination-light-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Horn Removal/Installation",
+      "slug": "horn-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Front bumper reinforcement bolt",
+      "nm": "23.0-31.7",
+      "kgf": "2.34-3.23 kgf·m",
+      "ftlbf": "17.0-23.3 ft·lbf",
+      "nmMin": 23,
+      "nmMax": 31.7,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 6"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the front bumper reinforcement (the steel impact beam behind the front bumper fascia) along with the shroud seal plate, e.g. for collision repair or access to components behind it.",
+     "removeFirst": [
+      "Negative battery cable (BATTERY REMOVAL/INSTALLATION [LF])",
+      "Front bumper (FRONT BUMPER REMOVAL/INSTALLATION)",
+      "Front combination light (FRONT COMBINATION LIGHT REMOVAL/INSTALLATION)",
+      "Fresh air duct (INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])",
+      "Horn (HORN REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Remove the front bumper, front combination light, fresh air duct and horn.",
+      "Remove the clips securing the shroud seal plate.",
+      "Remove the shroud seal plate.",
+      "Detach the harness clip from the reinforcement.",
+      "Remove the front bumper reinforcement mounting bolts and remove the front bumper reinforcement.",
+      "Install in the reverse order of removal; tighten the reinforcement bolts to 23.0-31.7 N·m {2.34-3.23 kgf·m, 17.0-23.3 ft·lbf}."
+     ],
+     "cautions": [],
+     "notes": "Removal order per Fig. 6: 1 Clip, 2 Shroud seal plate, 3 Harness clip, 4 Front bumper reinforcement."
+    },
+    "hash": "392a69b1b79e5e62"
+   }
+  }
+ },
+ {
+  "slug": "rear-bumper-removal-installation",
+  "title": "Rear Bumper Removal/Installation",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Rear Bumper Removal/Installation",
+    "pageStart": 9,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the trunk end trim. (See TRUNK END TRIM REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the partition board. (See PARTITION BOARD REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the trunk side trim. (See TRUNK SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the rear combination lights. (See REAR COMBINATION LIGHT REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the screws.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Splash shield, detach tabs A, and then remove the splash shield.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Removing Splash Shield",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove in the order indicated in the table.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Removing Rear Bumper",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "REAR BUMPER REMOVAL NOTE",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the rear bumper ends (wheel arch) outward to detach from the bumper slider.",
+      "page": 11
+     },
+     {
+      "kind": "caution",
+      "text": "• When detaching the rear bumper from the bumper slider, the rear bumper could fall and be damaged. Secure the rear bumper so that it does not fall.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Pulling Rear Bumper Ends (Wheel Arch) Outward From Bumper Slider",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "REAR BUMPER INSTALLATION NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Spread the rear bumper ends (wheel arches) apart.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Attach the rear bumper to the body.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Press the rear bumper connecting area into the body to engage with the bumper slider.",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "REFLECTOR REMOVAL NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lift the reflector up in the direction of the arrow, then unhook it from rear bumper.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Identifying Reflector",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 7",
+      "caption": "Removing Splash Shield",
+      "page": 9
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Removing Rear Bumper",
+      "page": 11
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Pulling Rear Bumper Ends (Wheel Arch) Outward From Bumper Slider",
+      "page": 11
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Identifying Reflector",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Trunk End Trim Removal/Installation",
+      "slug": "trunk-end-trim-removal-installation"
+     },
+     {
+      "text": "Partition Board Removal/Installation",
+      "slug": "partition-board-removal-installation"
+     },
+     {
+      "text": "Trunk Side Trim Removal/Installation",
+      "slug": "trunk-side-trim-removal-installation"
+     },
+     {
+      "text": "Rear Combination Light Removal/Installation",
+      "slug": "rear-combination-light-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the rear bumper cover, for example for bumper replacement or access to the rear bumper reinforcement. Includes the manual's notes for releasing the bumper from the bumper sliders, refitting it, and removing the side reflector.",
+     "removeFirst": [
+      "Negative battery cable (disconnect)",
+      "Trunk end trim",
+      "Partition board",
+      "Trunk side trim",
+      "Rear combination lights",
+      "Splash shields (screws and tabs A)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Remove the trunk end trim, partition board, trunk side trim and rear combination lights.",
+      "Remove the splash shield screws. Detach tabs A and remove the splash shield.",
+      "Remove the parts in this order (Fig. 8 table): Screw A, Screw B, Screw C, Fastener A, Fastener B, energy absorbing form, reflector, rear bumper.",
+      "Reflector: lift it up in the direction of the arrow to release the tab, then unhook it from the rear bumper.",
+      "Rear bumper: pull the bumper ends at the wheel arches outward to release them from the bumper sliders, then pull the bumper rearward off the car. Support the bumper while doing this.",
+      "Install in the reverse order of removal.",
+      "Bumper installation: spread the bumper ends (wheel arches) apart and fit the bumper to the body. Press the bumper connecting areas into the body so they engage the bumper sliders."
+     ],
+     "cautions": [
+      "When the rear bumper is detached from the bumper sliders it can fall and be damaged. Secure it so it cannot drop."
+     ],
+     "notes": "No tightening torques are specified for this procedure. The removal order comes from the Fig. 8 table, which has 8 items, but the figure shows only callouts 1–7, so the numbering may not match the parts exactly. Make sure every bumper-to-slider clip is fully engaged at both wheel arches on reassembly."
+    },
+    "hash": "6b3db8fa8bbff097"
+   }
+  }
+ },
+ {
+  "slug": "rear-bumper-reinforcement-removal-installation",
+  "title": "Rear Bumper Reinforcement Removal/Installation",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Rear Bumper Reinforcement Removal/Installation",
+    "pageStart": 12,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the following parts:",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Trunk end trim (See TRUNK END TRIM REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Partition board. (See PARTITION BOARD REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Trunk side trim. (See TRUNK SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Rear combination lights. (See REAR COMBINATION LIGHT REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Rear bumper (See REAR BUMPER REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the nuts, then remove the rear bumper reinforcement.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Removing Rear Bumper Reinforcement (With Torque Specifications)",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Removing Rear Bumper Reinforcement (With Torque Specifications)",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Trunk End Trim Removal/Installation",
+      "slug": "trunk-end-trim-removal-installation"
+     },
+     {
+      "text": "Partition Board Removal/Installation",
+      "slug": "partition-board-removal-installation"
+     },
+     {
+      "text": "Trunk Side Trim Removal/Installation",
+      "slug": "trunk-side-trim-removal-installation"
+     },
+     {
+      "text": "Rear Combination Light Removal/Installation",
+      "slug": "rear-combination-light-removal-installation"
+     },
+     {
+      "text": "Rear Bumper Removal/Installation",
+      "slug": "rear-bumper-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear bumper reinforcement nut",
+      "nm": "37.3-52.0",
+      "kgf": "3.81-5.30 kgf·m",
+      "ftlbf": "27.5-38.3 ft·lbf",
+      "nmMin": 37.3,
+      "nmMax": 52,
+      "source": "figure",
+      "page": 13,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the rear bumper reinforcement (the steel impact beam behind the rear bumper cover), which is held to the rear body panel by nuts. Needed for collision repair or reinforcement replacement.",
+     "removeFirst": [
+      "Disconnect the negative battery cable (BATTERY REMOVAL/INSTALLATION [LF])",
+      "Trunk end trim",
+      "Partition board",
+      "Trunk side trim",
+      "Rear combination lights",
+      "Rear bumper"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Remove the trunk end trim, partition board, trunk side trim, rear combination lights and rear bumper, in that order.",
+      "Remove the nuts securing the rear bumper reinforcement to the rear body panel studs, then remove the reinforcement.",
+      "Install in the reverse order of removal. Tighten the reinforcement nuts to 37.3-52.0 N·m {3.81-5.30 kgf·m, 27.5-38.3 ft·lbf}.",
+      "When refitting the rear bumper, spread the bumper ends (wheel arches) apart, attach the bumper to the body, then press the connecting area into the body so it engages the bumper slider."
+     ],
+     "cautions": [],
+     "notes": "The reinforcement mounts on body studs with flange nuts on each side (Fig. 11). Reconnect the battery last and check that the rear combination lights work."
+    },
+    "hash": "37c46509537d7201"
+   }
+  }
+ },
+ {
+  "slug": "front-fender-panel-removal-installation",
+  "title": "Front Fender Panel Removal/Installation",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Front Fender Panel Removal/Installation",
+    "pageStart": 13,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the front bumper. (See FRONT BUMPER REMOVAL/INSTALLATION .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the front combination lights. (See FRONT COMBINATION LIGHT REMOVAL/INSTALLATION .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the side step molding (See SIDE STEP MOLDING REMOVAL .) (See SIDE STEP MOLDING INSTALLATION .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 12 .",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Removing/Installing Front Fender Panel (With Torque Specifications)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Removing/Installing Front Fender Panel (With Torque Specifications)",
+      "page": 14
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Front Bumper Removal/Installation",
+      "slug": "front-bumper-removal-installation"
+     },
+     {
+      "text": "Front Combination Light Removal/Installation",
+      "slug": "front-combination-light-removal-installation"
+     },
+     {
+      "text": "Side Step Molding Removal",
+      "slug": "side-step-molding-removal"
+     },
+     {
+      "text": "Side Step Molding Installation",
+      "slug": "side-step-molding-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Front fender upper bolt (label placed between callouts 5 Bolt D and 3 Bolt B; exact assignment unclear)",
+      "nm": "7.8-10.8",
+      "kgf": "79.5-110 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 12"
+     },
+     {
+      "fastener": "Front fender lower bolt (label placed at callout 4 Bolt C, near callout 2 Bolt A; exact assignment unclear)",
+      "nm": "7.8-10.8",
+      "kgf": "79.5-110 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 12"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the front fender panel, for example for fender replacement or access behind it. The bumper, front combination light and side step molding must come off first.",
+     "removeFirst": [
+      "Negative battery cable (disconnect)",
+      "Front bumper",
+      "Front combination lights",
+      "Side step molding"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Remove the front bumper.",
+      "Remove the front combination lights.",
+      "Remove the side step molding.",
+      "Remove the fender in the order shown in Fig. 12: (1) fastener, (2) bolt A, (3) bolt B, (4) bolt C, (5) bolt D, (6) front fender panel.",
+      "Install in the reverse order of removal. Torque the fender bolts to 7.8-10.8 N·m {79.5-110 kgf·cm, 69.1-95.5 in·lbf}."
+     ],
+     "cautions": [],
+     "notes": "Fig. 12 prints 7.8-10.8 N·m twice: once between the callouts for bolt D (5) and bolt B (3), and once beside bolt C (4) and bolt A (2). The figure does not make clear exactly which bolts each label covers. Both labels give the same value. Area 'A' in the figure marks the fender mounting area at the front lower section."
+    },
+    "hash": "05cd054303eee85d"
+   }
+  }
+ },
+ {
+  "slug": "hood-removal-installation",
+  "title": "Hood Removal/Installation",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Hood Removal/Installation",
+    "pageStart": 14,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Removing the hood without proper support can be dangerous. The hood may fall and injure you. Always perform the following procedure with at least another person.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "To remove the hood hinge, remove the following parts:",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Front bumper (See FRONT BUMPER REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Front combination lights (See FRONT COMBINATION LIGHT REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Side step molding (See SIDE STEP MOLDING REMOVAL .) (See SIDE STEP MOLDING INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Front fender panel (See FRONT FENDER PANEL REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in Fig. 13 .",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing/Installing Hood (With Torque Specifications)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Adjust the hood. (See HOOD ADJUSTMENT .)",
+      "page": 16
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Removing/Installing Hood (With Torque Specifications)",
+      "page": 16
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Front Bumper Removal/Installation",
+      "slug": "front-bumper-removal-installation"
+     },
+     {
+      "text": "Front Combination Light Removal/Installation",
+      "slug": "front-combination-light-removal-installation"
+     },
+     {
+      "text": "Side Step Molding Removal",
+      "slug": "side-step-molding-removal"
+     },
+     {
+      "text": "Side Step Molding Installation",
+      "slug": "side-step-molding-installation"
+     },
+     {
+      "text": "Front Fender Panel Removal/Installation",
+      "slug": "front-fender-panel-removal-installation"
+     },
+     {
+      "text": "Hood Adjustment",
+      "slug": "hood-adjustment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Hood hinge bolts (lower BOLT callout at hood hinge, item 5)",
+      "nm": "18.6—25.5",
+      "kgf": "1.9—2.6 kgf·m",
+      "ftlbf": "13.8—18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Hood striker bolt (upper BOLT callout at hood striker, item 6)",
+      "nm": "18.6—25.5",
+      "kgf": "1.9—2.6 kgf·m",
+      "ftlbf": "13.8—18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 13"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the hood and its related parts: insulator, shroud seal weatherstrip, cushion rubbers, hinges, striker and stay. Use it for hood replacement or for hinge and striker service. Adjust the hood after installation.",
+     "removeFirst": [
+      "Negative battery cable",
+      "For hood hinge removal only: Front bumper",
+      "Front combination lights",
+      "Side step molding",
+      "Front fender panel"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "If the hood hinges are to be removed, first remove the front bumper, the front combination lights, the side step molding and the front fender panel.",
+      "With a helper supporting the hood, remove the parts in the Fig. 13 order: (1) hood insulator (fasteners), (2) shroud seal weatherstrip, (3) cushion rubbers, (4) hood, (5) hood hinge, (6) hood striker, (7) hood stay.",
+      "Install in the reverse order of removal. Tighten the hood hinge bolts and the hood striker bolt to 18.6–25.5 N·m {1.9–2.6 kgf·m, 13.8–18.8 ft·lbf}.",
+      "Adjust the hood (see HOOD ADJUSTMENT)."
+     ],
+     "cautions": [
+      "The hood can fall and cause injury if it is not properly supported. Always do this job with at least one other person."
+     ],
+     "notes": "Hood fit and alignment must be set with the HOOD ADJUSTMENT procedure after installation. The hinge, striker and stay positions in the torque list are read from the Fig. 13 callouts."
+    },
+    "hash": "95fa94bd80ac47ab"
+   }
+  }
+ },
+ {
+  "slug": "hood-adjustment",
+  "title": "Hood Adjustment",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Hood Adjustment",
+    "pageStart": 17,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "GAP ADJUSTMENT",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the following parts:",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Front bumper (See FRONT BUMPER REMOVAL/INSTALLATION .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Front combination lights (See FRONT COMBINATION LIGHT REMOVAL/INSTALLATION .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Side step molding (See SIDE STEP MOLDING REMOVAL .) (See SIDE STEP MOLDING INSTALLATION .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Front fender panel (See FRONT FENDER PANEL REMOVAL/INSTALLATION .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Loosen the hood hinge installation bolts and adjust the hood.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten the bolts.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Adjusting Hood Hinge",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the gap between the hood and the body is within the specification.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Standard clearance",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "a. 3.5-6.5 mm {0.14-0.25 in} b. 3.0-5.0 mm {0.12-0.19 in}",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Identifying Gap Between Hood & Body",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "HEIGHT DIFFERENCE ADJUSTMENT",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the stop rubber to adjust the height of the hood.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Turning Stop Rubber To Adjust Height Of Hood",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the height difference between the hood and the body is within the specification.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Standard clearance",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "a. -1.0-2.0 mm {-0.04-0.07 in}",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "b. -1.5-1.5 mm {-0.06-0.05 in}",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "c. -0.5-1.5 mm {-0.02-0.05 in}",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Identifying Height Difference Between Hood & Body",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Adjusting Hood Hinge",
+      "page": 17
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Identifying Gap Between Hood & Body",
+      "page": 18
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Turning Stop Rubber To Adjust Height Of Hood",
+      "page": 19
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Identifying Height Difference Between Hood & Body",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Front Bumper Removal/Installation",
+      "slug": "front-bumper-removal-installation"
+     },
+     {
+      "text": "Front Combination Light Removal/Installation",
+      "slug": "front-combination-light-removal-installation"
+     },
+     {
+      "text": "Side Step Molding Removal",
+      "slug": "side-step-molding-removal"
+     },
+     {
+      "text": "Side Step Molding Installation",
+      "slug": "side-step-molding-installation"
+     },
+     {
+      "text": "Front Fender Panel Removal/Installation",
+      "slug": "front-fender-panel-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Adjusts hood fit: side-to-side/fore-aft gap to the body via the hood hinge bolts, and flush height to the surrounding panels via the stop rubbers. Done after hood installation or when hood gaps/flushness are out of spec.",
+     "removeFirst": [
+      "Negative battery cable (disconnect)",
+      "Front bumper",
+      "Front combination lights",
+      "Side step molding",
+      "Front fender panel"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Remove the front bumper, front combination lights, side step molding and front fender panel (gives access to the hood hinge bolts).",
+      "Gap adjustment: loosen the hood hinge installation bolts (2 per hinge, on the body side), shift the hood to adjust, then tighten the bolts.",
+      "Check the hood-to-body gap: a (Sec. A-A, hood front edge to front bumper/front body near the emblem) 3.5-6.5 mm {0.14-0.25 in}; b (Sec. B-B, hood side edge to front fender at the rear) 3.0-5.0 mm {0.12-0.19 in}.",
+      "Height (flushness) adjustment: turn the stop rubber to raise or lower the hood (figure shows one direction raising the hood, the other lowering it).",
+      "Check the height difference between hood and body: a (Sec. A-A, front at emblem area) -1.0 to 2.0 mm {-0.04-0.07 in}; b (Sec. B-B, front at headlight area) -1.5 to 1.5 mm {-0.06-0.05 in}; c (Sec. C-C, hood rear side edge to fender) -0.5 to 1.5 mm {-0.02-0.05 in}.",
+      "Reinstall the front fender panel, side step molding, front combination lights and front bumper, then reconnect the negative battery cable."
+     ],
+     "cautions": [],
+     "notes": "No tightening torque is given in this section for the hood hinge bolts. Do the gap adjustment at the hinges first, then set flushness with the stop rubbers. Reinstalling the front combination lights may require headlight aim to be checked."
+    },
+    "hash": "600af6abe7656451"
+   }
+  }
+ },
+ {
+  "slug": "trunk-lid-removal-installation",
+  "title": "Trunk Lid Removal/Installation",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Trunk Lid Removal/Installation",
+    "pageStart": 20,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Removing the stay damper without supporting the trunk lid can be dangerous. The trunk lid may fall and injure you. Be sure to open the trunk lid completely and support it securely before removing the stay damper.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the trunk lid wiring harness connector, then take the trunk lid harness out from the vehicle.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Disconnecting Trunk Lid Wiring Harness Connector",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the clips that secure the trunk lid wiring harness.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Removing Trunk Lid Wiring Harness Clips",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pry off the stay damper band using a flathead screwdriver.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Pry out the connecting part of the stay damper and the hinge with a flathead screwdriver to disconnect them, then remove the stay damper.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Prying Out Connecting Part Of Stay Damper & Hinge With Flathead Screwdriver",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove nuts A, then remove the trunk lid.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove nuts B, then remove the trunk lid hinge.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Adjust the trunk lid. (See TRUNK LID ADJUSTMENT )",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Removing Trunk Lid Hinge (With Torque Specifications)",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 18",
+      "caption": "Disconnecting Trunk Lid Wiring Harness Connector",
+      "page": 21
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Removing Trunk Lid Wiring Harness Clips",
+      "page": 22
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Prying Out Connecting Part Of Stay Damper & Hinge With Flathead Screwdriver",
+      "page": 22
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Removing Trunk Lid Hinge (With Torque Specifications)",
+      "page": 23
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Trunk lid-to-hinge nut (nut A)",
+      "nm": "8.8-12.7",
+      "kgf": "90-129 kgf·cm",
+      "inlbf": "78-112 in·lbf",
+      "nmMin": 8.8,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 21"
+     },
+     {
+      "fastener": "Trunk lid hinge-to-body nut (nut B)",
+      "nm": "8.8-12.7",
+      "kgf": "90-129 kgf·cm",
+      "inlbf": "78-112 in·lbf",
+      "nmMin": 8.8,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 21"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the trunk lid and trunk lid hinge, including the stay damper and trunk lid wiring harness. Used when replacing the trunk lid, hinge, or stay damper, or when the lid must come off for body repair.",
+     "removeFirst": [
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Disconnect the trunk lid wiring harness connector and pull the trunk lid harness out of the vehicle.",
+      "Remove the clips securing the trunk lid wiring harness.",
+      "Open the trunk lid fully and support it securely.",
+      "Pry off the stay damper band with a flathead screwdriver.",
+      "Pry the stay damper end off the hinge ball joint with a flathead screwdriver, then remove the stay damper.",
+      "Remove nuts A (lid-to-hinge) and lift off the trunk lid; use a helper.",
+      "Remove nuts B (hinge-to-body) and remove the trunk lid hinge.",
+      "Install in the reverse order of removal. Torque nuts A and B to 8.8-12.7 N·m {90-129 kgf·cm, 78-112 in·lbf}.",
+      "Adjust the trunk lid (see TRUNK LID ADJUSTMENT)."
+     ],
+     "cautions": [
+      "Removing the stay damper without supporting the trunk lid is dangerous because the lid can fall and cause injury. Open the lid completely and support it securely before removing the stay damper."
+     ],
+     "notes": "After installation, check the gap and height difference between the trunk lid and the body. Adjust by loosening the hinge nuts or the lock striker screws."
+    },
+    "hash": "95d70ae7b7e403b5"
+   }
+  }
+ },
+ {
+  "slug": "trunk-lid-adjustment",
+  "title": "Trunk Lid Adjustment",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Trunk Lid Adjustment",
+    "pageStart": 23,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the gap and height difference between the trunk lid and the body.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Loosen the trunk lid hinge installation nuts or the trunk lid lock striker installation screws, and adjust the trunk lid.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Adjusting Trunk Lid",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Standard clearance",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "a. 4.5-7.5 mm {0.18-0.29 in} (Except Power Retractable Hardtop) 5.5-8.5 mm {0.22-0.33 in} (Power Retractable Hardtop)",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "b. 5.0-9.0 mm {0.20-0.35 in}",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "c. 3.0-6.0 mm {0.12-0.23 in} (Except Power Retractable Hardtop) 4.0-8.0 mm {0.16-0.31 in} (Power Retractable Hardtop)",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "d. 3.0-5.0 mm {0.12-0.19 in}",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten the nuts.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Identifying Trunk Lid Standard Clearance",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 22",
+      "caption": "Adjusting Trunk Lid",
+      "page": 24
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Identifying Trunk Lid Standard Clearance",
+      "page": 25
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Sets the trunk lid's fit to the body by checking its gaps and flushness at four points. Shift the lid on its hinges, or move the lock striker, until each gap is in spec. Do this after trunk lid or hinge replacement, or whenever the lid sits uneven or misaligned.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Measure the gap and height difference between the trunk lid and the body at the four check sections shown in Fig. 23: A-A at the rear corner by the taillight, B-B at the rear centre, C-C at the front edge, and D-D along the side edge.",
+      "Loosen the trunk lid hinge installation nuts (two per hinge, at the hinge-to-body mount) to adjust lid position. Loosen the trunk lid lock striker installation screws to adjust the rear latching height.",
+      "Adjust the trunk lid until it meets the standard clearances. Gap a (sec. A-A): 4.5-7.5 mm {0.18-0.29 in}, or 5.5-8.5 mm {0.22-0.33 in} with Power Retractable Hardtop. Gap b (sec. B-B): 5.0-9.0 mm {0.20-0.35 in}. Gap c (sec. C-C): 3.0-6.0 mm {0.12-0.23 in}, or 4.0-8.0 mm {0.16-0.31 in} with Power Retractable Hardtop. Gap d (sec. D-D): 3.0-5.0 mm {0.12-0.19 in}.",
+      "Tighten the nuts (and the striker screws if they were moved), then recheck the gaps and confirm the lid latches properly."
+     ],
+     "cautions": [],
+     "notes": "Clearance specs a and c are different on Power Retractable Hardtop (PRHT) cars, so confirm the variant before adjusting. This section gives no tightening torque. The preceding trunk lid hinge removal figure (Fig. 21) lists the hinge nuts (Nut A and Nut B) at 8.8-12.7 N·m {90-129 kgf·cm, 78-112 in·lbf}."
+    },
+    "hash": "fd2e580de07a3060"
+   }
+  }
+ },
+ {
+  "slug": "stay-damper-disposal",
+  "title": "Stay Damper Disposal",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Stay Damper Disposal",
+    "pageStart": 25,
+    "pageEnd": 26,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• The gas in the stay damper is colorless, odorless, and non-toxic.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wear protective eye wear.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Lay the stay damper flat.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Saw 2-3 mm {0.08-0.11 in} into the stay damper using a hacksaw, and allow the gas to escape from the stay damper.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that the gas has escaped from the stay damper.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Discard the stay damper.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Cutting Into Stay Damper Using Hacksaw",
+      "page": 26
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 24",
+      "caption": "Cutting Into Stay Damper Using Hacksaw",
+      "page": 26
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Safe disposal of a gas-charged trunk lid stay damper (gas strut) by venting its gas before discarding it. Needed whenever a stay damper is replaced and the old one is scrapped.",
+     "removeFirst": [
+      "Stay damper (removed from the vehicle)"
+     ],
+     "specialTools": [
+      "Hacksaw",
+      "Protective eyewear"
+     ],
+     "steps": [
+      "Put on protective eyewear.",
+      "Lay the stay damper flat.",
+      "Using a hacksaw, cut 2-3 mm {0.08-0.11 in} into the stay damper body and let the gas escape (cut location as shown in Fig. 24).",
+      "Verify that all gas has escaped.",
+      "Discard the stay damper."
+     ],
+     "cautions": [
+      "Wear protective eyewear: the damper is pressurized and gas and debris can be released when it is cut.",
+      "Lay the damper flat before cutting.",
+      "Cut only 2-3 mm deep, just enough to vent the gas."
+     ],
+     "notes": "The gas in the stay damper is colorless, odorless, and non-toxic. Confirm it has fully vented before disposal."
+    },
+    "hash": "70b9dd0bb7242f30"
+   }
+  }
+ },
+ {
+  "slug": "seat-back-crossmember-assembly-removal-installation",
+  "title": "Seat Back Crossmember Assembly Removal/Installation",
+  "group": "body-panels",
+  "system": "body-interior",
+  "order": 14,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/body_panels",
+    "sourceYears": "2006-2007",
+    "title": "Seat Back Crossmember Assembly Removal/Installation",
+    "pageStart": 26,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the console. (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the quarter trim. (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the scuff plate. (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the tire house trim. (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the aeroboard. (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the seat back bar garnish. (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the open hook lever. (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the back trim. (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the open hook. (See OPEN HOOK REMOVAL/INSTALLATION[ADVANCED KEYLESS SYSTEM] .)",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the rear speaker. (See REAR SPEAKER REMOVAL/INSTALLATION .)",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Remove the seat belt set plate. (See SEAT BELT REMOVAL/INSTALLATION .)",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Remove the clips, then remove the speaker wiring harness.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Remove in the order indicated in Fig. 25 .",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Removing/Installing Seat Back Crossmember Assembly (With Torque Specifications)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Half open the power retractable hardtop",
+      "page": 29
+     },
+     {
+      "kind": "caution",
+      "text": "If the seat back crossmember component is removed with the power retractable hardtop fully opened, it may contact the middle roof and damage the roof. Half open the power retractable hardtop before removing the seat back crossmember component.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Power Retractable Hardtop",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Remove the clips, then remove the speaker wiring harness.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Remove in the order indicated in the table.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Install in the reverse order of removal.",
+      "page": 29
+     },
+     {
+      "kind": "heading",
+      "text": "SEAT BACK CROSSMEMBER ASSEMBLY INSTALLATION NOTE",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "After temporarily tightening all of the bolts and nuts, tighten them to the specified torque. Tightening Torque: 20.0-28.0 N.m {2.04-2.85 kgf.m, 14.7-20.6 lb.ft}",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Removing/Installing Seat Back Crossmember Assembly (With Torque Specifications)",
+      "page": 29
+     },
+     {
+      "label": "Fig. 26",
+      "caption": "Power Retractable Hardtop",
+      "page": 29
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Seat Back Bar Garnish Removal/Installation",
+      "slug": "seat-back-bar-garnish-removal-installation"
+     },
+     {
+      "text": "Back Trim Removal/Installation",
+      "slug": "back-trim-removal-installation"
+     },
+     {
+      "text": "Open Hook Removal/Installation [Advanced Keyless System]",
+      "slug": "open-hook-removal-installation-advanced-keyless-system"
+     },
+     {
+      "text": "Rear Speaker Removal/Installation",
+      "slug": "rear-speaker-removal-installation"
+     },
+     {
+      "text": "Seat Belt Removal/Installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Seat back crossmember assembly bolts and nuts (installation note)",
+      "nm": "20.0-28.0",
+      "kgf": "2.04-2.85 kgf.m",
+      "nmMin": 20,
+      "nmMax": 28,
+      "source": "text",
+      "page": 29
+     },
+     {
+      "fastener": "Seat back crossmember bolts A-E and nuts (all bolts and nuts in Fig. 25)",
+      "nm": "20.0-28.0",
+      "kgf": "2.04-2.85 kgf·m",
+      "ftlbf": "14.7-20.6 ft·lbf",
+      "nmMin": 20,
+      "nmMax": 28,
+      "source": "figure",
+      "page": 28,
+      "figure": "Fig. 25"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the seat back crossmember assembly (the bar behind the seats) along with its side junctions. It is needed when the crossmember must come out for repair or for access behind it.",
+     "removeFirst": [
+      "Negative battery cable (disconnect)",
+      "Console",
+      "Quarter trim",
+      "Scuff plate",
+      "Tire house trim",
+      "Aeroboard",
+      "Seat back bar garnish",
+      "Open hook lever",
+      "Back trim",
+      "Open hook",
+      "Rear speaker",
+      "Seat belt set plate",
+      "Speaker wiring harness (release clips)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Remove the console, quarter trim, scuff plate, tire house trim, aeroboard, seat back bar garnish, open hook lever, back trim, open hook, rear speakers and seat belt set plate.",
+      "On power retractable hardtop (PRHT) vehicles, half open the hardtop before removing the crossmember.",
+      "Release the clips and remove the speaker wiring harness from the crossmember.",
+      "Remove in this order (Fig. 25): Bolt A, Bolt B, junction, Bolt C, Bolt D, Bolt E, nut, then the seat back crossmember assembly.",
+      "Install in the reverse order of removal.",
+      "Snug all bolts and nuts temporarily first. Then tighten them all to 20.0-28.0 N·m {2.04-2.85 kgf·m, 14.7-20.6 ft·lbf}."
+     ],
+     "cautions": [
+      "On PRHT vehicles, do not remove the seat back crossmember with the hardtop fully open. It can contact the middle roof panel and damage the roof. Half open the hardtop first."
+     ],
+     "notes": "The excerpt repeats the harness/removal steps after the PRHT step (steps 13-14 and 16-17). It is the same removal sequence; on PRHT cars, half open the top before pulling the crossmember. Do not final-torque any fastener until all bolts and nuts are started and snugged."
+    },
+    "hash": "4a01f66f022dcc5e"
+   }
+  }
+ }
+]

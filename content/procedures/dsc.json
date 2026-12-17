@@ -1,0 +1,5276 @@
+[
+ {
+  "slug": "dynamic-stability-control-location-index",
+  "title": "Dynamic Stability Control Location Index",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Dynamic Stability Control Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Dynamic Stability Control Connector Terminals",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Dynamic Stability Control Connector Terminals",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index showing where the Dynamic Stability Control (DSC) system components are mounted on the vehicle. No procedure steps; it identifies component positions (Fig. 1): 1 DSC HU/CM, 2 Front ABS wheel-speed sensor, 3 Rear ABS wheel-speed sensor, 4 Combined sensor, 5 Brake fluid pressure sensor (built into DSC HU/CM), 6 Steering angle sensor, 7 DSC OFF switch.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "The brake fluid pressure sensor is integral to the DSC HU/CM and is not a separate part. The DSC HU/CM sits in the engine compartment on the brake line runs. The front ABS wheel-speed sensors are at the front knuckles and the rear sensors at the rear hubs. The combined sensor is mounted near the center of the vehicle. The steering angle sensor is at the steering column, and the DSC OFF switch is on the instrument panel."
+    },
+    "hash": "2f913150f2055682"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Dynamic Stability Control Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Dynamic Stability Control Connector Terminals",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Dynamic Stability Control Connector Terminals",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index showing where the Dynamic Stability Control (DSC) system components are mounted on the vehicle. No procedure steps; it identifies component positions (Fig. 1): 1 DSC HU/CM, 2 Front ABS wheel-speed sensor, 3 Rear ABS wheel-speed sensor, 4 Combined sensor, 5 Brake fluid pressure sensor (built into DSC HU/CM), 6 Steering angle sensor, 7 DSC OFF switch.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "The brake fluid pressure sensor is integral to the DSC HU/CM and is not a separate part. The DSC HU/CM sits in the engine compartment on the brake line runs. The front ABS wheel-speed sensors are at the front knuckles and the rear sensors at the rear hubs. The combined sensor is mounted near the center of the vehicle. The steering angle sensor is at the steering column, and the DSC OFF switch is on the instrument panel."
+    },
+    "hash": "2f913150f2055682"
+   }
+  }
+ },
+ {
+  "slug": "dsc-system-wiring-diagram",
+  "title": "DSC System Wiring Diagram",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 1,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "DSC System Wiring Diagram",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 2: DSC System Wiring Diagram",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "DSC System Wiring Diagram",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference wiring diagram (Fig. 2) for the DSC system on the NC MX-5. It has no procedure steps. It shows the DSC HU/CM power feeds: ROOM 15 A fuse to the steering angle sensor, ABS 30A fuse to terminal C (solenoid valves), ABS 40A fuse to terminal B (pump motor), and ENGINE 15A (IG) fuse to terminal J. It also shows these connections: ground at A and D; combined sensor at Y, AB, AE, AA, AI; brake switch and brake light at N; DSC OFF switch at P; the four ABS wheel-speed sensors at M/O (RF), F/E (LF), I/L (RR), G/H (LR); and the CAN_H/CAN_L lines at X/W linking the instrument cluster (ABS, brake system, DSC OFF and DSC indicator lights), PCM, TCM (ATX), DLC-2 and the steering angle sensor.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Use with the DSC location index (Fig. 1) to find components: DSC HU/CM with built-in brake fluid pressure sensor, front and rear ABS wheel-speed sensors, combined sensor, steering angle sensor, and DSC OFF switch. No torque specifications are in this section."
+    },
+    "hash": "9bab647fbef2b1e2"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "DSC System Wiring Diagram",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 2: DSC System Wiring Diagram",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "DSC System Wiring Diagram",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference wiring diagram (Fig. 2) for the DSC system on the NC MX-5. It has no procedure steps. It shows the DSC HU/CM power feeds: ROOM 15 A fuse to the steering angle sensor, ABS 30A fuse to terminal C (solenoid valves), ABS 40A fuse to terminal B (pump motor), and ENGINE 15A (IG) fuse to terminal J. It also shows these connections: ground at A and D; combined sensor at Y, AB, AE, AA, AI; brake switch and brake light at N; DSC OFF switch at P; the four ABS wheel-speed sensors at M/O (RF), F/E (LF), I/L (RR), G/H (LR); and the CAN_H/CAN_L lines at X/W linking the instrument cluster (ABS, brake system, DSC OFF and DSC indicator lights), PCM, TCM (ATX), DLC-2 and the steering angle sensor.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Use with the DSC location index (Fig. 1) to find components: DSC HU/CM with built-in brake fluid pressure sensor, front and rear ABS wheel-speed sensors, combined sensor, steering angle sensor, and DSC OFF switch. No torque specifications are in this section."
+    },
+    "hash": "9bab647fbef2b1e2"
+   }
+  }
+ },
+ {
+  "slug": "dsc-system-inspection",
+  "title": "DSC System Inspection",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "DSC System Inspection",
+    "pageStart": 2,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "PREPARATION",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that battery is fully charged.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the ignition switch to the ON position, and verify that the ABS warning light goes out after approx.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "3 s .",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch off.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Jack up the vehicle and support it evenly on safety stands.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Shift to the N position.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Verify that all four wheels rotate.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Rotate the inspected wheels by hand, and verify there is no brake drag.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any brake drag, perform regular brake inspection.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no brake drag, perform DSC HU/CM operation inspection.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "ABS CONTROL INSPECTION",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform \"Preparation\".",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Set up an active command mode inspection according to the combination of commands below.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Locating DLC-2 Connector",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "BRAKE PRESSURE RETENTION",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Inspected wheels Command name LF RF LR RR",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_L",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_R OFF V_STB_L",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "V_STB_R",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "LF_INLET ON OFF LF_OUTLET OFF LR_INLET ON OFF LR_OUTLET",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "RF_INLET ON OFF RF_OUTLET OFF RR_INLET ON OFF RR_OUTLET OFF PMP_MOTOR",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "BRAKE PRESSURE REDUCTION",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Inspected wheels Command name LF RF LR RR",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_L",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_R OFF V_STB_L",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "V_STB_R",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "LF_INLET ONOFF LF_OUTLET OFF LR_INLET ONOFF LR_OUTLET",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "RF_INLET OFFON RF_OUTLET OFF RR_INLET OFF ON RR_OUTLET",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "PMP_MOTOR ON",
+      "page": 4
+     },
+     {
+      "kind": "caution",
+      "text": "• To protect the DSC HU/CM, the solenoid valve and the pump motor used during active command mode stay on for only 10 s or less each time they are switched on.",
+      "page": 4
+     },
+     {
+      "kind": "note",
+      "text": "• When working with two people, one should press on the brake pedal, and the other should attempt to rotate the wheel being inspected.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Send the command while depressing on the brake pedal and attempting to rotate the wheel being inspected.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "While brake pressure is maintained and a DSC HU/CM operation click sound is heard, confirm that the wheel does not rotate. While brake pressure is being reduced and an DSC HU/CM operation click sound is heard, confirm that the wheel rotates.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Performing the inspection above determines the following:",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM brake lines are normal.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM hydraulic system is not significantly abnormal (including DSC HU/CM).",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM internal electrical parts (solenoid, motor and other parts) are normal.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC unit and DSC HU/CM output system wiring harnesses (solenoid valve, relay system) are normal.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• However, the following items cannot be verified.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction with intermittent occurrence of the above items",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction of DSC HU/CM input system wiring harnesses and parts",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Extremely small leaks in the DSC HU/CM internal hydraulic system",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "DSC CONTROL INSPECTION",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform \"Preparation\".",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Set up an active command mode inspection according to the combination of commands below.",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• To protect the DSC HU/CM, the solenoid valve and the pump motor used during active command mode stay on for only 10 s or less each time they are switched on.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Locating DLC-2 Connector",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "ACTIVE COMMAND MODE INSPECTION",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Inspected wheels",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Command nameUndersteer control inhibited Oversteer control inhibited",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "LF RF LR RR",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_L ON OFF ON",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_R OFF ON OFF",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "V_STB_L OFF V_STB_R",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "LF_INLETON OFF LF_OUTLET OFF LR_INLET ON OFF LR_OUTLET",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "RF_INLET ONOFF",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "RF_OUTLETOFF",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "RR_INLET ONOFF",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "RR_OUTLET OFF",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "PMP_MOTOR ON",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Confirm that the wheel does not rotate easily while a DSC HU/CM operation click sound is heard.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Performing the inspection above determines the following:",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM brake lines are normal.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM hydraulic system is not significantly abnormal (including DSC HU/CM).",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM internal electrical parts (solenoid, motor and other parts) are normal.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC unit and DSC HU/CM output system wiring harnesses (solenoid valve, relay system) are normal.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• However, the following items cannot be verified.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction with intermittent occurrence of the above items",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction of DSC HU/CM input system wiring harnesses and parts",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Extremely small leaks in the DSC HU/CM internal hydraulic system",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Locating DLC-2 Connector",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Locating DLC-2 Connector",
+      "page": 6
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Hydraulic and electrical function check of the DSC HU/CM using M-MDS active command mode. Use it to confirm that the HU/CM brake lines, solenoid valves, pump motor and output wiring work. It has three parts: a preparation check, an ABS control (pressure retention/reduction) inspection, and a DSC control (pressure build) inspection.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2 (under the dash, left of the steering column)",
+      "Safety stands / jack"
+     ],
+     "steps": [
+      "Preparation: verify the battery is fully charged.",
+      "Preparation: turn the ignition ON and verify the ABS warning light goes out after approx. 3 s, then turn the ignition off.",
+      "Preparation: jack up the vehicle and support it evenly on safety stands, then shift to N.",
+      "Preparation: verify all four wheels rotate. Rotate each inspected wheel by hand and check for brake drag. If there is drag, do a regular brake inspection first. If there is none, continue with the HU/CM operation inspection.",
+      "ABS control inspection: perform Preparation and connect the M-MDS to DLC-2. Set up the active command mode inspection.",
+      "ABS control, brake pressure retention commands: V_TRC_L/R and V_STB_L/R OFF. Turn ON only the INLET valve of the inspected wheel (LF_INLET, RF_INLET, LR_INLET or RR_INLET). All other valves and PMP_MOTOR stay OFF.",
+      "ABS control, brake pressure reduction commands: V_TRC_L/R and V_STB_L/R OFF. Turn ON both the INLET and OUTLET valves of the inspected wheel; all other wheel valves OFF. PMP_MOTOR ON.",
+      "Send each command while the brake pedal is depressed and someone tries to rotate the inspected wheel.",
+      "During retention, with the HU/CM click heard, confirm the wheel does NOT rotate. During reduction, with the HU/CM click heard, confirm the wheel DOES rotate.",
+      "DSC control inspection: perform Preparation, connect the M-MDS to DLC-2 and set up active command mode with PMP_MOTOR ON and V_STB_L/R OFF for all wheels.",
+      "DSC command for LF: V_TRC_L ON, V_TRC_R OFF, RR_INLET ON, all other inlet/outlet valves OFF.",
+      "DSC command for RF: V_TRC_L OFF, V_TRC_R ON, LR_INLET ON, all other inlet/outlet valves OFF.",
+      "DSC command for LR: V_TRC_L OFF, V_TRC_R ON, RF_INLET ON, all other inlet/outlet valves OFF.",
+      "DSC command for RR: V_TRC_L ON, V_TRC_R OFF, LF_INLET ON, all other inlet/outlet valves OFF.",
+      "Send each DSC command while rotating the inspected wheel forward by hand. Confirm the wheel does not rotate easily while the HU/CM click is heard."
+     ],
+     "cautions": [
+      "To protect the DSC HU/CM, keep each solenoid valve and pump motor activation in active command mode to 10 s or less.",
+      "Support the vehicle evenly on safety stands before rotating wheels."
+     ],
+     "notes": "Two people make the ABS test easier: one presses the brake pedal while the other tries to turn the wheel. A pass confirms normal HU/CM brake lines, no major HU/CM hydraulic fault, normal HU/CM internal electrical parts (solenoids, motor), and normal output-side wiring (solenoid valve, relay system). It does NOT verify intermittent faults, input-side wiring and parts (sensors, switches), or very small internal hydraulic leaks."
+    },
+    "hash": "44d2e79a2ea6a0b9"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "DSC System Inspection",
+    "pageStart": 2,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "PREPARATION",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that battery is fully charged.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the ignition switch to the ON position, and verify that the ABS warning light goes out after approx.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "3 s .",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch off.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Jack up the vehicle and support it evenly on safety stands.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Shift to the N position.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Verify that all four wheels rotate.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Rotate the inspected wheels by hand, and verify there is no brake drag.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any brake drag, perform regular brake inspection.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no brake drag, perform DSC HU/CM operation inspection.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "ABS CONTROL INSPECTION",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform \"Preparation\".",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Set up an active command mode inspection according to the combination of commands below.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Locating DLC-2 Connector",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "BRAKE PRESSURE RETENTION",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Inspected wheels Command name LF RF LR RR",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_L",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_R OFF V_STB_L",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "V_STB_R",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "LF_INLET ON OFF LF_OUTLET OFF LR_INLET ON OFF LR_OUTLET",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "RF_INLET ON OFF RF_OUTLET OFF RR_INLET ON OFF RR_OUTLET OFF PMP_MOTOR",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "BRAKE PRESSURE REDUCTION",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Inspected wheels Command name LF RF LR RR",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_L",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_R OFF V_STB_L",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "V_STB_R",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "LF_INLET ONOFF LF_OUTLET OFF LR_INLET ONOFF LR_OUTLET",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "RF_INLET OFFON RF_OUTLET OFF RR_INLET OFF ON RR_OUTLET",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "PMP_MOTOR ON",
+      "page": 4
+     },
+     {
+      "kind": "caution",
+      "text": "• To protect the DSC HU/CM, the solenoid valve and the pump motor used during active command mode stay on for only 10 s or less each time they are switched on.",
+      "page": 4
+     },
+     {
+      "kind": "note",
+      "text": "• When working with two people, one should press on the brake pedal, and the other should attempt to rotate the wheel being inspected.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Send the command while depressing on the brake pedal and attempting to rotate the wheel being inspected.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "While brake pressure is maintained and a DSC HU/CM operation click sound is heard, confirm that the wheel does not rotate. While brake pressure is being reduced and an DSC HU/CM operation click sound is heard, confirm that the wheel rotates.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Performing the inspection above determines the following:",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM brake lines are normal.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM hydraulic system is not significantly abnormal (including DSC HU/CM).",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM internal electrical parts (solenoid, motor and other parts) are normal.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC unit and DSC HU/CM output system wiring harnesses (solenoid valve, relay system) are normal.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• However, the following items cannot be verified.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction with intermittent occurrence of the above items",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction of DSC HU/CM input system wiring harnesses and parts",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Extremely small leaks in the DSC HU/CM internal hydraulic system",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "DSC CONTROL INSPECTION",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform \"Preparation\".",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Set up an active command mode inspection according to the combination of commands below.",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• To protect the DSC HU/CM, the solenoid valve and the pump motor used during active command mode stay on for only 10 s or less each time they are switched on.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Locating DLC-2 Connector",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "ACTIVE COMMAND MODE INSPECTION",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Inspected wheels",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Command nameUndersteer control inhibited Oversteer control inhibited",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "LF RF LR RR",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_L ON OFF ON",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "V_TRC_R OFF ON OFF",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "V_STB_L OFF V_STB_R",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "LF_INLETON OFF LF_OUTLET OFF LR_INLET ON OFF LR_OUTLET",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "RF_INLET ONOFF",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "RF_OUTLETOFF",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "RR_INLET ONOFF",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "RR_OUTLET OFF",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "PMP_MOTOR ON",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Confirm that the wheel does not rotate easily while a DSC HU/CM operation click sound is heard.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Performing the inspection above determines the following:",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM brake lines are normal.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM hydraulic system is not significantly abnormal (including DSC HU/CM).",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC HU/CM internal electrical parts (solenoid, motor and other parts) are normal.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• The DSC unit and DSC HU/CM output system wiring harnesses (solenoid valve, relay system) are normal.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• However, the following items cannot be verified.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction with intermittent occurrence of the above items",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction of DSC HU/CM input system wiring harnesses and parts",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Extremely small leaks in the DSC HU/CM internal hydraulic system",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Locating DLC-2 Connector",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Locating DLC-2 Connector",
+      "page": 6
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Hydraulic and electrical function check of the DSC HU/CM using M-MDS active command mode. Use it to confirm that the HU/CM brake lines, solenoid valves, pump motor and output wiring work. It has three parts: a preparation check, an ABS control (pressure retention/reduction) inspection, and a DSC control (pressure build) inspection.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2 (under the dash, left of the steering column)",
+      "Safety stands / jack"
+     ],
+     "steps": [
+      "Preparation: verify the battery is fully charged.",
+      "Preparation: turn the ignition ON and verify the ABS warning light goes out after approx. 3 s, then turn the ignition off.",
+      "Preparation: jack up the vehicle and support it evenly on safety stands, then shift to N.",
+      "Preparation: verify all four wheels rotate. Rotate each inspected wheel by hand and check for brake drag. If there is drag, do a regular brake inspection first. If there is none, continue with the HU/CM operation inspection.",
+      "ABS control inspection: perform Preparation and connect the M-MDS to DLC-2. Set up the active command mode inspection.",
+      "ABS control, brake pressure retention commands: V_TRC_L/R and V_STB_L/R OFF. Turn ON only the INLET valve of the inspected wheel (LF_INLET, RF_INLET, LR_INLET or RR_INLET). All other valves and PMP_MOTOR stay OFF.",
+      "ABS control, brake pressure reduction commands: V_TRC_L/R and V_STB_L/R OFF. Turn ON both the INLET and OUTLET valves of the inspected wheel; all other wheel valves OFF. PMP_MOTOR ON.",
+      "Send each command while the brake pedal is depressed and someone tries to rotate the inspected wheel.",
+      "During retention, with the HU/CM click heard, confirm the wheel does NOT rotate. During reduction, with the HU/CM click heard, confirm the wheel DOES rotate.",
+      "DSC control inspection: perform Preparation, connect the M-MDS to DLC-2 and set up active command mode with PMP_MOTOR ON and V_STB_L/R OFF for all wheels.",
+      "DSC command for LF: V_TRC_L ON, V_TRC_R OFF, RR_INLET ON, all other inlet/outlet valves OFF.",
+      "DSC command for RF: V_TRC_L OFF, V_TRC_R ON, LR_INLET ON, all other inlet/outlet valves OFF.",
+      "DSC command for LR: V_TRC_L OFF, V_TRC_R ON, RF_INLET ON, all other inlet/outlet valves OFF.",
+      "DSC command for RR: V_TRC_L ON, V_TRC_R OFF, LF_INLET ON, all other inlet/outlet valves OFF.",
+      "Send each DSC command while rotating the inspected wheel forward by hand. Confirm the wheel does not rotate easily while the HU/CM click is heard."
+     ],
+     "cautions": [
+      "To protect the DSC HU/CM, keep each solenoid valve and pump motor activation in active command mode to 10 s or less.",
+      "Support the vehicle evenly on safety stands before rotating wheels."
+     ],
+     "notes": "Two people make the ABS test easier: one presses the brake pedal while the other tries to turn the wheel. A pass confirms normal HU/CM brake lines, no major HU/CM hydraulic fault, normal HU/CM internal electrical parts (solenoids, motor), and normal output-side wiring (solenoid valve, relay system). It does NOT verify intermittent faults, input-side wiring and parts (sensors, switches), or very small internal hydraulic leaks."
+    },
+    "hash": "44d2e79a2ea6a0b9"
+   }
+  }
+ },
+ {
+  "slug": "dsc-hu-cm-removal-installation",
+  "title": "DSC Hu/Cm Removal/Installation",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 3,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "DSC Hu/Cm Removal/Installation",
+    "pageStart": 7,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• When replacing the DSC HU/CM with a new one, configuration procedure must be performed before removing the DSC HU/CM. If configuration is not completed before removing the DSC HU/CM, DTC B2477 will be detected.\n• The DSC may not function normally when the DSC HU/CM is replaced. After installation, always perform the initialization procedures for the DSC HU/CM, combined sensor and the steering angle sensor. (See COMBINED SENSOR INITIALIZATION PROCEDURE .) (See STEERING ANGLE SENSOR INITIALIZATION PROCEDURE .) (See STEERING ANGLE SIGNAL INITIALIZATION PROCEDURE .)\n• The internal parts of the DSC HU/CM could be damaged if dropped. Be careful not to drop the DSC HU/CM. Replace the DSC HU/CM if it is subjected to an impact.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform DSC configuration. (See DSC CONFIGURATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 5.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "After installation, perform the combined sensor initialization procedure. (See COMBINED SENSOR INITIALIZATION PROCEDURE .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After installation, perform the steering angle sensor initialization procedure. (See STEERING ANGLE SENSOR INITIALIZATION PROCEDURE .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "After installation, perform the steering angle signal initialization procedure. (See STEERING ANGLE SIGNAL INITIALIZATION PROCEDURE .)",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying DSC HU/CM With Torque Specifications",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "DSC HU/CM CONNECTOR REMOVAL NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the lock lever up in the direction of the arrow.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the connector toward the vehicle rear and remove it.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Lock Lever Position",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE REMOVAL NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place an alignment mark on the brake pipe and DSC HU/CM.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply protective tape to the connector to prevent brake fluid from entering.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the brake pipe.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Brake Pipe At DSC HU/CM",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE (DSC HU/CM-BRAKE PIPE JOINT) INSTALLATION NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align with the mark made before removing the brake pipe and temporarily install the brake pipe to the DSC HU/CM.",
+      "page": 10
+     },
+     {
+      "kind": "caution",
+      "text": "• If the brake pipe is tightened to the specified torque, it may be difficult to install it to the vehicle. Therefore, only temporarily tighten the brake pipe so that it can still be moved.",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE INSTALLATION NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the marks made before removal and install the brake pipe to the DSC HU/CM and brake pipe joint referring to the figure.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the brake pipe to the specified torque using the SST (49 0259 770B).",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying DSC HU/CM",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "DSC HU/CM CONNECTOR INSTALLATION NOTE",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "After connecting the connector, verify that the lock lever is completely pushed in.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Lock Lever Position",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying DSC HU/CM With Torque Specifications",
+      "page": 8
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Lock Lever Position",
+      "page": 9
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Brake Pipe At DSC HU/CM",
+      "page": 10
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying DSC HU/CM",
+      "page": 11
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Lock Lever Position",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Combined Sensor Initialization Procedure",
+      "slug": "combined-sensor-initialization-procedure"
+     },
+     {
+      "text": "Steering Angle Sensor Initialization Procedure",
+      "slug": "steering-angle-sensor-initialization-procedure"
+     },
+     {
+      "text": "Steering Angle Signal Initialization Procedure",
+      "slug": "steering-angle-signal-initialization-procedure"
+     },
+     {
+      "text": "DSC Configuration",
+      "slug": "dsc-configuration"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Brake pipe flare nuts (callout 2) at DSC HU/CM, brake pipe joint and connecting lines",
+      "nm": "12.8—21.6",
+      "kgf": "1.31—2.20 kgf·m",
+      "ftlbf": "9.5—15.9 ft·lbf",
+      "nmMin": 12.8,
+      "nmMax": 12.8,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Brake pipe flare nuts, DSC HU/CM to brake pipe joint (callout 5)",
+      "nm": "12.8—21.6",
+      "kgf": "1.31—2.20 kgf·m",
+      "ftlbf": "9.5—15.9 ft·lbf",
+      "nmMin": 12.8,
+      "nmMax": 12.8,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "DSC HU/CM mounting nut (callout 3)",
+      "nm": "6—10",
+      "kgf": "62—101 kgf·cm",
+      "inlbf": "54—88 in·lbf",
+      "nmMin": 6,
+      "nmMax": 6,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 5"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the DSC hydraulic unit/control module (DSC HU/CM) in the engine compartment, used when the unit is replaced or must come out. When fitting a new unit, DSC configuration must be done beforehand, and the combined sensor, steering angle sensor and steering angle signal must be initialized afterward.",
+     "removeFirst": [
+      "DSC configuration with M-MDS (required before removal when the DSC HU/CM will be replaced with a new one)"
+     ],
+     "specialTools": [
+      "SST 49 0259 770B (flare nut wrench, 10 mm [0.39 in] across flats) for brake pipe flare nuts",
+      "M-MDS (IDS laptop or PDS Pocket PC) on DLC-2 for DSC configuration and DTC check"
+     ],
+     "steps": [
+      "If replacing the unit, perform DSC configuration first: connect M-MDS to DLC-2 > Module Programming > Programmable Module Installation > ABS, then follow the on-screen directions.",
+      "Disconnect the DSC HU/CM connector: pull the lock lever up in the direction of the arrow, then pull the connector toward the vehicle rear.",
+      "Remove the brake pipes at the unit and at the joint, using SST 49 0259 770B on the flare nuts. Before removing each pipe, mark the pipe and DSC HU/CM for alignment and tape the connector so brake fluid cannot get in.",
+      "Remove the DSC HU/CM mounting nut.",
+      "Remove the DSC HU/CM together with its brake pipes.",
+      "Remove the brake pipes (DSC HU/CM to brake pipe joint) from the unit.",
+      "Remove the DSC HU/CM from its bracket.",
+      "Install in the reverse order of removal.",
+      "Fit the brake pipes (DSC HU/CM to brake pipe joint) to the DSC HU/CM using the alignment marks. Only snug them so they can still move, since fully torqued pipes make the unit hard to fit into the vehicle.",
+      "Port identification (Fig. 8): the four top ports are LF, RR, LR and RF. The master cylinder primary and secondary ports are on the side.",
+      "Fit the unit and tighten the mounting nut to 6-10 N·m {62-101 kgf·cm, 54-88 in·lbf}.",
+      "Align the marks and connect the brake pipes to the DSC HU/CM and the brake pipe joint. Tighten all flare nuts to 12.8-21.6 N·m {1.31-2.20 kgf·m, 9.5-15.9 ft·lbf} using SST 49 0259 770B.",
+      "Connect the DSC HU/CM connector and verify the lock lever is pushed fully in.",
+      "Perform the combined sensor initialization procedure.",
+      "Perform the steering angle sensor initialization procedure.",
+      "Perform the steering angle signal initialization procedure.",
+      "Retrieve DTCs with the M-MDS. If any DTC is present, perform the applicable DTC inspection."
+     ],
+     "cautions": [
+      "When replacing the unit with a new one, DSC configuration must be done before removal; otherwise DTC B2477 will be set.",
+      "The DSC may not work normally after the unit is replaced. Always perform the DSC HU/CM, combined sensor and steering angle sensor/signal initialization procedures after installation.",
+      "Do not drop the DSC HU/CM, as internal parts can be damaged. Replace the unit if it has taken an impact.",
+      "Tape the connector when removing the brake pipes to keep brake fluid out.",
+      "Only snug the HU/CM-to-joint brake pipes during the initial fit; fully torquing them first makes installation difficult."
+     ],
+     "notes": "Mark each brake pipe and the DSC HU/CM before removal and reinstall using the marks (see Fig. 8 port layout). The Fig. 5 legend labels item 6 'ABS HU/CM', which is the DSC HU/CM itself. Air bleeding of the brake system is not covered in this excerpt, but the brake lines are opened, so bleed per the brake system procedure."
+    },
+    "hash": "206f34c5c6225c5d"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "DSC Hu/Cm Removal/Installation",
+    "pageStart": 7,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• When replacing the DSC HU/CM with a new one, configuration procedure must be performed before removing the DSC HU/CM. If configuration is not completed before removing the DSC HU/CM, DTC B2477 will be detected.\n• The DSC may not function normally when the DSC HU/CM is replaced. After installation, always perform the initialization procedures for the DSC HU/CM, combined sensor and the steering angle sensor. (See COMBINED SENSOR INITIALIZATION PROCEDURE .) (See STEERING ANGLE SENSOR INITIALIZATION PROCEDURE .) (See STEERING ANGLE SIGNAL INITIALIZATION PROCEDURE .)\n• The internal parts of the DSC HU/CM could be damaged if dropped. Be careful not to drop the DSC HU/CM. Replace the DSC HU/CM if it is subjected to an impact.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform DSC configuration. (See DSC CONFIGURATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 5.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "After installation, perform the combined sensor initialization procedure. (See COMBINED SENSOR INITIALIZATION PROCEDURE .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After installation, perform the steering angle sensor initialization procedure. (See STEERING ANGLE SENSOR INITIALIZATION PROCEDURE .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "After installation, perform the steering angle signal initialization procedure. (See STEERING ANGLE SIGNAL INITIALIZATION PROCEDURE .)",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying DSC HU/CM With Torque Specifications",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "DSC HU/CM CONNECTOR REMOVAL NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the lock lever up in the direction of the arrow.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the connector toward the vehicle rear and remove it.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Lock Lever Position",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE REMOVAL NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place an alignment mark on the brake pipe and DSC HU/CM.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply protective tape to the connector to prevent brake fluid from entering.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the brake pipe.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Brake Pipe At DSC HU/CM",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE (DSC HU/CM-BRAKE PIPE JOINT) INSTALLATION NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align with the mark made before removing the brake pipe and temporarily install the brake pipe to the DSC HU/CM.",
+      "page": 10
+     },
+     {
+      "kind": "caution",
+      "text": "• If the brake pipe is tightened to the specified torque, it may be difficult to install it to the vehicle. Therefore, only temporarily tighten the brake pipe so that it can still be moved.",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE INSTALLATION NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the marks made before removal and install the brake pipe to the DSC HU/CM and brake pipe joint referring to the figure.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the brake pipe to the specified torque using the SST (49 0259 770B).",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying DSC HU/CM",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "DSC HU/CM CONNECTOR INSTALLATION NOTE",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "After connecting the connector, verify that the lock lever is completely pushed in.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Lock Lever Position",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying DSC HU/CM With Torque Specifications",
+      "page": 8
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Lock Lever Position",
+      "page": 9
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Brake Pipe At DSC HU/CM",
+      "page": 10
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying DSC HU/CM",
+      "page": 11
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Lock Lever Position",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Combined Sensor Initialization Procedure",
+      "slug": "combined-sensor-initialization-procedure"
+     },
+     {
+      "text": "Steering Angle Sensor Initialization Procedure",
+      "slug": "steering-angle-sensor-initialization-procedure"
+     },
+     {
+      "text": "Steering Angle Signal Initialization Procedure",
+      "slug": "steering-angle-signal-initialization-procedure"
+     },
+     {
+      "text": "DSC Configuration",
+      "slug": "dsc-configuration"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Brake pipe flare nuts (callout 2) at DSC HU/CM, brake pipe joint and connecting lines",
+      "nm": "12.8—21.6",
+      "kgf": "1.31—2.20 kgf·m",
+      "ftlbf": "9.5—15.9 ft·lbf",
+      "nmMin": 12.8,
+      "nmMax": 12.8,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Brake pipe flare nuts, DSC HU/CM to brake pipe joint (callout 5)",
+      "nm": "12.8—21.6",
+      "kgf": "1.31—2.20 kgf·m",
+      "ftlbf": "9.5—15.9 ft·lbf",
+      "nmMin": 12.8,
+      "nmMax": 12.8,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "DSC HU/CM mounting nut (callout 3)",
+      "nm": "6—10",
+      "kgf": "62—101 kgf·cm",
+      "inlbf": "54—88 in·lbf",
+      "nmMin": 6,
+      "nmMax": 6,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 5"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the DSC hydraulic unit/control module (DSC HU/CM) in the engine compartment, used when the unit is replaced or must come out. When fitting a new unit, DSC configuration must be done beforehand, and the combined sensor, steering angle sensor and steering angle signal must be initialized afterward.",
+     "removeFirst": [
+      "DSC configuration with M-MDS (required before removal when the DSC HU/CM will be replaced with a new one)"
+     ],
+     "specialTools": [
+      "SST 49 0259 770B (flare nut wrench, 10 mm [0.39 in] across flats) for brake pipe flare nuts",
+      "M-MDS (IDS laptop or PDS Pocket PC) on DLC-2 for DSC configuration and DTC check"
+     ],
+     "steps": [
+      "If replacing the unit, perform DSC configuration first: connect M-MDS to DLC-2 > Module Programming > Programmable Module Installation > ABS, then follow the on-screen directions.",
+      "Disconnect the DSC HU/CM connector: pull the lock lever up in the direction of the arrow, then pull the connector toward the vehicle rear.",
+      "Remove the brake pipes at the unit and at the joint, using SST 49 0259 770B on the flare nuts. Before removing each pipe, mark the pipe and DSC HU/CM for alignment and tape the connector so brake fluid cannot get in.",
+      "Remove the DSC HU/CM mounting nut.",
+      "Remove the DSC HU/CM together with its brake pipes.",
+      "Remove the brake pipes (DSC HU/CM to brake pipe joint) from the unit.",
+      "Remove the DSC HU/CM from its bracket.",
+      "Install in the reverse order of removal.",
+      "Fit the brake pipes (DSC HU/CM to brake pipe joint) to the DSC HU/CM using the alignment marks. Only snug them so they can still move, since fully torqued pipes make the unit hard to fit into the vehicle.",
+      "Port identification (Fig. 8): the four top ports are LF, RR, LR and RF. The master cylinder primary and secondary ports are on the side.",
+      "Fit the unit and tighten the mounting nut to 6-10 N·m {62-101 kgf·cm, 54-88 in·lbf}.",
+      "Align the marks and connect the brake pipes to the DSC HU/CM and the brake pipe joint. Tighten all flare nuts to 12.8-21.6 N·m {1.31-2.20 kgf·m, 9.5-15.9 ft·lbf} using SST 49 0259 770B.",
+      "Connect the DSC HU/CM connector and verify the lock lever is pushed fully in.",
+      "Perform the combined sensor initialization procedure.",
+      "Perform the steering angle sensor initialization procedure.",
+      "Perform the steering angle signal initialization procedure.",
+      "Retrieve DTCs with the M-MDS. If any DTC is present, perform the applicable DTC inspection."
+     ],
+     "cautions": [
+      "When replacing the unit with a new one, DSC configuration must be done before removal; otherwise DTC B2477 will be set.",
+      "The DSC may not work normally after the unit is replaced. Always perform the DSC HU/CM, combined sensor and steering angle sensor/signal initialization procedures after installation.",
+      "Do not drop the DSC HU/CM, as internal parts can be damaged. Replace the unit if it has taken an impact.",
+      "Tape the connector when removing the brake pipes to keep brake fluid out.",
+      "Only snug the HU/CM-to-joint brake pipes during the initial fit; fully torquing them first makes installation difficult."
+     ],
+     "notes": "Mark each brake pipe and the DSC HU/CM before removal and reinstall using the marks (see Fig. 8 port layout). The Fig. 5 legend labels item 6 'ABS HU/CM', which is the DSC HU/CM itself. Air bleeding of the brake system is not covered in this excerpt, but the brake lines are opened, so bleed per the brake system procedure."
+    },
+    "hash": "206f34c5c6225c5d"
+   }
+  }
+ },
+ {
+  "slug": "dsc-configuration",
+  "title": "DSC Configuration",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 4,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "DSC Configuration",
+    "pageStart": 12,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS to the DLC-2 connector.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select the \"Module Programming\".",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Programming\".",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Module Programming\".",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Then, select the \"Programmable Module Installation\" and \"ABS\" from the screen menu..",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Perform the configuration according to the directions on the screen.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Retrieve DTCs using the M-MDS, then verify if DTCs are present.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• If a DTC is present, perform the applicable DTC inspection. (See ON-BOARD DIAGNOSTIC (DYNAMIC STABILITY CONTROL SYSTEM) .)",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Locating DLC-2 Connector",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "Locating DLC-2 Connector",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "On-Board Diagnostic (Dynamic Stability Control System)"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Configures (programs) the DSC HU/CM (ABS/DSC module) with the M-MDS scan tool so the module matches the vehicle. Typically performed after the DSC HU/CM has been replaced.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System): IDS (laptop PC) or PDS (Pocket PC)"
+     ],
+     "steps": [
+      "Connect the M-MDS to the DLC-2 connector, located under the left side of the dash near the steering column.",
+      "After the vehicle is identified, select the module programming menu from the M-MDS initial screen. With the IDS (laptop), select \"Module Programming\". With the PDS (Pocket PC), select \"Programming\", then \"Module Programming\".",
+      "Select \"Programmable Module Installation\", then \"ABS\" from the screen menu.",
+      "Perform the configuration by following the on-screen directions.",
+      "Retrieve DTCs with the M-MDS and check whether any are present. If a DTC is present, perform the applicable DTC inspection (see ON-BOARD DIAGNOSTIC (DYNAMIC STABILITY CONTROL SYSTEM))."
+     ],
+     "cautions": [],
+     "notes": "In the M-MDS menu the DSC module is selected as \"ABS\". This procedure has no torque specifications."
+    },
+    "hash": "2462d20ce704ab84"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "DSC Configuration",
+    "pageStart": 12,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS to the DLC-2 connector.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select the \"Module Programming\".",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Programming\".",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Module Programming\".",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Then, select the \"Programmable Module Installation\" and \"ABS\" from the screen menu..",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Perform the configuration according to the directions on the screen.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Retrieve DTCs using the M-MDS, then verify if DTCs are present.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• If a DTC is present, perform the applicable DTC inspection. (See ON-BOARD DIAGNOSTIC (DYNAMIC STABILITY CONTROL SYSTEM) .)",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Locating DLC-2 Connector",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "Locating DLC-2 Connector",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "On-Board Diagnostic (Dynamic Stability Control System)"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Configures (programs) the DSC HU/CM (ABS/DSC module) with the M-MDS scan tool so the module matches the vehicle. Typically performed after the DSC HU/CM has been replaced.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System): IDS (laptop PC) or PDS (Pocket PC)"
+     ],
+     "steps": [
+      "Connect the M-MDS to the DLC-2 connector, located under the left side of the dash near the steering column.",
+      "After the vehicle is identified, select the module programming menu from the M-MDS initial screen. With the IDS (laptop), select \"Module Programming\". With the PDS (Pocket PC), select \"Programming\", then \"Module Programming\".",
+      "Select \"Programmable Module Installation\", then \"ABS\" from the screen menu.",
+      "Perform the configuration by following the on-screen directions.",
+      "Retrieve DTCs with the M-MDS and check whether any are present. If a DTC is present, perform the applicable DTC inspection (see ON-BOARD DIAGNOSTIC (DYNAMIC STABILITY CONTROL SYSTEM))."
+     ],
+     "cautions": [],
+     "notes": "In the M-MDS menu the DSC module is selected as \"ABS\". This procedure has no torque specifications."
+    },
+    "hash": "2462d20ce704ab84"
+   }
+  }
+ },
+ {
+  "slug": "dsc-hu-cm-inspection",
+  "title": "DSC Hu/Cm Inspection",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 5,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "DSC Hu/Cm Inspection",
+    "pageStart": 13,
+    "pageEnd": 18,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the DSC HU/CM connector. (See DSC HU/CM REMOVAL/INSTALLATION .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Attach the tester lead to the DSC HU/CM harness side connector, then inspect voltage, continuity or resistance according to the standard (reference value) on REFERENCE VALUE TABLE .",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "STANDARD (REFERENCE VALUE)",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying DSC HU/CM Connector Terminals",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "STANDARD REFERENCE VALUE TABLE",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Measured terminal Measured(measuredInspection item Terminal Signal name Connected toitemcondition) Standard(s)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness Ground (ABSA-groundContinuity A Ground point Continuity (A- motor) pointdetected ground point)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Power supply Under anyharness B(ABS motorBattery Voltage B+ condition (B- operation) battery)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Power supply Under anyharness C(solenoidBattery Voltage B+ condition (C- operation) battery)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Ground (DSCD-groundContinuityharness D Ground point Continuity system) pointdetected(D-ground point)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (E-LF E-LF ABS ABS LF wheel-LF ABSwheel-speed Continuitywheel- Espeed sensorwheel-speedContinuitysensor detectedspeed (ground)sensorconnector sensor terminal B connector terminal B)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (F-LF F-LF ABS ABS LF wheel-LF ABSwheel-speed Continuitywheel- Fspeed sensorwheel-speedContinuitysensor detectedspeed (single)sensorconnector sensor terminal A connector terminal A)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (G-LR G-LR ABS ABS LR wheel-LR ABSwheel-speed Continuitywheel- Gspeed sensorwheel-speedContinuitysensor detectedspeed (signal)sensorconnector sensor terminal A connector terminal A)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (H-LR H-LR ABS ABS LR wheel-LR ABSwheel-speed Continuitywheel- Hspeed sensorwheel-speedContinuitysensor detectedspeed (ground)sensorconnector sensor terminal B connector terminal B)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (I- I-RR ABSRR ABS RR ABSwheel-speedwheel- RR wheel-Continuity I wheel-speedContinuitysensorspeed speed (signal)detected sensorconnectorsensor terminal Aconnector",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "terminal A)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Ignitionharness (J- B+ Power supplyIgnitionswitch at ON ignition J Voltage (system)switch switch)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Ignition 1 V or less - switch is off.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "K - - - - - -",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness L-RR ABS(L-RR RR wheel-RR ABSwheel-speedABS Continuity Lspeed sensorwheel-speedContinuitysensorwheel- detected (ground)sensorconnectorspeed terminal Bsensor connector terminal",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "B)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (M-RF M-RF ABS ABS RF wheel-RF ABSwheel-speed Continuitywheel- Mspeed sensorwheel-speedContinuitysensor detectedspeed (signal)sensorconnector sensor terminal A connector terminal A)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring N-groundharness point (Brake(N-brake B+ pedalswitch) depressed)• Brake N Brake switch Brake switch Voltage switch",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "N-ground point (Brake 1 V or less - pedal not depressed)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (O-RF O-RF ABS ABS RF wheel-RF ABSwheel-speed Continuitywheel- Ospeed sensorwheel-speedContinuitysensor detectedspeed (ground)sensorconnector sensor terminal B connector terminal B)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness P-DSC OFF(P-DSC DSC OFFDSC OFFswitchContinuityOFF P Continuity switchswitch connectordetectedswitch terminal Aconnector",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "terminal A)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Q - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "R - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "S - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "T - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "U - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "V - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring W-DLC-2harness DLC-2Continuity W CAN_L Continuityterminal(W-DLC- (CAN_L) detected CAN_L2 terminal CAN_L)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring X-DLC-2harness DLC-2Continuity X CAN_H Continuityterminal(X-DLC-2 (CAN_H) detected CAN_Hterminal CAN_H)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness Y-combined(Y- Ground CombinedsensorContinuitycombined Y(combinedContinuity sensor connectordetectedsensor sensor) terminal Fconnector",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "terminal F)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Z - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness AA-combined(AA- Yaw rateCombinedsensorContinuitycombined AA Continuity (signal)sensor connectordetectedsensor terminal Bconnector",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "terminal B)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness AB-combined(AB- Yaw rate (testCombinedsensorContinuitycombined AB Continuity signal)sensor connectordetectedsensor terminal Cconnector",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "terminal C)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AC - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AD - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AE-combinedharness Yaw rate CombinedsensorContinuity(AE- AE(referenceContinuity sensor connectordetectedcombined signal) terminal Asensor connector terminal",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "A)",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AF - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AG - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AH - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness AI-combined(AI- Lateral-GCombinedsensorContinuitycombined AI Continuity (signal)sensor connectordetectedsensor terminal Dconnector",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "terminal D)",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AJ - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AK - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AL - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AM - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AN - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AO - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AP - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AQ - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AR - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AS - - - - - -",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "AT - - - - - -",
+      "page": 18
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying DSC HU/CM Connector Terminals",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "DSC Hu/Cm Removal/Installation",
+      "slug": "dsc-hu-cm-removal-installation"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical inspection of the DSC HU/CM wiring harness: with the module connector unplugged, measure voltage or continuity at the harness-side connector terminals and compare against the standard (reference value) table to locate wiring, power supply, ground, sensor, switch or CAN faults.",
+     "removeFirst": [
+      "Disconnect the DSC HU/CM connector (see DSC HU/CM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Circuit tester (DMM) for voltage/continuity checks"
+     ],
+     "steps": [
+      "Disconnect the DSC HU/CM connector (see DSC HU/CM REMOVAL/INSTALLATION).",
+      "Connect the negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF]).",
+      "Probe the DSC HU/CM harness-side connector (terminals A–AT, Fig. 11) and check voltage, continuity or resistance against the standard (reference value) table.",
+      "Power and ground: A (ABS motor ground) to ground point = continuity. B (ABS motor power) = B+ under any condition. C (solenoid power) = B+ under any condition. D (DSC system ground) to ground point = continuity.",
+      "Wheel-speed sensors, continuity to the sensor connector: E–LF terminal B, F–LF terminal A; G–LR terminal A, H–LR terminal B; I–RR terminal A, L–RR terminal B; M–RF terminal A, O–RF terminal B.",
+      "J (system power from ignition switch) = B+ with ignition ON and 1 V or less with ignition off.",
+      "N (brake switch) to ground = B+ with the brake pedal depressed and 1 V or less when released. If out of spec, inspect the harness and the brake switch.",
+      "P = continuity to DSC OFF switch connector terminal A.",
+      "CAN: W = continuity to DLC-2 CAN_L; X = continuity to DLC-2 CAN_H.",
+      "Combined sensor, continuity to the sensor connector: Y (ground) to terminal F; AA (yaw rate signal) to terminal B; AB (yaw rate test signal) to terminal C; AE (yaw rate reference) to terminal A; AI (lateral-G signal) to terminal D.",
+      "Unlisted terminals (K, Q–V, Z, AC, AD, AF–AH, AJ–AT) have no specification.",
+      "If any reading is out of standard, inspect and repair the wiring harness between the listed terminal and the connected component."
+     ],
+     "cautions": [],
+     "notes": "Probe the harness side only, with the DSC HU/CM unplugged. A failed continuity check points to the harness section named in the table's inspection-item column. If the DSC HU/CM is replaced as a result, the steering angle signal initialization procedure must be performed afterward."
+    },
+    "hash": "d2d9f8076264426c"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "DSC Hu/Cm Inspection",
+    "pageStart": 13,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the DSC HU/CM connector. (See DSC HU/CM REMOVAL/INSTALLATION .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Attach the tester lead to the DSC HU/CM harness side connector, then inspect voltage, continuity or resistance according to the standard (reference value) on REFERENCE VALUE TABLE .",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "STANDARD (REFERENCE VALUE)",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying DSC HU/CM Connector Terminals",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "STANDARD REFERENCE VALUE TABLE",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Measured terminal Measured(measuredInspection item Terminal Signal name Connected toitemcondition) Standard(s)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Ground (ABSContinuityharness A Ground point Continuity A-ground point motor) detected(A-ground point)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Power supply• Wiring Under any B(ABS motorBattery Voltage B+ harness (B- condition operation)battery)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Power supply• Wiring Under any C(solenoidBattery Voltage B+ harness (C- condition operation)battery)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Ground (DSCContinuityharness (D- D Ground point Continuity D-ground point system) detectedground",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "point)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (E- E-LF ABS LF ABS LF wheel-LF ABSwheel-speed Continuitywheel- Espeed sensorwheel-speedContinuitysensor detectedspeed (ground)sensorconnector sensor terminal B connector terminal B)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (F- F-LF ABS LF ABS LF wheel-LF ABSwheel-speed Continuitywheel- Fspeed sensorwheel-speedContinuitysensor detectedspeed (single)sensorconnector sensor terminal A connector terminal A)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring G-LR ABSharness (G-",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "LR wheel-LR ABSwheel-speedLR ABS Continuity Gspeed sensorwheel-speedContinuitysensorwheel- detected (signal)sensorconnectorspeed terminal Asensor connector terminal A)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (H- H-LR ABS LR ABS LR wheel-LR ABSwheel-speed Continuitywheel- Hspeed sensorwheel-speedContinuitysensor detectedspeed (ground)sensorconnector sensor terminal B connector terminal B)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (I- I-RR ABS RR ABS RR ABSwheel-speed RR wheel-Continuitywheel- I wheel-speedContinuitysensor speed (signal)detectedspeed sensorconnector sensor terminal A connector terminal A)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Ignition switchharness (J- B+ Power supplyIgnitionat ON ignition J Voltage (system)switch switch)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Ignition switch 1 V or less - is off.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "K - - - - - -",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (L- L-RR ABS RR ABS RR wheel-RR ABSwheel-speed Continuitywheel- Lspeed sensorwheel-speedContinuitysensor detectedspeed (ground)sensorconnector sensor terminal B connector terminal B)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (M- M-RF ABS RF ABS RF wheel-RF ABSwheel-speed Continuitywheel- Mspeed sensorwheel-speedContinuitysensor detectedspeed (signal)sensorconnector sensor terminal A connector terminal A)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring N-ground pointharness (N- (Brake pedalB+brake depressed)switch)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Brake switch",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "N Brake switch Brake switch VoltageN-ground point (Brake pedal1 V or less - not depressed)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (O- O-RF ABS RF ABS RF wheel-RF ABSwheel-speed Continuitywheel- Ospeed sensorwheel-speedContinuitysensor detectedspeed (ground)sensorconnector sensor terminal B connector terminal B)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring P-DSC OFFharness (P- DSC OFFDSC OFFswitchContinuityDSC OFF P Continuity switchswitch connectordetectedswitch terminal Aconnector",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "terminal A)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Q - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "R - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "S - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "T - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "U - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "V - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring W-DLC-2harness DLC-2Continuity W CAN_L Continuityterminal(W-DLC-2 (CAN_L) detected CAN_Lterminal CAN_L)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring X-DLC-2harness (X- DLC-2Continuity X CAN_H ContinuityterminalDLC-2 (CAN_H) detected CAN_Hterminal CAN_H)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Y-combinedharness (Y- Ground CombinedsensorContinuitycombined Y(combinedContinuity sensor connectordetectedsensor sensor) terminal Fconnector",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "terminal F)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Z - - - - - -",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "AA-combined(AA- Yaw rateCombinedsensorContinuitycombined AA Continuity (signal)sensor connectordetectedsensor terminal Bconnector terminal B)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness AB-combined (AB- Yaw rate (testCombinedsensorContinuity AB Continuitycombined signal)sensor connectordetected sensor terminal C connector terminal C)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AC - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AD - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness AE-combined Yaw rate(AE- CombinedsensorContinuity AE(referenceContinuitycombined sensor connectordetected signal)sensor terminal A connector terminal A)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AF - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AG - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AH - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness AI-combined (AI- Lateral-GCombinedsensorContinuity AI Continuitycombined (signal)sensor connectordetected sensor terminal D connector terminal D)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AJ - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AK - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AL - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AM - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AN - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AO - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AP - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AQ - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AR - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AS - - - - - -",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "AT - - - - - -",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying DSC HU/CM Connector Terminals",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "DSC Hu/Cm Removal/Installation",
+      "slug": "dsc-hu-cm-removal-installation"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the DSC HU/CM wiring harness from the harness-side connector, with the unit unplugged, by measuring voltage, continuity or resistance at each terminal against the Standard Reference Value Table. Use it to isolate wiring, power, ground, sensor-circuit, brake switch or CAN faults before condemning the DSC HU/CM.",
+     "removeFirst": [
+      "DSC HU/CM connector (disconnect per DSC HU/CM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Digital multimeter / circuit tester"
+     ],
+     "steps": [
+      "Disconnect the DSC HU/CM connector (see DSC HU/CM REMOVAL/INSTALLATION).",
+      "Reconnect the negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF]).",
+      "Probe the harness side of the DSC HU/CM connector (Fig. 11) and check each terminal against the reference table.",
+      "Power and ground checks: A (ABS motor ground) to ground = continuity. B (ABS motor power) = B+ under any condition. C (solenoid power) = B+ under any condition. D (DSC system ground) to ground = continuity.",
+      "Ignition and brake switch checks: J (system power, from ignition switch) = B+ with IG ON, 1 V or less with IG OFF. N (brake switch) to ground = B+ with pedal depressed, 1 V or less with pedal released.",
+      "Wheel-speed sensor circuits, continuity to the sensor connector: LF: F (signal) to terminal A, E (ground) to terminal B. LR: G (signal) to A, H (ground) to B. RR: I (signal) to A, L (ground) to B. RF: M (signal) to A, O (ground) to B.",
+      "DSC OFF switch circuit: P to DSC OFF switch connector terminal A = continuity.",
+      "CAN circuits: W to DLC-2 CAN_L = continuity. X to DLC-2 CAN_H = continuity.",
+      "Combined sensor circuits, continuity to the combined sensor connector: Y (ground) to F. AA (yaw rate signal) to B. AB (yaw rate test signal) to C. AE (yaw rate reference) to A. AI (lateral-G signal) to D.",
+      "If any value is out of standard, inspect the related wiring harness, or the brake switch for terminal N. Repair as needed."
+     ],
+     "cautions": [],
+     "notes": "Terminals K, Q, R, S, T, U, V, Z, AC, AD, AF, AG, AH and AJ through AT are not used. Terminals A–D are the large power/ground pins at the end of the connector. DLC-2 is under the dash to the left of the steering column (Fig. 10). The manual's table labels terminal F 'LF wheel-speed sensor (single)'; this is presumably a typo for signal."
+    },
+    "hash": "84b7a00daa6c3f48"
+   }
+  }
+ },
+ {
+  "slug": "steering-angle-signal-initialization-procedure",
+  "title": "Steering Angle Signal Initialization Procedure",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 6,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Steering Angle Signal Initialization Procedure",
+    "pageStart": 18,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• If the initialization procedure of the steering angle signal is not completed, the DSC will not operate properly and may cause an accident. Therefore, always perform initialization of the DSC HU/CM steering angle signal to ensure proper DSC operation when any of the following items are performed.\n• Steering angle sensor replacement\n• DSC HU/CM replacement",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the wheel alignment and inflation pressure.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, adjust the applicable part.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Park the vehicle on level ground.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch off.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Chassis\".",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"ABS/DSC\".",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select \"Sensor Initialization\".",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"All Tests and Calibrations\".",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Sensor Initialization\".",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Perform the initialization procedure according to the directions on the screen.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Drive the vehicle forward.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "After 5 min of driving, verify that the DSC system is normal.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Locating DLC-2 Connector",
+      "page": 19
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Locating DLC-2 Connector",
+      "page": 19
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Initializes (zero-sets) the steering angle signal stored in the DSC HU/CM using the M-MDS so the DSC knows the straight-ahead steering position. Required after replacing the steering angle sensor or the DSC HU/CM.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (IDS laptop PC or PDS Pocket PC) connected to DLC-2"
+     ],
+     "steps": [
+      "Inspect wheel alignment and tire inflation pressure; correct any malfunction before proceeding.",
+      "Park the vehicle on level ground.",
+      "Turn the ignition switch off.",
+      "Connect the M-MDS to the DLC-2 (under the dash, left of the steering column, Fig. 12).",
+      "After vehicle identification, navigate: IDS (laptop) - Chassis > ABS/DSC > Sensor Initialization; PDS (Pocket PC) - All Tests and Calibrations > Sensor Initialization.",
+      "Perform the initialization following the on-screen directions.",
+      "Drive the vehicle forward.",
+      "After 5 min of driving, verify the DSC system operates normally."
+     ],
+     "cautions": [
+      "If steering angle signal initialization is not completed, the DSC will not operate properly and may cause an accident. Always perform it after steering angle sensor replacement or DSC HU/CM replacement."
+     ],
+     "notes": "Alignment must be correct before initializing, since the straight-ahead reference depends on it. Confirm DSC normal operation after the 5-minute drive."
+    },
+    "hash": "5adc11da82850da8"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Steering Angle Signal Initialization Procedure",
+    "pageStart": 18,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• If the initialization procedure of the steering angle signal is not completed, the DSC will not operate properly and may cause an accident. Therefore, always perform initialization of the DSC HU/CM steering angle signal to ensure proper DSC operation when any of the following items are performed.\n• Steering angle sensor replacement\n• DSC HU/CM replacement",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the wheel alignment and inflation pressure.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, adjust the applicable part.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Park the vehicle on level ground.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch off.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Chassis\".",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"ABS/DSC\".",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select \"Sensor Initialization\".",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"All Tests and Calibrations\".",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Sensor Initialization\".",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Perform the initialization procedure according to the directions on the screen.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Drive the vehicle forward.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "After 5 min of driving, verify that the DSC system is normal.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Locating DLC-2 Connector",
+      "page": 19
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Locating DLC-2 Connector",
+      "page": 19
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Initializes (zero-sets) the steering angle signal stored in the DSC HU/CM using the M-MDS so the DSC knows the straight-ahead steering position. Required after replacing the steering angle sensor or the DSC HU/CM.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (IDS laptop PC or PDS Pocket PC) connected to DLC-2"
+     ],
+     "steps": [
+      "Inspect wheel alignment and tire inflation pressure; correct any malfunction before proceeding.",
+      "Park the vehicle on level ground.",
+      "Turn the ignition switch off.",
+      "Connect the M-MDS to the DLC-2 (under the dash, left of the steering column, Fig. 12).",
+      "After vehicle identification, navigate: IDS (laptop) - Chassis > ABS/DSC > Sensor Initialization; PDS (Pocket PC) - All Tests and Calibrations > Sensor Initialization.",
+      "Perform the initialization following the on-screen directions.",
+      "Drive the vehicle forward.",
+      "After 5 min of driving, verify the DSC system operates normally."
+     ],
+     "cautions": [
+      "If steering angle signal initialization is not completed, the DSC will not operate properly and may cause an accident. Always perform it after steering angle sensor replacement or DSC HU/CM replacement."
+     ],
+     "notes": "Alignment must be correct before initializing, since the straight-ahead reference depends on it. Confirm DSC normal operation after the 5-minute drive."
+    },
+    "hash": "5adc11da82850da8"
+   }
+  }
+ },
+ {
+  "slug": "front-abs-wheel-speed-sensor-removal-installation-dsc",
+  "title": "Front ABS Wheel-Speed Sensor Removal/Installation",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 7,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Front ABS Wheel-Speed Sensor Removal/Installation",
+    "pageStart": 19,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove or install the front ABS wheel-speed sensor in the same order of vehicles with ABS. (See FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION .)",
+      "page": 19
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Front ABS Wheel-Speed Sensor Removal/Installation",
+      "slug": "front-abs-wheel-speed-sensor-removal-installation-dsc"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal/installation of the front ABS wheel-speed sensor on DSC-equipped vehicles. The DSC section gives no separate procedure; the sensor is removed and installed exactly as on ABS-only vehicles, per the ABS section's FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove and install the front ABS wheel-speed sensor in the same order as on vehicles with ABS (see FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION in the ABS section)."
+     ],
+     "cautions": [],
+     "notes": "This DSC-section entry is only a cross-reference. Take the actual steps and torque values from the ABS section's front wheel-speed sensor removal/installation procedure. No torques are given in this excerpt."
+    },
+    "hash": "3d674224f4c2a083"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Front ABS Wheel-Speed Sensor Removal/Installation",
+    "pageStart": 19,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove or install the front ABS wheel-speed sensor in the same order of vehicles with ABS. (See FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION .)",
+      "page": 19
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Front ABS Wheel-Speed Sensor Removal/Installation",
+      "slug": "front-abs-wheel-speed-sensor-removal-installation-dsc"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal/installation of the front ABS wheel-speed sensor on DSC-equipped vehicles. The DSC section gives no separate procedure; the sensor is removed and installed exactly as on ABS-only vehicles, per the ABS section's FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove and install the front ABS wheel-speed sensor in the same order as on vehicles with ABS (see FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION in the ABS section)."
+     ],
+     "cautions": [],
+     "notes": "This DSC-section entry is only a cross-reference. Take the actual steps and torque values from the ABS section's front wheel-speed sensor removal/installation procedure. No torques are given in this excerpt."
+    },
+    "hash": "3d674224f4c2a083"
+   }
+  }
+ },
+ {
+  "slug": "front-abs-wheel-speed-sensor-inspection-dsc",
+  "title": "Front ABS Wheel-Speed Sensor Inspection",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 8,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Front ABS Wheel-Speed Sensor Inspection",
+    "pageStart": 19,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the front ABS wheel-speed sensor in the same order of vehicles with ABS. (See FRONT ABS WHEEL-SPEED SENSOR INSPECTION .)",
+      "page": 20
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Front ABS Wheel-Speed Sensor Inspection",
+      "slug": "front-abs-wheel-speed-sensor-inspection-dsc"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the front ABS wheel-speed sensor on DSC-equipped vehicles. The DSC section gives no separate procedure; it refers to the front ABS wheel-speed sensor inspection for ABS-equipped vehicles, which is done the same way.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect the front ABS wheel-speed sensor using the same procedure as for ABS-equipped vehicles (see FRONT ABS WHEEL-SPEED SENSOR INSPECTION in the ABS section)."
+     ],
+     "cautions": [],
+     "notes": "This excerpt contains only the cross-reference. Inspection specifications and steps are in the ABS section's FRONT ABS WHEEL-SPEED SENSOR INSPECTION procedure."
+    },
+    "hash": "687db73f3b15128a"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Front ABS Wheel-Speed Sensor Inspection",
+    "pageStart": 19,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the front ABS wheel-speed sensor in the same order of vehicles with ABS. (See FRONT ABS WHEEL-SPEED SENSOR INSPECTION .)",
+      "page": 19
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Front ABS Wheel-Speed Sensor Inspection",
+      "slug": "front-abs-wheel-speed-sensor-inspection-dsc"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the front ABS wheel-speed sensor on DSC-equipped vehicles. The DSC section gives no separate procedure; it refers to the front ABS wheel-speed sensor inspection for ABS-equipped vehicles, which is done the same way.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect the front ABS wheel-speed sensor using the same procedure as for ABS-equipped vehicles (see FRONT ABS WHEEL-SPEED SENSOR INSPECTION in the ABS section)."
+     ],
+     "cautions": [],
+     "notes": "This excerpt contains only the cross-reference. Inspection specifications and steps are in the ABS section's FRONT ABS WHEEL-SPEED SENSOR INSPECTION procedure."
+    },
+    "hash": "687db73f3b15128a"
+   }
+  }
+ },
+ {
+  "slug": "rear-abs-wheel-speed-sensor-removal-installation-dsc",
+  "title": "Rear ABS Wheel-Speed Sensor Removal/Installation",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 9,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Rear ABS Wheel-Speed Sensor Removal/Installation",
+    "pageStart": 20,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove or install the rear ABS wheel-speed sensor in the same order of vehicles with ABS. (See REAR ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION .)",
+      "page": 20
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Rear ABS Wheel-Speed Sensor Removal/Installation",
+      "slug": "rear-abs-wheel-speed-sensor-removal-installation-dsc"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the rear ABS wheel-speed sensor on DSC-equipped vehicles. The DSC manual gives no separate steps; the job is done exactly as on ABS-only vehicles, so follow REAR ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION in the ABS section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove and install the rear ABS wheel-speed sensor using the same procedure as for vehicles with ABS (see REAR ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION in the ABS section)."
+     ],
+     "cautions": [],
+     "notes": "This DSC section is only a cross-reference. Get the removal order, cautions and torque values from the ABS-section procedure. None are printed here."
+    },
+    "hash": "92fae8a0a1ae1cbf"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Rear ABS Wheel-Speed Sensor Removal/Installation",
+    "pageStart": 19,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove or install the rear ABS wheel-speed sensor in the same order of vehicles with ABS. (See REAR ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION .)",
+      "page": 19
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Rear ABS Wheel-Speed Sensor Removal/Installation",
+      "slug": "rear-abs-wheel-speed-sensor-removal-installation-dsc"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the rear ABS wheel-speed sensor on DSC-equipped vehicles. The DSC manual gives no separate steps; the job is done exactly as on ABS-only vehicles, so follow REAR ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION in the ABS section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove and install the rear ABS wheel-speed sensor using the same procedure as for vehicles with ABS (see REAR ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION in the ABS section)."
+     ],
+     "cautions": [],
+     "notes": "This DSC section is only a cross-reference. Get the removal order, cautions and torque values from the ABS-section procedure. None are printed here."
+    },
+    "hash": "92fae8a0a1ae1cbf"
+   }
+  }
+ },
+ {
+  "slug": "rear-abs-wheel-speed-sensor-inspection-dsc",
+  "title": "Rear ABS Wheel-Speed Sensor Inspection",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 10,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Rear ABS Wheel-Speed Sensor Inspection",
+    "pageStart": 20,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the rear ABS wheel-speed sensor in the same order of vehicles with ABS. (See REAR ABS WHEEL-SPEED SENSOR INSPECTION .)",
+      "page": 20
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Rear ABS Wheel-Speed Sensor Inspection",
+      "slug": "rear-abs-wheel-speed-sensor-inspection-dsc"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the rear ABS wheel-speed sensor on DSC-equipped vehicles. The manual gives no separate procedure here; it refers you to the ABS-vehicle procedure, which is the same.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect the rear ABS wheel-speed sensor in the same order as for vehicles with ABS. See REAR ABS WHEEL-SPEED SENSOR INSPECTION in the ABS section."
+     ],
+     "cautions": [],
+     "notes": "This is a cross-reference only. The actual inspection steps and values are in the ABS section's REAR ABS WHEEL-SPEED SENSOR INSPECTION procedure."
+    },
+    "hash": "d8d594a01342ea68"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Rear ABS Wheel-Speed Sensor Inspection",
+    "pageStart": 19,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the rear ABS wheel-speed sensor in the same order of vehicles with ABS. (See REAR ABS WHEEL-SPEED SENSOR INSPECTION .)",
+      "page": 19
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Rear ABS Wheel-Speed Sensor Inspection",
+      "slug": "rear-abs-wheel-speed-sensor-inspection-dsc"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the rear ABS wheel-speed sensor on DSC-equipped vehicles. The manual gives no separate procedure here; it refers you to the ABS-vehicle procedure, which is the same.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect the rear ABS wheel-speed sensor in the same order as for vehicles with ABS. See REAR ABS WHEEL-SPEED SENSOR INSPECTION in the ABS section."
+     ],
+     "cautions": [],
+     "notes": "This is a cross-reference only. The actual inspection steps and values are in the ABS section's REAR ABS WHEEL-SPEED SENSOR INSPECTION procedure."
+    },
+    "hash": "d8d594a01342ea68"
+   }
+  }
+ },
+ {
+  "slug": "combined-sensor-removal-installation",
+  "title": "Combined Sensor Removal/Installation",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 11,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Combined Sensor Removal/Installation",
+    "pageStart": 20,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• The internal parts of the combined sensor could be damaged if dropped. Be careful not to drop the combined sensor. Replace the combined sensor if it is subjected to an impact. Also, do not use an impact wrench or other similar air tools when removing/installing the sensor.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the console. (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 13 .",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Combined Sensor (With Torque Specifications)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "After installation, perform the combined sensor initialization procedure. (See COMBINED SENSOR INITIALIZATION PROCEDURE .)",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Combined Sensor (With Torque Specifications)",
+      "page": 21
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Combined Sensor Initialization Procedure",
+      "slug": "combined-sensor-initialization-procedure"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Combined sensor mounting nuts",
+      "nm": "7.8-12.8",
+      "kgf": "80-130 kgf·cm",
+      "inlbf": "70-113 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 12.8,
+      "source": "figure",
+      "page": 21,
+      "figure": "Fig. 13"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the DSC combined sensor (yaw rate/lateral G sensor) mounted on a bracket under the center console. Required when replacing the sensor or bracket; the sensor must be initialized afterward.",
+     "removeFirst": [
+      "Console (see CONSOLE REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the console.",
+      "Disconnect the combined sensor connector.",
+      "Remove the two nuts securing the combined sensor.",
+      "Remove the combined sensor, handling it carefully (do not drop).",
+      "Remove the bracket if necessary.",
+      "Install in the reverse order of removal; tighten combined sensor nuts to 7.8-12.8 N·m {80-130 kgf·cm, 70-113 in·lbf} by hand (no impact/air tools).",
+      "After installation, perform the combined sensor initialization procedure (see COMBINED SENSOR INITIALIZATION PROCEDURE)."
+     ],
+     "cautions": [
+      "Combined sensor internals can be damaged if dropped; do not drop it. Replace the sensor if it has been subjected to an impact.",
+      "Do not use an impact wrench or similar air tools when removing/installing the sensor."
+     ],
+     "notes": "Combined sensor initialization is mandatory after installation."
+    },
+    "hash": "bf5398e361a0163d"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Combined Sensor Removal/Installation",
+    "pageStart": 20,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• The internal parts of the combined sensor could be damaged if dropped. Be careful not to drop the combined sensor. Replace the combined sensor if it is subjected to an impact. Also, do not use an impact wrench or other similar air tools when removing/installing the sensor.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the console. (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 13 .",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Combined Sensor (With Torque Specifications)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "After installation, perform the combined sensor initialization procedure. (See COMBINED SENSOR INITIALIZATION PROCEDURE .)",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Combined Sensor (With Torque Specifications)",
+      "page": 21
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Combined Sensor Initialization Procedure",
+      "slug": "combined-sensor-initialization-procedure"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Combined sensor mounting nuts",
+      "nm": "7.8-12.8",
+      "kgf": "80-130 kgf·cm",
+      "inlbf": "70-113 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 12.8,
+      "source": "figure",
+      "page": 21,
+      "figure": "Fig. 13"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the DSC combined sensor (yaw rate/lateral G sensor) mounted on a bracket under the center console. Required when replacing the sensor or bracket; the sensor must be initialized afterward.",
+     "removeFirst": [
+      "Console (see CONSOLE REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the console.",
+      "Disconnect the combined sensor connector.",
+      "Remove the two nuts securing the combined sensor.",
+      "Remove the combined sensor, handling it carefully (do not drop).",
+      "Remove the bracket if necessary.",
+      "Install in the reverse order of removal; tighten combined sensor nuts to 7.8-12.8 N·m {80-130 kgf·cm, 70-113 in·lbf} by hand (no impact/air tools).",
+      "After installation, perform the combined sensor initialization procedure (see COMBINED SENSOR INITIALIZATION PROCEDURE)."
+     ],
+     "cautions": [
+      "Combined sensor internals can be damaged if dropped; do not drop it. Replace the sensor if it has been subjected to an impact.",
+      "Do not use an impact wrench or similar air tools when removing/installing the sensor."
+     ],
+     "notes": "Combined sensor initialization is mandatory after installation."
+    },
+    "hash": "bf5398e361a0163d"
+   }
+  }
+ },
+ {
+  "slug": "combined-sensor-inspection",
+  "title": "Combined Sensor Inspection",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 12,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Combined Sensor Inspection",
+    "pageStart": 21,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch off.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select the following PIDs, then inspect the lateral acceleration speed and the yaw rate.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• LAT_ACCL: (lateral acceleration speed)",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• YAW_RATE: (yaw rate)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lateral acceleration speed inspection",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Locating DLC-2 Connector",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the LAT_ACCL change when the combined sensor is tilted to the left and right.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the combined sensor.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "When the sensor is tilted to the right (A):",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "LAT_ACCL changes negatively.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "When the sensor is tilted to the left (B):",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "LAT_ACCL changes positively.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Tilting Combined Sensor Left And Right",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Yaw rate inspection",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the YAW_RATE change when the combined sensor is rotated to the left and right.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the combined sensor.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "When the sensor is rotated to the right (A):",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "YAW_RATE changes negatively.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "When the sensor is rotated to the left (B):",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "YAW RATE changes positively.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Tilting Combined Sensor Left And Right",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Locating DLC-2 Connector",
+      "page": 22
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Tilting Combined Sensor Left And Right",
+      "page": 23
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Tilting Combined Sensor Left And Right",
+      "page": 24
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the DSC combined sensor (lateral acceleration and yaw rate) using the M-MDS. You tilt and rotate the sensor and confirm that the LAT_ACCL and YAW_RATE PIDs change in the correct direction. Use it when diagnosing DSC faults that point to the combined sensor.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected at DLC-2"
+     ],
+     "steps": [
+      "Turn the ignition switch off.",
+      "Connect the M-MDS to the DLC-2, which is under the dash on the driver's side lower panel.",
+      "Select the PIDs LAT_ACCL (lateral acceleration) and YAW_RATE.",
+      "Lateral acceleration check (Fig. 15): tilt the combined sensor to the right (A); LAT_ACCL should change negatively. Tilt it to the left (B); LAT_ACCL should change positively.",
+      "Yaw rate check (Fig. 16): rotate the combined sensor to the right (A); YAW_RATE should change negatively. Rotate it to the left (B); YAW_RATE should change positively.",
+      "If either reading does not change as specified, replace the combined sensor."
+     ],
+     "cautions": [],
+     "notes": "Left and right are referenced to the VEHICLE FRONT arrow in the figures; the connector end faces the front of the vehicle. Fig. 16 is captioned 'Tilting' but it shows rotation about the vertical axis for the yaw check. The sensor has to be moved by hand while still connected; the manual gives no further detail on freeing it from its mount. If the combined sensor is replaced or reinstalled, perform the Combined Sensor Initialization Procedure."
+    },
+    "hash": "a336ef65f8a8f58a"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Combined Sensor Inspection",
+    "pageStart": 21,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch off.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select the following PIDs, then inspect the lateral acceleration speed and the yaw rate.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• LAT_ACCL: (lateral acceleration speed)",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• YAW_RATE: (yaw rate)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lateral acceleration speed inspection",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Locating DLC-2 Connector",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the LAT_ACCL change when the combined sensor is tilted to the left and right.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the combined sensor.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "When the sensor is tilted to the right (A):",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "LAT_ACCL changes negatively.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "When the sensor is tilted to the left (B):",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "LAT_ACCL changes positively.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Tilting Combined Sensor Left & Right",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Yaw rate inspection",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the YAW_RATE change when the combined sensor is rotated to the left and right.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the combined sensor.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "When the sensor is rotated to the right (A):",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "YAW_RATE changes negatively.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "When the sensor is rotated to the left (B):",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "YAW RATE changes positively.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Tilting Combined Sensor Left & Right",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Locating DLC-2 Connector",
+      "page": 22
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Tilting Combined Sensor Left & Right",
+      "page": 23
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Tilting Combined Sensor Left & Right",
+      "page": 24
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Live-data check of the DSC combined sensor (lateral G and yaw rate sensor) using the M-MDS. You tilt and rotate the sensor and watch the LAT_ACCL and YAW_RATE PIDs to confirm the outputs change in the correct direction. Use it to diagnose DSC faults or to confirm the sensor works before replacing it.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2"
+     ],
+     "steps": [
+      "Turn the ignition switch off.",
+      "Connect the M-MDS to the DLC-2, located under the dash at the lower left of the steering column area.",
+      "Select PIDs LAT_ACCL (lateral acceleration) and YAW_RATE (yaw rate).",
+      "Lateral acceleration check: tilt the combined sensor to the right (A). LAT_ACCL should change negatively. Tilt it to the left (B). LAT_ACCL should change positively. If the reading does not respond this way, replace the combined sensor.",
+      "Yaw rate check: rotate the combined sensor to the right (A) about its vertical axis. YAW_RATE should change negatively. Rotate it to the left (B). YAW_RATE should change positively. If the reading does not respond this way, replace the combined sensor."
+     ],
+     "cautions": [],
+     "notes": "Tilt and rotation directions are referenced to the sensor connector facing vehicle front (Figs. 15 and 16). If the combined sensor is removed or replaced, perform the Combined Sensor Initialization Procedure afterward, or the DSC will not operate."
+    },
+    "hash": "6add9f40b69b8ea9"
+   }
+  }
+ },
+ {
+  "slug": "combined-sensor-initialization-procedure",
+  "title": "Combined Sensor Initialization Procedure",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 13,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Combined Sensor Initialization Procedure",
+    "pageStart": 24,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Unless the initialization procedure of the combined sensor is completed, the DSC will not operate, causing an unexpected accident. Therefore, always perform the initialization procedure to ensure DSC operation if the combined sensor and DSC HU/CM have been removed or replaced.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the wheel alignment and inflation pressure.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, adjust the applicable part.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Park the vehicle on level ground.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch off.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Locating DLC-2 Connector",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Chassis\".",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"ABS/DSC\".",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select \"Sensor Initialization\".",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"All Tests and Calibrations\".",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Sensor Initialization\".",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Drive the vehicle forward.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "After 5 min of driving, verify that the DSC system is normal.",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Locating DLC-2 Connector",
+      "page": 25
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Initializes (zero-point calibrates) the DSC combined sensor (yaw rate/lateral G sensor) using the M-MDS. Required whenever the combined sensor or the DSC HU/CM has been removed or replaced; DSC will not operate until it is done.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (IDS laptop PC or PDS Pocket PC) connected to DLC-2"
+     ],
+     "steps": [
+      "Inspect wheel alignment and tire inflation pressure; correct any malfunction before proceeding.",
+      "Park the vehicle on level ground.",
+      "Turn the ignition switch off.",
+      "Connect the M-MDS to the DLC-2 (under the dash, left of the steering column).",
+      "After vehicle identification, select from the M-MDS initial screen: IDS (laptop) - \"Chassis\" > \"ABS/DSC\" > \"Sensor Initialization\"; PDS (Pocket PC) - \"All Tests and Calibrations\" > \"Sensor Initialization\".",
+      "Drive the vehicle forward.",
+      "After 5 min of driving, verify that the DSC system operates normally."
+     ],
+     "cautions": [
+      "If the combined sensor initialization is not completed, DSC will not operate, which can lead to an unexpected accident. Always perform initialization after removing or replacing the combined sensor or the DSC HU/CM."
+     ],
+     "notes": "Vehicle must be on level ground with correct alignment and tire pressures, or the sensor zero point will be wrong."
+    },
+    "hash": "84d4e898782d772a"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Combined Sensor Initialization Procedure",
+    "pageStart": 24,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Unless the initialization procedure of the combined sensor is completed, the DSC will not operate, causing an unexpected accident. Therefore, always perform the initialization procedure to ensure DSC operation if the combined sensor and DSC HU/CM have been removed or replaced.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the wheel alignment and inflation pressure.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, adjust the applicable part.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Park the vehicle on level ground.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch off.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Locating DLC-2 Connector",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Chassis\".",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"ABS/DSC\".",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select \"Sensor Initialization\".",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"All Tests and Calibrations\".",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Sensor Initialization\".",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Drive the vehicle forward.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "After 5 min of driving, verify that the DSC system is normal.",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Locating DLC-2 Connector",
+      "page": 25
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Initializes (zero-point calibrates) the DSC combined sensor (yaw rate/lateral G sensor) using the M-MDS. Required whenever the combined sensor or the DSC HU/CM has been removed or replaced; DSC will not operate until it is done.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (IDS laptop PC or PDS Pocket PC) connected to DLC-2"
+     ],
+     "steps": [
+      "Inspect wheel alignment and tire inflation pressure; correct any malfunction before proceeding.",
+      "Park the vehicle on level ground.",
+      "Turn the ignition switch off.",
+      "Connect the M-MDS to the DLC-2 (under the dash, left of the steering column).",
+      "After vehicle identification, select from the M-MDS initial screen: IDS (laptop) - \"Chassis\" > \"ABS/DSC\" > \"Sensor Initialization\"; PDS (Pocket PC) - \"All Tests and Calibrations\" > \"Sensor Initialization\".",
+      "Drive the vehicle forward.",
+      "After 5 min of driving, verify that the DSC system operates normally."
+     ],
+     "cautions": [
+      "If the combined sensor initialization is not completed, DSC will not operate, which can lead to an unexpected accident. Always perform initialization after removing or replacing the combined sensor or the DSC HU/CM."
+     ],
+     "notes": "Vehicle must be on level ground with correct alignment and tire pressures, or the sensor zero point will be wrong."
+    },
+    "hash": "84d4e898782d772a"
+   }
+  }
+ },
+ {
+  "slug": "brake-fluid-pressure-sensor-inspection",
+  "title": "Brake Fluid Pressure Sensor Inspection",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 14,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Brake Fluid Pressure Sensor Inspection",
+    "pageStart": 25,
+    "pageEnd": 27,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch off.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the SSTs to the master cylinder.",
+      "page": 25
+     },
+     {
+      "kind": "note",
+      "text": "• Install the SST (49 N043 001) to the master cylinder using a commercially available flare nut wrench.\n• Flare nut across flat: 12 mm {0.47 in}",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Bleed the air from the SSTs and the brake line. (Bleed air from the SSTs through air bleeding valve A.)",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Installing SSTs To Master Cylinder",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Select the MCYLI P PID.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Start the engine.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Depress the brake pedal, and confirm that the fluid pressure value of the SST (Gauge) and the value shown on the M-MDS are equal.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• If the fluid pressures are different, replace the DSC HU/CM.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Locating DLC-2 Connector",
+      "page": 27
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 18",
+      "caption": "Installing SSTs To Master Cylinder",
+      "page": 26
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Locating DLC-2 Connector",
+      "page": 27
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the DSC brake fluid pressure sensor (built into the DSC HU/CM) by comparing a master-cylinder pressure gauge reading against the MCYLI P PID on the M-MDS. If the two readings differ, the DSC HU/CM is replaced.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 N043 001 (adapter fitted at master cylinder outlet)",
+      "SST 49 U043 006 (pipe/hose to adapter)",
+      "SST 49 U043 005 (hose)",
+      "SST 49 U043 004A (pressure gauge, with air bleeding valve A)",
+      "M-MDS (IDS laptop or PDS pocket PC) connected to DLC-2",
+      "Commercially available flare nut wrench, 12 mm {0.47 in} across flats"
+     ],
+     "steps": [
+      "Turn the ignition switch off.",
+      "Install the SSTs (49 N043 001, 49 U043 006, 49 U043 005, 49 U043 004A gauge) to the master cylinder. Fit 49 N043 001 using a 12 mm flare nut wrench.",
+      "Bleed air from the SSTs and the brake line. Bleed the SSTs through air bleeding valve A at the gauge.",
+      "Connect the M-MDS to the DLC-2 under the left side of the dash.",
+      "Select the MCYLI P PID.",
+      "Start the engine.",
+      "Depress the brake pedal and confirm that the SST gauge pressure and the M-MDS MCYLI P value are equal.",
+      "If the pressures are different, replace the DSC HU/CM."
+     ],
+     "cautions": [
+      "Bleed all air from the SSTs and brake line before taking readings, or the gauge will read incorrectly.",
+      "Use a flare nut wrench (12 mm) on the brake line fittings to avoid rounding the flare nuts."
+     ],
+     "notes": "The pressure sensor is integral to the DSC HU/CM and is not serviced separately. After removing the SSTs, reconnect the brake line and bleed the brake system. The excerpt gives no torque for the brake line flare nut at the master cylinder; refer to the master cylinder or brake line section."
+    },
+    "hash": "8256b316f8025382"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Brake Fluid Pressure Sensor Inspection",
+    "pageStart": 25,
+    "pageEnd": 27,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch off.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the SSTs to the master cylinder.",
+      "page": 25
+     },
+     {
+      "kind": "note",
+      "text": "• Install the SST (49 N043 001) to the master cylinder using a commercially available flare nut wrench.\n• Flare nut across flat: 12 mm {0.47 in}",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Bleed the air from the SSTs and the brake line. (Bleed air from the SSTs through air bleeding valve A.)",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Installing SSTs To Master Cylinder",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Select the MCYLI P PID.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Start the engine.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Depress the brake pedal, and confirm that the fluid pressure value of the SST (Gauge) and the value shown on the M-MDS are equal.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• If the fluid pressures are different, replace the DSC HU/CM.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Locating DLC-2 Connector",
+      "page": 27
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 18",
+      "caption": "Installing SSTs To Master Cylinder",
+      "page": 26
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Locating DLC-2 Connector",
+      "page": 27
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the DSC brake fluid pressure sensor (built into the DSC HU/CM) by comparing a master-cylinder pressure gauge reading against the MCYLI P PID on the M-MDS. If the two readings differ, the DSC HU/CM is replaced.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 N043 001 (adapter fitted at master cylinder outlet)",
+      "SST 49 U043 006 (pipe/hose to adapter)",
+      "SST 49 U043 005 (hose)",
+      "SST 49 U043 004A (pressure gauge, with air bleeding valve A)",
+      "M-MDS (IDS laptop or PDS pocket PC) connected to DLC-2",
+      "Commercially available flare nut wrench, 12 mm {0.47 in} across flats"
+     ],
+     "steps": [
+      "Turn the ignition switch off.",
+      "Install the SSTs (49 N043 001, 49 U043 006, 49 U043 005, 49 U043 004A gauge) to the master cylinder. Fit 49 N043 001 using a 12 mm flare nut wrench.",
+      "Bleed air from the SSTs and the brake line. Bleed the SSTs through air bleeding valve A at the gauge.",
+      "Connect the M-MDS to the DLC-2 under the left side of the dash.",
+      "Select the MCYLI P PID.",
+      "Start the engine.",
+      "Depress the brake pedal and confirm that the SST gauge pressure and the M-MDS MCYLI P value are equal.",
+      "If the pressures are different, replace the DSC HU/CM."
+     ],
+     "cautions": [
+      "Bleed all air from the SSTs and brake line before taking readings, or the gauge will read incorrectly.",
+      "Use a flare nut wrench (12 mm) on the brake line fittings to avoid rounding the flare nuts."
+     ],
+     "notes": "The pressure sensor is integral to the DSC HU/CM and is not serviced separately. After removing the SSTs, reconnect the brake line and bleed the brake system. The excerpt gives no torque for the brake line flare nut at the master cylinder; refer to the master cylinder or brake line section."
+    },
+    "hash": "8256b316f8025382"
+   }
+  }
+ },
+ {
+  "slug": "steering-angle-sensor-removal-installation",
+  "title": "Steering Angle Sensor Removal/Installation",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 15,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Steering Angle Sensor Removal/Installation",
+    "pageStart": 27,
+    "pageEnd": 27,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• The steering angle sensor is integrated into the combination switch to ensure sensor performance. Replace the steering angle sensor and combination switch as a single unit. (See COMBINATION SWITCH REMOVAL/INSTALLATION .)",
+      "page": 27
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Combination Switch Removal/Installation",
+      "slug": "combination-switch-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "The steering angle sensor for the DSC system is built into the combination switch and cannot be removed or replaced separately. This section holds no removal steps of its own. It directs you to replace the sensor and the combination switch together as one unit, using the Combination Switch Removal/Installation procedure.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Replace the steering angle sensor and combination switch as a single unit. Follow COMBINATION SWITCH REMOVAL/INSTALLATION."
+     ],
+     "cautions": [],
+     "notes": "The steering angle sensor is integrated into the combination switch to ensure sensor performance, so it is not serviced separately. No torque values or separate steps are given in this section."
+    },
+    "hash": "218d3fcbd8f333ae"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Steering Angle Sensor Removal/Installation",
+    "pageStart": 27,
+    "pageEnd": 27,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• The steering angle sensor is integrated into the combination switch to ensure sensor performance. Replace the steering angle sensor and combination switch as a single unit. (See COMBINATION SWITCH REMOVAL/INSTALLATION .)",
+      "page": 27
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Combination Switch Removal/Installation",
+      "slug": "combination-switch-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "The steering angle sensor for the DSC system is built into the combination switch and cannot be removed or replaced separately. This section holds no removal steps of its own. It directs you to replace the sensor and the combination switch together as one unit, using the Combination Switch Removal/Installation procedure.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Replace the steering angle sensor and combination switch as a single unit. Follow COMBINATION SWITCH REMOVAL/INSTALLATION."
+     ],
+     "cautions": [],
+     "notes": "The steering angle sensor is integrated into the combination switch to ensure sensor performance, so it is not serviced separately. No torque values or separate steps are given in this section."
+    },
+    "hash": "218d3fcbd8f333ae"
+   }
+  }
+ },
+ {
+  "slug": "steering-angle-sensor-inspection",
+  "title": "Steering Angle Sensor Inspection",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 16,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Steering Angle Sensor Inspection",
+    "pageStart": 27,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the column cover. (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the voltage between steering angle sensor terminal B and ground.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, inspect the wiring harness between steering angle sensor terminal B and battery, then repair or replace if necessary.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Standard voltage",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "B+",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Identifying Steering Angle Sensor Connector Terminals",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch to the ON position, then measure the voltage between steering angle sensor terminal A and ground.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, inspect the wiring harness between steering angle sensor terminal A and ignition switch, then repair or replace if necessary.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Standard voltage",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "B+",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the voltage between steering angle sensor terminal H and the ground.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, inspect the wiring harness between steering angle sensor terminal H and ground point, then repair or replace if necessary.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Standard voltage",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "0 V",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Turn the ignition switch off.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Select the SWA_POS PID.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Verify the SWA_POS changes when the steering wheel is turned to the left and right.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the steering angle sensor.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "When the steering wheel is turned to the right:",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "SWA_POS changes positively.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "When the steering wheel is turned to the left:",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "SWA_POS changes negatively.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Locating DLC-2 Connector",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Identifying Steering Angle Sensor Connector Terminals",
+      "page": 28
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Locating DLC-2 Connector",
+      "page": 29
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical and functional check of the DSC steering angle sensor (built into the combination switch): verifies power feeds and ground at the sensor connector, then confirms the SWA_POS PID tracks steering wheel movement using M-MDS.",
+     "removeFirst": [
+      "Column cover (see COLUMN COVER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2",
+      "Voltmeter/DMM"
+     ],
+     "steps": [
+      "Remove the column cover.",
+      "Ignition OFF: measure voltage between steering angle sensor terminal B and ground. Standard: B+. If not OK, inspect/repair harness between terminal B and battery.",
+      "Ignition ON: measure voltage between terminal A and ground. Standard: B+. If not OK, inspect/repair harness between terminal A and ignition switch.",
+      "Measure voltage between terminal H and ground. Standard: 0 V. If not OK, inspect/repair harness between terminal H and ground point.",
+      "Turn ignition switch OFF.",
+      "Connect M-MDS to DLC-2 (under left side of dash, below the switch panel).",
+      "Select the SWA_POS PID.",
+      "Turn the steering wheel right and left: SWA_POS must change positively when turned right and negatively when turned left. If not, replace the steering angle sensor (replaced together with the combination switch as one unit)."
+     ],
+     "cautions": [],
+     "notes": "Connector terminal layout (Fig. 20, harness side): top row G-E-C-A, bottom row H-F-D-B. The steering angle sensor is integrated into the combination switch and is replaced as a single unit (see COMBINATION SWITCH REMOVAL/INSTALLATION). After replacement, perform the steering angle sensor initialization procedure."
+    },
+    "hash": "2d1efbf7feb988ca"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Steering Angle Sensor Inspection",
+    "pageStart": 27,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the column cover. (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the voltage between steering angle sensor terminal B and ground.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, inspect the wiring harness between steering angle sensor terminal B and battery, then repair or replace if necessary.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Standard voltage",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "B+",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Identifying Steering Angle Sensor Connector Terminals",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch to the ON position, then measure the voltage between steering angle sensor terminal A and ground.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, inspect the wiring harness between steering angle sensor terminal A and ignition switch, then repair or replace if necessary.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Standard voltage",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "B+",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the voltage between steering angle sensor terminal H and the ground.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, inspect the wiring harness between steering angle sensor terminal H and ground point, then repair or replace if necessary.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Standard voltage",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "0 V",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Turn the ignition switch off.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Select the SWA_POS PID.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Verify the SWA_POS changes when the steering wheel is turned to the left and right.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the steering angle sensor.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "When the steering wheel is turned to the right:",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "SWA_POS changes positively.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "When the steering wheel is turned to the left:",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "SWA_POS changes negatively.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Locating DLC-2 Connector",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Identifying Steering Angle Sensor Connector Terminals",
+      "page": 28
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Locating DLC-2 Connector",
+      "page": 29
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical and functional check of the DSC steering angle sensor (built into the combination switch): verifies power feeds and ground at the sensor connector, then confirms the SWA_POS PID tracks steering wheel movement using M-MDS.",
+     "removeFirst": [
+      "Column cover (see COLUMN COVER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2",
+      "Voltmeter/DMM"
+     ],
+     "steps": [
+      "Remove the column cover.",
+      "Ignition OFF: measure voltage between steering angle sensor terminal B and ground. Standard: B+. If not OK, inspect/repair harness between terminal B and battery.",
+      "Ignition ON: measure voltage between terminal A and ground. Standard: B+. If not OK, inspect/repair harness between terminal A and ignition switch.",
+      "Measure voltage between terminal H and ground. Standard: 0 V. If not OK, inspect/repair harness between terminal H and ground point.",
+      "Turn ignition switch OFF.",
+      "Connect M-MDS to DLC-2 (under left side of dash, below the switch panel).",
+      "Select the SWA_POS PID.",
+      "Turn the steering wheel right and left: SWA_POS must change positively when turned right and negatively when turned left. If not, replace the steering angle sensor (replaced together with the combination switch as one unit)."
+     ],
+     "cautions": [],
+     "notes": "Connector terminal layout (Fig. 20, harness side): top row G-E-C-A, bottom row H-F-D-B. The steering angle sensor is integrated into the combination switch and is replaced as a single unit (see COMBINATION SWITCH REMOVAL/INSTALLATION). After replacement, perform the steering angle sensor initialization procedure."
+    },
+    "hash": "2d1efbf7feb988ca"
+   }
+  }
+ },
+ {
+  "slug": "steering-angle-sensor-initialization-procedure",
+  "title": "Steering Angle Sensor Initialization Procedure",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 17,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "Steering Angle Sensor Initialization Procedure",
+    "pageStart": 29,
+    "pageEnd": 30,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Unless the initialization procedure of the steering angle sensor is completed, the DSC will not operate, causing an unexpected accident. Therefore, always perform the initialization procedure to ensure DSC operation if the power supply to the steering angle sensor has been cut off due to disconnection of the steering angle sensor connector or negative battery cable, or any other cause.",
+      "page": 29
+     },
+     {
+      "kind": "note",
+      "text": "• The initialization value of the steering angle sensor is stored using the battery power supply. Therefore, the battery power supply of the steering angle sensor is cut and the stored initialization value is cleared when any of the following items are performed.\n• Negative battery cable disconnection\n• Steering angle sensor connector disconnection\n• Fuse (ROOM 15A) removal\n• Wiring harness disconnection between battery and steering angle sensor connector",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the wheel alignment, inflation pressure, and the installation condition of the steering wheel.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, adjust the applicable part.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the negative battery cable.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch to the ON position.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Confirm that the DSC indicator light illuminates and that the DSC OFF light flashes.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Turn the steering wheel to full right lock, then turn it to full left lock.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Confirm that the DSC OFF light goes out.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Turn the ignition switch off.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Turn the ignition switch to the ON position again, and confirm that the DSC indicator light goes out.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• If the DSC indicator light does not go out, disconnect the negative battery cable, and perform the procedure again starting from Step 2 shown above.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Drive the vehicle for approx. 10 min , and confirm that the ABS warning and DSC indicator lights do not illuminate.",
+      "page": 30
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Re-teaches the DSC system the steering angle sensor's center/initialization value. Required any time the sensor's battery power supply has been interrupted (negative battery cable disconnected, sensor connector unplugged, ROOM 15A fuse removed, or harness between battery and sensor disconnected), otherwise DSC will not operate.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect wheel alignment, tire inflation pressure and steering wheel installation condition; correct anything out of spec first.",
+      "Connect the negative battery cable.",
+      "Turn the ignition switch ON.",
+      "Confirm the DSC indicator light illuminates and the DSC OFF light flashes.",
+      "Turn the steering wheel to full right lock, then to full left lock.",
+      "Confirm the DSC OFF light goes out.",
+      "Turn the ignition switch off.",
+      "Turn the ignition switch ON again and confirm the DSC indicator light goes out. If it stays on, disconnect the negative battery cable and repeat from the 'Connect the negative battery cable' step.",
+      "Drive the vehicle approx. 10 min and confirm the ABS warning and DSC indicator lights do not illuminate."
+     ],
+     "cautions": [
+      "If the steering angle sensor initialization is not completed, DSC will not operate, which can lead to an unexpected accident. Always perform it whenever power to the steering angle sensor has been cut for any reason (sensor connector or negative battery cable disconnection, etc.)."
+     ],
+     "notes": "The initialization value is held by battery power and is cleared by: negative battery cable disconnection, steering angle sensor connector disconnection, ROOM 15A fuse removal, or wiring harness disconnection between battery and steering angle sensor connector."
+    },
+    "hash": "f1e892af649cf3cc"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "Steering Angle Sensor Initialization Procedure",
+    "pageStart": 29,
+    "pageEnd": 30,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Unless the initialization procedure of the steering angle sensor is completed, the DSC will not operate, causing an unexpected accident. Therefore, always perform the initialization procedure to ensure DSC operation if the power supply to the steering angle sensor has been cut off due to disconnection of the steering angle sensor connector or negative battery cable, or any other cause.",
+      "page": 29
+     },
+     {
+      "kind": "note",
+      "text": "• The initialization value of the steering angle sensor is stored using the battery power supply. Therefore, the battery power supply of the steering angle sensor is cut and the stored initialization value is cleared when any of the following items are performed.\n• Negative battery cable disconnection\n• Steering angle sensor connector disconnection\n• Fuse (ROOM 15A) removal\n• Wiring harness disconnection between battery and steering angle sensor connector",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the wheel alignment, inflation pressure, and the installation condition of the steering wheel.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, adjust the applicable part.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the negative battery cable.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch to the ON position.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Confirm that the DSC indicator light illuminates and that the DSC OFF light flashes.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Turn the steering wheel to full right lock, then turn it to full left lock.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Confirm that the DSC OFF light goes out.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Turn the ignition switch off.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Turn the ignition switch to the ON position again, and confirm that the DSC indicator light goes out.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• If the DSC indicator light does not go out, disconnect the negative battery cable, and perform the procedure again starting from Step 2 shown above.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Drive the vehicle for approx. 10 min , and confirm that the ABS warning and DSC indicator lights do not illuminate.",
+      "page": 30
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Re-teaches the DSC system the steering angle sensor's center/initialization value. Required any time the sensor's battery power supply has been interrupted (negative battery cable disconnected, sensor connector unplugged, ROOM 15A fuse removed, or harness between battery and sensor disconnected), otherwise DSC will not operate.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect wheel alignment, tire inflation pressure and steering wheel installation condition; correct anything out of spec first.",
+      "Connect the negative battery cable.",
+      "Turn the ignition switch ON.",
+      "Confirm the DSC indicator light illuminates and the DSC OFF light flashes.",
+      "Turn the steering wheel to full right lock, then to full left lock.",
+      "Confirm the DSC OFF light goes out.",
+      "Turn the ignition switch off.",
+      "Turn the ignition switch ON again and confirm the DSC indicator light goes out. If it stays on, disconnect the negative battery cable and repeat from the 'Connect the negative battery cable' step.",
+      "Drive the vehicle approx. 10 min and confirm the ABS warning and DSC indicator lights do not illuminate."
+     ],
+     "cautions": [
+      "If the steering angle sensor initialization is not completed, DSC will not operate, which can lead to an unexpected accident. Always perform it whenever power to the steering angle sensor has been cut for any reason (sensor connector or negative battery cable disconnection, etc.)."
+     ],
+     "notes": "The initialization value is held by battery power and is cleared by: negative battery cable disconnection, steering angle sensor connector disconnection, ROOM 15A fuse removal, or wiring harness disconnection between battery and steering angle sensor connector."
+    },
+    "hash": "f1e892af649cf3cc"
+   }
+  }
+ },
+ {
+  "slug": "dsc-off-switch-removal-installation",
+  "title": "DSC Off Switch Removal/Installation",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 18,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "DSC Off Switch Removal/Installation",
+    "pageStart": 30,
+    "pageEnd": 31,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the side panel. (See SIDE PANEL REMOVAL/INSTALLATION .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 22 .",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Identifying DSC OFF Switch",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 31
+     },
+     {
+      "kind": "heading",
+      "text": "DSC OFF SWITCH CONNECTOR REMOVAL NOTE",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Access the DSC OFF switch connector from behind of the dashboard, and squeeze the tabs of the switch connector.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the DSC OFF switch connector from the DSC OFF switch.",
+      "page": 31
+     },
+     {
+      "kind": "heading",
+      "text": "DSC OFF SWITCH REMOVAL NOTE",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Access the DSC OFF switch from behind of the dashboard, and squeeze the tabs of the switch.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the DSC OFF switch towards the driver's side to remove it.",
+      "page": 31
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 22",
+      "caption": "Identifying DSC OFF Switch",
+      "page": 31
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Side Panel Removal/Installation",
+      "slug": "side-panel-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the DSC OFF switch from the dashboard panel on the driver's side, e.g. for replacement or for switch inspection.",
+     "removeFirst": [
+      "Side panel (see SIDE PANEL REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the side panel.",
+      "DSC OFF switch connector: reach behind the dashboard, squeeze the connector tabs, and disconnect the connector from the DSC OFF switch.",
+      "DSC OFF switch: reach behind the dashboard, squeeze the switch tabs, and pull the switch out toward the driver's side.",
+      "Install in the reverse order of removal: push the switch in until its tabs lock, reconnect the connector, then refit the side panel."
+     ],
+     "cautions": [],
+     "notes": "The procedure has no fasteners or torque values. The switch and the connector are both held by squeeze-type tabs that are reached from behind the dashboard."
+    },
+    "hash": "71abbf8c51353aff"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "DSC Off Switch Removal/Installation",
+    "pageStart": 30,
+    "pageEnd": 31,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the side panel. (See SIDE PANEL REMOVAL/INSTALLATION .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 22 .",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Identifying DSC OFF Switch",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 31
+     },
+     {
+      "kind": "heading",
+      "text": "DSC OFF SWITCH CONNECTOR REMOVAL NOTE",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Access the DSC OFF switch connector from behind of the dashboard, and squeeze the tabs of the switch connector.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the DSC OFF switch connector from the DSC OFF switch.",
+      "page": 31
+     },
+     {
+      "kind": "heading",
+      "text": "DSC OFF SWITCH REMOVAL NOTE",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Access the DSC OFF switch from behind of the dashboard, and squeeze the tabs of the switch.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the DSC OFF switch towards the driver's side to remove it.",
+      "page": 31
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 22",
+      "caption": "Identifying DSC OFF Switch",
+      "page": 31
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Side Panel Removal/Installation",
+      "slug": "side-panel-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the DSC OFF switch from the dashboard panel on the driver's side, e.g. for replacement or for switch inspection.",
+     "removeFirst": [
+      "Side panel (see SIDE PANEL REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the side panel.",
+      "DSC OFF switch connector: reach behind the dashboard, squeeze the connector tabs, and disconnect the connector from the DSC OFF switch.",
+      "DSC OFF switch: reach behind the dashboard, squeeze the switch tabs, and pull the switch out toward the driver's side.",
+      "Install in the reverse order of removal: push the switch in until its tabs lock, reconnect the connector, then refit the side panel."
+     ],
+     "cautions": [],
+     "notes": "The procedure has no fasteners or torque values. The switch and the connector are both held by squeeze-type tabs that are reached from behind the dashboard."
+    },
+    "hash": "71abbf8c51353aff"
+   }
+  }
+ },
+ {
+  "slug": "dsc-off-switch-inspection",
+  "title": "DSC Off Switch Inspection",
+  "group": "dsc",
+  "system": "brakes",
+  "order": 19,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/dsc",
+    "sourceYears": "2006-2007",
+    "title": "DSC Off Switch Inspection",
+    "pageStart": 31,
+    "pageEnd": 32,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the DSC OFF switch.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the continuity is as indicated in Fig. 23 .",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 23 replace the DSC OFF switch.",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: DSC OFF Switch Continuity Table",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Identifying DSC OFF Switch Connector Terminals",
+      "page": 32
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 23",
+      "caption": "DSC OFF Switch Continuity Table",
+      "page": 32
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Identifying DSC OFF Switch Connector Terminals",
+      "page": 32
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench continuity check of the DSC OFF switch (switch contacts and indicator bulb) to decide whether the switch needs replacing.",
+     "removeFirst": [
+      "DSC OFF switch (squeeze connector tabs from behind the dashboard and disconnect, then squeeze switch tabs and pull switch toward driver's side)"
+     ],
+     "specialTools": [
+      "Ohmmeter / continuity tester"
+     ],
+     "steps": [
+      "Remove the DSC OFF switch from the dashboard.",
+      "Check continuity at the switch terminals (terminal layout per Fig. 24: F E D C B A viewed from the connector face).",
+      "Switch pressed: continuity between terminals A and C; bulb circuit present between E and F.",
+      "Switch released: no continuity between A and C; bulb circuit still present between E and F.",
+      "If results differ from the table (Fig. 23), replace the DSC OFF switch.",
+      "Reinstall the switch and reconnect the connector."
+     ],
+     "cautions": [],
+     "notes": "Terminals E-F are the indicator bulb (always connected through the bulb regardless of switch position); A-C are the momentary switch contacts. Terminals B and D are not used in the check."
+    },
+    "hash": "60ae4323640014d9"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/dsc",
+    "sourceYears": "2008-2009",
+    "title": "DSC Off Switch Inspection",
+    "pageStart": 31,
+    "pageEnd": 32,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the DSC OFF switch.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the continuity is as indicated in Fig. 23 .",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 23 replace the DSC OFF switch.",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: DSC OFF Switch Continuity Table",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Identifying DSC OFF Switch Connector Terminals",
+      "page": 32
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 23",
+      "caption": "DSC OFF Switch Continuity Table",
+      "page": 32
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Identifying DSC OFF Switch Connector Terminals",
+      "page": 32
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench continuity check of the DSC OFF switch (switch contacts and indicator bulb) to decide whether the switch needs replacing.",
+     "removeFirst": [
+      "DSC OFF switch (squeeze connector tabs from behind the dashboard and disconnect, then squeeze switch tabs and pull switch toward driver's side)"
+     ],
+     "specialTools": [
+      "Ohmmeter / continuity tester"
+     ],
+     "steps": [
+      "Remove the DSC OFF switch from the dashboard.",
+      "Check continuity at the switch terminals (terminal layout per Fig. 24: F E D C B A viewed from the connector face).",
+      "Switch pressed: continuity between terminals A and C; bulb circuit present between E and F.",
+      "Switch released: no continuity between A and C; bulb circuit still present between E and F.",
+      "If results differ from the table (Fig. 23), replace the DSC OFF switch.",
+      "Reinstall the switch and reconnect the connector."
+     ],
+     "cautions": [],
+     "notes": "Terminals E-F are the indicator bulb (always connected through the bulb regardless of switch position); A-C are the momentary switch contacts. Terminals B and D are not used in the check."
+    },
+    "hash": "60ae4323640014d9"
+   }
+  }
+ }
+]

@@ -1,0 +1,1219 @@
+[
+ {
+  "slug": "power-system-location-index",
+  "title": "Power System Location Index",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Power System Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Power System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Power System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index showing where the main power system components sit on the MX-5 (NC). Fig. 1 identifies: (1) main fuse block in the engine compartment, (2) ignition switch, (3) steering lock unit [advanced keyless system], and (4) key reminder switch [except advanced keyless system], at the steering column. No procedure steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Reference only; see the individual removal/installation procedures for each component. The fuse service warning that follows this section is separate: on DSC vehicles, disconnecting the room fuse clears the steering angle sensor initial position, so the steering angle sensor initialization must be performed afterward."
+    },
+    "hash": "7e62799317acf8f0"
+   }
+  }
+ },
+ {
+  "slug": "fuse-service-warnings",
+  "title": "Fuse Service Warnings",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Fuse Service Warnings",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• For vehicles with DSC, if the room fuse is disconnected, the stored initial position of the steering angle sensor will be cleared and the DSC will not operate properly, making the vehicle unsafe to drive. Perform the steering angle sensor initialization procedure after connecting the room fuse. (See STEERING ANGLE SENSOR INITIALIZATION PROCEDURE .)",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Steering Angle Sensor Initialization Procedure",
+      "slug": "steering-angle-sensor-initialization-procedure"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Warning that applies whenever fuses are serviced: on DSC-equipped vehicles, disconnecting the room fuse erases the steering angle sensor's stored initial position. There are no procedure steps in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [
+      "DSC vehicles: disconnecting the room fuse clears the steering angle sensor's stored initial position. DSC will then not work properly and the vehicle is unsafe to drive.",
+      "After reconnecting the room fuse, always perform the steering angle sensor initialization procedure."
+     ],
+     "notes": "The related FUSE SERVICE CAUTION says to find and correct the cause of a burnt fuse before replacing it, or the new fuse may burn again."
+    },
+    "hash": "6d2ee836dcd1ccc0"
+   }
+  }
+ },
+ {
+  "slug": "fuse-service-caution",
+  "title": "Fuse Service Caution",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Fuse Service Caution",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Determine and correct the cause of the burnt fuse before replacing it. If the fuse is replaced before doing this, it may burn again.",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "General caution for fuse service: before replacing a burnt fuse, find and correct the cause of the overload. This section is a caution statement only and contains no procedure steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [
+      "Determine and correct the cause of the burnt fuse before replacing it. If the fuse is replaced first, it may burn again."
+     ],
+     "notes": "The related fuse service warning applies to DSC-equipped vehicles. If the room fuse is disconnected, the stored steering angle sensor initial position is cleared. Perform the steering angle sensor initialization procedure after reconnecting it."
+    },
+    "hash": "b4e95b9d9b79aba4"
+   }
+  }
+ },
+ {
+  "slug": "upper-block-removal-installation",
+  "title": "Upper Block Removal/Installation",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Upper Block Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the main fuse block cover.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Removing/Installing Upper Block (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "UPPER BLOCK REMOVAL NOTE",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press and remove the tabs on upper block at the positions indicated by the arrows.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Raise the upper block and remove it.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Removing Upper Block",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Removing/Installing Upper Block (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Removing Upper Block",
+      "page": 3
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Upper block nut (callout 1)",
+      "nm": "7.8-10.8",
+      "kgf": "79.6-110.1 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the upper block (relay/fuse block section) of the main fuse block in the engine compartment, e.g. for access to the main fuses beneath it or for replacement.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Main fuse block cover"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the main fuse block cover.",
+      "Remove the two nuts (1) securing the terminals/harness to the block.",
+      "Disconnect the two connectors (2).",
+      "Remove the upper block (3): press and release the four retaining tabs at the arrowed positions (Fig. 3), then raise the upper block and lift it out.",
+      "Install in the reverse order of removal. Tighten the nuts to 7.8-10.8 N·m {79.6-110.1 kgf·cm, 69.1-95.5 in·lbf}.",
+      "Reconnect the negative battery cable. On DSC vehicles, if the room fuse circuit was disconnected, perform the steering angle sensor initialization."
+     ],
+     "cautions": [
+      "DSC vehicles: disconnecting the room fuse (or battery) clears the steering angle sensor initial position and DSC will not operate properly. Perform the STEERING ANGLE SENSOR INITIALIZATION PROCEDURE after reconnecting.",
+      "If a fuse is burnt, find and correct the cause before replacing it, or it may burn again."
+     ],
+     "notes": "The upper block is held by four tabs (Fig. 3). Make sure all tabs fully seat on installation."
+    },
+    "hash": "ace6c92dd3b10ac3"
+   }
+  }
+ },
+ {
+  "slug": "main-fuse-removal-installation",
+  "title": "Main Fuse Removal/Installation",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Main Fuse Removal/Installation",
+    "pageStart": 3,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the upper block. (See UPPER BLOCK REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 4 .",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Removing/Installing Main Fuse (With Torque Specifications)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Removing/Installing Main Fuse (With Torque Specifications)",
+      "page": 4
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Upper Block Removal/Installation",
+      "slug": "upper-block-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Main fuse bolt",
+      "nm": "4.2-6.4",
+      "kgf": "43-65 kgf·cm",
+      "inlbf": "38-56 in·lbf",
+      "nmMin": 4.2,
+      "nmMax": 6.4,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the main fuse, located under the upper block of the fuse/relay box. Done when replacing a blown main fuse or when the fuse must come out for other work.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Upper block (see UPPER BLOCK REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the upper block.",
+      "Remove the main fuse retaining bolt (1).",
+      "Remove the main fuse (2).",
+      "Install in the reverse order of removal. Tighten the main fuse bolt to 4.2-6.4 N·m {43-65 kgf·cm, 38-56 in·lbf}."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before removing the main fuse."
+     ],
+     "notes": "The bolt torque is low (in·lbf range). Do not overtighten it or you risk damaging the fuse terminal or the block."
+    },
+    "hash": "8fff9e76b8f711a7"
+   }
+  }
+ },
+ {
+  "slug": "ignition-switch-removal-installation",
+  "title": "Ignition Switch Removal/Installation",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Ignition Switch Removal/Installation",
+    "pageStart": 4,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the column cover. (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 5 .",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Removing/Installing Ignition Switch",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Removing/Installing Ignition Switch",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the ignition switch (the electrical switch unit at the rear of the steering lock/key cylinder housing on the steering column). Needed when the switch fails continuity inspection or is otherwise faulty.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Column cover (see COLUMN COVER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the column cover.",
+      "Disconnect the ignition switch connector.",
+      "Remove the screw securing the ignition switch.",
+      "Remove the ignition switch from the steering lock housing.",
+      "Install in the reverse order of removal: fit the switch, install the screw, reconnect the connector, refit the column cover, reconnect the negative battery cable and refit the battery cover."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before working on the switch to avoid shorts."
+     ],
+     "notes": "No torque specification is given for the ignition switch screw. Verify switch operation with IGNITION SWITCH INSPECTION (terminal continuity per Fig. 6) if replacing for a suspected fault."
+    },
+    "hash": "16d28203eb40bbc8"
+   }
+  }
+ },
+ {
+  "slug": "ignition-switch-inspection",
+  "title": "Ignition Switch Inspection",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Ignition Switch Inspection",
+    "pageStart": 5,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the ignition switch terminals is as indicated in Fig. 6 .",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 6 , replace the ignition switch.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Ignition Switch Terminal Resistance Reference Table",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Inspecting Ignition Switch",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Ignition Switch Terminal Resistance Reference Table",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Inspecting Ignition Switch",
+      "page": 6
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench/connector continuity check of the ignition switch electrical section. Verifies the correct terminal connections in each key position (LOCK, ACC, ON, START); replace the switch if continuity is not as specified.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter/multimeter (continuity check)"
+     ],
+     "steps": [
+      "Identify the ignition switch connector terminals using Fig. 7, viewed from the switch side: E and F in the left column, C and A in the top row, D and B in the bottom row.",
+      "LOCK: confirm no continuity between any terminals.",
+      "ACC: confirm continuity between E and D.",
+      "ON: confirm continuity among E, D and C, and between F and B.",
+      "START: confirm continuity between E and C, and between F and A.",
+      "If any result differs from the Fig. 6 table, replace the ignition switch."
+     ],
+     "cautions": [],
+     "notes": "The manual does not state any prerequisite removal. Testing is done at the switch terminals, so the switch connector must be accessible or disconnected; see the preceding Ignition Switch Removal/Installation procedure. Fig. 6 shows continuity only, with no resistance values."
+    },
+    "hash": "ca276e9dbe68ed65"
+   }
+  }
+ },
+ {
+  "slug": "keyless-system",
+  "title": "Keyless System]",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Keyless System]",
+    "pageStart": 7,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the column cover. (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the key reminder switch connector.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the key reminder switch.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Removing/Installing Key Reminder Switch",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Removing/Installing Key Reminder Switch",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the key reminder switch (vehicles without the advanced keyless system). The switch plugs into the steering lock on the steering column and is replaced when it fails the continuity inspection or the key reminder warning malfunctions.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Column cover (see COLUMN COVER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the column cover.",
+      "Disconnect the key reminder switch connector.",
+      "Remove the key reminder switch from the steering lock housing (Fig. 8).",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Before replacing the switch, check its continuity per KEY REMINDER SWITCH INSPECTION (Fig. 9). Replace the switch if continuity is not as specified. No torque values are given for this procedure."
+    },
+    "hash": "74697ad297e44912"
+   }
+  }
+ },
+ {
+  "slug": "key-reminder-switch-inspection-except-advanced-keyless-system",
+  "title": "Key Reminder Switch Inspection [Except Advanced Keyless System]",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Key Reminder Switch Inspection [Except Advanced Keyless System]",
+    "pageStart": 7,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the key reminder switch terminals is as indicated in Fig. 9 .",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 9 , replace the key reminder switch.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Key Reminder Switch Terminal Resistance Reference Table",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Inspecting Key Reminder Switch",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Key Reminder Switch Terminal Resistance Reference Table",
+      "page": 8
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Inspecting Key Reminder Switch",
+      "page": 8
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Continuity check of the key reminder switch (vehicles without the advanced keyless system) to confirm it detects key insertion. Replace the switch if continuity does not match the reference table.",
+     "removeFirst": [
+      "Battery cover / negative battery cable disconnected",
+      "Column cover",
+      "Key reminder switch (disconnect connector and remove from steering lock — see KEY REMINDER SWITCH REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Ohmmeter / multimeter (continuity)"
+     ],
+     "steps": [
+      "Check continuity between key reminder switch terminals A and B (Fig. 9/10).",
+      "Key inserted: continuity between A and B.",
+      "Key removed: no continuity between A and B.",
+      "If results differ, replace the key reminder switch."
+     ],
+     "cautions": [],
+     "notes": "Applies only to vehicles WITHOUT the advanced keyless system. The switch is a simple normally-open contact closed by key insertion."
+    },
+    "hash": "de3b70dfd3aeeda5"
+   }
+  }
+ },
+ {
+  "slug": "steering-lock-unit-inspection-advanced-keyless-system",
+  "title": "Steering Lock Unit Inspection [Advanced Keyless System]",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Steering Lock Unit Inspection [Advanced Keyless System]",
+    "pageStart": 8,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the column cover. (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the voltage at each terminal (other than terminals G and H).",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified in the Terminal Voltage Table (Reference), inspect the parts under \"Inspection item(s)\".",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the steering lock unit connector",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that continuity at terminals G and H is as indicated in the Terminal Voltage Table (Reference).",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, inspect the parts under \"Inspection item(s)\".",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If the system does not work properly even though the parts or related wiring harnesses do not have any malfunction, replace the panel light control switch.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "TERMINAL VOLTAGE TABLE (REFERENCE)",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Inspecting Steering Lock Unit Connector",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "TERMINAL VOLTAGE TABLE",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "MeasuredVoltage Terminal Signal name Connected to Inspection item(s) condition(V)/Continuity",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Keyless Start knob pressed B+ Push switchKeylesscontrol module A signalcontrol module• Related wiring Start knob released 1.0 or less harnesses",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Fuse B Power supply Fuse Under any condition B+• Related wiring",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "harnesses",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Keyless Key inserted B+ Key reminderKeylesscontrol module C switch signalcontrol module• Related wiring Key removed 1.0 or less harnesses",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Fuse",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Related wiring D Power supply Fuse Under any condition B+ harnesses",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Fuse E Power supply Fuse Under any condition B+• Related wiring",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "harnesses",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Ignition switch off",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Ignition key and driver-side door1.0 or less Ignition keyIgnition keyillumination opened. Filluminationilluminationbulb 30s or more after signalbulb• Related wiring driver-side doorB+ harnesses closed.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: Inspect SerialKeylessContinuityRelated wiring G for continuity to communicationcontrol moduledetectedharnesses keyless control module.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: InspectContinuityRelated wiring H GND Body ground for continuity todetectedharnesses GND.",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Inspecting Steering Lock Unit Connector",
+      "page": 9
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical check of the steering lock unit on cars with the advanced keyless system. You back-probe the connector voltages, then check continuity on the serial communication and ground lines. The results are compared against the manual's Terminal Voltage Table, which is summarized in the steps.",
+     "removeFirst": [
+      "Column cover (see COLUMN COVER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the column cover.",
+      "With the steering lock unit connector still connected, measure the voltage at each terminal except G and H. Connector layout: top row G-E-C-A, bottom row H-F-D-B.",
+      "Terminal A (push switch signal, keyless control module): B+ with the start knob pressed, 1.0 V or less with it released. If wrong, inspect the keyless control module and related harnesses.",
+      "Terminals B, D and E (power supply from fuse): B+ under any condition. If wrong, inspect the fuse and related harnesses.",
+      "Terminal C (key reminder switch signal, keyless control module): B+ with the key inserted, 1.0 V or less with the key removed. If wrong, inspect the keyless control module and related harnesses.",
+      "Terminal F (ignition key illumination signal): 1.0 V or less with the ignition switch off and the driver door open. B+ 30 s or more after the driver door is closed. If wrong, inspect the ignition key illumination bulb and related harnesses.",
+      "Disconnect the steering lock unit connector.",
+      "Terminal G (serial communication): check for continuity to the keyless control module; continuity must be present. If not, inspect the related harnesses.",
+      "Terminal H (GND): check for continuity to body ground; continuity must be present. If not, inspect the related harnesses.",
+      "If the system still does not work properly although the parts and related harnesses have no malfunction, the manual says to replace the panel light control switch."
+     ],
+     "cautions": [],
+     "notes": "Voltages are taken with the connector connected (back-probe); the G and H continuity checks are done with it disconnected. The final step names the 'panel light control switch' as the part to replace, which looks like an error in the source manual. In practice the steering lock unit is the likely replacement part, so confirm before ordering."
+    },
+    "hash": "9a8b1616d55e9c90"
+   }
+  }
+ },
+ {
+  "slug": "relay-location",
+  "title": "Relay Location",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Relay Location",
+    "pageStart": 10,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Identifying Relay Locations",
+      "page": 11
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Identifying Relay Locations",
+      "page": 11
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index showing where each relay is mounted: relays 1-7 in the upper block and 8-15 in the lower block of the engine-compartment relay/fuse box (left front of engine bay per Fig. 12), and the trunk lid opener relay (16) at the trunk end panel behind the trunk end trim. No removal steps in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 12 relay key - Upper block: 1 Main relay, 2 Headlight relay, 3 Ignition relay, 4 Starter relay, 5 Drive-by-wire relay, 6 Blower relay, 7 Fuel pump relay. Lower block: 8 Front fog light relay, 9 A/C relay, 10 TNS relay, 11 Rear window defroster relay, 12 Horn relay, 13 Cooling fan relay No.3, 14 Cooling fan relay No.2, 15 Cooling fan relay No.1. Trunk: 16 Trunk lid opener relay (access by removing trunk end trim; see TRUNK LID OPENER RELAY REMOVAL/INSTALLATION)."
+    },
+    "hash": "266578208b249874"
+   }
+  }
+ },
+ {
+  "slug": "trunk-lid-opener-relay-removal-installation",
+  "title": "Trunk Lid Opener Relay Removal/Installation",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Trunk Lid Opener Relay Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the trunk end trim. (See TRUNK END TRIM REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the trunk lid opener relay.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing/Installing Trunk Lid Opener Relay",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Removing/Installing Trunk Lid Opener Relay",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Trunk End Trim Removal/Installation",
+      "slug": "trunk-end-trim-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the trunk lid opener relay. The relay sits in the wiring harness at the trunk end panel, next to the trunk lid latch, and is reached by removing the trunk end trim.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Trunk end trim (see TRUNK END TRIM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover.",
+      "Disconnect the negative battery cable.",
+      "Remove the trunk end trim.",
+      "Remove the trunk lid opener relay. It is the harness-mounted relay below and to the left of the trunk lid latch (Fig. 13; callout 16 in Fig. 12).",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications are given for this procedure. To check the relay, see the RELAY INSPECTION section that follows."
+    },
+    "hash": "9a038b94b18fded5"
+   }
+  }
+ },
+ {
+  "slug": "relay-inspection",
+  "title": "Relay Inspection",
+  "group": "power-systems",
+  "system": "electrical",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_systems",
+    "sourceYears": "2006-2007",
+    "title": "Relay Inspection",
+    "pageStart": 12,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "RELAY TYPE",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "RELAY TYPE TABLE",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Terminal type Part name",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Main relay",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Starter relay",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Drive-by-wire relay",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Blower relay",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Type A• Fuel pump relay",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Front fog light relay",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• A/C relay",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• TNS relay",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Rear window defroster relay",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Horn relay",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Cooling fan relay No.1",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Cooling fan relay No.2",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Cooling fan relay No.3",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Trunk lid opener relay",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Headlight relay Type B",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Ignition relay",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "TYPE A",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the continuity between the relay terminals.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 14 , replace the relay.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Type A Continuity Table",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Type A Circuit & Connector",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "TYPE B",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the continuity between the relay terminals.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 16 , replace the relay.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Type B Continuity Table",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Type B Circuit & Connector",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Type A Continuity Table",
+      "page": 13
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Type A Circuit & Connector",
+      "page": 14
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Type B Continuity Table",
+      "page": 14
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Type B Circuit & Connector",
+      "page": 15
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench continuity check of the NC's plug-in relays to decide whether a relay must be replaced. Relays are split into two terminal types. Type A (terminals A, E, C, D) covers: main, starter, drive-by-wire, blower, fuel pump, front fog light, A/C, TNS, rear window defroster, horn, cooling fan No.1/No.2/No.3 and trunk lid opener relays. Type B (terminals A, B, C, D) covers the headlight and ignition relays.",
+     "removeFirst": [
+      "Relay to be inspected (removed from its relay block/location)"
+     ],
+     "specialTools": [
+      "Ohmmeter/multimeter",
+      "Fused jumper leads and 12 V battery (B+) supply"
+     ],
+     "steps": [
+      "Identify the relay type from the Relay Type Table: Type A (A/E coil, C/D contacts) or Type B (A/B coil, C/D contacts). Use the connector face diagrams (Fig. 15 for Type A, Fig. 17 for Type B) to locate the terminals.",
+      "Type A, step 1 (no power applied): check for continuity between terminals A and E (coil). There should be continuity between A and E.",
+      "Type A, step 2: apply B+ to terminal A and ground terminal E. There should now be continuity between terminals C and D (the normally open contacts close).",
+      "Type B, step 1 (no power applied): check for continuity between terminals A and B (coil). There should be continuity between A and B.",
+      "Type B, step 2: apply B+ to terminal A and ground terminal B. There should now be continuity between terminals C and D.",
+      "If any result does not match the continuity table (Fig. 14 for Type A, Fig. 16 for Type B), replace the relay."
+     ],
+     "cautions": [
+      "Apply B+ only to terminal A and ground only to the specified coil terminal (E on Type A, B on Type B). The coil has a parallel resistor, so polarity matters."
+     ],
+     "notes": "Both relay types are normally open: C–D should only have continuity while the coil is energized. The coil circuit is a coil in parallel with a resistor."
+    },
+    "hash": "687092c487375499"
+   }
+  }
+ }
+]

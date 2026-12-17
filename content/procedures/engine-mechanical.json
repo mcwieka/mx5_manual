@@ -1,0 +1,5961 @@
+[
+ {
+  "slug": "mechanical-location-index",
+  "title": "Mechanical Location Index [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Mechanical Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Engine Mechanical Components [LF]",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Engine Mechanical Components [LF]",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the LF engine mechanical section. Fig. 1 is an exploded view showing where the main serviceable engine components sit: drive belt, tappet, engine, timing chain, cylinder head gasket, front oil seal, rear oil seal, OCV, variable valve timing actuator and plug hole plate. It contains no procedure steps or torque values.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 Drive belt, 2 Tappet, 3 Engine, 4 Timing chain, 5 Cylinder head gasket, 6 Front oil seal, 7 Rear oil seal, 8 OCV (oil control valve), 9 Variable valve timing actuator, 10 Plug hole plate. A component in the timing chain area is marked with an asterisk (*), meaning 'if equipped'."
+    },
+    "hash": "2eae9abc30175143"
+   }
+  }
+ },
+ {
+  "slug": "plug-hole-plate-removal-installation",
+  "title": "Plug Hole Plate Removal/Installation [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Plug Hole Plate Removal/Installation [LF]",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the plug hole plate.",
+      "page": 3
+     },
+     {
+      "kind": "note",
+      "text": "• Lift off and remove the plug hole plate from the installation areas (rubber and clips) as shown in Fig. 2 .",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Removing Plug Hole Plate From Installation Areas (Rubber & Clips)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the plug hole plate.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Installing Plug Hole Plate",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "To position the plug hole plate, grasp rubber 1 and 2, as shown in Fig. 4 , with your hands and press them in.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Grasp clips 3 with your hands and press them in.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Position Plug Hole Plate",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Removing Plug Hole Plate From Installation Areas (Rubber & Clips)",
+      "page": 3
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Installing Plug Hole Plate",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Position Plug Hole Plate",
+      "page": 5
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the plug hole plate (the plastic cover over the spark plug/ignition coil area on top of the LF 2.0L engine). The plate is held by two rubber grommets on studs and a clip and comes off by hand; it must come off for access to the ignition coils and spark plugs.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Removal: Lift the plug hole plate straight up off its mounting points (rubber grommets 1 and 2 on the ball studs, and clip 3 on the boss). See Fig. 2.",
+      "Installation: Line up the plate. Grasp the plate over rubber grommets 1 and 2 by hand and press them down onto the ball studs (Fig. 3/Fig. 4).",
+      "Grasp the plate at clip 3 by hand and press it down onto its engine-side boss until it is seated."
+     ],
+     "cautions": [],
+     "notes": "No tools or fasteners are needed. The plate is pressed on and pulled off by hand at the rubber grommets and the clip. Make sure both grommets and the clip are fully seated after installation."
+    },
+    "hash": "5f031d06fa06845d"
+   }
+  }
+ },
+ {
+  "slug": "drive-belt-inspection",
+  "title": "Drive Belt Inspection [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Drive Belt Inspection [LF]",
+    "pageStart": 5,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• Drive belt deflection/tension inspection is not necessary because of the use of the auto tensioner.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "note",
+      "text": "• Use a mirror to see the position of the drive belt auto tensioner indicator mark.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Drive Belt Auto Tensioner",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the drive belt auto tensioner indicator mark does not exceed the limit.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the limit, replace the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "AT",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Verifying Drive Belt Auto Tensioner Indicator Mark (AT)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "MT",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Verifying Drive Belt Auto Tensioner Indicator Mark (MT)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Drive Belt Auto Tensioner",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Verifying Drive Belt Auto Tensioner Indicator Mark (AT)",
+      "page": 7
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Verifying Drive Belt Auto Tensioner Indicator Mark (MT)",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Visual check of the LF engine accessory drive belt using the auto tensioner indicator mark. No deflection/tension measurement is needed because the belt uses an auto tensioner; if the indicator mark is past the limit, the belt is replaced.",
+     "removeFirst": [
+      "Battery and battery tray (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Inspection mirror (to view the auto tensioner indicator mark)"
+     ],
+     "steps": [
+      "Remove the battery and battery tray.",
+      "Locate the drive belt auto tensioner at the lower front of the engine near the generator (Fig. 5). Use a mirror to see the indicator mark.",
+      "Check that the auto tensioner indicator mark does not exceed the limit. AT models (Fig. 6): the mark must stay within the NORMAL range; past it toward the LIFT arrow is MALFUNCTION. MT models (Fig. 7): the mark must not pass the LIMIT triangle.",
+      "If the mark exceeds the limit, replace the drive belt (see DRIVE BELT REPLACEMENT [LF]).",
+      "Install the battery and battery tray."
+     ],
+     "cautions": [],
+     "notes": "Drive belt deflection/tension inspection is not required on the LF because of the auto tensioner. The indicator mark and limit differ between AT (Fig. 6) and MT (Fig. 7) vehicles."
+    },
+    "hash": "960fcbbb685a10f4"
+   }
+  }
+ },
+ {
+  "slug": "drive-belt-replacement",
+  "title": "Drive Belt Replacement [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Drive Belt Replacement [LF]",
+    "pageStart": 8,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Rotate the drive belt auto tensioner in the direction shown in Fig. 8 and remove the drive belt.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Rotating Drive Belt Auto Tensioner & Removing Drive Belt",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install a new drive belt.",
+      "page": 9
+     },
+     {
+      "kind": "note",
+      "text": "• Use a mirror to see the position of the drive belt auto tensioner indicator mark.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that the drive belt auto tensioner indicator mark does not exceed the limit. (See DRIVE BELT INSPECTION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the limit, replace the drive belt.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Drive Belt Auto Tensioner",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Rotating Drive Belt Auto Tensioner & Removing Drive Belt",
+      "page": 9
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Drive Belt Auto Tensioner",
+      "page": 10
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Drive Belt Inspection [LF]",
+      "slug": "drive-belt-inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Replacing the accessory (serpentine) drive belt on the LF 2.0L engine. The auto tensioner is rotated to relieve tension, the belt is swapped, and the tensioner indicator is checked against its limit.",
+     "removeFirst": [
+      "Battery and battery tray (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Mirror (to view the drive belt auto tensioner indicator mark)"
+     ],
+     "steps": [
+      "Remove the battery and battery tray.",
+      "Rotate the drive belt auto tensioner in the direction shown in Fig. 8 to relieve belt tension, then remove the drive belt.",
+      "Install a new drive belt on the pulleys and release the tensioner.",
+      "Use a mirror to check that the auto tensioner indicator mark does not exceed the LIMIT mark (see DRIVE BELT INSPECTION [LF]). If it exceeds the limit, replace the drive belt.",
+      "Install the battery and battery tray."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given in this procedure. The indicator check is the same NORMAL/MALFUNCTION LIMIT check described in DRIVE BELT INSPECTION [LF] (Fig. 7)."
+    },
+    "hash": "40bd551773b84c06"
+   }
+  }
+ },
+ {
+  "slug": "drive-belt-auto-tensioner-inspection",
+  "title": "Drive Belt Auto Tensioner Inspection [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Drive Belt Auto Tensioner Inspection [LF]",
+    "pageStart": 10,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• Use a mirror to see the position of the drive belt auto tensioner indicator mark.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that the drive belt auto tensioner moves smoothly in the operational direction.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Replace the drive belt auto tensioner if necessary.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Identifying Drive Belt Auto Tensioner",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Turn the drive belt auto tensioner pulley by hand and verify that it rotates smoothly.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Replace the drive belt auto tensioner if necessary.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Turning Drive Belt Auto Tensioner Pulley",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "Identifying Drive Belt Auto Tensioner",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Turning Drive Belt Auto Tensioner Pulley",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the LF engine's drive belt auto tensioner for smooth arm travel and smooth pulley rotation, with the drive belt removed. Replace the tensioner if either check fails.",
+     "removeFirst": [
+      "Battery and battery tray (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Drive belt (see DRIVE BELT REPLACEMENT [LF])"
+     ],
+     "specialTools": [
+      "Inspection mirror (to view the tensioner indicator mark)"
+     ],
+     "steps": [
+      "Remove the battery and battery tray.",
+      "Remove the drive belt.",
+      "Verify that the auto tensioner arm moves smoothly through its operating direction. Replace the tensioner if it binds or does not move smoothly.",
+      "Turn the tensioner pulley by hand and verify that it rotates smoothly. Replace the tensioner if it is rough or binding.",
+      "Install the drive belt (see DRIVE BELT REPLACEMENT [LF]).",
+      "Install the battery and battery tray."
+     ],
+     "cautions": [],
+     "notes": "Use a mirror to see the position of the auto tensioner indicator mark. The tensioner sits low on the front of the engine, beside the crankshaft pulley. This section gives no torque values; refer to the drive belt and battery procedures for those."
+    },
+    "hash": "ffb7645b0d0ffbf1"
+   }
+  }
+ },
+ {
+  "slug": "valve-clearance-inspection-engine-mechanical",
+  "title": "Valve Clearance Inspection [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Valve Clearance Inspection [LF]",
+    "pageStart": 12,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the ventilation hose. (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the CMP sensor. (See CAMSHAFT POSITION (CMP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disconnect the OCV connector.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Disconnect the P/S pressure switch connector.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the cylinder head cover. (See CYLINDER HEAD COVER INSTALLATION NOTE .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Measure the valve clearance.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the crankshaft clockwise so that the No.1 piston is at TDC of the compression stroke.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the valve clearance at A in Fig. 12 .",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If the valve clearance is out of the specification, adjust it. (See VALVE CLEARANCE ADJUSTMENT [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "note",
+      "text": "• Make sure to note down the measured values for choosing the suitable replacement tappets.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Valve clearance [Engine cold]",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "IN: 0.22-0.28 mm {0.0087-0.0110 in}",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "EX: 0.27-0.33 mm {0.0107-0.0129 in}",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the crankshaft 360° clockwise so that the No.4 piston is at TDC of the compression stroke.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the valve clearance at B in Fig. 12 .",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If the valve clearance is out of the specification, adjust it. (See VALVE CLEARANCE ADJUSTMENT [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Identifying Where To Measure Valve Clearance",
+      "page": 13
+     },
+     {
+      "kind": "note",
+      "text": "• Make sure to note down the measured values for choosing the suitable replacement tappets.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Valve clearance [Engine cold]",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "IN: 0.22-0.28 mm {0.0087-0.0110 in}",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "EX: 0.27-0.33 mm {0.0107-0.0129 in}",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Install the cylinder head cover. (See CYLINDER HEAD COVER INSTALLATION NOTE .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Install the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Connect the P/S pressure switch connector.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Connect the OCV connector.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Install the CMP sensor. (See CAMSHAFT POSITION (CMP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Install the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Connect the ventilation hose. (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Install the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Connect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Install the battery cover.",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Identifying Where To Measure Valve Clearance",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Emission System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-emission-system-removal-installation"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Camshaft Position (CMP) Sensor Removal/Installation [LF]",
+      "slug": "camshaft-position-cmp-sensor-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Cylinder Head Cover Installation Note"
+     },
+     {
+      "text": "Valve Clearance Adjustment [LF]",
+      "slug": "valve-clearance-adjustment-engine-mechanical"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks cold valve clearance on the LF (2.0L) engine with the cylinder head cover off, measuring half the valves at No.1 TDC (compression) and the rest at No.4 TDC (compression). If any clearance is out of spec, go to VALVE CLEARANCE ADJUSTMENT [LF] (tappet replacement).",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Plug hole plate",
+      "Ventilation hose (disconnect at quick release connector)",
+      "Front suspension tower bar (joint)",
+      "CMP sensor",
+      "OCV connector (disconnect)",
+      "P/S pressure switch connector (disconnect)",
+      "Ignition coils",
+      "Cylinder head cover"
+     ],
+     "specialTools": [
+      "Feeler gauge"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the plug hole plate, disconnect the ventilation hose, and remove the front suspension tower bar (joint).",
+      "Remove the CMP sensor. Disconnect the OCV connector and the P/S pressure switch connector.",
+      "Remove the ignition coils and the cylinder head cover.",
+      "Turn the crankshaft clockwise until No.1 piston is at TDC on the compression stroke.",
+      "Measure the valves marked A in Fig. 12: IN No.1 and No.2, EX No.1 and No.3. Record every reading.",
+      "Cold spec: IN 0.22-0.28 mm {0.0087-0.0110 in}, EX 0.27-0.33 mm {0.0107-0.0129 in}.",
+      "Turn the crankshaft 360° clockwise until No.4 piston is at TDC on the compression stroke.",
+      "Measure the valves marked B in Fig. 12: IN No.3 and No.4, EX No.2 and No.4. Record every reading. Same spec applies.",
+      "If any clearance is out of spec, adjust it (see VALVE CLEARANCE ADJUSTMENT [LF]).",
+      "Reassemble: install the cylinder head cover (see CYLINDER HEAD COVER INSTALLATION NOTE) and the ignition coils.",
+      "Connect the P/S pressure switch and OCV connectors, then install the CMP sensor and the front suspension tower bar (joint).",
+      "Connect the ventilation hose and install the plug hole plate.",
+      "Connect the negative battery cable and install the battery cover."
+     ],
+     "cautions": [],
+     "notes": "Measure with the engine cold. Write down every measured clearance; you need the readings to choose the correct replacement tappets when adjusting. Turn the crankshaft clockwise only."
+    },
+    "hash": "d69b5be1ddaf02fd"
+   }
+  }
+ },
+ {
+  "slug": "valve-clearance-adjustment-engine-mechanical",
+  "title": "Valve Clearance Adjustment [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Valve Clearance Adjustment [LF]",
+    "pageStart": 14,
+    "pageEnd": 31,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the ventilation hose. (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the CMP sensor. (See CAMSHAFT POSITION (CMP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disconnect the OCV connector.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Disconnect the P/S pressure switch connector.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the cylinder head cover. (See TIMING CHAIN REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Remove the engine front cover lower blind plug.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing Engine Front Cover Lower Blind Plug",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Remove the engine front cover upper blind plug.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Removing Engine Front Cover Upper Blind Plug",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Remove the cylinder block lower blind plug.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Install the SST as shown in Fig. 15.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Installing SST",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Turn the crankshaft clockwise until the crankshaft is in the No.1 cylinder TDC position.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Loosen the timing chain.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using a suitable screwdriver or equivalent tool, unlock the chain tensioner ratchet.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the exhaust camshaft clockwise using a suitable wrench on the cast hexagon and loosen the timing chain.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Placing the suitable bolt (M6 X 1.0 length 25 mm-35 mm {0.99 in-1.37 in}) at the engine front cover upper blind plug, secure the chain guide at the position where the tension is released.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Loosening Timing Chain",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Hold the exhaust camshaft using a suitable wrench on the cast hexagon as shown in Fig. 17.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Holding Exhaust Camshaft Using Wrench On Cast Hexagon",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Remove the exhaust camshaft sprocket.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Removing Exhaust Camshaft Sprocket",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Loosen the camshaft cap bolts in several passes in the order shown in Fig. 19.",
+      "page": 20
+     },
+     {
+      "kind": "note",
+      "text": "• The cylinder head and the camshaft caps are numbered to make sure they are reassembled in their original position. Do not mix the caps.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Identifying Camshaft Cap Bolts Loosening Sequence",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Remove the camshafts.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 22,
+      "text": "Remove the tappet.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 23,
+      "text": "Select proper adjustment tappet.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "New adjustment tappet",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "= Removed tappet thickness + Measured valve clearance - Standard valve clearance (IN: 0.25 mm {0.0098 in}, EX: 0.30 mm {0.0118 in})",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Valve clearance [Engine cold]",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "IN: 0.22-0.28 mm {0.0087-0.0110 in}",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "EX: 0.27-0.33 mm {0.0107-0.0129 in}",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 24,
+      "text": "Install the camshaft with No.1 cylinder camshaft lobes aligned with the TDC position.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 25,
+      "text": "Tighten the camshaft cap bolt with the following two steps.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten to 5.0-9.0 N.m {51.0-91.7 kgf.cm, 44.3-79.6 in.lbf}.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten to 14.0-17.0 N.m {1.5-1.7 kgf.m, 10.4-12.5 ft.lbf}.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Camshaft Cap Bolt Tightening Sequence",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 26,
+      "text": "Install a new washer.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Installing New Washer",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 27,
+      "text": "Install the exhaust camshaft sprocket.",
+      "page": 23
+     },
+     {
+      "kind": "note",
+      "text": "• Do not tighten the bolt for the camshaft sprocket during this step. First confirm the valve timing, then tighten the bolt.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Installing Exhaust Camshaft Sprocket",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 28,
+      "text": "Install the SST to the camshaft as shown in Fig. 23.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Installing SST To Camshaft",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 29,
+      "text": "Remove the M6 X 1.0 bolt (length 25 mm - 35 mm {0.99 in - 1.37 in}) from the engine front cover to apply tension to the timing chain.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 30,
+      "text": "Turn the crankshaft clockwise until the crankshaft is in the No.1 cylinder TDC position.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 31,
+      "text": "Hold the exhaust camshaft using a suitable wrench on the cast hexagon as shown in Fig. 24.",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Holding Exhaust Camshaft Using Wrench On Case Hexagon",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 32,
+      "text": "Tighten the exhaust camshaft sprocket lock bolt.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "69-75 N.m {7.1-7.6 kgf.m, 50.9-55.3 ft.lbf}",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 33,
+      "text": "Remove the SST from the camshaft.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 34,
+      "text": "Remove the SST from the block lower blind plug.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 35,
+      "text": "Rotate the crankshaft clockwise two turns until the TDC position.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• If not aligned, loosen the crankshaft pulley lock bolt and repeat from Step 16.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 36,
+      "text": "Apply silicone sealant to the engine front cover upper blind plug.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 37,
+      "text": "Install the engine front cover upper blind plug.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "0-11.5 N.m {82-117 kgf.cm, 71-101 ft.lbf}",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Installing Engine Front Cover Upper Blind Plug",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 38,
+      "text": "Install the cylinder block lower blind plug.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque:",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "18-22 N.m {1.9-2.2 kgf.m, 13.3-16.2 ft.lbf}",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Installing Cylinder Block Lower Blind Plug",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "Install the new engine front cover lower blind plug.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque:",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "10-14 N.m {102-142 kgf.cm, 89-123 in.lbf}",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Installing New Engine Front Cover Lower Blind Plug",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 40,
+      "text": "Install the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 41,
+      "text": "Measure the valve clearance.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the crankshaft clockwise so that the No.1 piston is at TDC of the compression stroke.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the valve clearance at A in Fig. 28 .",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• If the valve clearance is out of the specification, adjust it. (See VALVE CLEARANCE ADJUSTMENT [LF] .)",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Identifying Where To Measure Valve Clearance",
+      "page": 30
+     },
+     {
+      "kind": "note",
+      "text": "• Make sure to note down the measured values for choosing the suitable replacement tappets.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "Valve clearance [Engine cold]",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "IN: 0.22-0.28 mm {0.0087-0.0110 in}",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "EX: 0.27-0.33 mm {0.0107-0.0129 in}",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the crankshaft 360° clockwise so that the No. 4 piston is at TDC of the compression stroke.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the valve clearance at B in Fig. 28 .",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• If the valve clearance is out of the specification, adjust it. (See VALVE CLEARANCE ADJUSTMENT [LF] .)",
+      "page": 30
+     },
+     {
+      "kind": "note",
+      "text": "• Make sure to note down the measured values for choosing the suitable replacement tappets.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "Valve clearance [Engine cold]",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "IN: 0.22-0.28 mm {0.0087-0.0110 in}",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "EX: 0.27-0.33 mm {0.0107-0.0129 in}",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 42,
+      "text": "Install the cylinder head cover. (See CYLINDER HEAD COVER INSTALLATION NOTE .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 43,
+      "text": "Install the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 44,
+      "text": "Connect the OCV connector.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 45,
+      "text": "Install the CMP sensor. (See CAMSHAFT POSITION (CMP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 46,
+      "text": "Install the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 47,
+      "text": "Connect the ventilation hose. (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 48,
+      "text": "Install the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 49,
+      "text": "Install the plug hole plate. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 50,
+      "text": "Install the battery and battery tray. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 31
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Removing Engine Front Cover Lower Blind Plug",
+      "page": 15
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Removing Engine Front Cover Upper Blind Plug",
+      "page": 16
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Installing SST",
+      "page": 17
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Loosening Timing Chain",
+      "page": 18
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Holding Exhaust Camshaft Using Wrench On Cast Hexagon",
+      "page": 19
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Removing Exhaust Camshaft Sprocket",
+      "page": 20
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Identifying Camshaft Cap Bolts Loosening Sequence",
+      "page": 21
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Camshaft Cap Bolt Tightening Sequence",
+      "page": 22
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Installing New Washer",
+      "page": 23
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Installing Exhaust Camshaft Sprocket",
+      "page": 24
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Installing SST To Camshaft",
+      "page": 25
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Holding Exhaust Camshaft Using Wrench On Case Hexagon",
+      "page": 26
+     },
+     {
+      "label": "Fig. 25",
+      "caption": "Installing Engine Front Cover Upper Blind Plug",
+      "page": 27
+     },
+     {
+      "label": "Fig. 26",
+      "caption": "Installing Cylinder Block Lower Blind Plug",
+      "page": 28
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Installing New Engine Front Cover Lower Blind Plug",
+      "page": 29
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Identifying Where To Measure Valve Clearance",
+      "page": 30
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Emission System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-emission-system-removal-installation"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Camshaft Position (CMP) Sensor Removal/Installation [LF]",
+      "slug": "camshaft-position-cmp-sensor-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Timing Chain Removal/Installation [LF]",
+      "slug": "timing-chain-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     },
+     {
+      "text": "Valve Clearance Adjustment [LF]",
+      "slug": "valve-clearance-adjustment-engine-mechanical"
+     },
+     {
+      "text": "Cylinder Head Cover Installation Note"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Camshaft cap bolts, 1st stage (Fig. 20 sequence)",
+      "nm": "5.0-9.0",
+      "kgf": "51.0-91.7 kgf.cm",
+      "inlbf": "44.3-79.6 in.lbf",
+      "nmMin": 5,
+      "nmMax": 9,
+      "source": "text",
+      "page": 21
+     },
+     {
+      "fastener": "Camshaft cap bolts, 2nd stage (Fig. 20 sequence)",
+      "nm": "14.0-17.0",
+      "kgf": "1.5-1.7 kgf.m",
+      "ftlbf": "10.4-12.5 ft.lbf",
+      "nmMin": 14,
+      "nmMax": 17,
+      "source": "text",
+      "page": 21
+     },
+     {
+      "fastener": "Exhaust camshaft sprocket lock bolt",
+      "nm": "69-75",
+      "kgf": "7.1-7.6 kgf.m",
+      "ftlbf": "50.9-55.3 ft.lbf",
+      "nmMin": 69,
+      "nmMax": 75,
+      "source": "text",
+      "page": 26
+     },
+     {
+      "fastener": "Cylinder block lower blind plug",
+      "nm": "18-22",
+      "kgf": "1.9-2.2 kgf.m",
+      "ftlbf": "13.3-16.2 ft.lbf",
+      "nmMin": 18,
+      "nmMax": 22,
+      "source": "text",
+      "page": 27
+     },
+     {
+      "fastener": "Engine front cover lower blind plug (new)",
+      "nm": "10-14",
+      "kgf": "102-142 kgf.cm",
+      "inlbf": "89-123 in.lbf",
+      "nmMin": 10,
+      "nmMax": 14,
+      "source": "text",
+      "page": 28
+     },
+     {
+      "fastener": "Engine front cover upper blind plug (ft·lbf unit as printed; conversion suggests in·lbf)",
+      "nm": "8.0-11.5",
+      "kgf": "82-117 kgf·cm",
+      "ftlbf": "71-101 ft·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "text",
+      "page": 26
+     }
+    ],
+    "summary": {
+     "overview": "Adjusts LF engine valve clearance by swapping the shim-type adjustment tappets. It is needed when measured clearance is out of spec. The timing chain is slackened with the chain guide pinned so that only the exhaust sprocket comes off, both camshafts are removed, new tappets are selected by calculation, and the cams are refitted with the crank pinned at TDC.",
+     "removeFirst": [
+      "Battery and battery tray",
+      "Plug hole plate",
+      "Air cleaner",
+      "Ventilation hose (disconnect, quick release connector)",
+      "Front suspension tower bar (joint)",
+      "CMP sensor",
+      "OCV connector (disconnect)",
+      "P/S pressure switch connector (disconnect)",
+      "Ignition coils",
+      "Cylinder head cover",
+      "Drive belt",
+      "Engine front cover lower blind plug",
+      "Engine front cover upper blind plug",
+      "Cylinder block lower blind plug"
+     ],
+     "specialTools": [
+      "SST 303-507 (crankshaft TDC holding pin, fitted in the cylinder block lower blind plug hole)",
+      "SST 303-465 (49 UN30 3465) camshaft alignment plate",
+      "M6 x 1.0 bolt, 25-35 mm {0.99-1.37 in} long, to hold the timing chain guide",
+      "Feeler gauge",
+      "Micrometer (to measure tappet thickness)",
+      "Silicone sealant"
+     ],
+     "steps": [
+      "Record the measured valve clearances for every valve before teardown. Spec (engine cold): IN 0.22-0.28 mm {0.0087-0.0110 in}, EX 0.27-0.33 mm {0.0107-0.0129 in}.",
+      "Remove the components listed above, including the front cover lower and upper blind plugs and the cylinder block lower blind plug.",
+      "Install SST 303-507 in the cylinder block lower blind plug hole. Turn the crankshaft clockwise until it stops at No.1 cylinder TDC.",
+      "Loosen the timing chain: (1) unlock the chain tensioner ratchet with a small screwdriver; (2) turn the exhaust camshaft clockwise with a wrench on its cast hexagon to slacken the chain; (3) thread the M6 x 1.0 (25-35 mm) bolt into the front cover upper blind plug hole to lock the chain guide in the released position.",
+      "Hold the exhaust camshaft on its cast hexagon and remove the exhaust camshaft sprocket.",
+      "Loosen the camshaft cap bolts in several passes in the Fig. 19 order (1-20), working from the end caps toward the center, one camshaft row and then the other. Caps are numbered to the head; keep them in their original positions.",
+      "Remove the camshafts, then remove the tappets.",
+      "Select the new tappet: new tappet thickness = removed tappet thickness + measured clearance - standard clearance (IN 0.25 mm {0.0098 in}, EX 0.30 mm {0.0118 in}). Install the tappets.",
+      "Install the camshafts with the No.1 cylinder lobes at the TDC position. Fit the caps in their original positions.",
+      "Tighten the cap bolts in the Fig. 20 order (center caps first, working outward, one row then the other) in two stages: 5.0-9.0 N·m {51.0-91.7 kgf·cm, 44.3-79.6 in·lbf}, then 14.0-17.0 N·m {1.5-1.7 kgf·m, 10.4-12.5 ft·lbf}.",
+      "Install a new washer, then install the exhaust camshaft sprocket. Do not tighten the sprocket bolt yet.",
+      "Fit SST 303-465 (49 UN30 3465) into the camshaft slots.",
+      "Remove the M6 bolt from the front cover so the tensioner re-tensions the chain. Turn the crankshaft clockwise to No.1 TDC (against the SST pin).",
+      "Hold the exhaust camshaft on its hexagon and tighten the exhaust camshaft sprocket lock bolt to 69-75 N·m {7.1-7.6 kgf·m, 50.9-55.3 ft·lbf}.",
+      "Remove the camshaft SST and the SST from the block lower blind plug hole.",
+      "Rotate the crankshaft clockwise two turns back to TDC and confirm timing alignment. If not aligned, loosen the crankshaft pulley lock bolt and repeat from the TDC/SST step.",
+      "Apply silicone sealant to the front cover upper blind plug and install it at 8.0-11.5 N·m.",
+      "Install the cylinder block lower blind plug: 18-22 N·m {1.9-2.2 kgf·m, 13.3-16.2 ft·lbf}.",
+      "Install a NEW engine front cover lower blind plug: 10-14 N·m {102-142 kgf·cm, 89-123 in·lbf}.",
+      "Install the drive belt.",
+      "Re-measure clearance. Set No.1 piston at compression TDC and measure the valves marked A in Fig. 28: EX No.1 and No.3, IN No.1 and No.2.",
+      "Turn the crank 360° clockwise to No.4 compression TDC and measure the valves marked B: EX No.2 and No.4, IN No.3 and No.4. Readjust any out of spec.",
+      "Install the cylinder head cover, ignition coils, OCV connector, CMP sensor, front suspension tower bar, ventilation hose, air cleaner, plug hole plate, and battery tray/battery."
+     ],
+     "cautions": [
+      "Do not mix the camshaft caps; they are numbered to the cylinder head and must go back in their original positions.",
+      "Loosen and tighten the camshaft cap bolts only in the specified sequences, in several passes, so the camshafts are not stressed.",
+      "Do not tighten the exhaust camshaft sprocket bolt until the valve timing is confirmed with the SSTs in place.",
+      "Always hold the exhaust camshaft on its cast hexagon when loosening or tightening the sprocket bolt; do not rely on chain or SST to react the torque.",
+      "Turn the crankshaft clockwise only."
+     ],
+     "notes": "Replace the front cover lower blind plug and the exhaust sprocket washer with new parts. Use silicone sealant on the upper blind plug. The upper blind plug torque prints '71-101 ft.lbf' in the manual, but this does not match 8.0-11.5 N·m; the conversion corresponds to 71-101 in·lbf. The manual's reassembly list omits reconnecting the P/S pressure switch connector, so reconnect it. All clearance values are for a cold engine."
+    },
+    "hash": "d529385b7c8f8a87"
+   }
+  }
+ },
+ {
+  "slug": "compression-inspection",
+  "title": "Compression Inspection [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Compression Inspection [LF]",
+    "pageStart": 31,
+    "pageEnd": 32,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Hot engines and oil can cause severe burns. Be careful not to burn yourself during removal/installation of each component.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Recharge it if necessary. (See BATTERY INSPECTION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Warm up the engine to the normal operating temperature.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Stop the engine and allow it to cool down for about 10 min.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Perform \"Fuel Line Safety Procedures\". Leave the fuel pump relay removed. (See BEFORE SERVICE PRECAUTION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "warning",
+      "text": "• Fuel vapor is hazardous. It can very easily ignite, causing serious injury and damage. Always keep sparks and flames away from fuel.\n• Fuel line spills and leakage are dangerous. Fuel can ignite and cause serious injuries or death and damage. Fuel can also irritate skin and eyes. To prevent this, always complete the \"Fuel Line Safety Procedure\". (See BEFORE SERVICE PRECAUTION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the fuel pump relay.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the spark plugs. (See SPARK PLUG REMOVAL/INSTALLATION [LF] .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Connect a compression gauge into the spark plug hole.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Fully depress the accelerator pedal and crank the engine.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Note the maximum gauge reading.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Inspect each cylinder as above.",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• If the measured value is less than the limited value, or there is a cylinder whose compression value 2 varies from that of other cylinders by 196.1 kPa {2.0 kgf/cm, 28.5 psi} or more, add a small amount of engine oil through the spark plug hole. Then measure the compression pressure and perform the respective operations for the following cases.",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• If the compression increases, the piston, the piston rings, or cylinder wall may be worn and overhaul is required.",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• If the compression stays low, a valve may be stuck or improperly seated and overhaul is required.",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• If the compression in adjacent cylinders stays low, the cylinder head gasket may be damaged or the cylinder head distorted and overhaul is required.",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "Compression",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "2 Standard: 1,720 kPa {17.5391 kgf/cm, 249.465 psi} [300 rpm]",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "2 Minimum: 1,204 kPa {12.277 kgf/cm, 174.58 psi} [300 rpm]",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "2 Maximum difference between cylinders: 196.1 kPa {2.0 kgf/cm, 28.5 psi}",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Disconnect the compression gauge.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Install the spark plugs. (See SPARK PLUG REMOVAL/INSTALLATION [LF] .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Install the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Install the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Install the fuel pump relay.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Complete the \"AFTER SERVICE PRECAUTION\". (See AFTER SERVICE PRECAUTION [LF] .)",
+      "page": 32
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Battery Inspection [LF]",
+      "slug": "battery-inspection"
+     },
+     {
+      "text": "Before Service Precaution [LF]",
+      "slug": "before-service-precaution"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Spark Plug Removal/Installation [LF]",
+      "slug": "spark-plug-removal-installation"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "After Service Precaution [LF]",
+      "slug": "after-service-precaution"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Measures cranking compression in each cylinder of the LF 2.0L engine to diagnose worn rings/cylinders, leaking valves, or a failed head gasket/distorted head. Used when diagnosing low power, misfire, or suspected internal engine damage.",
+     "removeFirst": [
+      "Fuel pump relay (via \"Fuel Line Safety Procedures\" — leave relay removed)",
+      "Front suspension tower bar (joint)",
+      "Ignition coils",
+      "Spark plugs"
+     ],
+     "specialTools": [
+      "Compression gauge"
+     ],
+     "steps": [
+      "Verify the battery is fully charged; recharge if necessary (see BATTERY INSPECTION [LF]).",
+      "Warm the engine to normal operating temperature, stop it, and let it cool for about 10 min.",
+      "Perform the \"Fuel Line Safety Procedures\" (BEFORE SERVICE PRECAUTION [LF]) and leave the fuel pump relay removed.",
+      "Remove the front suspension tower bar (joint), ignition coils, and spark plugs.",
+      "Install the compression gauge in a spark plug hole.",
+      "Fully depress the accelerator pedal, crank the engine, and record the maximum gauge reading.",
+      "Repeat for each cylinder.",
+      "Spec: Standard 1,720 kPa {17.5391 kgf/cm², 249.465 psi} [300 rpm]; Minimum 1,204 kPa {12.277 kgf/cm², 174.58 psi} [300 rpm]; Max difference between cylinders 196.1 kPa {2.0 kgf/cm², 28.5 psi}.",
+      "If any cylinder is below minimum or differs from the others by 196.1 kPa {2.0 kgf/cm², 28.5 psi} or more, add a small amount of engine oil through the spark plug hole and retest: compression increases = worn piston/rings/cylinder wall; stays low = stuck or poorly seated valve; adjacent cylinders stay low = damaged head gasket or distorted cylinder head. Overhaul required in each case.",
+      "Disconnect the gauge. Install the spark plugs, ignition coils, front suspension tower bar (joint), and fuel pump relay.",
+      "Complete the \"AFTER SERVICE PRECAUTION\" (AFTER SERVICE PRECAUTION [LF])."
+     ],
+     "cautions": [
+      "Hot engine and oil can cause severe burns — take care when removing/installing components on a warmed-up engine.",
+      "Fuel vapor ignites easily; keep sparks and flames away. Always complete the Fuel Line Safety Procedure before testing to prevent fuel spills/leaks that can cause fire, injury, or skin/eye irritation."
+     ],
+     "notes": "Test with a fully charged battery and the throttle held wide open so cranking speed (approx. 300 rpm) and airflow match spec conditions. Compare all cylinders for both absolute value and cylinder-to-cylinder spread."
+    },
+    "hash": "65e1972d29c834de"
+   }
+  }
+ },
+ {
+  "slug": "timing-chain-removal-installation",
+  "title": "Timing Chain Removal/Installation [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Timing Chain Removal/Installation [LF]",
+    "pageStart": 32,
+    "pageEnd": 51,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Fuel vapor is hazardous. It can very easily ignite, causing serious injury and damage. Always keep sparks and flames away from fuel.\n• Fuel line spills and leakage are dangerous. Fuel can ignite and cause serious injures or death and damage. Fuel can also irritate skin and eyes. To prevent this, always complete the \"Fuel Line Safety Procedure\". (See BEFORE SERVICE PRECAUTION [LF] .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the ventilation hose. (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Loosen the water pump pulley bolt and removal the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the CMP sensor. (See CAMSHAFT POSITION (CMP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disconnect the OCV connector.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the under cover. (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the CKP sensor. (See CRANKSHAFT POSITION (CKP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Remove the P/S oil pump with the oil hose still connected and position the P/S oil pump so that it is out of the way. (See POWER STEERING OIL PUMP REMOVAL/INSTALLATION .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Move the cooler pipe No.3 and heater pipe slightly out of the way.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Moving Cooler Pipe No. 3 & Heater Pipe",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Remove in the order indicated in Fig. 30 .",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Install in the reverse order of removal.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Start the engine and:",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the ignition timing, idle speed and idle mixture. (See ENGINE TUNE-UP [LF] .)",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Perform a road test.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Exploded View Of Timing Chain Components (With Torque Specifications)",
+      "page": 36
+     },
+     {
+      "kind": "heading",
+      "text": "CRANKSHAFT PULLEY LOCK BOLT REMOVAL NOTE",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the cylinder block lower blind plug.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the SST.",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Installing SST",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the crankshaft clockwise until the crankshaft is in the No.1 cylinder TDC position (until the balance weight contacts the SST ).",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Hold the crankshaft pulley by using the SSTs.",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Holding Crankshaft Pulley By Using SST",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the crankshaft pulley lock bolt.",
+      "page": 37
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT OIL SEAL REMOVAL NOTE",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the oil seal using a screwdriver as shown in Fig. 33.",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Removing Oil Seal Using Screwdriver",
+      "page": 38
+     },
+     {
+      "kind": "heading",
+      "text": "CHAIN TENSIONER REMOVAL NOTE",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using a thin screwdriver, hold the chain tensioner ratchet lock mechanism away from the ratchet stem.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Slowly compress the tensioner piston.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Hold the tensioner piston using a 1.5 mm {0.059 in} wire or paper clip.",
+      "page": 38
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Holding Chain Tensioner Ratchet Lock Mechanism And Tensioner Piston",
+      "page": 39
+     },
+     {
+      "kind": "heading",
+      "text": "OIL PUMP SPROCKET REMOVAL NOTE",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Temporarily install the crankshaft pulley and crankshaft pulley lock bolt to the crankshaft, and lock the oil pump against rotation as shown in figure.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the oil pump sprocket, and then remove the crankshaft pulley and crankshaft pulley lock bolt.",
+      "page": 39
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Removing/Installing Oil Pump Sprocket And Crankshaft Pulley",
+      "page": 40
+     },
+     {
+      "kind": "heading",
+      "text": "OIL PUMP SPROCKET INSTALLATION NOTE",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Temporarily install the crankshaft pulley and crankshaft pulley lock bolt to the crankshaft, and lock the oil pump against rotation as shown in Fig. 36",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Removing/Installing Oil Pump Sprocket And Crankshaft Pulley",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the oil pump sprocket, and then remove the crankshaft pulley and crankshaft pulley lock bolt.",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "20-30 N.m {2.1-3.0 kgf.m, 14.8-22.1 ft.lbf}",
+      "page": 41
+     },
+     {
+      "kind": "heading",
+      "text": "TIMING CHAIN INSTALLATION NOTE",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the SST to the camshaft as shown in Fig. 37.",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the timing chain.",
+      "page": 41
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Installing SST To Camshaft",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the retaining wire or paper clip from the chain tensioner to apply tension to the timing chain.",
+      "page": 42
+     },
+     {
+      "kind": "heading",
+      "text": "ENGINE FRONT COVER INSTALLATION NOTE",
+      "page": 42
+     },
+     {
+      "kind": "note",
+      "text": "• Install the front oil seal before performing the following procedure.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply silicone sealant to the engine front cover as shown in Fig. 38.",
+      "page": 42
+     },
+     {
+      "kind": "caution",
+      "text": "• Install the engine front cover within 10 minutes of applying the silicone sealant.\n• Silicone sealant is not need in area C as indicated below due to an existing.",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "Thickness",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "A: 2.0-3.0 mm {0.079-0.118 in}",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "B: 1.5-2.5 mm {0.059-0.098 in}",
+      "page": 42
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Applying Silicone Sealant To Engine Front Cover",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the engine front cover bolts in the order as shown in Fig. 39.",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "ENGINE FRONT COVER BOLTS TIGHTENING TORQUE",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Bolt No. Tightening torque",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "1-18 8.0-11.5 N.m {81.6-117.2 kgf.cm, 70.9-101.7 in.lbf}",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "19-22 40-55 N.m {4.1-5.6 kgf.m, 29.7-40.5 ft.lbf}",
+      "page": 43
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Identifying Engine Front Cover Bolts Tightening Sequence",
+      "page": 44
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT OIL SEAL INSTALLATION NOTE",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply clean engine oil to a new oil seal.",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Push the front oil seal in the engine front cover by hand.",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "Front oil seal press-in amount",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "0-1.0 mm {0-0.039 in}",
+      "page": 45
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 40: Compressing Oil Seal Using SST & Hammer",
+      "page": 45
+     },
+     {
+      "kind": "heading",
+      "text": "CRANKSHAFT PULLEY LOCK BOLT INSTALLATION NOTE",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the SST to the camshaft as shown in Fig. 41.",
+      "page": 45
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 41: Installing SST To Camshaft",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that cylinder No.1 is at TDC of the compression stroke. (Crankshaft balance weight contacts SST. )",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "To position the crankshaft pulley, temporarily tighten it and, using a suitable bolt (M6 X 1.0 length 25 mm-35 mm {0.99 in-1.37 in}), fix the crankshaft pulley to the engine front cover.",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 42: Identifying Crankshaft Pulley Bolt",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the SSTs to the crankshaft pulley, lock the crankshaft against rotation.",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Tighten the crankshaft pulley lock bolt using the following two steps.",
+      "page": 47
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 43: Installing SSTs To Crankshaft Pulley",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten to 96-104 N.m {9.8-10.6 kgf.m, 70.9-76.7 ft.lbf}",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten 87°- 93°",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the M6 x 1.0 bolt.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the SST from the camshaft.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the SST from the cylinder block lower blind plug.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the SST from the crankshaft pulley.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Rotate the crankshaft clockwise two turns until the TDC position.",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "• If not aligned, loosen the crankshaft pulley lock bolt and repeat from Step 1.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Install the cylinder block lower blind plug.",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque:",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "18-22 N.m {1.9-2.2 kgf.m, 13.3-16.2 ft.lbf}",
+      "page": 48
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 44: Identifying Cylinder Block Lower Blind Plug",
+      "page": 49
+     },
+     {
+      "kind": "heading",
+      "text": "CYLINDER HEAD COVER INSTALLATION NOTE",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply silicone sealant to the mating surfaces as shown in Fig. 45.",
+      "page": 49
+     },
+     {
+      "kind": "caution",
+      "text": "• Install the cylinder head cover within 10 minutes of applying the silicone sealant.",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "Thickness:",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "0-6.0 mm {0.16-0.23 in}",
+      "page": 49
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 45: Applying Silicone Sealant To Mating Surfaces",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the cylinder head cover with a new gasket.",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten the bolts in the order shown in Fig. 46.",
+      "page": 50
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque:",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "0-10.5 N.m {81.6-107.1 kgf.cm, 70.8-92.9 in.lbf}",
+      "page": 50
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 46: Cylinder Head Cover Bolt Tightening Sequence",
+      "page": 51
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 29",
+      "caption": "Moving Cooler Pipe No. 3 & Heater Pipe",
+      "page": 33
+     },
+     {
+      "label": "Fig. 30",
+      "caption": "Exploded View Of Timing Chain Components (With Torque Specifications)",
+      "page": 36
+     },
+     {
+      "label": "Fig. 31",
+      "caption": "Installing SST",
+      "page": 36
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Holding Crankshaft Pulley By Using SST",
+      "page": 37
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Removing Oil Seal Using Screwdriver",
+      "page": 38
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Holding Chain Tensioner Ratchet Lock Mechanism And Tensioner Piston",
+      "page": 39
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Removing/Installing Oil Pump Sprocket And Crankshaft Pulley",
+      "page": 40
+     },
+     {
+      "label": "Fig. 36",
+      "caption": "Removing/Installing Oil Pump Sprocket And Crankshaft Pulley",
+      "page": 41
+     },
+     {
+      "label": "Fig. 37",
+      "caption": "Installing SST To Camshaft",
+      "page": 42
+     },
+     {
+      "label": "Fig. 38",
+      "caption": "Applying Silicone Sealant To Engine Front Cover",
+      "page": 43
+     },
+     {
+      "label": "Fig. 39",
+      "caption": "Identifying Engine Front Cover Bolts Tightening Sequence",
+      "page": 44
+     },
+     {
+      "label": "Fig. 40",
+      "caption": "Compressing Oil Seal Using SST & Hammer",
+      "page": 45
+     },
+     {
+      "label": "Fig. 41",
+      "caption": "Installing SST To Camshaft",
+      "page": 46
+     },
+     {
+      "label": "Fig. 42",
+      "caption": "Identifying Crankshaft Pulley Bolt",
+      "page": 47
+     },
+     {
+      "label": "Fig. 43",
+      "caption": "Installing SSTs To Crankshaft Pulley",
+      "page": 48
+     },
+     {
+      "label": "Fig. 44",
+      "caption": "Identifying Cylinder Block Lower Blind Plug",
+      "page": 49
+     },
+     {
+      "label": "Fig. 45",
+      "caption": "Applying Silicone Sealant To Mating Surfaces",
+      "page": 50
+     },
+     {
+      "label": "Fig. 46",
+      "caption": "Cylinder Head Cover Bolt Tightening Sequence",
+      "page": 51
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Before Service Precaution [LF]",
+      "slug": "before-service-precaution"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Emission System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-emission-system-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Camshaft Position (CMP) Sensor Removal/Installation [LF]",
+      "slug": "camshaft-position-cmp-sensor-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Crankshaft Position (CKP) Sensor Removal/Installation [LF]",
+      "slug": "crankshaft-position-ckp-sensor-removal-installation"
+     },
+     {
+      "text": "Power Steering Oil Pump Removal/Installation",
+      "slug": "power-steering-oil-pump-removal-installation"
+     },
+     {
+      "text": "Engine Tune-Up [LF]",
+      "slug": "engine-tune-up"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Oil pump sprocket bolt",
+      "nm": "20-30",
+      "kgf": "2.1-3.0 kgf.m",
+      "ftlbf": "14.8-22.1 ft.lbf",
+      "nmMin": 20,
+      "nmMax": 30,
+      "source": "text",
+      "page": 41
+     },
+     {
+      "fastener": "Engine front cover bolts No.1-18",
+      "nm": "8.0-11.5",
+      "kgf": "81.6-117.2 kgf.cm",
+      "inlbf": "70.9-101.7 in.lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "text",
+      "page": 43
+     },
+     {
+      "fastener": "Engine front cover bolts No.19-22",
+      "nm": "40-55",
+      "kgf": "4.1-5.6 kgf.m",
+      "ftlbf": "29.7-40.5 ft.lbf",
+      "nmMin": 40,
+      "nmMax": 55,
+      "source": "text",
+      "page": 43
+     },
+     {
+      "fastener": "Crankshaft pulley lock bolt (step 1, then +87°-93°)",
+      "nm": "96-104",
+      "kgf": "9.8-10.6 kgf.m",
+      "ftlbf": "70.9-76.7 ft.lbf",
+      "nmMin": 96,
+      "nmMax": 104,
+      "source": "text",
+      "page": 48
+     },
+     {
+      "fastener": "Cylinder block lower blind plug",
+      "nm": "18-22",
+      "kgf": "1.9-2.2 kgf.m",
+      "ftlbf": "13.3-16.2 ft.lbf",
+      "nmMin": 18,
+      "nmMax": 22,
+      "source": "text",
+      "page": 48
+     },
+     {
+      "fastener": "Cylinder head cover bolts",
+      "nm": "8.0-10.5",
+      "kgf": "81.6-107.1 kgf·cm",
+      "inlbf": "70.8-92.9 in·lbf",
+      "nmMin": 8,
+      "nmMax": 10.5,
+      "source": "text",
+      "page": 50
+     },
+     {
+      "fastener": "Cylinder head cover stud/bolt at right end of cover (top right of figure, uncertain identification)",
+      "nm": "8.0-9.5",
+      "kgf": "82-96 kgf·cm",
+      "inlbf": "71-84 in·lbf",
+      "nmMin": 8,
+      "nmMax": 9.5,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 30"
+     },
+     {
+      "fastener": "Engine front cover bolts, small (callout 7)",
+      "nm": "8.0-11.5",
+      "kgf": "81.6-117.2 kgf·cm",
+      "inlbf": "70.9-101.7 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 30"
+     },
+     {
+      "fastener": "Engine front cover bolt, large (upper left of callout 7)",
+      "nm": "40-55",
+      "kgf": "4.1-5.6 kgf·m",
+      "ftlbf": "29.7-40.5 ft·lbf",
+      "nmMin": 40,
+      "nmMax": 55,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 30"
+     },
+     {
+      "fastener": "Drive belt idler pulley bolt (callout 6)",
+      "nm": "20-30",
+      "kgf": "2.1-3.0 kgf·m",
+      "ftlbf": "14.8-22.1 ft·lbf",
+      "nmMin": 20,
+      "nmMax": 30,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 30"
+     },
+     {
+      "fastener": "Crankshaft pulley lock bolt (callout 3), plus 87°-93°",
+      "nm": "96-104",
+      "kgf": "9.8-10.6 kgf·m",
+      "ftlbf": "70.9-76.7 ft·lbf",
+      "nmMin": 96,
+      "nmMax": 104,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 30"
+     },
+     {
+      "fastener": "Water pump pulley bolts (callout 5)",
+      "nm": "17-23",
+      "kgf": "1.8-2.3 kgf·m",
+      "ftlbf": "12.6-16.9 ft·lbf",
+      "nmMin": 17,
+      "nmMax": 23,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 30"
+     },
+     {
+      "fastener": "Idler pulley bolt (without A/C)",
+      "nm": "40-55",
+      "kgf": "4.1-5.6 kgf·m",
+      "ftlbf": "29.7-40.5 ft·lbf",
+      "nmMin": 40,
+      "nmMax": 55,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 30"
+     },
+     {
+      "fastener": "Bolts marked A (chain tensioner, oil pump chain tensioner/guide)",
+      "nm": "8.0-11.5",
+      "kgf": "81.6-117.2 kgf·cm",
+      "inlbf": "70.9-101.7 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 30"
+     },
+     {
+      "fastener": "Tensioner arm / chain guide bolts (callouts 10, 11)",
+      "nm": "8.0-11.5",
+      "kgf": "81.6-117.2 kgf·cm",
+      "inlbf": "70.9-101.7 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 30"
+     },
+     {
+      "fastener": "Oil pump sprocket bolt (callout 16)",
+      "nm": "20-30",
+      "kgf": "2.1-3.0 kgf·m",
+      "ftlbf": "14.8-22.1 ft·lbf",
+      "nmMin": 20,
+      "nmMax": 30,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 30"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the timing chain on the LF (2.0L) engine, together with its tensioner, arm and guide, the oil pump chain and sprocket, the crankshaft sprocket, engine front cover and front oil seal. Use it for timing chain or guide replacement, front cover resealing, or front oil seal replacement. The crankshaft must be locked at No.1 TDC and the camshafts fixed with the SST plate during reassembly.",
+     "removeFirst": [
+      "Complete the Fuel Line Safety Procedure (BEFORE SERVICE PRECAUTION [LF])",
+      "Battery and battery tray",
+      "Air cleaner",
+      "Ventilation hose (disconnect, quick release connector)",
+      "Loosen the water pump pulley bolt (before removing the drive belt)",
+      "Front suspension tower bar (joint)",
+      "CMP sensor",
+      "OCV connector (disconnect)",
+      "Ignition coils",
+      "Drive belt",
+      "Under cover",
+      "CKP sensor",
+      "P/S oil pump (oil hose left connected, moved out of the way)",
+      "Cooler pipe No.3 and heater pipe (move slightly aside)"
+     ],
+     "specialTools": [
+      "SST 303-507 (TDC positioning bolt, installed in the cylinder block lower blind plug hole)",
+      "SST 205-126 (crankshaft pulley holder)",
+      "SST 205-072-02 (49 UN20 507202) (holder pins/adapters used with 205-126)",
+      "SST 303-465 (49 UN30 3465) (camshaft holding plate)",
+      "SST 49 G028 205 (front oil seal installer)",
+      "1.5 mm {0.059 in} wire or paper clip (holds the tensioner piston)",
+      "M6 x 1.0 bolt, 25-35 mm {0.99-1.37 in} long (locates the crankshaft pulley to the front cover)",
+      "Silicone sealant"
+     ],
+     "steps": [
+      "Do the preliminary removals listed above. Loosen the water pump pulley bolt before taking the drive belt off.",
+      "Remove the parts in the Fig. 30 order: dipstick, cylinder head cover, crankshaft pulley lock bolt, crankshaft pulley, water pump pulley, drive belt idler pulley, engine front cover, front oil seal, chain tensioner, tensioner arm, chain guide, timing chain, seal, oil pump chain tensioner, oil pump chain guide, oil pump sprocket, oil pump chain, crankshaft sprocket.",
+      "Crankshaft pulley lock bolt removal: remove the cylinder block lower blind plug and install SST 303-507. Turn the crankshaft clockwise to No.1 TDC, where the balance weight contacts the SST. Hold the pulley with SSTs 205-126 and 205-072-02, then remove the lock bolt.",
+      "Front oil seal removal: pry the seal out of the front cover with a screwdriver.",
+      "Chain tensioner removal: hold the ratchet lock away from the ratchet stem with a thin screwdriver and slowly compress the piston. Pin the piston with a 1.5 mm {0.059 in} wire or paper clip, then remove the tensioner.",
+      "Oil pump sprocket removal: temporarily refit the crankshaft pulley and lock bolt and use them to hold the oil pump against rotation (Fig. 35). Remove the sprocket, then remove the temporary pulley and bolt.",
+      "Install in the reverse order of removal, following the notes below.",
+      "Oil pump sprocket installation: hold the oil pump the same way, using the temporarily fitted crankshaft pulley and lock bolt. Tighten the sprocket bolt to 20-30 N·m {2.1-3.0 kgf·m, 14.8-22.1 ft·lbf}, then remove the pulley and lock bolt.",
+      "Timing chain installation: install SST 303-465 on the camshafts (Fig. 37). Install the timing chain, chain guide, tensioner arm and tensioner. Pull the retaining wire or paper clip from the tensioner to tension the chain.",
+      "Before fitting the engine front cover, press the front oil seal into the cover. Coat the seal with clean engine oil, push it in by hand, then drive it in with SST 49 G028 205 and a hammer. Press-in depth is 0-1.0 mm {0-0.039 in}.",
+      "Engine front cover: apply silicone sealant per Fig. 38 (bead A 2.0-3.0 mm {0.079-0.118 in}, B 1.5-2.5 mm {0.059-0.098 in}; none at area C). Install the cover within 10 minutes. Tighten the bolts in Fig. 39 order: bolts 1-18 to 8.0-11.5 N·m {81.6-117.2 kgf·cm, 70.9-101.7 in·lbf}, bolts 19-22 to 40-55 N·m {4.1-5.6 kgf·m, 29.7-40.5 ft·lbf}.",
+      "Crankshaft pulley lock bolt installation: install SST 303-465 on the camshafts. Verify No.1 is at TDC compression, with the balance weight against SST 303-507. Position the pulley by temporarily tightening it and fixing it to the front cover with the M6 x 1.0 bolt. Lock the pulley with SSTs 205-126 / 205-072-02.",
+      "Tighten the crankshaft pulley lock bolt in two steps: first 96-104 N·m {9.8-10.6 kgf·m, 70.9-76.7 ft·lbf}, then a further 87°-93°.",
+      "Remove the M6 bolt, the camshaft SST, the SST from the blind plug hole and the pulley holder SSTs.",
+      "Rotate the crankshaft clockwise two turns back to TDC and confirm alignment. If it is not aligned, loosen the lock bolt and repeat the pulley lock bolt procedure from the start.",
+      "Install the cylinder block lower blind plug: 18-22 N·m {1.9-2.2 kgf·m, 13.3-16.2 ft·lbf}.",
+      "Cylinder head cover: apply silicone sealant 4.0-6.0 mm {0.16-0.23 in} thick to the mating surfaces at the chain end (Fig. 45). Install the cover with a new gasket within 10 minutes. Tighten the bolts in Fig. 46 sequence (1-14) to 8.0-10.5 N·m {81.6-107.1 kgf·cm, 70.8-92.9 in·lbf}.",
+      "Refit the remaining components (pulleys, drive belt, sensors, P/S pump, etc.). Start the engine and verify ignition timing, idle speed and idle mixture (ENGINE TUNE-UP [LF]), then road test."
+     ],
+     "cautions": [
+      "Fuel vapor is highly flammable; keep sparks and flames away. Always complete the Fuel Line Safety Procedure before starting work.",
+      "Install the engine front cover within 10 minutes of applying silicone sealant.",
+      "Install the cylinder head cover within 10 minutes of applying silicone sealant.",
+      "Do not apply sealant at area C of the front cover (Fig. 38)."
+     ],
+     "notes": "Fig. 30 marks these as replace parts (R): front oil seal, seal (callout 13), cylinder head cover gasket, crankshaft pulley lock bolt, and the crankshaft sprocket washer where equipped. Sealant is required on the front cover and on the head cover mating surfaces. Lubricate the new front oil seal with clean engine oil. The crankshaft pulley lock bolt uses torque-plus-angle (96-104 N·m + 87°-93°). Recheck TDC alignment after two crankshaft revolutions."
+    },
+    "hash": "c34df168a9846793"
+   }
+  }
+ },
+ {
+  "slug": "cylinder-head-gasket-replacement",
+  "title": "Cylinder Head Gasket Replacement [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Cylinder Head Gasket Replacement [LF]",
+    "pageStart": 51,
+    "pageEnd": 58,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Fuel vapor is hazardous. It can very easily ignite, causing serious injury and damage. Always keep sparks and flames away from fuel.\n• Fuel line spills and leakage are dangerous. Fuel can ignite and cause serious injuries or death and damage. Fuel can also irritate skin and eyes. To prevent this, always complete the \"Fuel Line Safety Procedure\". (See BEFORE SERVICE PRECAUTION [LF] .)",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform \"Fuel Line Safety Procedures\". Leave the fuel pump relay removed. (See BEFORE SERVICE PRECAUTION [LF] .)",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the front suspension tower bar (joint, right side, left side). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the dynamic chamber. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the ignition coil. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the drive belt. (See TIMING CHAIN REMOVAL/INSTALLATION [LF] .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the CKP sensor. (See CRANKSHAFT POSITION (CKP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the P/S oil pump with the oil hose still connected and position the P/S oil pump so that it is out of the way. (See POWER STEERING OIL PUMP REMOVAL/INSTALLATION .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the timing chain. (See TIMING CHAIN REMOVAL/INSTALLATION [LF] .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Remove the wiper arm. (See WIPER ARM AND BLADE REMOVAL/INSTALLATION .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Remove the cowl grille. (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Remove the side cowl grille. (See SIDE COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Remove the service hole cover. (See EGR VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Disconnect the generator, but do not remove it from the vehicle. Fix the generator using a rope to prevent it from falling. (See GENERATOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Remove the exhaust manifold. (See EXHAUST SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Remove in the order indicated in Fig. 47 .",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Install in the reverse order of removal.",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Inspect the compression. (See COMPRESSION INSPECTION [LF] .)",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Start the engine and:",
+      "page": 52
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for the engine coolant leakage.",
+      "page": 52
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the ignition timing, idle speed and idle mixture. (See ENGINE TUNE-UP [LF] .)",
+      "page": 52
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 47: Identifying Cylinder Head Components (With Torque Specifications)",
+      "page": 53
+     },
+     {
+      "kind": "heading",
+      "text": "CAMSHAFT REMOVAL NOTE",
+      "page": 53
+     },
+     {
+      "kind": "note",
+      "text": "• The cylinder head and the camshaft caps are numbered to make sure they are reassembled in their original position. Do not mix the caps.",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Loosen the camshaft cap bolts in several passes in the order shown in Fig. 48.",
+      "page": 54
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 48: Loosening Sequence Of Camshaft Cap Bolts",
+      "page": 54
+     },
+     {
+      "kind": "heading",
+      "text": "CYLINDER HEAD REMOVAL NOTE",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Loosen the cylinder head bolts in two or three steps in the order shown in Fig. 49.",
+      "page": 54
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 49: Loosening Sequence Of Cylinder Head Bolts",
+      "page": 55
+     },
+     {
+      "kind": "heading",
+      "text": "CYLINDER HEAD INSTALLATION NOTE",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the length of each cylinder head bolt.",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "• Replace any that exceed the maximum length.",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "Cylinder Head Bolt Length L",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "145.2-145.8 mm {5.72-5.74 in}",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "Cylinder Head Bolt Maximum",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "146.5 mm {5.77 in}",
+      "page": 55
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 50: Measuring Length Of Cylinder Head Bolt",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the cylinder head bolts in the order shown in Fig. 51 with the following 5 steps using the SST (49 D032 316).",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten to 5.0 N.m {51.0 kgf.cm, 44.3 in.lbf}",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten 13-17 N.m {1.4-1.7 kgf.m, 10.0-12.5 ft.lbf}",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten 44-46 N.m {4.5-4.6 kgf.m, 32.5-33.9 ft.lbf)",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten 88+/-92°",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Tighten 88+/-92°",
+      "page": 56
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 51: Cylinder Head Bolt Tightening Sequence",
+      "page": 57
+     },
+     {
+      "kind": "heading",
+      "text": "CAMSHAFT INSTALLATION NOTE",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the cam position of No.1 cylinder at the top dead center (TDC) and install the camshaft.",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Temporarily tighten the camshaft bearing caps evenly in two or three steps.",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten the camshaft cap bolts in the order shown in Fig. 52 with the following two steps.",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten to 5.0-9.0 N.m {51.0-91.7 kgf.cm, 44.3-79.6 in.lbf}",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten to 14.0-17.0 N.m {1.5-1.7 kgf.m, 10.4-12.5 ft.lbf}",
+      "page": 57
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 52: Tightening Sequence Of Camshaft Cap Bolts",
+      "page": 58
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 47",
+      "caption": "Identifying Cylinder Head Components (With Torque Specifications)",
+      "page": 53
+     },
+     {
+      "label": "Fig. 48",
+      "caption": "Loosening Sequence Of Camshaft Cap Bolts",
+      "page": 54
+     },
+     {
+      "label": "Fig. 49",
+      "caption": "Loosening Sequence Of Cylinder Head Bolts",
+      "page": 55
+     },
+     {
+      "label": "Fig. 50",
+      "caption": "Measuring Length Of Cylinder Head Bolt",
+      "page": 56
+     },
+     {
+      "label": "Fig. 51",
+      "caption": "Cylinder Head Bolt Tightening Sequence",
+      "page": 57
+     },
+     {
+      "label": "Fig. 52",
+      "caption": "Tightening Sequence Of Camshaft Cap Bolts",
+      "page": 58
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Before Service Precaution [LF]",
+      "slug": "before-service-precaution"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Timing Chain Removal/Installation [LF]",
+      "slug": "timing-chain-removal-installation"
+     },
+     {
+      "text": "Crankshaft Position (CKP) Sensor Removal/Installation [LF]",
+      "slug": "crankshaft-position-ckp-sensor-removal-installation"
+     },
+     {
+      "text": "Power Steering Oil Pump Removal/Installation",
+      "slug": "power-steering-oil-pump-removal-installation"
+     },
+     {
+      "text": "Wiper Arm and Blade Removal/Installation",
+      "slug": "wiper-arm-and-blade-removal-installation"
+     },
+     {
+      "text": "Cowl Grille Removal/Installation",
+      "slug": "cowl-grille-removal-installation"
+     },
+     {
+      "text": "Side Cowl Grille Removal/Installation",
+      "slug": "side-cowl-grille-removal-installation"
+     },
+     {
+      "text": "EGR Valve Removal/Installation [LF]",
+      "slug": "egr-valve-removal-installation"
+     },
+     {
+      "text": "Generator Removal/Installation [LF]",
+      "slug": "generator-removal-installation"
+     },
+     {
+      "text": "Exhaust System Removal/Installation [LF]",
+      "slug": "exhaust-system-removal-installation"
+     },
+     {
+      "text": "Compression Inspection [LF]",
+      "slug": "compression-inspection"
+     },
+     {
+      "text": "Engine Tune-Up [LF]",
+      "slug": "engine-tune-up"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Cylinder head bolts – step 1 (then +88-92°, +88-92° angle steps)",
+      "nm": "5.0",
+      "kgf": "51.0 kgf.cm",
+      "inlbf": "44.3 in.lbf",
+      "nmMin": 5,
+      "nmMax": 5,
+      "source": "text",
+      "page": 56
+     },
+     {
+      "fastener": "Cylinder head bolts – step 2",
+      "nm": "13-17",
+      "kgf": "1.4-1.7 kgf.m",
+      "ftlbf": "10.0-12.5 ft.lbf",
+      "nmMin": 13,
+      "nmMax": 17,
+      "source": "text",
+      "page": 56
+     },
+     {
+      "fastener": "Cylinder head bolts – step 3",
+      "nm": "44-46",
+      "kgf": "4.5-4.6 kgf.m",
+      "ftlbf": "32.5-33.9 ft.lbf",
+      "nmMin": 44,
+      "nmMax": 46,
+      "source": "text",
+      "page": 56
+     },
+     {
+      "fastener": "Camshaft cap bolts – step 1",
+      "nm": "5.0-9.0",
+      "kgf": "51.0-91.7 kgf.cm",
+      "inlbf": "44.3-79.6 in.lbf",
+      "nmMin": 5,
+      "nmMax": 9,
+      "source": "text",
+      "page": 57
+     },
+     {
+      "fastener": "Camshaft cap bolts – step 2",
+      "nm": "14.0-17.0",
+      "kgf": "1.5-1.7 kgf.m",
+      "ftlbf": "10.4-12.5 ft.lbf",
+      "nmMin": 14,
+      "nmMax": 17,
+      "source": "text",
+      "page": 57
+     }
+    ],
+    "summary": {
+     "overview": "Removes the cylinder head from the LF (2.0L) engine to replace the cylinder head gasket. This includes taking off the camshafts and camshaft caps, then reinstalling everything with the specified bolt sequences, torque steps and angle-torque steps.",
+     "removeFirst": [
+      "Fuel Line Safety Procedure (leave fuel pump relay removed)",
+      "Battery and battery tray",
+      "Drain engine coolant",
+      "Front suspension tower bar (joint, right side, left side)",
+      "Air cleaner",
+      "Dynamic chamber",
+      "Ignition coil",
+      "Drive belt",
+      "CKP sensor",
+      "P/S oil pump (leave oil hose connected; position it out of the way)",
+      "Timing chain",
+      "Wiper arm",
+      "Cowl grille",
+      "Side cowl grille",
+      "Service hole cover",
+      "Generator (disconnect only, do not remove; secure with rope so it cannot fall)",
+      "Exhaust manifold"
+     ],
+     "specialTools": [
+      "SST 49 D032 316 (angle gauge, for cylinder head bolt angle tightening)"
+     ],
+     "steps": [
+      "Do the Fuel Line Safety Procedure and leave the fuel pump relay out. Then complete all prerequisite removals: battery and tray, coolant drain, tower bar, air cleaner, dynamic chamber, ignition coils, drive belt, CKP sensor, P/S pump (hose attached, moved aside), timing chain, wiper arms, cowl grille, side cowl grilles, service hole cover, generator (disconnected and tied up), exhaust manifold.",
+      "Remove in this order (Fig. 47): OCV (variable valve timing), camshaft caps, camshafts, cylinder head, cylinder head gasket.",
+      "Camshaft caps: the caps and head are numbered; keep each cap in its original position. Loosen the cap bolts in several passes in the Fig. 48 sequence.",
+      "Cylinder head: loosen the head bolts in 2-3 steps in the Fig. 49 sequence (outer bolts first, working toward the center).",
+      "Install in reverse order of removal, using a new cylinder head gasket.",
+      "Head bolt check: measure the length L of each head bolt. Standard is 145.2-145.8 mm {5.72-5.74 in}. Replace any bolt longer than 146.5 mm {5.77 in}.",
+      "Tighten the head bolts in the Fig. 51 sequence (center outward) in 5 steps using SST 49 D032 316: (1) 5.0 N·m; (2) 13-17 N·m; (3) 44-46 N·m; (4) +88-92°; (5) +88-92°.",
+      "Camshafts: set the No.1 cylinder cam position at TDC and install the camshafts. Snug the caps evenly in 2-3 steps.",
+      "Tighten the cam cap bolts in the Fig. 52 sequence in 2 steps: (1) 5.0-9.0 N·m; (2) 14.0-17.0 N·m.",
+      "Reinstall the remaining components, including the timing chain, and refill the coolant.",
+      "Perform the compression inspection.",
+      "Start the engine. Check for coolant leaks, then verify ignition timing, idle speed and idle mixture (Engine Tune-Up)."
+     ],
+     "cautions": [
+      "Fuel vapor ignites easily: keep sparks and flames away from fuel.",
+      "Fuel spills and leaks can cause fire, injury or death, and fuel irritates skin and eyes. Always complete the Fuel Line Safety Procedure before opening fuel lines.",
+      "Secure the disconnected generator with a rope so it cannot fall."
+     ],
+     "notes": "The cylinder head gasket is a replace-only part. Cylinder head bolts are angle-torqued and must pass the length check (max 146.5 mm). Camshaft caps are numbered and must not be swapped. The manual text prints the angle steps as '88+/-92°'; the Fig. 47 figure gives +88°—92° for each of the two angle steps."
+    },
+    "hash": "0f815f86e7f55b72"
+   }
+  }
+ },
+ {
+  "slug": "front-oil-seal-replacement",
+  "title": "Front Oil Seal Replacement [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Front Oil Seal Replacement [LF]",
+    "pageStart": 58,
+    "pageEnd": 67,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the air cleaner. (See AIR CLEANER ELEMENT INSPECTION [LF] .)",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the drive belt. (See DRIVE BELT INSPECTION [LF] .)",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the under cover. (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the front suspension tower bar. (joint)",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the ignition coil. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the OCV connector.",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the cylinder head cover. (See TIMING CHAIN REMOVAL/INSTALLATION [LF] .)",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the CKP sensor. (See CRANKSHAFT POSITION (CKP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove in the order indicated in Fig. 53 .",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Install in the reverse order of removal.",
+      "page": 58
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 53: Identifying Front Oil Seal Components (With Torque Specifications)",
+      "page": 59
+     },
+     {
+      "kind": "heading",
+      "text": "CRANKSHAFT PULLEY LOCK BOLT REMOVAL NOTE",
+      "page": 59
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the cylinder block lower blind plug.",
+      "page": 59
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the SST.",
+      "page": 59
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 54: Installing SST",
+      "page": 60
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the crankshaft clockwise until the crankshaft is in the No.1 cylinder TDC position (until the balance weight contacts the SST ).",
+      "page": 60
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Hold the crankshaft pulley using the SSTs.",
+      "page": 60
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 55: Holding Crankshaft Pulley Using SST",
+      "page": 61
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the crankshaft pulley lock bolt.",
+      "page": 61
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT OIL SEAL REMOVAL NOTE",
+      "page": 61
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Cut the oil seal lip using a razor knife.",
+      "page": 61
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the oil seal using a screwdriver wrapped with a rag.",
+      "page": 61
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 56: Removing Front Oil Seal Using Screwdriver Wrapped With Rag",
+      "page": 62
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT OIL SEAL INSTALLATION NOTE",
+      "page": 62
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply clean engine oil to a new oil seal.",
+      "page": 62
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Push the front oil seal in the engine front cover by hand.",
+      "page": 62
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tap the oil seal in evenly using the SST and a hammer.",
+      "page": 62
+     },
+     {
+      "kind": "text",
+      "text": "Front oil seal press-in amount",
+      "page": 62
+     },
+     {
+      "kind": "text",
+      "text": "0-1.0 mm {0-0.039 in}",
+      "page": 62
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 57: Tapping Front Oil Seal In Evenly Using SST & Hammer",
+      "page": 63
+     },
+     {
+      "kind": "heading",
+      "text": "CRANKSHAFT PULLEY LOCK BOLT INSTALLATION NOTE",
+      "page": 63
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the SST on the camshaft as shown in Fig. 58.",
+      "page": 63
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that cylinder No.1 is at TDC of the compression stroke. (Crankshaft balance weight contacts SST. )",
+      "page": 63
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 58: Installing SST On Camshaft",
+      "page": 64
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "To position the crankshaft pulley, temporarily tighten it and, using a suitable bolt (M6 X 1.0 length 25 mm - 35 mm {0.99 in - 1.37 in}), fix the crankshaft pulley to the engine front cover.",
+      "page": 64
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 59: Identifying Crankshaft Pulley Bolt",
+      "page": 65
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the SSTs to the crankshaft pulley, lock the crankshaft against rotation.",
+      "page": 65
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Tighten the crankshaft pulley lock bolt in the order shown in Fig. 60 using the following two steps.",
+      "page": 65
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten to 96-104 N.m {9.8-10.6 kgf.m, 70.9-76.7 ft.lbf}",
+      "page": 65
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten 87°-93°",
+      "page": 65
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 60: Installing SSTs To Crankshaft Pulley",
+      "page": 66
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the M6 x 1.0 bolt.",
+      "page": 66
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the SST from the camshaft.",
+      "page": 66
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the SST from the cylinder block lower blind plug.",
+      "page": 66
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the SST from the crankshaft pulley.",
+      "page": 66
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Rotate the crankshaft clockwise two turns until the TDC position.",
+      "page": 66
+     },
+     {
+      "kind": "text",
+      "text": "• If not aligned, loosen the crankshaft pulley lock bolt and repeat from Step 4.",
+      "page": 66
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Install the cylinder block lower blind plug.",
+      "page": 66
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque:",
+      "page": 66
+     },
+     {
+      "kind": "text",
+      "text": "18-22 N.m {1.9-2.2 kgf.m, 13.3-16.2 ft.lbf}",
+      "page": 66
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 61: Installing Cylinder Block Lower Blind Plug",
+      "page": 67
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 53",
+      "caption": "Identifying Front Oil Seal Components (With Torque Specifications)",
+      "page": 59
+     },
+     {
+      "label": "Fig. 54",
+      "caption": "Installing SST",
+      "page": 60
+     },
+     {
+      "label": "Fig. 55",
+      "caption": "Holding Crankshaft Pulley Using SST",
+      "page": 61
+     },
+     {
+      "label": "Fig. 56",
+      "caption": "Removing Front Oil Seal Using Screwdriver Wrapped With Rag",
+      "page": 62
+     },
+     {
+      "label": "Fig. 57",
+      "caption": "Tapping Front Oil Seal In Evenly Using SST & Hammer",
+      "page": 63
+     },
+     {
+      "label": "Fig. 58",
+      "caption": "Installing SST On Camshaft",
+      "page": 64
+     },
+     {
+      "label": "Fig. 59",
+      "caption": "Identifying Crankshaft Pulley Bolt",
+      "page": 65
+     },
+     {
+      "label": "Fig. 60",
+      "caption": "Installing SSTs To Crankshaft Pulley",
+      "page": 66
+     },
+     {
+      "label": "Fig. 61",
+      "caption": "Installing Cylinder Block Lower Blind Plug",
+      "page": 67
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Air Cleaner Element Inspection [LF]",
+      "slug": "air-cleaner-element-inspection"
+     },
+     {
+      "text": "Drive Belt Inspection [LF]",
+      "slug": "drive-belt-inspection"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Timing Chain Removal/Installation [LF]",
+      "slug": "timing-chain-removal-installation"
+     },
+     {
+      "text": "Crankshaft Position (CKP) Sensor Removal/Installation [LF]",
+      "slug": "crankshaft-position-ckp-sensor-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Crankshaft pulley lock bolt, step 1 (then tighten 87°-93°)",
+      "nm": "96-104",
+      "kgf": "9.8-10.6 kgf.m",
+      "ftlbf": "70.9-76.7 ft.lbf",
+      "nmMin": 96,
+      "nmMax": 104,
+      "source": "text",
+      "page": 65
+     },
+     {
+      "fastener": "Cylinder block lower blind plug",
+      "nm": "18-22",
+      "kgf": "1.9-2.2 kgf.m",
+      "ftlbf": "13.3-16.2 ft.lbf",
+      "nmMin": 18,
+      "nmMax": 22,
+      "source": "text",
+      "page": 66
+     },
+     {
+      "fastener": "Crankshaft pulley lock bolt (plus 87°-93° angle)",
+      "nm": "96-104",
+      "kgf": "9.8-10.6 kgf·m",
+      "ftlbf": "70.9-76.7 ft·lbf",
+      "nmMin": 96,
+      "nmMax": 104,
+      "source": "figure",
+      "page": 59,
+      "figure": "Fig. 53"
+     }
+    ],
+    "summary": {
+     "overview": "Replaces the crankshaft front oil seal in the engine front cover on the LF engine. It covers removing and installing the crankshaft pulley with the engine held at No.1 TDC using the TDC pin and camshaft alignment plate SSTs. Do it when the front seal leaks or after front cover work.",
+     "removeFirst": [
+      "Battery and battery tray",
+      "Air cleaner",
+      "Drive belt",
+      "Under cover",
+      "Front suspension tower bar",
+      "Ignition coils",
+      "OCV connector",
+      "Cylinder head cover",
+      "CKP sensor"
+     ],
+     "specialTools": [
+      "SST 303-507 (crankshaft TDC positioning pin, threaded into cylinder block lower blind plug hole)",
+      "SST 205-126 (crankshaft pulley holder)",
+      "SST 205-072-02 (49 UN20 507202) (pulley holder attachment bolts)",
+      "SST 49 G028 205 (front oil seal installer)",
+      "SST 303-465 (49 UN30 3465) (camshaft alignment plate)",
+      "M6 x 1.0 bolt, 25-35 mm {0.99-1.37 in} long, to pin the pulley to the front cover",
+      "Angle gauge or protractor for the angle-tightening step",
+      "Razor knife and a rag-wrapped screwdriver"
+     ],
+     "steps": [
+      "Remove the battery and tray, air cleaner, drive belt, under cover, front suspension tower bar, ignition coils, OCV connector, cylinder head cover and CKP sensor.",
+      "Remove the cylinder block lower blind plug and thread in SST 303-507.",
+      "Turn the crankshaft clockwise until the balance weight contacts the SST (No.1 cylinder TDC).",
+      "Hold the crankshaft pulley with SSTs 205-126 and 205-072-02 (49 UN20 507202), then remove the crankshaft pulley lock bolt (1).",
+      "Remove the crankshaft pulley (2).",
+      "Remove the front oil seal (3): cut the seal lip with a razor knife, then pry the seal out with a rag-wrapped screwdriver.",
+      "Coat the new seal with clean engine oil and push it into the engine front cover by hand.",
+      "Tap the seal in evenly with SST 49 G028 205 and a hammer. Press-in depth is 0-1.0 mm {0-0.039 in} below the front cover face.",
+      "Install SST 303-465 (49 UN30 3465) on the camshafts. Verify No.1 cylinder is at TDC compression, with the balance weight against SST 303-507.",
+      "Fit the crankshaft pulley and snug the lock bolt temporarily. Pin the pulley to the engine front cover with an M6 x 1.0 bolt (25-35 mm long) to set its position.",
+      "Install the pulley holder SSTs to lock the crankshaft against rotation.",
+      "Tighten the crankshaft pulley lock bolt in two steps: first 96-104 N·m {9.8-10.6 kgf·m, 70.9-76.7 ft·lbf}, then an additional 87°-93°.",
+      "Remove the M6 bolt, the camshaft SST, SST 303-507 from the blind plug hole and the pulley holder SSTs.",
+      "Rotate the crankshaft clockwise two turns back to TDC and check alignment. If it is not aligned, loosen the lock bolt and repeat from the 'lock the crankshaft with the pulley holder SSTs' step.",
+      "Install the cylinder block lower blind plug and tighten to 18-22 N·m {1.9-2.2 kgf·m, 13.3-16.2 ft·lbf}.",
+      "Install the remaining components in the reverse order of removal."
+     ],
+     "cautions": [
+      "When cutting and prying out the old seal, do not damage the front cover seal bore or the crankshaft sealing surface. Use a rag on the screwdriver.",
+      "Always hold the crankshaft with the pulley holder SSTs when loosening or torquing the pulley lock bolt.",
+      "Do not skip the TDC checks: the pulley must be indexed with No.1 at TDC, using the camshaft plate and TDC pin, before final torque.",
+      "Recheck TDC after two crank revolutions. A misindexed pulley gives incorrect CKP and timing reference."
+     ],
+     "notes": "Fig. 53 marks the crankshaft pulley lock bolt and the front oil seal with 'R' (replace), so use new parts. A washer/O-ring behind the pulley, marked '*R' and labelled 'if equipped', is also replaced. Lubricate the new seal lip with clean engine oil. Seal depth is 0-1.0 mm."
+    },
+    "hash": "a40f4b8c4c2650ac"
+   }
+  }
+ },
+ {
+  "slug": "rear-oil-seal-replacement",
+  "title": "Rear Oil Seal Replacement [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Rear Oil Seal Replacement [LF]",
+    "pageStart": 67,
+    "pageEnd": 73,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the flywheel (MT) or Remove the drive plate (AT). (See CLUTCH UNIT REMOVAL/INSTALLATION .) (See DRIVE PLATE REMOVAL/INSTALLATION [SJ6A-EL] .)",
+      "page": 67
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 62 .",
+      "page": 67
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 67
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 62: Installing Rear Oil Seal With Bolts",
+      "page": 68
+     },
+     {
+      "kind": "heading",
+      "text": "REAR OIL SEAL INSTALLATION NOTE",
+      "page": 68
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply silicone sealant to the mating faces as shown in Fig. 63.",
+      "page": 68
+     },
+     {
+      "kind": "text",
+      "text": "Thickness:",
+      "page": 68
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "0-6.0 mm {0.16-0.23 in}",
+      "page": 68
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 63: Applying Silicone Sealant To Mating Faces",
+      "page": 69
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply clean engine oil to the new oil seal lip.",
+      "page": 69
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the SST to the non-woven fabric side of the rear oil seal.",
+      "page": 69
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 64: Installing SST To Non-Woven Fabric Side Of Rear Oil Seal",
+      "page": 70
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "From the back side of the rear oil seal, verify that there is no damage or separation in the lip area of the rear oil seal.",
+      "page": 70
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 65: Identifying Back Side Of Rear Oil Seal And Lip Area",
+      "page": 71
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the rear oil seal to the engine as shown in Fig. 66",
+      "page": 71
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 66: Installing Rear Oil Seal",
+      "page": 72
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Tighten the rear oil seal bolts in the order as shown.",
+      "page": 72
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 67: Installing Rear Oil Seal Bolts",
+      "page": 73
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque:",
+      "page": 73
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "0-11.5 N.m {81.6-1117.2 kgf.m, 70.9-101.7 in.lbf}",
+      "page": 73
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 62",
+      "caption": "Installing Rear Oil Seal With Bolts",
+      "page": 68
+     },
+     {
+      "label": "Fig. 63",
+      "caption": "Applying Silicone Sealant To Mating Faces",
+      "page": 69
+     },
+     {
+      "label": "Fig. 64",
+      "caption": "Installing SST To Non-Woven Fabric Side Of Rear Oil Seal",
+      "page": 70
+     },
+     {
+      "label": "Fig. 65",
+      "caption": "Identifying Back Side Of Rear Oil Seal And Lip Area",
+      "page": 71
+     },
+     {
+      "label": "Fig. 66",
+      "caption": "Installing Rear Oil Seal",
+      "page": 72
+     },
+     {
+      "label": "Fig. 67",
+      "caption": "Installing Rear Oil Seal Bolts",
+      "page": 73
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Clutch Unit Removal/Installation",
+      "slug": "clutch-unit-removal-installation"
+     },
+     {
+      "text": "Drive Plate Removal/Installation [SJ6A-El]"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear oil seal bolts (tighten in sequence 1-6)",
+      "nm": "8.0-11.5",
+      "kgf": "81.6-1117.2 kgf.m (as printed; likely misprint for 81.6-117.2 kgf·cm)",
+      "inlbf": "70.9-101.7 in.lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "text",
+      "page": 73
+     }
+    ],
+    "summary": {
+     "overview": "Replaces the crankshaft rear oil seal (seal-and-carrier assembly bolted to the rear of the block) on the LF engine. Needed when the rear main seal leaks; the flywheel (MT) or drive plate (AT) must come off for access.",
+     "removeFirst": [
+      "Flywheel (MT) — see CLUTCH UNIT REMOVAL/INSTALLATION",
+      "Drive plate (AT) — see DRIVE PLATE REMOVAL/INSTALLATION [SJ6A-EL]"
+     ],
+     "specialTools": [
+      "SST 49 UN30 3328 (303-328) rear oil seal installer/guide",
+      "Silicone sealant"
+     ],
+     "steps": [
+      "Remove the flywheel (MT) or drive plate (AT).",
+      "Remove the rear oil seal bolts (6).",
+      "Remove the rear oil seal assembly.",
+      "Clean the mating faces. Apply a silicone sealant bead 4.0-6.0 mm {0.16-0.23 in} thick to the block/oil pan mating faces at the bottom of the seal area, as shown in Fig. 63.",
+      "Apply clean engine oil to the lip of the NEW rear oil seal.",
+      "Fit SST 49 UN30 3328 into the seal from the non-woven fabric side.",
+      "From the back side of the seal, check that the lip area is not damaged or separated.",
+      "Slide the seal over the crankshaft flange on the SST and seat it on the block. Remove the SST.",
+      "Tighten the rear oil seal bolts in sequence 1-6 per Fig. 67 to 8.0-11.5 N·m {70.9-101.7 in·lbf}.",
+      "Install the flywheel (MT) or drive plate (AT)."
+     ],
+     "cautions": [
+      "Use a new rear oil seal (marked R, replace).",
+      "Install the seal with the SST from the non-woven fabric side so the lip does not fold or tear on the crank flange. Verify the lip is intact before installing."
+     ],
+     "notes": "Rear oil seal is one-time use. Sealant bead 4.0-6.0 mm on the lower mating faces. Bolt tightening sequence (Fig. 67): 1 right upper, 2 left lower, 3 top, 4 bottom, 5 left upper, 6 right lower. The manual's printed kgf value '81.6-1117.2 kgf.m' is a misprint; it most likely means 81.6-117.2 kgf·cm."
+    },
+    "hash": "2cc6f0ee6f0bf489"
+   }
+  }
+ },
+ {
+  "slug": "engine-removal-installation",
+  "title": "Engine Removal/Installation [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Engine Removal/Installation [LF]",
+    "pageStart": 73,
+    "pageEnd": 78,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Fuel is very flammable liquid. If fuel spills or leaks from the pressurized fuel system, it will cause serious injury or death and facility breakage. Fuel can also irritate skin and eyes. To prevent this, always complete the \"Fuel Line Safety Procedure\", while referring to the BEFORE SERVICE PRECAUTION [LF] .",
+      "page": 73
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the engine, transmission, and crossmember component as a single unit from under the vehicle.",
+      "page": 73
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform \"Fuel Line Safety Procedures\". Leave the fuel pump relay removed. (See BEFORE SERVICE PRECAUTION [LF] .)",
+      "page": 73
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 73
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "The front wheel and tires (See GENERAL PROCEDURES (SUSPENSION) .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "The plug hole plate (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "The battery cover, battery, battery box, battery tray and battery duct (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "The air cleaner (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "The throttle body (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "The PCM, PCM duct and air cleaner insulator (See PCM REMOVAL/INSTALLATION [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "The coolant reserve tank (See COOLANT RESERVE TANK REMOVAL/INSTALLATION [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "The console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the P/S oil pump hoses and drain the P/S fluid reservoir. (See POWER STEERING OIL PUMP REMOVAL/INSTALLATION .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the splash shield, under cover and mud guards.",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the generator duct. (See GENERATOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Drain the transmission oil (MT) or ATF (AT). (See TRANSMISSION OIL REPLACEMENT [M15M- D] .) (See TRANSMISSION OIL REPLACEMENT [P66M-D] .) (See AUTOMATIC TRANSMISSION FLUID (ATF) REPLACEMENT [SJ6A-EL] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Disconnect the brake vacuum hose.",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Disconnect the quick release connector from the dynamic chamber. (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Disconnect the quick release connector from the fuel distributor. (See BEFORE SERVICE PRECAUTION [LF] .) (See QUICK RELEASE CONNECTOR (FUEL SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Remove the A/C compressor with the pipes connected and secure the A/C compressor using wire or rope so that it is out of the way.",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Disconnect the water hose and heater hose.",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Secure the caliper (front) using wire or rope so that it is out of the way.",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Disconnect the wiring harness.",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Disconnect front ABS wheel-speed sensor connector. (See FRONT ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Remove the radiator. (See RADIATOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 74
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "AT",
+      "page": 74
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the manual shaft lever component. (See AUTOMATIC TRANSMISSION REMOVAL/INSTALLATION [SJ6A-EL] .)",
+      "page": 74
+     },
+     {
+      "kind": "text",
+      "text": "MT",
+      "page": 74
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the clutch release cylinder with the pipes connected and secure the clutch release cylinder using wire or rope so that it is out of the way. (See CLUTCH RELEASE CYLINDER",
+      "page": 74
+     },
+     {
+      "kind": "text",
+      "text": "REMOVAL/INSTALLATION .)",
+      "page": 75
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the shift lever knob. (See TRANSMISSION REMOVAL/INSTALLATION [M15M- D] .)",
+      "page": 75
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Remove the engine, transmission, and crossmember component using an engine lifter in the order indicated in Fig. 68 .",
+      "page": 75
+     },
+     {
+      "kind": "warning",
+      "text": "• Remove the engine, transmission and crossmember carefully, holding it steady. If the transmission falls it could be damaged or cause injury.",
+      "page": 75
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 68: Identifying Engine, Transmission & Crossmember Components (With Torque",
+      "page": 77
+     },
+     {
+      "kind": "text",
+      "text": "Specifications)",
+      "page": 77
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Remove the engine and transmission from the crossmember component lifter in the order indicated in Fig. 69 by suspending them with a crane.",
+      "page": 77
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 69: Identifying Engine & Transmission From Crossmember Components (With Torque",
+      "page": 77
+     },
+     {
+      "kind": "text",
+      "text": "Specifications)",
+      "page": 77
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Install in the reverse order of removal.",
+      "page": 77
+     },
+     {
+      "kind": "step",
+      "n": 22,
+      "text": "Start the engine and inspect and adjust the following:",
+      "page": 77
+     },
+     {
+      "kind": "text",
+      "text": "• Pulley and belt for runout, tension, and contact",
+      "page": 77
+     },
+     {
+      "kind": "text",
+      "text": "• Leakage of engine oil, engine coolant, ATF, MT oil, and fuel",
+      "page": 78
+     },
+     {
+      "kind": "text",
+      "text": "• Ignition timing, idle speed, and idle mixture (CO and HC) (See ENGINE TUNE-UP [LF] .)",
+      "page": 78
+     },
+     {
+      "kind": "text",
+      "text": "• Front wheel alignment (See FRONT WHEEL ALIGNMENT .)",
+      "page": 78
+     },
+     {
+      "kind": "text",
+      "text": "• Engine-driven accessories operation",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 23,
+      "text": "Perform the on-road test and verify that there is no vibration or noise.",
+      "page": 78
+     },
+     {
+      "kind": "heading",
+      "text": "ENGINE, TRANSMISSION, CROSSMEMBER COMPONENT REMOVAL NOTE",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Secure the engine, transmission, and crossmember component using an engine lifter.",
+      "page": 78
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 68",
+      "caption": "Identifying Engine, Transmission & Crossmember Components (With Torque",
+      "page": 77
+     },
+     {
+      "label": "Fig. 69",
+      "caption": "Identifying Engine & Transmission From Crossmember Components (With Torque",
+      "page": 77
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Before Service Precaution [LF]",
+      "slug": "before-service-precaution"
+     },
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "General Procedures (Suspension)"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "PCM Removal/Installation [LF]",
+      "slug": "pcm-removal-installation"
+     },
+     {
+      "text": "Coolant Reserve Tank Removal/Installation [LF]",
+      "slug": "coolant-reserve-tank-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Power Steering Oil Pump Removal/Installation",
+      "slug": "power-steering-oil-pump-removal-installation"
+     },
+     {
+      "text": "Generator Removal/Installation [LF]",
+      "slug": "generator-removal-installation"
+     },
+     {
+      "text": "Transmission Oil Replacement [M15M- D]"
+     },
+     {
+      "text": "Transmission Oil Replacement [P66M-D]"
+     },
+     {
+      "text": "Automatic Transmission Fluid (ATF) Replacement [SJ6A-El]"
+     },
+     {
+      "text": "Quick Release Connector (Emission System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-emission-system-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Fuel System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-fuel-system-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     },
+     {
+      "text": "Front ABS Wheel-Speed Sensor Removal/Installation",
+      "slug": "front-abs-wheel-speed-sensor-removal-installation"
+     },
+     {
+      "text": "Radiator Removal/Installation [LF]",
+      "slug": "radiator-removal-installation"
+     },
+     {
+      "text": "Automatic Transmission Removal/Installation [SJ6A-El]"
+     },
+     {
+      "text": "Transmission Removal/Installation [M15M- D]"
+     },
+     {
+      "text": "Engine Tune-Up [LF]",
+      "slug": "engine-tune-up"
+     },
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Front suspension nut at lower front, below steering knuckle (no callout; printed '782', apparently 78.2)",
+      "nm": "782-103.4",
+      "kgf": "7.89-10.54 kgf·m",
+      "ftlbf": "57.68-76.26 ft·lbf",
+      "nmMin": 103.4,
+      "nmMax": 782,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Front suspension bolt through lower knuckle area (no callout)",
+      "nm": "78.4-101.9",
+      "kgf": "8.00-10.39 kgf·m",
+      "ftlbf": "57.83-75.15 ft·lbf",
+      "nmMin": 78.4,
+      "nmMax": 101.9,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Middle pipe rear joint nut",
+      "nm": "38-52",
+      "kgf": "3.9-5.3 kgf·m",
+      "ftlbf": "29-38 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 52,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Middle pipe front flange nut (with spring)",
+      "nm": "38-52",
+      "kgf": "3.9-5.3 kgf·m",
+      "ftlbf": "29-38 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 52,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Propeller shaft rear flange nut",
+      "nm": "49-59",
+      "kgf": "5.0-6.0 kgf·m",
+      "ftlbf": "37-43 ft·lbf",
+      "nmMin": 49,
+      "nmMax": 59,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Power plant frame rear (differential end) nut",
+      "nm": "126-154",
+      "kgf": "12.9-15.7 kgf·m",
+      "ftlbf": "93.0-113 ft·lbf",
+      "nmMin": 126,
+      "nmMax": 154,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Power plant frame front (transmission end) nut",
+      "nm": "126-154",
+      "kgf": "12.9-15.7 kgf·m",
+      "ftlbf": "93.0-113 ft·lbf",
+      "nmMin": 126,
+      "nmMax": 154,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Tunnel member bolt",
+      "nm": "17.7-26.5",
+      "kgf": "1.81-2.70 kgf·m",
+      "ftlbf": "13.1-19.5 ft·lbf",
+      "nmMin": 17.7,
+      "nmMax": 26.5,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Member bracket bolt (MT)",
+      "nm": "17.6-26.4",
+      "kgf": "1.80-2.69 kgf·m",
+      "ftlbf": "13.0-19.4 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.4,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Intermediate shaft bolt",
+      "nm": "17.6-26.5",
+      "kgf": "1.8-2.7 kgf·m",
+      "ftlbf": "13.0-19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.5,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Transverse member bolt (front-left arrow)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Crossmember/transverse member mounting bolt (lower-left arrow)",
+      "nm": "98.0-127.5",
+      "kgf": "10.0-13.0 kgf·m",
+      "ftlbf": "72.3-94.0 ft·lbf",
+      "nmMin": 98,
+      "nmMax": 127.5,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Crossmember/transverse member mounting bolt (center vertical bolt)",
+      "nm": "127.0-157.0",
+      "kgf": "13.0-16.0 kgf·m",
+      "ftlbf": "93.7-115.7 ft·lbf",
+      "nmMin": 127,
+      "nmMax": 157,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Crossmember/transverse member mounting bolt (right-side arrow)",
+      "nm": "78.9-104.3",
+      "kgf": "8.1-10.6 kgf·m",
+      "ftlbf": "58.2-76.9 ft·lbf",
+      "nmMin": 78.9,
+      "nmMax": 104.3,
+      "source": "figure",
+      "page": 76,
+      "figure": "Fig. 68"
+     },
+     {
+      "fastener": "Oil pipe/oil hose bracket bolts",
+      "nm": "8-11",
+      "kgf": "82-112 kgf·cm",
+      "inlbf": "72-97 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11,
+      "source": "figure",
+      "page": 77,
+      "figure": "Fig. 69"
+     },
+     {
+      "fastener": "Engine mount bracket upper nut",
+      "nm": "74.5-97.0",
+      "kgf": "7.60-9.89 kgf·m",
+      "ftlbf": "55.0-71.5 ft·lbf",
+      "nmMin": 74.5,
+      "nmMax": 97,
+      "source": "figure",
+      "page": 77,
+      "figure": "Fig. 69"
+     },
+     {
+      "fastener": "Engine mount bracket bolt (horizontal bolt into bracket)",
+      "nm": "37.3-52.0",
+      "kgf": "3.9-5.3 kgf·m",
+      "ftlbf": "28-38 ft·lbf",
+      "nmMin": 37.3,
+      "nmMax": 52,
+      "source": "figure",
+      "page": 77,
+      "figure": "Fig. 69"
+     },
+     {
+      "fastener": "Engine mount rubber lower nut (to crossmember)",
+      "nm": "74.5-105",
+      "kgf": "7.60-10.7 kgf·m",
+      "ftlbf": "55.0-77.4 ft·lbf",
+      "nmMin": 74.5,
+      "nmMax": 105,
+      "source": "figure",
+      "page": 77,
+      "figure": "Fig. 69"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the LF engine on the NC MX-5. The engine, transmission and front crossmember (with suspension and steering) come out together as one unit from under the car on an engine lifter. The engine and transmission are then lifted off the crossmember with a crane. This is needed for major engine or transmission work that cannot be done in the car.",
+     "removeFirst": [
+      "Fuel Line Safety Procedures (leave fuel pump relay removed)",
+      "Drain engine coolant",
+      "Front wheels and tires",
+      "Plug hole plate",
+      "Battery cover, battery, battery box, battery tray and battery duct",
+      "Air cleaner",
+      "Throttle body",
+      "PCM, PCM duct and air cleaner insulator",
+      "Coolant reserve tank",
+      "Console",
+      "P/S oil pump hoses (disconnect and drain P/S reservoir)",
+      "Splash shield, under cover and mud guards",
+      "Generator duct",
+      "Drain transmission oil (MT) or ATF (AT)",
+      "Drive belt",
+      "Radiator"
+     ],
+     "specialTools": [
+      "Engine lifter (to support and lower the engine/transmission/crossmember unit)",
+      "Crane / engine hoist (to separate the engine and transmission from the crossmember)",
+      "SST used at the propeller shaft (marked 'SST' in Fig. 68; part number not given in this excerpt)"
+     ],
+     "steps": [
+      "Perform the Fuel Line Safety Procedures and leave the fuel pump relay removed. Drain the engine coolant.",
+      "Remove: front wheels/tires, plug hole plate, battery cover/battery/battery box/tray/duct, air cleaner, throttle body, PCM/PCM duct/air cleaner insulator, coolant reserve tank and console.",
+      "Disconnect the P/S oil pump hoses and drain the P/S fluid reservoir.",
+      "Remove the splash shield, under cover and mud guards, then the generator duct.",
+      "Drain the transmission oil (MT) or ATF (AT).",
+      "Disconnect the brake vacuum hose.",
+      "Disconnect the quick release connector at the dynamic chamber (emission) and at the fuel distributor (fuel).",
+      "Remove the drive belt.",
+      "Unbolt the A/C compressor with its pipes still connected and tie it out of the way with wire or rope.",
+      "Disconnect the water hose and heater hose.",
+      "Tie the front calipers out of the way with wire or rope.",
+      "Disconnect the wiring harness and the front ABS wheel-speed sensor connectors.",
+      "Remove the radiator.",
+      "AT: disconnect the manual shaft lever component. MT: unbolt the clutch release cylinder with its pipes connected, tie it aside, and remove the shift lever knob.",
+      "Support the engine/transmission/crossmember unit with an engine lifter.",
+      "Remove in Fig. 68 order: (1) tunnel member, (2) member bracket (MT), (3) transverse member, (4) middle pipe, (5) power plant frame, (6) propeller shaft, (7) intermediate shaft bolt, (8) engine/transmission/crossmember component. Lower the unit out from under the vehicle.",
+      "Suspend the engine and transmission from a crane and separate them from the crossmember in Fig. 69 order: (1) engine mount rubber, (2) engine mount bracket, (3) engine/transmission, (4) oil pipe and oil hose.",
+      "Install in the reverse order of removal. Torque all fasteners to the Fig. 68/69 values and replace the middle pipe rear gasket (marked R).",
+      "Refill coolant, engine oil if needed, MT oil/ATF and P/S fluid.",
+      "Start the engine and inspect/adjust: pulley and belt runout, tension and contact; leaks of engine oil, coolant, ATF, MT oil and fuel; ignition timing, idle speed and idle mixture (CO/HC); front wheel alignment; and operation of engine-driven accessories.",
+      "Road test and verify there is no vibration or noise."
+     ],
+     "cautions": [
+      "Fuel is highly flammable and can irritate skin and eyes. Always complete the Fuel Line Safety Procedure before disconnecting fuel lines.",
+      "Lower the engine/transmission/crossmember unit carefully and keep it steady. If the transmission falls it can be damaged or cause injury."
+     ],
+     "notes": "The engine, transmission and crossmember come out as a single unit from below. Keep the A/C compressor and (MT) clutch release cylinder plumbed in and tied aside; do not open the A/C or hydraulic lines. The middle pipe rear joint is marked R, meaning a replace-on-reassembly part (gasket). A front wheel alignment check is required after installation."
+    },
+    "hash": "84c5067498b6e7b0"
+   }
+  }
+ },
+ {
+  "slug": "engine-disassembly-assembly",
+  "title": "Engine Disassembly/Assembly [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Engine Disassembly/Assembly [LF]",
+    "pageStart": 78,
+    "pageEnd": 79,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the transmission from the engine. (See TRANSMISSION REMOVAL/INSTALLATION [M15M-D] .) (See TRANSMISSION REMOVAL/INSTALLATION [P66M-D] .) (See AUTOMATIC TRANSMISSION REMOVAL/INSTALLATION [SJ6A-EL] .)",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the following parts:",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "The clutch unit (MT) (See CLUTCH UNIT REMOVAL/INSTALLATION .)",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "The ignition coil (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "The CMP sensor (See CAMSHAFT POSITION (CMP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "The power steering oil pump (See POWER STEERING OIL PUMP REMOVAL/INSTALLATION .)",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "The fuel distributor and fuel injector (See FUEL INJECTOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "The intake-air system (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "The exhaust system (See EXHAUST SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "The CKP sensor (See CRANKSHAFT POSITION (CKP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in Fig. 70 .",
+      "page": 78
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 78
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 70: Removing/Installing Drive Belt Auto Tensioner [LF] (With Torque Specifications)",
+      "page": 79
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 70",
+      "caption": "Removing/Installing Drive Belt Auto Tensioner [LF] (With Torque Specifications)",
+      "page": 79
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Transmission Removal/Installation [M15M-D]"
+     },
+     {
+      "text": "Transmission Removal/Installation [P66M-D]"
+     },
+     {
+      "text": "Automatic Transmission Removal/Installation [SJ6A-El]"
+     },
+     {
+      "text": "Clutch Unit Removal/Installation",
+      "slug": "clutch-unit-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Camshaft Position (CMP) Sensor Removal/Installation [LF]",
+      "slug": "camshaft-position-cmp-sensor-removal-installation"
+     },
+     {
+      "text": "Power Steering Oil Pump Removal/Installation",
+      "slug": "power-steering-oil-pump-removal-installation"
+     },
+     {
+      "text": "Fuel Injector Removal/Installation [LF]",
+      "slug": "fuel-injector-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Exhaust System Removal/Installation [LF]",
+      "slug": "exhaust-system-removal-installation"
+     },
+     {
+      "text": "Crankshaft Position (CKP) Sensor Removal/Installation [LF]",
+      "slug": "crankshaft-position-ckp-sensor-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Drive belt auto tensioner mounting bolt",
+      "nm": "18.6-25.5",
+      "kgf": "1.9-2.6 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 79,
+      "figure": "Fig. 70"
+     }
+    ],
+    "summary": {
+     "overview": "Initial teardown/assembly sequence for the LF 2.0L engine once it is out of the car: separate the transmission, strip the externally mounted components, then remove the drive belt auto tensioner per Fig. 70. Assembly is the reverse.",
+     "removeFirst": [
+      "Transmission (TRANSMISSION REMOVAL/INSTALLATION [M15M-D] or [P66M-D], or AUTOMATIC TRANSMISSION REMOVAL/INSTALLATION [SJ6A-EL])",
+      "Clutch unit (MT)",
+      "Ignition coil",
+      "CMP sensor",
+      "Power steering oil pump",
+      "Fuel distributor and fuel injector",
+      "Intake-air system",
+      "Exhaust system",
+      "CKP sensor"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Separate the transmission from the engine (MT M15M-D / P66M-D or AT SJ6A-EL procedure as applicable).",
+      "Remove in this order: clutch unit (MT), ignition coil, CMP sensor, power steering oil pump, fuel distributor and fuel injectors, intake-air system, exhaust system, CKP sensor (each per its own removal/installation procedure).",
+      "Remove the drive belt auto tensioner (Fig. 70, item 1) by removing its mounting bolt(s).",
+      "Install in the reverse order of removal. Torque the drive belt auto tensioner bolt(s) to 18.6-25.5 N·m {1.9-2.6 kgf·m, 13.8-18.8 ft·lbf}."
+     ],
+     "cautions": [],
+     "notes": "Fig. 70 shows only the drive belt auto tensioner. Follow each referenced component procedure for its own installation torques and notes on reassembly."
+    },
+    "hash": "3a24ad2797cd6299"
+   }
+  }
+ },
+ {
+  "slug": "variable-valve-timing-actuator-inspection",
+  "title": "Variable Valve Timing Actuator Inspection [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 14,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Variable Valve Timing Actuator Inspection [LF]",
+    "pageStart": 79,
+    "pageEnd": 81,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Variable valve timing actuator can not be disassembled it is a precision unit.",
+      "page": 79
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 79
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 79
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 79
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the ventilation hose. (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 79
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 79
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the CMP sensor. (See CAMSHAFT POSITION (CMP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 79
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disconnect the OCV connector.",
+      "page": 79
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Disconnect the P/S pressure switch connector.",
+      "page": 79
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 80
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the cylinder head cover. (See CYLINDER HEAD COVER INSTALLATION NOTE .)",
+      "page": 80
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Confirm that notch of the rotor and bump of the cover at the variable valve timing actuator are aligned and fitted.",
+      "page": 80
+     },
+     {
+      "kind": "text",
+      "text": "• If the notch and the bump are not aligned, turn the crankshaft clockwise two rotations. Verify that the bump and the notch are aligned.",
+      "page": 80
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 71: Verifying Bump & Notch Are Aligned",
+      "page": 80
+     },
+     {
+      "kind": "text",
+      "text": "• If the bump and notch are still not aligned, replace the variable valve timing actuator.",
+      "page": 80
+     },
+     {
+      "kind": "text",
+      "text": "• If, when turning the crankshaft, there is a hitting noise from the variable valve timing actuator each time the cam passes the fully lifted position, it means that the actuator is not secured. Replace the actuator.",
+      "page": 80
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Install the cylinder head cover. (See CYLINDER HEAD COVER INSTALLATION NOTE .)",
+      "page": 80
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Install the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 80
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Connect the P/S pressure switch connector.",
+      "page": 80
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Connect the OCV connector.",
+      "page": 80
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Install the CMP sensor. (See CAMSHAFT POSITION (CMP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 80
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Install the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 80
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Connect the ventilation hose. (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM)",
+      "page": 80
+     },
+     {
+      "kind": "text",
+      "text": "REMOVAL/INSTALLATION [LF] .)",
+      "page": 81
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Install the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 81
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Install the battery cover.",
+      "page": 81
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Connect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 81
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 71",
+      "caption": "Verifying Bump & Notch Are Aligned",
+      "page": 80
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Emission System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-emission-system-removal-installation"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Camshaft Position (CMP) Sensor Removal/Installation [LF]",
+      "slug": "camshaft-position-cmp-sensor-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Cylinder Head Cover Installation Note"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "On-car check of the intake variable valve timing actuator (LF engine): with the cylinder head cover off, verify that the notch on the actuator rotor and the bump on the actuator cover are aligned and seated, and listen for looseness. Use it when the VVT actuator is suspected faulty or loose.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable",
+      "Plug hole plate",
+      "Ventilation hose (quick release connector)",
+      "Front suspension tower bar (joint)",
+      "CMP sensor",
+      "OCV connector (disconnect)",
+      "P/S pressure switch connector (disconnect)",
+      "Ignition coils",
+      "Cylinder head cover"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the plug hole plate and disconnect the ventilation hose (quick release connector).",
+      "Remove the front suspension tower bar (joint) and the CMP sensor.",
+      "Disconnect the OCV connector and the P/S pressure switch connector.",
+      "Remove the ignition coils and the cylinder head cover.",
+      "Check that the notch on the actuator rotor and the bump on the actuator cover are aligned and fitted together (Fig. 71).",
+      "If they are not aligned, turn the crankshaft clockwise two full rotations and check again. If they are still not aligned, replace the variable valve timing actuator.",
+      "While turning the crankshaft, listen at the actuator. A hitting noise each time the cam passes full lift means the actuator is not secured; replace the actuator.",
+      "Install the cylinder head cover (see CYLINDER HEAD COVER INSTALLATION NOTE) and the ignition coils.",
+      "Connect the P/S pressure switch connector and the OCV connector.",
+      "Install the CMP sensor and the front suspension tower bar (joint).",
+      "Connect the ventilation hose and install the plug hole plate.",
+      "Install the battery cover and connect the negative battery cable."
+     ],
+     "cautions": [
+      "The variable valve timing actuator is a precision unit and cannot be disassembled. Replace it as an assembly."
+     ],
+     "notes": "Turn the crankshaft clockwise only. Torques for the reinstalled parts are in their own referenced procedures; this inspection lists none of its own."
+    },
+    "hash": "57e887cb26fe689d"
+   }
+  }
+ },
+ {
+  "slug": "variable-valve-timing-actuator-removal-installation",
+  "title": "Variable Valve Timing Actuator Removal/Installation [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 15,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Variable Valve Timing Actuator Removal/Installation [LF]",
+    "pageStart": 81,
+    "pageEnd": 83,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Variable valve timing actuator can not be disassembled because it is a precision unit.",
+      "page": 81
+     },
+     {
+      "kind": "note",
+      "text": "• Intake camshaft sprocket is integrated with the variable valve timing actuator and cannot be disassembled.",
+      "page": 81
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Follow the valve clearance adjustment procedure from 1 to 21 and remove the intake camshaft and variable valve timing actuator as a single unit. (See VALVE CLEARANCE ADJUSTMENT [LF] .)",
+      "page": 81
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the variable valve timing actuator.",
+      "page": 81
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Mark the camshaft and variable valve timing actuator as shown in Fig. 72 to make sure they are installed in their original position.",
+      "page": 81
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 72: Identifying Mark Camshaft & Variable Valve Timing Actuator",
+      "page": 82
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Secure the camshaft in a vise.",
+      "page": 82
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Loosen the variable valve timing actuator tightening bolt.",
+      "page": 82
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install a new washer.",
+      "page": 82
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 73: Installing New Washer",
+      "page": 82
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the variable valve timing actuator.",
+      "page": 82
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Secure the camshaft in a vise.",
+      "page": 82
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Align the marks of the camshaft and variable valve timing actuator.",
+      "page": 82
+     },
+     {
+      "kind": "caution",
+      "text": "• When the variable valve timing actuator is replaced with a new one, mark it in the same location as the old one.",
+      "page": 82
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten the variable valve timing actuator tightening bolt.",
+      "page": 82
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 82
+     },
+     {
+      "kind": "text",
+      "text": "69-75 N.m {7.1-7.6 kgf.m, 50.9-55.3 ft.lbf}",
+      "page": 82
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Follow the valve clearance adjustment procedure from 21 to 50 and install the intake camshaft and variable valve timing actuator. (See VALVE CLEARANCE ADJUSTMENT [LF] .)",
+      "page": 83
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 72",
+      "caption": "Identifying Mark Camshaft & Variable Valve Timing Actuator",
+      "page": 82
+     },
+     {
+      "label": "Fig. 73",
+      "caption": "Installing New Washer",
+      "page": 82
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Valve Clearance Adjustment [LF]",
+      "slug": "valve-clearance-adjustment-engine-mechanical"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Variable valve timing actuator tightening bolt",
+      "nm": "69-75",
+      "kgf": "7.1-7.6 kgf.m",
+      "ftlbf": "50.9-55.3 ft.lbf",
+      "nmMin": 69,
+      "nmMax": 75,
+      "source": "text",
+      "page": 82
+     }
+    ],
+    "summary": {
+     "overview": "Separates the variable valve timing actuator (with integrated intake camshaft sprocket) from the intake camshaft for replacement, then refits it. The intake camshaft and actuator come out of the engine together as one unit via the valve clearance adjustment procedure.",
+     "removeFirst": [
+      "Intake camshaft and variable valve timing actuator as a single unit (VALVE CLEARANCE ADJUSTMENT [LF], steps 1-21)"
+     ],
+     "specialTools": [
+      "Vise (to hold the camshaft)"
+     ],
+     "steps": [
+      "Follow VALVE CLEARANCE ADJUSTMENT [LF] steps 1-21 and remove the intake camshaft and variable valve timing actuator together as one unit.",
+      "Put match marks across the camshaft and the variable valve timing actuator (Fig. 72) so they go back in their original position.",
+      "Clamp the camshaft in a vise and loosen the actuator tightening bolt. Remove the actuator.",
+      "Install a new washer between the camshaft and the actuator (Fig. 73).",
+      "Clamp the camshaft in a vise and fit the actuator with the camshaft and actuator marks aligned. If you are fitting a new actuator, first mark it in the same location as the old one.",
+      "Tighten the actuator tightening bolt to 69-75 N·m {7.1-7.6 kgf·m, 50.9-55.3 ft·lbf}.",
+      "Follow VALVE CLEARANCE ADJUSTMENT [LF] steps 21-50 to reinstall the intake camshaft and actuator."
+     ],
+     "cautions": [
+      "The variable valve timing actuator is a precision unit and cannot be disassembled.",
+      "When fitting a new actuator, transfer the match mark to the same location as on the old unit before installation."
+     ],
+     "notes": "The intake camshaft sprocket is integrated with the actuator and cannot be separated from it. The washer between the camshaft and the actuator is one-time use; always replace it."
+    },
+    "hash": "ef8d9c0801a24b0e"
+   }
+  }
+ },
+ {
+  "slug": "oil-control-valve-ocv-removal-installation",
+  "title": "Oil Control Valve (OCV) Removal/Installation [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 16,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Oil Control Valve (OCV) Removal/Installation [LF]",
+    "pageStart": 83,
+    "pageEnd": 83,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 83
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 83
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 83
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 83
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the CMP sensor. (See CAMSHAFT POSITION (CMP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 83
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the OCV connector.",
+      "page": 83
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 74: Identifying Oil Control Valve (OCV) [LF] (With Torque Specifications)",
+      "page": 83
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the ventilation hose. (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 83
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the cylinder head cover. (See CYLINDER HEAD COVER INSTALLATION NOTE .)",
+      "page": 83
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove in the order indicated in Fig. 74 .",
+      "page": 83
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Install in the reverse order of removal.",
+      "page": 83
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 74",
+      "caption": "Identifying Oil Control Valve (OCV) [LF] (With Torque Specifications)",
+      "page": 83
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Camshaft Position (CMP) Sensor Removal/Installation [LF]",
+      "slug": "camshaft-position-cmp-sensor-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Emission System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-emission-system-removal-installation"
+     },
+     {
+      "text": "Cylinder Head Cover Installation Note"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "OCV mounting bolt",
+      "nm": "8.0-11.5",
+      "kgf": "81.6-117.2 kgf·cm",
+      "inlbf": "70.9-101.7 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 83,
+      "figure": "Fig. 74"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the oil control valve (OCV) for the variable valve timing system on the LF engine. The OCV is mounted in the cylinder head at the front of the camshafts, so the cylinder head cover has to come off first. Use this when replacing a faulty OCV or when it must come out for other head work.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable",
+      "Plug hole plate",
+      "Ignition coils",
+      "CMP sensor",
+      "OCV connector",
+      "Ventilation hose (quick release connector)",
+      "Cylinder head cover"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the plug hole plate, the ignition coils and the CMP sensor.",
+      "Disconnect the OCV connector.",
+      "Disconnect the ventilation hose at its quick release connector.",
+      "Remove the cylinder head cover.",
+      "Remove the OCV mounting bolt and pull the OCV (1) out of the cylinder head (Fig. 74).",
+      "Install in the reverse order of removal. Tighten the OCV bolt to 8.0-11.5 N·m {81.6-117.2 kgf·cm, 70.9-101.7 in·lbf}. Follow the cylinder head cover installation note when refitting the cover."
+     ],
+     "cautions": [],
+     "notes": "The OCV bolt torque is printed only in Fig. 74. Refer to the CYLINDER HEAD COVER INSTALLATION NOTE for refitting the head cover."
+    },
+    "hash": "5a51034a4714a715"
+   }
+  }
+ },
+ {
+  "slug": "oil-control-valve-ocv-inspection",
+  "title": "Oil Control Valve (OCV) Inspection [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 17,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Oil Control Valve (OCV) Inspection [LF]",
+    "pageStart": 84,
+    "pageEnd": 86,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "COIL RESISTANCE INSPECTION",
+      "page": 84
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 84
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 84
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the oil control valve connector.",
+      "page": 84
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the resistance between terminals A and B using an ohmmeter.",
+      "page": 84
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the oil control valve. (See OIL CONTROL VALVE (OCV) REMOVAL/INSTALLATION [LF] .)",
+      "page": 84
+     },
+     {
+      "kind": "text",
+      "text": "Oil control valve resistance",
+      "page": 84
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "9-7.9 ohms [20°C {68°F}]",
+      "page": 84
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Connect the oil control valve connector.",
+      "page": 84
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 75: Oil Control Valve Connector",
+      "page": 84
+     },
+     {
+      "kind": "text",
+      "text": "SPOOL VALVE OPERATION INSPECTION",
+      "page": 85
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 85
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 85
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the oil control valve.",
+      "page": 85
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that the spool valve in the oil control valve is in the maximum valve timing retard position as indicated in Fig. 76 .",
+      "page": 85
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the oil control valve. (See OIL CONTROL VALVE (OCV) REMOVAL/INSTALLATION [LF] .)",
+      "page": 85
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 76: Identifying Spool Valve",
+      "page": 85
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the battery is fully charged.",
+      "page": 85
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, recharge the battery. (See BATTERY INSPECTION [LF] .)",
+      "page": 85
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Apply battery positive voltage between the oil control valve terminals and verify that the spool valve operates and moves to the maximum valve timing advance position.",
+      "page": 85
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the oil control valve.",
+      "page": 85
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 77: Verifying Spool Valve Operates & Moves To Maximum Valve Timing Advance Position",
+      "page": 86
+     },
+     {
+      "kind": "note",
+      "text": "• When applying battery positive voltage between the oil control valve terminals, the connection can be either of the following:\n• Positive battery cable to terminal A, negative battery cable to terminal B\n• Positive battery cable to terminal B, negative battery cable to terminal A",
+      "page": 86
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Stop applying battery positive voltage and verify that the spool valve returns to the maximum valve timing retard position.",
+      "page": 86
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the oil control valve.",
+      "page": 86
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 75",
+      "caption": "Oil Control Valve Connector",
+      "page": 84
+     },
+     {
+      "label": "Fig. 76",
+      "caption": "Identifying Spool Valve",
+      "page": 85
+     },
+     {
+      "label": "Fig. 77",
+      "caption": "Verifying Spool Valve Operates & Moves To Maximum Valve Timing Advance Position",
+      "page": 86
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Oil Control Valve (OCV) Removal/Installation [LF]",
+      "slug": "oil-control-valve-ocv-removal-installation"
+     },
+     {
+      "text": "Battery Inspection [LF]",
+      "slug": "battery-inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Bench/on-car checks of the LF engine's variable valve timing oil control valve (OCV): coil resistance measurement at the connector, and spool valve operation check with battery voltage applied. Use when diagnosing VVT faults or DTCs pointing to the OCV.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Oil control valve (for spool valve operation check only; see OIL CONTROL VALVE (OCV) REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Ohmmeter",
+      "Fully charged 12 V battery and jumper leads"
+     ],
+     "steps": [
+      "Coil resistance: Remove battery cover and disconnect negative battery cable.",
+      "Disconnect the OCV connector and measure resistance between OCV terminals A and B. Spec: 6.9-7.9 ohms at 20°C {68°F}. If out of spec, replace the OCV.",
+      "Reconnect the OCV connector.",
+      "Spool valve operation: Remove battery cover, disconnect negative battery cable, and remove the OCV.",
+      "With no power applied, verify the spool valve sits in the maximum valve timing retard position (Fig. 76). If not, replace the OCV.",
+      "Verify the battery is fully charged; recharge if needed (see BATTERY INSPECTION [LF]).",
+      "Apply battery positive voltage across the OCV terminals (either polarity, A+/B- or B+/A-) and verify the spool valve moves to the maximum valve timing advance position (Fig. 77). If not, replace the OCV.",
+      "Remove the voltage and verify the spool valve returns to the maximum retard position. If not, replace the OCV.",
+      "Reinstall the OCV and reconnect the negative battery cable."
+     ],
+     "cautions": [],
+     "notes": "Resistance spec is at 20°C {68°F}; a hot coil will read higher. OCV terminal polarity does not matter for the spool valve test. For OCV replacement and reinstallation see OIL CONTROL VALVE (OCV) REMOVAL/INSTALLATION [LF]."
+    },
+    "hash": "7ea3c3e250b0b6ce"
+   }
+  }
+ },
+ {
+  "slug": "engine-tune-up",
+  "title": "Engine Tune-Up [LF]",
+  "group": "engine-mechanical",
+  "system": "engine",
+  "order": 18,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_service_info",
+    "sourceYears": "2006-2007",
+    "title": "Engine Tune-Up [LF]",
+    "pageStart": 86,
+    "pageEnd": 88,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ENGINE TUNE-UP PREPARATION",
+      "page": 86
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the following:",
+      "page": 86
+     },
+     {
+      "kind": "text",
+      "text": "• AT: Selector lever is in P or N position.",
+      "page": 86
+     },
+     {
+      "kind": "text",
+      "text": "• MT: Shift lever is in neutral position.",
+      "page": 86
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that no DTCs are available.",
+      "page": 86
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Warm up the engine (ECT is approx. 80°C {176°F} or more) as follows.",
+      "page": 86
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Start the engine.",
+      "page": 87
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Racing at the engine speed 2,500-3,000 rpm for 3 min.",
+      "page": 87
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Turn off the electrical loads.",
+      "page": 87
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Wait until the cooling fans stop.",
+      "page": 87
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Connect the SST (M-MDS or equivalent) to the DLC-2.",
+      "page": 87
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 78: Locating DLC-2 Connector",
+      "page": 87
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Verify that the idling speed (M-MDS: RPM PID) is within the specification using the M-MDS or equivalent function.",
+      "page": 87
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 87
+     },
+     {
+      "kind": "text",
+      "text": "AT: 700-800 rpm",
+      "page": 87
+     },
+     {
+      "kind": "text",
+      "text": "MT: 670-770 rpm",
+      "page": 87
+     },
+     {
+      "kind": "text",
+      "text": "IGNITION TIMING INSPECTION",
+      "page": 87
+     },
+     {
+      "kind": "note",
+      "text": "• Ignition timing is not adjustable.\n• Ignition timing verification requires M-MDS or equivalent.",
+      "page": 87
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the ignition timing (M-MDS: SPARKADV PID) is within the specification using M-MDS or equivalent.",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "Ignition timing",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "Approx. BTDC 8°",
+      "page": 88
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that ignition timing advances when the engine speed increases gradually.",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "• If there is malfunction, refer to \"ENGINE SYMPTOM TROUBLESHOOTING [LF] \".",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "IDLE SPEED INSPECTION",
+      "page": 88
+     },
+     {
+      "kind": "note",
+      "text": "• Idle speed is not adjustable.\n• Idle speed verification requires M-MDS or equivalent.",
+      "page": 88
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the idle speed (M-MDS: RPM PID) is within the specification using M-MDS or equivalent.",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "• If there is malfunction, refer to \"ENGINE SYMPTOM TROUBLESHOOTING [LF] \".",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "Idle speed",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "No load: 670-770 rpm (MT), 700-800 rpm (AT)",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "Electrical loads (38-48 A): 700-800 rpm",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "Electrical loads (more than 48 A): 800-900 rpm",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "P/S ON: 700-800 rpm (MT), 750-850 rpm (AT)",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "A/C ON: 825-925 rpm (MT), 775-875 rpm (AT)",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "IDLE MIXTURE INSPECTION",
+      "page": 88
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the idle speed and ignition timing are within the specification. (See IDLE SPEED INSPECTION .) (See IGNITION TIMING INSPECTION .)",
+      "page": 88
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert an exhaust gas analyzer to the tailpipe.",
+      "page": 88
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that the CO and HC concentrations are within the regulation.",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "• If there is malfunction, refer to \"ENGINE SYMPTOM TROUBLESHOOTING [LF] \".",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "Idle mixture",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "HC concentration: Within the regulation",
+      "page": 88
+     },
+     {
+      "kind": "text",
+      "text": "CO concentration: Within the regulation",
+      "page": 88
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 78",
+      "caption": "Locating DLC-2 Connector",
+      "page": 87
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Idle Speed Inspection"
+     },
+     {
+      "text": "Ignition Timing Inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Engine tune-up checks for the LF 2.0L: preparation (warm-up and idle verification), ignition timing inspection, idle speed inspection, and idle mixture (CO/HC) inspection. Neither ignition timing nor idle speed is adjustable. These are verification checks only; any fault is diagnosed through Engine Symptom Troubleshooting.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST M-MDS (or equivalent scan tool) connected to DLC-2",
+      "Exhaust gas analyzer (CO/HC)"
+     ],
+     "steps": [
+      "Preparation: put the AT selector in P or N, or the MT shift lever in neutral.",
+      "Verify that no DTCs are stored.",
+      "Warm up the engine until ECT is approx. 80°C {176°F} or more: start the engine and hold it at 2,500-3,000 rpm for 3 min.",
+      "Turn off all electrical loads and wait until the cooling fans stop.",
+      "Connect the M-MDS (or equivalent) to the DLC-2, located under the dash to the left of the steering column.",
+      "Verify idle speed (RPM PID). Standard: AT 700-800 rpm, MT 670-770 rpm.",
+      "Ignition timing inspection: read the SPARKADV PID. Spec is approx. BTDC 8°.",
+      "Verify that timing advances as engine speed is raised gradually. If it does not, go to ENGINE SYMPTOM TROUBLESHOOTING [LF].",
+      "Idle speed inspection: check the RPM PID against spec. No load: MT 670-770 rpm, AT 700-800 rpm.",
+      "Idle speed with electrical loads of 38-48 A: 700-800 rpm. With electrical loads over 48 A: 800-900 rpm.",
+      "Idle speed with P/S ON: MT 700-800 rpm, AT 750-850 rpm. With A/C ON: MT 825-925 rpm, AT 775-875 rpm.",
+      "If any idle speed is out of spec, go to ENGINE SYMPTOM TROUBLESHOOTING [LF].",
+      "Idle mixture inspection: first confirm idle speed and ignition timing are within spec.",
+      "Insert the exhaust gas analyzer probe into the tailpipe and verify CO and HC concentrations are within regulation. If not, go to ENGINE SYMPTOM TROUBLESHOOTING [LF]."
+     ],
+     "cautions": [],
+     "notes": "Ignition timing and idle speed cannot be adjusted. Checking them requires M-MDS or an equivalent scan tool. Do all checks with the engine fully warm, electrical loads off and the cooling fans stopped."
+    },
+    "hash": "9749b3368f8d4525"
+   }
+  }
+ }
+]

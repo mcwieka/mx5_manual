@@ -1,0 +1,3315 @@
+[
+ {
+  "slug": "hvac-basic-system",
+  "title": "HVAC Basic System",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "HVAC Basic System",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of HVAC Basic System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of HVAC Basic System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the HVAC basic system components on the NC MX-5 Miata (Fig. 1). It identifies the air distribution unit, A/C unit, airflow mode main link, A/C compressor, condenser, heater hoses and refrigerant lines. There are no removal or installation steps in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 component callouts: 1 = air distribution unit; 2 = A/C unit; 3 = airflow mode main link; 4 = A/C compressor; 5 = condenser; 6 = heater hose; 7 = refrigerant line. The excerpt then starts the next procedure, Air Distribution Unit Removal/Installation (battery cover, negative cable, refrigerant discharge, coolant drain), which is not part of this section."
+    },
+    "hash": "bd5d7221439be78a"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "HVAC Basic System",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of HVAC Basic System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of HVAC Basic System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the HVAC basic system components on the NC MX-5 Miata (Fig. 1). It identifies the air distribution unit, A/C unit, airflow mode main link, A/C compressor, condenser, heater hoses and refrigerant lines. There are no removal or installation steps in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 component callouts: 1 = air distribution unit; 2 = A/C unit; 3 = airflow mode main link; 4 = A/C compressor; 5 = condenser; 6 = heater hose; 7 = refrigerant line. The excerpt then starts the next procedure, Air Distribution Unit Removal/Installation (battery cover, negative cable, refrigerant discharge, coolant drain), which is not part of this section."
+    },
+    "hash": "bd5d7221439be78a"
+   }
+  }
+ },
+ {
+  "slug": "air-distribution-unit-removal-installation",
+  "title": "Air Distribution Unit Removal/Installation",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 1,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "Air Distribution Unit Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] )",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT RECOVERY .) (See REFRIGERANT CHARGING .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect from A/C unit in the order in Fig. 2 .",
+      "page": 2
+     },
+     {
+      "kind": "caution",
+      "text": "• If moisture or foreign material enters the refrigeration cycle, cooling ability will be lowered and abnormal noise or other malfunction could occur. Always plug open fittings immediately after removing any refrigeration cycle parts.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Disconnect A/C Unit Pipe Lines (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the following parts:",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Glove compartment (See GLOVE COMPARTMENT REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Side wall (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Console panel (See CONSOLE PANEL REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Center panel unit (See CENTER PANEL UNIT REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Lower panel (See LOWER PANEL REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Knee bolster",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Column cover (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Driver-side air bag module (See DRIVER-SIDE AIR BAG MODULE REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Steering wheel (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Combination switch (See COMBINATION SWITCH REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Steering shaft (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Meter hood (See METER HOOD REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Instrument cluster (See INSTRUMENT CLUSTER REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Side panel (See SIDE PANEL REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Hood release lever (See HOOD LATCH AND RELEASE LEVER REMOVAL/INSTALLATION[ADVANCED KEYLESS SYSTEM] .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Female bracket (See CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "A-pillar trim (See A-PILLAR TRIM REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Front side trim (See FRONT SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Fuse box No.1",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 22,
+      "text": "Dashboard (See DASHBOARD REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the air distribution unit and A/C unit.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Removing Air Distribution Unit & A/C Unit",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Disassemble the air distribution unit as shown in Fig. 4 .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Air Distribution Unit",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Disconnect A/C Unit Pipe Lines (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Removing Air Distribution Unit & A/C Unit",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Air Distribution Unit",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Refrigerant Recovery",
+      "slug": "refrigerant-recovery"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     },
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Glove Compartment Removal/Installation",
+      "slug": "glove-compartment-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Console Panel Removal/Installation",
+      "slug": "console-panel-removal-installation"
+     },
+     {
+      "text": "Center Panel Unit Removal/Installation",
+      "slug": "center-panel-unit-removal-installation"
+     },
+     {
+      "text": "Lower Panel Removal/Installation",
+      "slug": "lower-panel-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     },
+     {
+      "text": "Driver-Side Air Bag Module Removal/Installation",
+      "slug": "driver-side-air-bag-module-removal-installation"
+     },
+     {
+      "text": "Steering Wheel and Column Removal/Installation",
+      "slug": "steering-wheel-and-column-removal-installation"
+     },
+     {
+      "text": "Combination Switch Removal/Installation",
+      "slug": "combination-switch-removal-installation"
+     },
+     {
+      "text": "Meter Hood Removal/Installation",
+      "slug": "meter-hood-removal-installation"
+     },
+     {
+      "text": "Instrument Cluster Removal/Installation",
+      "slug": "instrument-cluster-removal-installation"
+     },
+     {
+      "text": "Side Panel Removal/Installation",
+      "slug": "side-panel-removal-installation"
+     },
+     {
+      "text": "Hood Latch and Release Lever Removal/Installation [Advanced Keyless System]",
+      "slug": "hood-latch-and-release-lever-removal-installation-advanced-keyless-system"
+     },
+     {
+      "text": "Convertible Top Disassembly/Assembly",
+      "slug": "convertible-top-disassembly-assembly"
+     },
+     {
+      "text": "A-Pillar Trim Removal/Installation",
+      "slug": "a-pillar-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Front Side Trim Removal/Installation",
+      "slug": "front-side-trim-removal-installation"
+     },
+     {
+      "text": "Dashboard Removal/Installation",
+      "slug": "dashboard-removal-installation"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Cooler pipe No.2/No.3 joint block bolt at A/C unit",
+      "nm": "6.86-9.80",
+      "kgf": "70.0-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes the air distribution unit together with the A/C unit from behind the dashboard (requires full dashboard removal, refrigerant discharge and coolant drain), then separates the air distribution unit from the A/C unit.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable",
+      "Refrigerant (recover/discharge)",
+      "Engine coolant (drain)",
+      "Cooler pipe No.3 (LO), cooler pipe No.2 (HI), heater hoses at A/C unit",
+      "Console",
+      "Glove compartment",
+      "Side wall",
+      "Console panel",
+      "Center panel unit",
+      "Lower panel",
+      "Knee bolster",
+      "Column cover",
+      "Driver-side air bag module",
+      "Steering wheel",
+      "Combination switch",
+      "Steering shaft",
+      "Meter hood",
+      "Instrument cluster",
+      "Side panel",
+      "Hood release lever",
+      "Female bracket",
+      "A-pillar trim",
+      "Scuff plate",
+      "Front side trim",
+      "Fuse box No.1",
+      "Dashboard"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/charging equipment"
+     ],
+     "steps": [
+      "Remove battery cover and disconnect negative battery cable.",
+      "Recover/discharge refrigerant from the system.",
+      "Drain engine coolant.",
+      "At the A/C unit (engine bay side), disconnect in order: 1) cooler pipe No.3 (LO), 2) cooler pipe No.2 (HI) (pipe block bolt), 3) heater hoses. Plug all open refrigerant fittings immediately.",
+      "Remove interior parts in order: console, glove compartment, side wall, console panel, center panel unit, lower panel, knee bolster, column cover, driver-side air bag module, steering wheel, combination switch, steering shaft, meter hood, instrument cluster, side panel, hood release lever, female bracket, A-pillar trim, scuff plate, front side trim, fuse box No.1, dashboard.",
+      "Remove the air distribution unit and A/C unit together (mounting nuts) from the vehicle.",
+      "Separate the air distribution unit from the A/C unit (remove the joining nuts, Fig. 4).",
+      "Install in reverse order of removal. Use new O-rings at the cooler pipe joints; tighten the cooler pipe block bolt to 6.86-9.80 N·m {70.0-99.9 kgf·cm, 60.8-86.7 in·lbf}.",
+      "Refill engine coolant, charge refrigerant, then perform the refrigerant system performance test."
+     ],
+     "cautions": [
+      "Moisture or foreign material entering the refrigeration cycle lowers cooling ability and can cause abnormal noise or malfunction — plug open fittings immediately after removing any refrigeration cycle parts.",
+      "Driver-side air bag module is removed — follow air bag handling procedures (battery cable disconnected first)."
+     ],
+     "notes": "O-rings at the cooler pipe connections are marked replace (R) — use new ones. Refill coolant and recharge refrigerant per their respective procedures; finish with the refrigerant system performance test."
+    },
+    "hash": "b11e520c58a673cb"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "Air Distribution Unit Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] )",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT RECOVERY .) (See REFRIGERANT CHARGING .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect from A/C unit in the order in Fig. 2 .",
+      "page": 2
+     },
+     {
+      "kind": "caution",
+      "text": "• If moisture or foreign material enters the refrigeration cycle, cooling ability will be lowered and abnormal noise or other malfunction could occur. Always plug open fittings immediately after removing any refrigeration cycle parts.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: View Of A/C Unit Pipe Lines & Components (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the following parts:",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Glove compartment (See GLOVE COMPARTMENT REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Side wall (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Console panel (See CONSOLE PANEL REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Center panel unit (See CENTER PANEL UNIT REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Lower panel (See LOWER PANEL REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Knee bolster",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Column cover (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Driver-side air bag module (See DRIVER-SIDE AIR BAG MODULE REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Steering wheel (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Combination switch (See COMBINATION SWITCH REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Steering shaft (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Meter hood (See METER HOOD REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Instrument cluster (See INSTRUMENT CLUSTER REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Side panel (See SIDE PANEL REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Hood release lever (See HOOD LATCH AND RELEASE LEVER REMOVAL/INSTALLATION[ADVANCED KEYLESS SYSTEM] .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Female bracket (See CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "A-pillar trim (See A-PILLAR TRIM REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Front side trim (See FRONT SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Fuse box No.1",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 22,
+      "text": "Dashboard (See DASHBOARD REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the air distribution unit and A/C unit.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: View Of Air Distribution Unit & A/C Unit",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Disassemble the air distribution unit as shown in Fig. 4 .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Air Distribution Unit",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "View Of A/C Unit Pipe Lines & Components (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "View Of Air Distribution Unit & A/C Unit",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Air Distribution Unit",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Refrigerant Recovery",
+      "slug": "refrigerant-recovery"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     },
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Glove Compartment Removal/Installation",
+      "slug": "glove-compartment-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Console Panel Removal/Installation",
+      "slug": "console-panel-removal-installation"
+     },
+     {
+      "text": "Center Panel Unit Removal/Installation",
+      "slug": "center-panel-unit-removal-installation"
+     },
+     {
+      "text": "Lower Panel Removal/Installation",
+      "slug": "lower-panel-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     },
+     {
+      "text": "Driver-Side Air Bag Module Removal/Installation",
+      "slug": "driver-side-air-bag-module-removal-installation"
+     },
+     {
+      "text": "Steering Wheel and Column Removal/Installation",
+      "slug": "steering-wheel-and-column-removal-installation"
+     },
+     {
+      "text": "Combination Switch Removal/Installation",
+      "slug": "combination-switch-removal-installation"
+     },
+     {
+      "text": "Meter Hood Removal/Installation",
+      "slug": "meter-hood-removal-installation"
+     },
+     {
+      "text": "Instrument Cluster Removal/Installation",
+      "slug": "instrument-cluster-removal-installation"
+     },
+     {
+      "text": "Side Panel Removal/Installation",
+      "slug": "side-panel-removal-installation"
+     },
+     {
+      "text": "Hood Latch and Release Lever Removal/Installation [Advanced Keyless System]",
+      "slug": "hood-latch-and-release-lever-removal-installation-advanced-keyless-system"
+     },
+     {
+      "text": "Convertible Top Disassembly/Assembly",
+      "slug": "convertible-top-disassembly-assembly"
+     },
+     {
+      "text": "A-Pillar Trim Removal/Installation",
+      "slug": "a-pillar-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Front Side Trim Removal/Installation",
+      "slug": "front-side-trim-removal-installation"
+     },
+     {
+      "text": "Dashboard Removal/Installation",
+      "slug": "dashboard-removal-installation"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Cooler pipe No.2/No.3 joint block bolt at A/C unit",
+      "nm": "6.86-9.80",
+      "kgf": "70.0-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes the air distribution unit together with the A/C unit from behind the dashboard, then separates the air distribution unit from the A/C unit. This requires recovering the refrigerant, draining the coolant, and removing the full dashboard and steering column.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Refrigerant (recover/discharge from system)",
+      "Engine coolant (drain)",
+      "Cooler pipe No.3 (LO), cooler pipe No.2 (HI) and heater hoses at the A/C unit",
+      "Console",
+      "Glove compartment",
+      "Side wall",
+      "Console panel",
+      "Center panel unit",
+      "Lower panel",
+      "Knee bolster",
+      "Column cover",
+      "Driver-side air bag module",
+      "Steering wheel",
+      "Combination switch",
+      "Steering shaft",
+      "Meter hood",
+      "Instrument cluster",
+      "Side panel",
+      "Hood release lever",
+      "Female bracket",
+      "A-pillar trim",
+      "Scuff plate",
+      "Front side trim",
+      "Fuse box No.1",
+      "Dashboard"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/charging equipment"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Recover the refrigerant from the system and drain the engine coolant.",
+      "At the bulkhead, disconnect from the A/C unit in order: cooler pipe No.3 (LO), cooler pipe No.2 (HI), then the heater hoses. Plug all open refrigerant fittings immediately.",
+      "Remove the interior parts in order: console, glove compartment, side wall, console panel, center panel unit, lower panel, knee bolster, column cover, driver-side air bag module, steering wheel, combination switch, steering shaft, meter hood, instrument cluster, side panel, hood release lever, female bracket, A-pillar trim, scuff plate, front side trim, fuse box No.1 and dashboard.",
+      "Remove the nuts and take out the air distribution unit and A/C unit together.",
+      "On the bench, remove the nuts that join the units and separate the air distribution unit from the A/C unit (Fig. 4).",
+      "Install in the reverse order of removal. Fit new O-rings (marked R) at the cooler pipe joint and tighten the pipe joint bolt to 6.86-9.80 N·m {70.0-99.9 kgf·cm, 60.8-86.7 in·lbf}.",
+      "Refill the engine coolant and charge the refrigerant.",
+      "Perform the refrigerant system performance test."
+     ],
+     "cautions": [
+      "Moisture or foreign material in the refrigeration cycle lowers cooling ability and can cause abnormal noise or other malfunction. Plug open fittings immediately after removing any refrigeration cycle part.",
+      "The driver-side air bag module is removed during this job. Follow the air bag module removal/installation procedure and its safety precautions."
+     ],
+     "notes": "The O-rings at the A/C unit cooler pipe connections are marked R in Fig. 2 (replace parts). The steering wheel, steering shaft and air bag are removed, so follow their referenced procedures for reinstallation torques and alignment."
+    },
+    "hash": "b0e7e51e479e44dc"
+   }
+  }
+ },
+ {
+  "slug": "air-distribution-unit-disassembly-assembly",
+  "title": "Air Distribution Unit Disassembly/Assembly",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "Air Distribution Unit Disassembly/Assembly",
+    "pageStart": 5,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 5 .",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• If a non-specified grease is used, it may result in abnormal noise or improper operation of the links. Apply only the specified grease to each link.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Exploded View Of Air Distribution Unit Components",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Exploded View Of Air Distribution Unit Components",
+      "page": 6
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Breaks down the air distribution unit (the airflow-mode/outlet section of the heater/A/C housing, separated from the A/C unit) into its ducts, airflow mode actuator, linkage, mode doors, seals and case halves for repair or replacement of internal parts, then reassembles it.",
+     "removeFirst": [
+      "Air distribution unit (separated from the A/C unit, see Fig. 4)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disassemble in the order of Fig. 5: 1) Duct (1), 2) Duct (2), 3) Airflow mode actuator, 4) Bracket, 5) Airflow mode main link, 6) Airflow mode link set, 7) Airflow mode doors, 8) Polyurethane foam seals, 9) Case (1), 10) Case (2).",
+      "Assemble in the reverse order of disassembly. Apply only the specified grease to each link."
+     ],
+     "cautions": [
+      "Use only the specified grease on each link. Other grease can cause abnormal noise or improper link operation."
+     ],
+     "notes": "The excerpt does not name the grease, so check the parts/service information for the specified type. The manual labels item 8 'Polyurethane form' (meaning foam seals). Inspect these seals on reassembly and replace them if damaged so the unit does not leak air. No torque specifications are given for this procedure."
+    },
+    "hash": "7b1c88eeadd661d0"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "Air Distribution Unit Disassembly/Assembly",
+    "pageStart": 5,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 5 .",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• If a non-specified grease is used, it may result in abnormal noise or improper operation of the links. Apply only the specified grease to each link.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Exploded View Of Air Distribution Unit Components",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Exploded View Of Air Distribution Unit Components",
+      "page": 6
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Breaks down the air distribution unit (the airflow-mode/outlet section of the heater/A/C housing, separated from the A/C unit) into its ducts, airflow mode actuator, linkage, mode doors, seals and case halves for repair or replacement of internal parts, then reassembles it.",
+     "removeFirst": [
+      "Air distribution unit (separated from the A/C unit, see Fig. 4)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disassemble in the order of Fig. 5: 1) Duct (1), 2) Duct (2), 3) Airflow mode actuator, 4) Bracket, 5) Airflow mode main link, 6) Airflow mode link set, 7) Airflow mode doors, 8) Polyurethane foam seals, 9) Case (1), 10) Case (2).",
+      "Assemble in the reverse order of disassembly. Apply only the specified grease to each link."
+     ],
+     "cautions": [
+      "Use only the specified grease on each link. Other grease can cause abnormal noise or improper link operation."
+     ],
+     "notes": "The excerpt does not name the grease, so check the parts/service information for the specified type. The manual labels item 8 'Polyurethane form' (meaning foam seals). Inspect these seals on reassembly and replace them if damaged so the unit does not leak air. No torque specifications are given for this procedure."
+    },
+    "hash": "7b1c88eeadd661d0"
+   }
+  }
+ },
+ {
+  "slug": "a-c-unit-removal-installation",
+  "title": "A/C Unit Removal/Installation",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 3,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "A/C Unit Removal/Installation",
+    "pageStart": 6,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove battery cover.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT RECOVERY .) (See REFRIGERANT CHARGING .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect from A/C unit in the order in Fig. 6 .",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• If moisture or foreign material enters the refrigeration cycle, cooling ability will be lowered and abnormal noise or other malfunction could occur. Always plug open fittings immediately after removing any refrigeration cycle parts.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Removing Refrigerant Line From A/C Unit (With Torque Specifications)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the A/C unit and air distribution unit. (See AIR DISTRIBUTION UNIT REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disassembly the A/C unit as shown in Fig. 7 .",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying A/C Unit",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Removing Refrigerant Line From A/C Unit (With Torque Specifications)",
+      "page": 7
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying A/C Unit",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Refrigerant Recovery",
+      "slug": "refrigerant-recovery"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     },
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Air Distribution Unit Removal/Installation",
+      "slug": "air-distribution-unit-removal-installation"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Cooler pipe No.2 (HI)/No.3 (LO) flange bolt at A/C unit",
+      "nm": "6.86—9.80",
+      "kgf": "70.0—99.9 kgf·cm",
+      "inlbf": "60.8—86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 6.86,
+      "source": "figure",
+      "page": 7,
+      "figure": "Fig. 6"
+     }
+    ],
+    "summary": {
+     "overview": "Removes the A/C unit (evaporator/heater case) together with the air distribution unit from the vehicle, then separates the A/C unit from the air distribution unit. Needed for A/C unit disassembly or replacement of its internal components.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Refrigerant (recover per REFRIGERANT RECOVERY)",
+      "Engine coolant (drain per ENGINE COOLANT REPLACEMENT [LF])"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/charging equipment"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Recover the refrigerant from the system and drain the engine coolant.",
+      "At the A/C unit pipe/hose connections (Fig. 6), disconnect in order: cooler pipe No.3 (LO), cooler pipe No.2 (HI) (pipe flange bolt), then the heater hoses (clamps). Plug all open refrigerant fittings immediately.",
+      "Remove the A/C unit and air distribution unit together (see AIR DISTRIBUTION UNIT REMOVAL/INSTALLATION).",
+      "Separate the A/C unit from the air distribution unit by removing the fasteners shown in Fig. 7.",
+      "Install in the reverse order of removal. Use new O-rings on the cooler pipe connections and tighten the cooler pipe flange bolt to 6.86-9.80 N·m {70.0-99.9 kgf·cm, 60.8-86.7 in·lbf}.",
+      "Recharge the refrigerant (see REFRIGERANT CHARGING), refill the engine coolant, and reconnect the battery.",
+      "Perform the refrigerant system performance test."
+     ],
+     "cautions": [
+      "Moisture or foreign material entering the refrigeration cycle lowers cooling ability and can cause abnormal noise or other malfunction. Always plug open fittings immediately after removing any refrigeration cycle part."
+     ],
+     "notes": "The cooler pipe O-rings are marked 'R' (replace) in Fig. 6. Refrigerant charging is referenced in step 3, and the refrigerant system performance test is required after installation."
+    },
+    "hash": "7b01b31baec3a108"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "A/C Unit Removal/Installation",
+    "pageStart": 6,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove battery cover.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT RECOVERY .) (See REFRIGERANT CHARGING .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect from A/C unit in the order in Fig. 6 .",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• If moisture or foreign material enters the refrigeration cycle, cooling ability will be lowered and abnormal noise or other malfunction could occur. Always plug open fittings immediately after removing any refrigeration cycle parts.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: View Of Refrigerant Line From A/C Unit & Components (With Torque Specifications)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the A/C unit and air distribution unit. (See AIR DISTRIBUTION UNIT REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disassembly the A/C unit as shown in Fig. 7 .",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying A/C Unit",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "View Of Refrigerant Line From A/C Unit & Components (With Torque Specifications)",
+      "page": 7
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying A/C Unit",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Refrigerant Recovery",
+      "slug": "refrigerant-recovery"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     },
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Air Distribution Unit Removal/Installation",
+      "slug": "air-distribution-unit-removal-installation"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Cooler pipe No.2/No.3 joint block bolt at A/C unit",
+      "nm": "6.86-9.80",
+      "kgf": "70.0-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 7,
+      "figure": "Fig. 6"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the A/C unit (evaporator/heater case) from behind the dashboard. It comes out together with the air distribution unit and is then separated from it. Use this when servicing or replacing the A/C unit or its internal components. The refrigerant must be recovered and the coolant drained first.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (BATTERY REMOVAL/INSTALLATION [LF])",
+      "Refrigerant discharged/recovered from the system (REFRIGERANT RECOVERY)",
+      "Engine coolant drained (ENGINE COOLANT REPLACEMENT [LF])"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/recycling and charging equipment"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Recover the refrigerant from the system (see REFRIGERANT RECOVERY / REFRIGERANT CHARGING).",
+      "Drain the engine coolant.",
+      "At the A/C unit connections, disconnect in order (Fig. 6): 1) Cooler pipe No.3 (LO), 2) Cooler pipe No.2 (HI), 3) heater hoses. Plug all open refrigerant fittings immediately.",
+      "Remove the A/C unit together with the air distribution unit (see AIR DISTRIBUTION UNIT REMOVAL/INSTALLATION).",
+      "Separate the A/C unit from the air distribution unit by removing the attaching nuts (Fig. 7).",
+      "Install in the reverse order of removal. Use new O-rings on the cooler pipe connections (marked R). Tighten the cooler pipe block bolt to 6.86-9.80 N·m {70.0-99.9 kgf·cm, 60.8-86.7 in·lbf}.",
+      "Refill the engine coolant, then evacuate and charge the refrigerant.",
+      "Perform the REFRIGERANT SYSTEM PERFORMANCE TEST."
+     ],
+     "cautions": [
+      "Moisture or foreign material entering the refrigeration cycle lowers cooling ability and can cause abnormal noise or other malfunction. Always plug open fittings immediately after removing any refrigeration cycle part."
+     ],
+     "notes": "The cooler pipe O-rings are marked R in Fig. 6: replace them with new ones. Refill and bleed the coolant after installation."
+    },
+    "hash": "f060141046e77eb5"
+   }
+  }
+ },
+ {
+  "slug": "a-c-unit-disassembly-assembly",
+  "title": "A/C Unit Disassembly/Assembly",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 4,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "A/C Unit Disassembly/Assembly",
+    "pageStart": 8,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 8 .",
+      "page": 8
+     },
+     {
+      "kind": "caution",
+      "text": "• If a non-specified grease is used, it may result in abnormal noise or improper operation of the links. Apply only the specified grease to each link.\n• If the air mix damper is removed and reinstalled improperly because the original installation position cannot be specified, the air mix damper and air mix actuator may be damaged when it is operated. Therefore, set the air mix to the middle position before disassembling so that the installation position can be specified.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Exploded View Of A/C Unit Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "EVAPORATOR TEMPERATURE SENSOR ASSEMBLY NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the evaporator temperature sensor as shown in Fig. 9 .",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Assembling Evaporator Temperature Sensor",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Exploded View Of A/C Unit Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Assembling Evaporator Temperature Sensor",
+      "page": 10
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Expansion valve mounting bolts (expansion valve to evaporator, callout 18)",
+      "nm": "6.86-9.80",
+      "kgf": "70.0-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     }
+    ],
+    "summary": {
+     "overview": "Teardown and reassembly of the A/C unit (the blower/evaporator/heater core case that bolts to the air distribution unit). Use it to replace the blower motor, power MOS FET, actuators, heater core, expansion valve, evaporator, evaporator temperature sensor, air mix damper or case halves.",
+     "removeFirst": [
+      "A/C unit (removed from the vehicle and separated from the air distribution unit, see Fig. 7)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Before taking anything apart, set the air mix to the middle position so the air mix damper's installed position can be found on reassembly.",
+      "Disassemble in the Fig. 8 order: 1 blower motor, 2 power MOS FET, 3 polyurethane foam (1), 4 polyurethane foam (2), 5 cover (1), 6 adhesive polyurethane (1), 7 air intake box, 8 air intake actuator, 9 air intake crank, 10 air intake door, 11 harness, 12 air mix actuator, 13 heater core.",
+      "Continue: 14 adhesive polyurethane (2), 15 cover (2), 16 A/C case (1), 17 cover (3), 18 expansion valve, 19 evaporator, 20 evaporator temperature sensor, 21 cover (4), 22 insulator, 23 air mix damper, 24 A/C case (2).",
+      "Assemble in the reverse order of disassembly. Apply only the specified grease to each link.",
+      "Install the air mix damper in its marked middle position before fitting the air mix actuator.",
+      "Tighten the expansion valve bolts to 6.86-9.80 N·m {70.0-99.9 kgf-cm, 60.8-86.7 in-lbf}.",
+      "Evaporator temperature sensor (Fig. 9): fit the sensor clamp in the evaporator fins 61.4 mm {2.4 in} in from the edge and 70 mm {2.8 in} up from the bottom of the core."
+     ],
+     "cautions": [
+      "Use only the specified grease on the links. Other grease can cause abnormal noise or improper link operation.",
+      "If the air mix damper goes back in the wrong position, the damper and the air mix actuator can be damaged when operated. Set the air mix to the middle position before disassembly."
+     ],
+     "notes": "The specified grease type is not given in this excerpt. Evaporator temperature sensor clamp position: 61.4 mm {2.4 in} from the edge and 70 mm {2.8 in} from the bottom of the evaporator (Fig. 9). An incorrect position will affect evaporator temperature sensing."
+    },
+    "hash": "6b028721343210c9"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "A/C Unit Disassembly/Assembly",
+    "pageStart": 8,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 8 .",
+      "page": 8
+     },
+     {
+      "kind": "caution",
+      "text": "• If a non-specified grease is used, it may result in abnormal noise or improper operation of the links. Apply only the specified grease to each link.\n• If the air mix damper is removed and reinstalled improperly because the original installation position cannot be specified, the air mix damper and air mix actuator may be damaged when it is operated. Therefore, set the air mix to the middle position before disassembling so that the installation position can be specified.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Exploded View Of A/C Unit Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "EVAPORATOR TEMPERATURE SENSOR ASSEMBLY NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the evaporator temperature sensor as shown in Fig. 9 .",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Assembling Evaporator Temperature Sensor",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Exploded View Of A/C Unit Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Assembling Evaporator Temperature Sensor",
+      "page": 10
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Expansion valve mounting bolts (expansion valve to evaporator, callout 18)",
+      "nm": "6.86-9.80",
+      "kgf": "70.0-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     }
+    ],
+    "summary": {
+     "overview": "Teardown and reassembly of the A/C unit (the blower/evaporator/heater core case that bolts to the air distribution unit). Use it to replace the blower motor, power MOS FET, actuators, heater core, expansion valve, evaporator, evaporator temperature sensor, air mix damper or case halves.",
+     "removeFirst": [
+      "A/C unit (removed from the vehicle and separated from the air distribution unit, see Fig. 7)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Before taking anything apart, set the air mix to the middle position so the air mix damper's installed position can be found on reassembly.",
+      "Disassemble in the Fig. 8 order: 1 blower motor, 2 power MOS FET, 3 polyurethane foam (1), 4 polyurethane foam (2), 5 cover (1), 6 adhesive polyurethane (1), 7 air intake box, 8 air intake actuator, 9 air intake crank, 10 air intake door, 11 harness, 12 air mix actuator, 13 heater core.",
+      "Continue: 14 adhesive polyurethane (2), 15 cover (2), 16 A/C case (1), 17 cover (3), 18 expansion valve, 19 evaporator, 20 evaporator temperature sensor, 21 cover (4), 22 insulator, 23 air mix damper, 24 A/C case (2).",
+      "Assemble in the reverse order of disassembly. Apply only the specified grease to each link.",
+      "Install the air mix damper in its marked middle position before fitting the air mix actuator.",
+      "Tighten the expansion valve bolts to 6.86-9.80 N·m {70.0-99.9 kgf-cm, 60.8-86.7 in-lbf}.",
+      "Evaporator temperature sensor (Fig. 9): fit the sensor clamp in the evaporator fins 61.4 mm {2.4 in} in from the edge and 70 mm {2.8 in} up from the bottom of the core."
+     ],
+     "cautions": [
+      "Use only the specified grease on the links. Other grease can cause abnormal noise or improper link operation.",
+      "If the air mix damper goes back in the wrong position, the damper and the air mix actuator can be damaged when operated. Set the air mix to the middle position before disassembly."
+     ],
+     "notes": "The specified grease type is not given in this excerpt. Evaporator temperature sensor clamp position: 61.4 mm {2.4 in} from the edge and 70 mm {2.8 in} from the bottom of the evaporator (Fig. 9). An incorrect position will affect evaporator temperature sensing."
+    },
+    "hash": "6b028721343210c9"
+   }
+  }
+ },
+ {
+  "slug": "evaporator-inspection",
+  "title": "Evaporator Inspection",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 5,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "Evaporator Inspection",
+    "pageStart": 10,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the evaporator for damage, cracks and oil leakage.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the evaporator.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Visually inspect the fins for bending.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any bending, use the end of a flathead screwdriver to straighten the fins.",
+      "page": 10
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Visual inspection of the A/C evaporator (removed from the A/C unit) for physical damage, leaks and bent fins, to decide whether it can be reused or must be replaced.",
+     "removeFirst": [
+      "Evaporator (removed from the A/C unit)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Inspect the evaporator for damage, cracks and oil leakage (oil residue indicates a refrigerant leak). If any malfunction is found, replace the evaporator.",
+      "Visually inspect the fins for bending. Straighten any bent fins with the end of a flathead screwdriver."
+     ],
+     "cautions": [],
+     "notes": "No torque values or specifications are given for this inspection."
+    },
+    "hash": "7ccd9b0194a37bb0"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "Evaporator Inspection",
+    "pageStart": 10,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the evaporator for damage, cracks and oil leakage.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the evaporator.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Visually inspect the fins for bending.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any bending, use the end of a flathead screwdriver to straighten the fins.",
+      "page": 10
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Visual inspection of the A/C evaporator (removed from the A/C unit) for physical damage, leaks and bent fins, to decide whether it can be reused or must be replaced.",
+     "removeFirst": [
+      "Evaporator (removed from the A/C unit)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Inspect the evaporator for damage, cracks and oil leakage (oil residue indicates a refrigerant leak). If any malfunction is found, replace the evaporator.",
+      "Visually inspect the fins for bending. Straighten any bent fins with the end of a flathead screwdriver."
+     ],
+     "cautions": [],
+     "notes": "No torque values or specifications are given for this inspection."
+    },
+    "hash": "7ccd9b0194a37bb0"
+   }
+  }
+ },
+ {
+  "slug": "heater-core-inspection",
+  "title": "Heater Core Inspection",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 6,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "Heater Core Inspection",
+    "pageStart": 10,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the heater core for damage, cracks and water leakage.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the heater core.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Visually inspect the fins for bending.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any bending, use the end of a flathead screwdriver to straighten the fins.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Visually inspect the heater hose for deformation.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Repair with pliers if there is deformation. If there is any malfunction, replace the heater core.",
+      "page": 10
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Visual inspection of the heater core (removed from the A/C unit) for damage, cracks, water leakage, bent fins and deformed heater hoses, to decide whether it can be reused or must be replaced.",
+     "removeFirst": [
+      "Heater core (removed from the A/C unit)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Inspect the heater core for damage, cracks and water (coolant) leakage; replace the heater core if any malfunction is found.",
+      "Visually inspect the fins for bending; straighten any bent fins with the end of a flathead screwdriver.",
+      "Visually inspect the heater hose (core pipes) for deformation; repair deformation with pliers. If there is any malfunction, replace the heater core."
+     ],
+     "cautions": [],
+     "notes": "No torque values or specifications in this section."
+    },
+    "hash": "d12950e063c7758e"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "Heater Core Inspection",
+    "pageStart": 10,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the heater core for damage, cracks and water leakage.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the heater core.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Visually inspect the fins for bending.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any bending, use the end of a flathead screwdriver to straighten the fins.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Visually inspect the heater hose for deformation.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Repair with pliers if there is deformation. If there is any malfunction, replace the heater core.",
+      "page": 10
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Visual inspection of the heater core (removed from the A/C unit) for damage, cracks, water leakage, bent fins and deformed heater hoses, to decide whether it can be reused or must be replaced.",
+     "removeFirst": [
+      "Heater core (removed from the A/C unit)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Inspect the heater core for damage, cracks and water (coolant) leakage; replace the heater core if any malfunction is found.",
+      "Visually inspect the fins for bending; straighten any bent fins with the end of a flathead screwdriver.",
+      "Visually inspect the heater hose (core pipes) for deformation; repair deformation with pliers. If there is any malfunction, replace the heater core."
+     ],
+     "cautions": [],
+     "notes": "No torque values or specifications in this section."
+    },
+    "hash": "d12950e063c7758e"
+   }
+  }
+ },
+ {
+  "slug": "airflow-mode-main-link-removal-installation",
+  "title": "Airflow Mode Main Link Removal/Installation",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 7,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "Airflow Mode Main Link Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the airflow mode actuator. (See AIRFLOW MODE ACTUATOR REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the airflow mode main link as shown in Fig. 10 .",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing Airflow Mode Main Link",
+      "page": 11
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "Removing Airflow Mode Main Link",
+      "page": 11
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Airflow Mode Actuator Removal/Installation",
+      "slug": "airflow-mode-actuator-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the airflow mode main link (the cam/link plate on the side of the A/C unit driven by the airflow mode actuator), e.g. for replacement when the mode doors do not move correctly.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Airflow mode actuator (see AIRFLOW MODE ACTUATOR REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the airflow mode actuator.",
+      "Remove the screw and washer securing the airflow mode main link to its shaft on the side of the A/C unit, then pull the link off the shaft (Fig. 10).",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Fig. 10 shows a single screw and washer holding the link to the shaft. No torque value is given for this procedure."
+    },
+    "hash": "142532a8892ca8a9"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "Airflow Mode Main Link Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the airflow mode actuator. (See AIRFLOW MODE ACTUATOR REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the airflow mode main link as shown in Fig. 10 .",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: View Of Airflow Mode Main Link",
+      "page": 11
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "View Of Airflow Mode Main Link",
+      "page": 11
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Airflow Mode Actuator Removal/Installation",
+      "slug": "airflow-mode-actuator-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the airflow mode main link, the link plate on the side of the A/C unit that the airflow mode actuator drives. Needed when replacing the link or servicing the airflow mode door linkage.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Airflow mode actuator (see AIRFLOW MODE ACTUATOR REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the airflow mode actuator.",
+      "Remove the screw and washer holding the airflow mode main link to the A/C unit shaft, then pull the main link off the shaft (Fig. 10).",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Fig. 10 shows the main link held to the unit shaft by a single screw and washer. Reinstall the washer when refitting the link. No torque is specified."
+    },
+    "hash": "6cb1e50d9b8eae53"
+   }
+  }
+ },
+ {
+  "slug": "a-c-compressor-removal-installation",
+  "title": "A/C Compressor Removal/Installation",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 8,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "A/C Compressor Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT CHARGING .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the PCM. (See PCM REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Do not allow remaining compressor oil in the A/C compressor and pipes to spill, and remove in the order indicated in Fig. 11 .",
+      "page": 11
+     },
+     {
+      "kind": "caution",
+      "text": "• If moisture or foreign material enters the refrigeration cycle, cooling ability will be lowered and abnormal noise or other malfunction could occur. Always plug open fittings immediately after removing any refrigeration cycle parts.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Removing A/C Compressor Pipe Hose & Lines (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "A/C COMPRESSOR INSTALLATION NOTE",
+      "page": 13
+     },
+     {
+      "kind": "caution",
+      "text": "• Due to the high moisture-absorption characteristics of the compressor oil, it may absorb moisture if left over a long period of time thereby negatively affecting A/C operation. Drain the compressor oil and refill within 10 min. of each other.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Rotate new A/C compressor shaft six to eight revolutions while draining new refrigerant oil in a clean measuring device. Use this refrigerant oil to refill new compressor. Do not allow refrigerant oil to become contaminated.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Rotate old A/C compressor shaft six to eight revolutions while draining old refrigerant oil in a separate, clean measuring device.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Compare those oil amounts. The amount of the oil drained from the new A/C compressor should be greater than the old one.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pour the same amount oil of drained from the old A/C compressor back into the new A/C compressor.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "A/C compressor oil type",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "DH-PR",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "A/C compressor oil sealed volume (approx. quantity)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "130 ml {130 cc, 4.39 fl oz}",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Pouring Drained Oil From Old A/C Compressor Into New A/C Compressor",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Removing A/C Compressor Pipe Hose & Lines (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Pouring Drained Oil From Old A/C Compressor Into New A/C Compressor",
+      "page": 14
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "PCM Removal/Installation [LF]",
+      "slug": "pcm-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Cooler hose (LO/HI) fitting bolts at A/C compressor (A)",
+      "nm": "6.86-9.80",
+      "kgf": "70.0-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "A/C compressor mounting bolts (B)",
+      "nm": "17.6-26.5",
+      "kgf": "1.80-2.70 kgf·m",
+      "ftlbf": "13.0-19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.5,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the engine-mounted A/C compressor (LF engine), e.g. to replace a faulty compressor. The refrigerant must be discharged first. If the compressor is replaced, the new unit's oil charge is adjusted to match the oil drained from the old one.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Discharge refrigerant from the system (see REFRIGERANT CHARGING)",
+      "Air cleaner (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])",
+      "PCM (see PCM REMOVAL/INSTALLATION [LF])",
+      "Drive belt (see DRIVE BELT REPLACEMENT [LF])"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/charging equipment (see REFRIGERANT CHARGING)",
+      "Two clean measuring containers for compressor oil"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Discharge the refrigerant. Remove the air cleaner, the PCM and the drive belt.",
+      "Disconnect cooler hose (LO) at the compressor (bolt A). Keep the remaining compressor oil from spilling and plug the open fittings immediately.",
+      "Disconnect cooler hose (HI) at the compressor (bolt A) and plug the fittings.",
+      "Disconnect the A/C compressor connector.",
+      "Remove the A/C compressor mounting bolts (B) and remove the A/C compressor.",
+      "If installing a new compressor, adjust its oil charge before installation (finish draining and refilling within 10 min):",
+      "a) Rotate the new compressor shaft 6-8 revolutions and drain its oil into a clean measuring container. Keep this oil clean for refilling.",
+      "b) Rotate the old compressor shaft 6-8 revolutions and drain its oil into a separate clean measuring container.",
+      "c) Compare the two amounts. The new compressor should drain more than the old one.",
+      "d) Pour back into the new compressor the same amount of oil that was drained from the old compressor. Oil type DH-PR; sealed volume approx. 130 ml {130 cc, 4.39 fl oz}.",
+      "Install in the reverse order of removal. Tighten the compressor mounting bolts (B) to 17.6-26.5 N·m and the cooler hose fitting bolts (A) to 6.86-9.80 N·m. Replace the O-rings at the hose fittings (marked R).",
+      "Install the drive belt, PCM and air cleaner, reconnect the battery, and recharge the refrigerant.",
+      "Perform the refrigerant system performance test (see REFRIGERANT SYSTEM PERFORMANCE TEST)."
+     ],
+     "cautions": [
+      "Moisture or foreign material in the refrigeration cycle reduces cooling and can cause abnormal noise or other malfunction. Plug open fittings immediately after removing any refrigeration cycle parts.",
+      "Compressor oil (DH-PR) is highly moisture-absorbent. Drain and refill the compressor oil within 10 minutes of each other and do not let it become contaminated.",
+      "Do not allow the remaining compressor oil in the compressor and pipes to spill during removal."
+     ],
+     "notes": "Fig. 11 marks the hose fitting O-rings with 'R': replace them with new ones. Oil: DH-PR, sealed volume approx. 130 ml {130 cc, 4.39 fl oz}. Refill the new compressor with the same quantity as was drained from the old one, using the clean oil drained from the new compressor."
+    },
+    "hash": "9428657deaf526cb"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "A/C Compressor Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT CHARGING .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the PCM. (See PCM REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Do not allow remaining compressor oil in the A/C compressor and pipes to spill, and remove in the order indicated in Fig. 11 .",
+      "page": 11
+     },
+     {
+      "kind": "caution",
+      "text": "• If moisture or foreign material enters the refrigeration cycle, cooling ability will be lowered and abnormal noise or other malfunction could occur. Always plug open fittings immediately after removing any refrigeration cycle parts.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: View Of A/C Compressor Pipe Hose & Lines (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "A/C COMPRESSOR INSTALLATION NOTE",
+      "page": 13
+     },
+     {
+      "kind": "caution",
+      "text": "• Due to the high moisture-absorption characteristics of the compressor oil, it may absorb moisture if left over a long period of time thereby negatively affecting A/C operation. Drain the compressor oil and refill within 10 min. of each other.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Rotate new A/C compressor shaft six to eight revolutions while draining new refrigerant oil in a clean measuring device. Use this refrigerant oil to refill new compressor. Do not allow refrigerant oil to become contaminated.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Rotate old A/C compressor shaft six to eight revolutions while draining old refrigerant oil in a separate, clean measuring device.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Compare those oil amounts. The amount of the oil drained from the new A/C compressor should be greater than the old one.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pour the same amount oil of drained from the old A/C compressor back into the new A/C compressor.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "A/C compressor oil type",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "DH-PR",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "A/C compressor oil sealed volume (approx. quantity)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "130 ml {130 cc, 4.39 fl oz}",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Pouring Drained Oil From Old A/C Compressor Into New A/C Compressor",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "View Of A/C Compressor Pipe Hose & Lines (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Pouring Drained Oil From Old A/C Compressor Into New A/C Compressor",
+      "page": 14
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "PCM Removal/Installation [LF]",
+      "slug": "pcm-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Cooler hose (LO/HI) to A/C compressor fitting bolts (A)",
+      "nm": "6.86—9.80",
+      "kgf": "70.0—99.9 kgf·cm",
+      "inlbf": "60.8—86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 6.86,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "A/C compressor mounting bolts (B)",
+      "nm": "17.6—26.5",
+      "kgf": "1.80—2.70 kgf·m",
+      "ftlbf": "13.0—19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 17.6,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the A/C compressor (LF engine) including disconnecting the low- and high-pressure cooler hoses, with the compressor oil balancing procedure required when fitting a new compressor.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (BATTERY REMOVAL/INSTALLATION [LF])",
+      "Refrigerant – discharge from system (REFRIGERANT CHARGING)",
+      "Air cleaner (INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])",
+      "PCM (PCM REMOVAL/INSTALLATION [LF])",
+      "Drive belt (DRIVE BELT REPLACEMENT [LF])"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/charging equipment",
+      "Two clean measuring containers (for compressor oil)"
+     ],
+     "steps": [
+      "Remove battery cover, disconnect negative battery cable.",
+      "Discharge refrigerant from the system.",
+      "Remove air cleaner, PCM and drive belt.",
+      "Without spilling the oil remaining in the compressor and pipes, remove in order (Fig. 11): 1) Cooler hose (LO), 2) Cooler hose (HI), 3) A/C compressor connector, 4) A/C compressor. Plug all open fittings immediately.",
+      "If installing a new compressor: rotate new compressor shaft 6–8 turns while draining its oil into a clean measuring container; do the same with the old compressor into a separate clean container. New compressor's oil amount should be greater than old. Pour back into the new compressor the same amount as was drained from the old one (oil type DH-PR; sealed volume approx. 130 ml {130 cc, 4.39 fl oz}). Drain and refill within 10 minutes.",
+      "Install in reverse order of removal using new O-rings (marked R) at the hose fittings. Torque compressor mounting bolts (B) 17.6–26.5 N·m and cooler hose fitting bolts (A) 6.86–9.80 N·m.",
+      "Evacuate/charge refrigerant and perform the refrigerant system performance test."
+     ],
+     "cautions": [
+      "Moisture or foreign material in the refrigeration cycle lowers cooling ability and can cause noise or malfunction—plug open fittings immediately after removing any refrigeration cycle part.",
+      "Compressor oil is highly hygroscopic—drain and refill compressor oil within 10 min. of each other; do not let the oil become contaminated.",
+      "Do not spill remaining compressor oil from the compressor and pipes during removal."
+     ],
+     "notes": "O-rings at the LO and HI cooler hose connections are replace-every-time parts (R mark). Compressor oil: DH-PR, approx. 130 ml sealed volume in a new compressor; match the oil amount drained from the old compressor."
+    },
+    "hash": "73d2e9aa2745d3a1"
+   }
+  }
+ },
+ {
+  "slug": "condenser-removal-installation-hvac",
+  "title": "Condenser Removal/Installation",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 9,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "Condenser Removal/Installation",
+    "pageStart": 14,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT CHARGING .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the splash shields.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the under cover.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the cooling pipe installation bolts.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Do not allow remaining compressor oil in the condenser and pipes to spill, and remove in the order indicated in Fig. 13 .",
+      "page": 15
+     },
+     {
+      "kind": "caution",
+      "text": "• If moisture or foreign material enters the refrigeration cycle, cooling ability will be lowered and abnormal noise or other malfunction could occur. Always plug open fittings immediately after removing any refrigeration cycle parts.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing Cooling Pipe (With Torque Specifications)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 17
+     },
+     {
+      "kind": "heading",
+      "text": "CONDENSER INSTALLATION NOTE",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When replacing the new condenser, add compressor oil to the refrigeration cycle.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Supplemental amount (approx. quantity)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "20 ml {20 cc, 0.7 fl oz}",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Removing Cooling Pipe (With Torque Specifications)",
+      "page": 16
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Condenser upper mounting bolt (upper left in Fig. 13)",
+      "nm": "6.86-9.80",
+      "kgf": "70-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Condenser upper mounting bolt (upper right in Fig. 13)",
+      "nm": "6.86-9.80",
+      "kgf": "70-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Lower left bolts: condenser lower mounting bolt and cooler pipe No.1 (HI) joint bolt (lower left callout in Fig. 13)",
+      "nm": "6.86-9.80",
+      "kgf": "70-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Lower right bolts: condenser lower mounting bolt and cooler hose (HI) joint bolt (lower right callout in Fig. 13)",
+      "nm": "6.86-9.80",
+      "kgf": "70-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 13"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the A/C condenser at the front of the car, which requires recovering the refrigerant and disconnecting the high-pressure cooler hose and cooler pipe No.1 from the condenser. Needed when replacing a leaking or damaged condenser or when it must come out for other work.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Refrigerant – discharge from system (see REFRIGERANT CHARGING)",
+      "Splash shields",
+      "Under cover"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/charging equipment"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Discharge (recover) the refrigerant from the system.",
+      "Remove the splash shields and the under cover.",
+      "Remove the cooling pipe installation bolts.",
+      "Without spilling the compressor oil left in the condenser and pipes, remove in order (Fig. 13): 1) Cooler hose (HI), 2) Cooler pipe No.1 (HI), 3) Condenser. Plug every open fitting immediately.",
+      "If installing a new condenser, add approx. 20 ml {20 cc, 0.7 fl oz} of compressor oil to the refrigeration cycle.",
+      "Install in the reverse order of removal. Use new O-rings at the cooler hose (HI) and cooler pipe No.1 (HI) joints. Torque all condenser mounting and pipe/hose joint bolts to 6.86–9.80 N·m {70–99.9 kgf·cm, 60.8–86.7 in·lbf}.",
+      "Evacuate and recharge the system (see REFRIGERANT CHARGING).",
+      "Perform the refrigerant system performance test (see REFRIGERANT SYSTEM PERFORMANCE TEST)."
+     ],
+     "cautions": [
+      "Moisture or foreign material in the refrigeration cycle reduces cooling and can cause abnormal noise or other malfunctions. Plug open fittings immediately after removing any refrigeration cycle part.",
+      "Do not let the compressor oil remaining in the condenser and pipes spill out during removal."
+     ],
+     "notes": "O-rings at the cooler hose (HI) and cooler pipe No.1 (HI) connections are marked 'R' (replace) in Fig. 13. This section does not specify the compressor oil type. The 20 ml oil addition applies only when fitting a new condenser."
+    },
+    "hash": "1c021613dcd5b88a"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "Condenser Removal/Installation",
+    "pageStart": 14,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT CHARGING .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the splash shields.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the under cover.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the cooling pipe installation bolts.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Do not allow remaining compressor oil in the condenser and pipes to spill, and remove in the order indicated in Fig. 13 .",
+      "page": 15
+     },
+     {
+      "kind": "caution",
+      "text": "• If moisture or foreign material enters the refrigeration cycle, cooling ability will be lowered and abnormal noise or other malfunction could occur. Always plug open fittings immediately after removing any refrigeration cycle parts.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: View Of Cooling Pipe & Components (With Torque Specifications)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 17
+     },
+     {
+      "kind": "heading",
+      "text": "CONDENSER INSTALLATION NOTE",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When replacing the new condenser, add compressor oil to the refrigeration cycle.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Supplemental amount (approx. quantity)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "20 ml {20 cc, 0.7 fl oz}",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "View Of Cooling Pipe & Components (With Torque Specifications)",
+      "page": 16
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Condenser upper mounting bolt (upper left in Fig. 13)",
+      "nm": "6.86-9.80",
+      "kgf": "70-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Condenser upper mounting bolt (upper right in Fig. 13)",
+      "nm": "6.86-9.80",
+      "kgf": "70-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Condenser lower left mounting bolt and cooler pipe No.1 (HI) joint bolt (lower left callout in Fig. 13)",
+      "nm": "6.86-9.80",
+      "kgf": "70-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Condenser lower right mounting bolt and cooler hose (HI) joint bolt (lower right callout in Fig. 13)",
+      "nm": "6.86-9.80",
+      "kgf": "70-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 13"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the A/C condenser at the front of the car, for example to replace a leaking or damaged condenser. The refrigerant must be discharged first, and the system must be recharged and performance-tested afterward.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Refrigerant discharged from the system (see REFRIGERANT CHARGING)",
+      "Splash shields",
+      "Under cover",
+      "Cooling pipe installation bolts"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/charging equipment"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Discharge the refrigerant from the system.",
+      "Remove the splash shields and the under cover.",
+      "Remove the cooling pipe installation bolts.",
+      "Remove the parts in the Fig. 13 order without spilling the compressor oil left in the condenser and pipes: (1) cooler hose (HI), (2) cooler pipe No.1 (HI), (3) condenser. Plug every open fitting immediately.",
+      "Install in the reverse order of removal. Use new O-rings at the cooler hose (HI) and cooler pipe No.1 (HI) joints (marked R). Tighten the joint and condenser mounting bolts to 6.86-9.80 N·m {70-99.9 kgf·cm, 60.8-86.7 in·lbf}.",
+      "If a new condenser is fitted, add approx. 20 ml {20 cc, 0.7 fl oz} of compressor oil to the refrigeration cycle.",
+      "Recharge the refrigerant and perform the refrigerant system performance test (see REFRIGERANT SYSTEM PERFORMANCE TEST)."
+     ],
+     "cautions": [
+      "Moisture or foreign material in the refrigeration cycle reduces cooling and can cause abnormal noise or other malfunction. Plug open fittings immediately after removing any refrigeration cycle part.",
+      "Do not spill the compressor oil remaining in the condenser and pipes during removal."
+     ],
+     "notes": "The O-rings at the cooler hose (HI) and cooler pipe No.1 (HI) connections are one-time-use parts (marked R in Fig. 13). Add compressor oil only when installing a new condenser: approx. 20 ml {20 cc, 0.7 fl oz}."
+    },
+    "hash": "76e2d75784f6e9ec"
+   }
+  }
+ },
+ {
+  "slug": "condenser-inspection",
+  "title": "Condenser Inspection",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 10,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "Condenser Inspection",
+    "pageStart": 17,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the condenser for cracks, damage, and oil leakage.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the condenser.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Visually inspect the fins for clogging of foreign material.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If any fins are clogged, remove the foreign material.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Visually inspect the fins for bending.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any bending, use the end of a flathead screwdriver to straighten fins.",
+      "page": 17
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Visual inspection of the A/C condenser for physical damage, oil leakage, and clogged or bent fins, with corrective action for each condition.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect the condenser for cracks, damage, and oil leakage; if any malfunction is found, replace the condenser.",
+      "Visually inspect the fins for clogging by foreign material; remove any foreign material found.",
+      "Visually inspect the fins for bending; straighten bent fins using the end of a flathead screwdriver."
+     ],
+     "cautions": [],
+     "notes": "If the condenser is replaced, add approx. 20 ml {20 cc, 0.7 fl oz} of compressor oil to the refrigeration cycle (per CONDENSER INSTALLATION NOTE)."
+    },
+    "hash": "21030792aa709a90"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "Condenser Inspection",
+    "pageStart": 17,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the condenser for cracks, damage, and oil leakage.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the condenser.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Visually inspect the fins for clogging of foreign material.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If any fins are clogged, remove the foreign material.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Visually inspect the fins for bending.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any bending, use the end of a flathead screwdriver to straighten fins.",
+      "page": 17
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Visual inspection of the A/C condenser for physical damage, oil leakage, and clogged or bent fins, with corrective action for each condition.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect the condenser for cracks, damage, and oil leakage; if any malfunction is found, replace the condenser.",
+      "Visually inspect the fins for clogging by foreign material; remove any foreign material found.",
+      "Visually inspect the fins for bending; straighten bent fins using the end of a flathead screwdriver."
+     ],
+     "cautions": [],
+     "notes": "If the condenser is replaced, add approx. 20 ml {20 cc, 0.7 fl oz} of compressor oil to the refrigeration cycle (per CONDENSER INSTALLATION NOTE)."
+    },
+    "hash": "21030792aa709a90"
+   }
+  }
+ },
+ {
+  "slug": "refrigerant-lines-removal-installation",
+  "title": "Refrigerant Lines Removal/Installation",
+  "group": "hvac",
+  "system": "hvac",
+  "order": 11,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac",
+    "sourceYears": "2006-2007",
+    "title": "Refrigerant Lines Removal/Installation",
+    "pageStart": 17,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT CHARGING .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the splash shield.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the under cover.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Do not allow remaining compressor oil in the piping and connecting parts to spill, and remove in the order indicated in Fig. 14 .",
+      "page": 17
+     },
+     {
+      "kind": "caution",
+      "text": "• If moisture or foreign material enters the refrigeration cycle, cooling ability will be lowered and abnormal noise or other malfunction could occur. Always plug open fittings immediately after removing any refrigeration cycle parts.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Removing/Installing Refrigerant Lines (With Torque Specifications)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "REFRIGERANT LINE REMOVAL NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the block joint type pipes by grasping the female side of the block with pliers or similar tool and holding firmly, and then remove the connection bolt or nut.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Disconnecting Block Joint Type Pipes",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "REFRIGERANT LINE INSTALLATION NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Temporarily tighten the joint bolt by hand.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the block joint type pipes by grasping the female side of the block with pliers or similar tool and holding firmly, and then tighten the connection bolt or nut with a torque wrench.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Connecting Block Joint Type Pipes",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Removing/Installing Refrigerant Lines (With Torque Specifications)",
+      "page": 18
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Disconnecting Block Joint Type Pipes",
+      "page": 19
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Connecting Block Joint Type Pipes",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Refrigerant line connection bolts/nuts and line mounting fasteners (marked 'A' in Fig. 14)",
+      "nm": "6.86—9.80",
+      "kgf": "70.0—99.9 kgf·cm",
+      "inlbf": "60.8—86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 6.86,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 14"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the A/C refrigerant lines: cooler pipes No.1, No.2 and No.3 and the LO and HI cooler hoses. Use it when a line or hose is leaking or damaged, or when it must come off for other work. The system must be discharged first, and a performance test is done after reassembly.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Discharge refrigerant from the system (see REFRIGERANT CHARGING)",
+      "Air cleaner (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])",
+      "Splash shield",
+      "Under cover"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/charging equipment",
+      "Pliers or equivalent to hold the female side of block joints",
+      "Torque wrench"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Discharge the refrigerant from the system.",
+      "Remove the air cleaner, the splash shield and the under cover.",
+      "Remove the lines in the Fig. 14 order without spilling the compressor oil left in the pipes and fittings: (1) Cooler pipe No.2 (HI), (2) Cooler pipe No.1 (HI), (3) Cooler pipe No.3 (LO), (4) Cooler hose (LO), (5) Cooler hose (HI). Plug every open fitting immediately.",
+      "Block joint pipes: hold the female side of the block firmly with pliers or equivalent, then remove the connection bolt or nut.",
+      "Install in the reverse order of removal. Replace the parts marked 'R' in Fig. 14.",
+      "Block joint installation: first tighten the joint bolt temporarily by hand. Then hold the female side of the block firmly with pliers and tighten the connection bolt or nut with a torque wrench to 6.86—9.80 N·m {70.0—99.9 kgf·cm, 60.8—86.7 in·lbf}.",
+      "Recharge the system, then perform the refrigerant system performance test (see REFRIGERANT SYSTEM PERFORMANCE TEST)."
+     ],
+     "cautions": [
+      "Moisture or foreign material entering the refrigeration cycle lowers cooling ability and can cause abnormal noise or other malfunctions. Always plug open fittings immediately after removing any refrigeration cycle part.",
+      "Do not let the compressor oil remaining in the pipes and connecting parts spill during removal.",
+      "Always hold the female side of a block joint with pliers while loosening or tightening its bolt or nut, so the joint is not twisted or damaged."
+     ],
+     "notes": "Parts marked 'R' in Fig. 14, at the joint connections, are replace-on-reassembly parts. All fasteners marked 'A' share the same torque."
+    },
+    "hash": "ef5cc635205f88b4"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/hvac",
+    "sourceYears": "2008-2009",
+    "title": "Refrigerant Lines Removal/Installation",
+    "pageStart": 17,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT CHARGING .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the splash shield.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the under cover.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Do not allow remaining compressor oil in the piping and connecting parts to spill, and remove in the order indicated in Fig. 14 .",
+      "page": 17
+     },
+     {
+      "kind": "caution",
+      "text": "• If moisture or foreign material enters the refrigeration cycle, cooling ability will be lowered and abnormal noise or other malfunction could occur. Always plug open fittings immediately after removing any refrigeration cycle parts.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: View Of Refrigerant Lines & Components (With Torque Specifications)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "REFRIGERANT LINE REMOVAL NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the block joint type pipes by grasping the female side of the block with pliers or similar tool and holding firmly, and then remove the connection bolt or nut.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Disconnecting Block Joint Type Pipes",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "REFRIGERANT LINE INSTALLATION NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Temporarily tighten the joint bolt by hand.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the block joint type pipes by grasping the female side of the block with pliers or similar tool and holding firmly, and then tighten the connection bolt or nut with a torque wrench.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Connecting Block Joint Type Pipes",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "View Of Refrigerant Lines & Components (With Torque Specifications)",
+      "page": 18
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Disconnecting Block Joint Type Pipes",
+      "page": 19
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Connecting Block Joint Type Pipes",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Refrigerant line connection and bracket bolts/nuts (marked 'A')",
+      "nm": "6.86—9.80",
+      "kgf": "70.0—99.9 kgf·cm",
+      "inlbf": "60.8—86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 6.86,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 14"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the A/C refrigerant lines: cooler pipes No.1, No.2 and No.3 and the LO and HI cooler hoses. Do this when a line or hose is leaking or damaged, or when it is in the way of other work. The system must be discharged first, then recharged and performance-tested afterward.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Refrigerant (discharge the system; see REFRIGERANT CHARGING)",
+      "Air cleaner (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])",
+      "Splash shield",
+      "Under cover"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/charging equipment",
+      "Pliers or similar tool to hold the female side of block joints",
+      "Torque wrench (in·lbf range)"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Discharge the refrigerant from the system.",
+      "Remove the air cleaner, splash shield and under cover.",
+      "Remove the lines in the Fig. 14 order without spilling the compressor oil left in the piping and fittings: (1) Cooler pipe No.2 (HI), (2) Cooler pipe No.1 (HI), (3) Cooler pipe No.3 (LO), (4) Cooler hose (LO), (5) Cooler hose (HI). Plug each open fitting immediately.",
+      "Block joint removal: grip the female side of the block firmly with pliers, then remove the connection bolt or nut.",
+      "Install in the reverse order of removal, replacing the parts marked 'R' in Fig. 14.",
+      "Block joint installation: start the joint bolt by hand. Hold the female side of the block firmly with pliers, then torque the connection bolt or nut. Fasteners marked 'A' take 6.86–9.80 N·m {70.0–99.9 kgf·cm, 60.8–86.7 in·lbf}.",
+      "Recharge the system and perform the refrigerant system performance test."
+     ],
+     "cautions": [
+      "Moisture or foreign material entering the refrigeration cycle lowers cooling ability and can cause abnormal noise or other malfunctions. Plug open fittings immediately after removing any refrigeration cycle part.",
+      "Do not let the compressor oil remaining in the pipes and fittings spill during removal."
+     ],
+     "notes": "Parts marked 'R' in Fig. 14 at the pipe joints are replace-on-reassembly items. Always counter-hold the female side of block joints when loosening or tightening, so the pipes are not stressed."
+    },
+    "hash": "db2dfd84f558992a"
+   }
+  }
+ }
+]

@@ -1,0 +1,636 @@
+[
+ {
+  "slug": "propeller-shaft-location-index",
+  "title": "Propeller Shaft Location Index",
+  "group": "propeller-shaft",
+  "system": "drivetrain",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/propeller_shaft",
+    "sourceYears": "2006-2007",
+    "title": "Propeller Shaft Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Propeller Shaft",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Propeller Shaft",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only: Fig. 1 shows where the propeller shaft (callout 1) sits on the car, running from the transmission at the front to the rear differential. This section has no procedure steps or torque values. Removal and installation are in PROPELLER SHAFT REMOVAL/INSTALLATION.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "For removal, the next section says to remove the member and the middle pipe first (see EXHAUST SYSTEM REMOVAL/INSTALLATION [LF])."
+    },
+    "hash": "da727bb7d325959e"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/driveshaft",
+    "sourceYears": "2008-2009",
+    "title": "Propeller Shaft Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Propeller Shaft",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Propeller Shaft",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only: Fig. 1 shows where the propeller shaft (callout 1) sits on the car, running from the transmission at the front to the rear differential. This section has no procedure steps or torque values. Removal and installation are in PROPELLER SHAFT REMOVAL/INSTALLATION.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "For removal, the next section says to remove the member and the middle pipe first (see EXHAUST SYSTEM REMOVAL/INSTALLATION [LF])."
+    },
+    "hash": "da727bb7d325959e"
+   }
+  }
+ },
+ {
+  "slug": "propeller-shaft-removal-installation",
+  "title": "Propeller Shaft Removal/Installation",
+  "group": "propeller-shaft",
+  "system": "drivetrain",
+  "order": 1,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/propeller_shaft",
+    "sourceYears": "2006-2007",
+    "title": "Propeller Shaft Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the member and the middle pipe.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "(See EXHAUST SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in the table.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Propeller Shaft Components (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "PROPELLER SHAFT REMOVAL NOTE",
+      "page": 2
+     },
+     {
+      "kind": "caution",
+      "text": "• When replacing with a new propeller shaft, mark the companion flange to match the position of the tag on the propeller shaft.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Before removing the propeller shaft, make alignment marks on the yoke and differential companion flange.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Removing Propeller Shaft",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the SST to the extension housing.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying SST To Extension Housing",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "PROPELLER SHAFT INSTALLATION NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the marks and install the propeller shaft.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "When installing a new propeller shaft, align the differential companion flange mark with the tag on the propeller shaft and assemble.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Differential Companion Flange Mark And Tag",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Propeller Shaft Components (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Removing Propeller Shaft",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying SST To Extension Housing",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Differential Companion Flange Mark And Tag",
+      "page": 4
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Exhaust System Removal/Installation [LF]",
+      "slug": "exhaust-system-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Propeller shaft yoke to differential companion flange bolts/nuts",
+      "nm": "45-59",
+      "kgf": "4.6-6.0 kgf·m",
+      "ftlbf": "33-43 ft·lbf",
+      "nmMin": 45,
+      "nmMax": 59,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the one-piece propeller shaft between the transmission extension housing and the rear differential companion flange. Needed for driveshaft replacement or for access to the transmission, differential, or extension housing seal.",
+     "removeFirst": [
+      "Member (tunnel brace)",
+      "Exhaust middle pipe (see EXHAUST SYSTEM REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "SST 49 0259 440 (extension housing plug, 5MT)",
+      "SST 49 S120 440 (extension housing plug, 6MT and AT)"
+     ],
+     "steps": [
+      "Remove the member and the exhaust middle pipe.",
+      "Before removal, make alignment marks across the propeller shaft rear yoke and the differential companion flange.",
+      "Remove the 4 bolts, nuts and washers that hold the rear yoke to the differential companion flange.",
+      "Separate the yoke from the flange, then slide the propeller shaft rearward out of the transmission extension housing.",
+      "Immediately plug the extension housing with the SST (49 0259 440 for 5MT; 49 S120 440 for 6MT/AT) to keep transmission oil in.",
+      "Install in reverse order: remove the SST, slide the shaft into the extension housing, line up the yoke and companion flange marks, then fit the bolts, washers and nuts.",
+      "For a new propeller shaft, line up the companion flange mark with the tag on the propeller shaft.",
+      "Tighten the yoke-to-companion-flange bolts/nuts to 45-59 N·m {4.6-6.0 kgf·m, 33-43 ft·lbf}.",
+      "Reinstall the middle pipe and the member."
+     ],
+     "cautions": [
+      "When fitting a new propeller shaft, mark the companion flange to match the position of the tag on the propeller shaft. Misalignment can cause driveline vibration.",
+      "Plug the extension housing with the SST as soon as the shaft is out, or transmission oil will leak."
+     ],
+     "notes": "Reusing the old shaft: reinstall it in the same rotational position using your alignment marks. Inspection (separate procedure): maximum propeller shaft runout is 0.4 mm {0.016 in}; replace the shaft if it exceeds this. Check the transmission oil level if any was lost."
+    },
+    "hash": "0f540968011dac62"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/driveshaft",
+    "sourceYears": "2008-2009",
+    "title": "Propeller Shaft Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the member and the middle pipe.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "(See EXHAUST SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in the table.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Propeller Shaft Components (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "PROPELLER SHAFT REMOVAL NOTE",
+      "page": 2
+     },
+     {
+      "kind": "caution",
+      "text": "• When replacing with a new propeller shaft, mark the companion flange to match the position of the tag on the propeller shaft.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Before removing the propeller shaft, make alignment marks on the yoke and differential companion flange.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Alignment Marks On Yoke & Companion Flange",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the SST to the extension housing.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying SST To Extension Housing",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "PROPELLER SHAFT INSTALLATION NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the marks and install the propeller shaft.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "When installing a new propeller shaft, align the differential companion flange mark with the tag on the propeller shaft and assemble.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Differential Companion Flange Mark And Tag",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Propeller Shaft Components (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Alignment Marks On Yoke & Companion Flange",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying SST To Extension Housing",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Differential Companion Flange Mark And Tag",
+      "page": 4
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Exhaust System Removal/Installation [LF]",
+      "slug": "exhaust-system-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Propeller shaft yoke to differential companion flange bolts/nuts",
+      "nm": "45-59",
+      "kgf": "4.6-6.0 kgf·m",
+      "ftlbf": "33-43 ft·lbf",
+      "nmMin": 45,
+      "nmMax": 59,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the one-piece propeller shaft between the transmission extension housing and the rear differential companion flange. Needed for propeller shaft replacement or for access to the transmission, differential, or nearby components.",
+     "removeFirst": [
+      "Member (tunnel member/brace)",
+      "Exhaust middle pipe (see EXHAUST SYSTEM REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "SST 49 0259 440 (extension housing plug/seal, 5MT)",
+      "SST 49 S120 440 (extension housing plug/seal, 6MT and AT)"
+     ],
+     "steps": [
+      "Remove the member and the exhaust middle pipe (see EXHAUST SYSTEM REMOVAL/INSTALLATION [LF]).",
+      "Before removal, make alignment marks across the propeller shaft yoke and the differential companion flange.",
+      "Remove the bolts, nuts and washers joining the propeller shaft yoke to the differential companion flange.",
+      "Pull the propeller shaft rearward out of the transmission extension housing.",
+      "Immediately install the SST in the extension housing to prevent fluid leakage: 49 0259 440 (5MT) or 49 S120 440 (6MT/AT).",
+      "Installation is the reverse of removal: remove the SST, slide the shaft into the extension housing, then line up the yoke and companion flange alignment marks.",
+      "When fitting a new propeller shaft, line up the mark on the companion flange with the tag on the new shaft.",
+      "Install the yoke-to-flange bolts, washers and nuts and tighten to 45-59 N·m {4.6-6.0 kgf·m, 33-43 ft·lbf}.",
+      "Reinstall the middle pipe and the member."
+     ],
+     "cautions": [
+      "When replacing the propeller shaft with a new one, mark the companion flange to match the position of the tag on the new shaft, then assemble with the mark and tag aligned. This keeps the shaft and flange in their balanced (phase-matched) position."
+     ],
+     "notes": "Reusing the original shaft: reinstall it in the same orientation by lining up the marks made before removal. Plug the extension housing with the SST while the shaft is out so fluid does not drain from the transmission. For reference, the separate inspection procedure gives a maximum propeller shaft runout of 0.4 mm {0.016 in}, measured with a dial gauge."
+    },
+    "hash": "988d6e65b45d8b8b"
+   }
+  }
+ },
+ {
+  "slug": "propeller-shaft-inspection",
+  "title": "Propeller Shaft Inspection",
+  "group": "propeller-shaft",
+  "system": "drivetrain",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/propeller_shaft",
+    "sourceYears": "2006-2007",
+    "title": "Propeller Shaft Inspection",
+    "pageStart": 4,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Use a dial gauge to measure the runout of the propeller shaft at each position.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the propeller shaft.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Maximum runout",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4 mm {0.016 in}",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Runout Measuring Points",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the play and rotation of the joint by turning the universal joint in the direction shown by the arrow",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Initial torque (Reference value)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "29-0.98 N.m",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "{3.0-10 kgf.cm, 2.7-8.6 in.lbf}",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If there is excessive play or initial torque, replace the propeller shaft.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Inspecting Play & Rotation Of Joint By Turning Universal Joint In Direction",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Runout Measuring Points",
+      "page": 5
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Inspecting Play & Rotation Of Joint By Turning Universal Joint In Direction",
+      "page": 6
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "PROPELLER SHAFT INSPECTION",
+      "nm": "29-0.98",
+      "nmMin": 0.98,
+      "nmMax": 29,
+      "source": "text",
+      "page": 5
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the propeller shaft: check shaft runout with a dial gauge and check the universal joints for play and rotating (initial) torque. The shaft is replaced as an assembly if either check fails.",
+     "removeFirst": [
+      "Propeller shaft (inspection is shown with the shaft off the vehicle)"
+     ],
+     "specialTools": [
+      "Dial gauge (with stand/V-blocks or centers to support the shaft)",
+      "Torque gauge (to check joint initial torque, reference only)"
+     ],
+     "steps": [
+      "Support the propeller shaft so it can be rotated. Set a dial gauge at each of three positions per Fig. 6: near the front joint, at the center of the tube, and near the rear joint.",
+      "Rotate the shaft and read runout at each position. Maximum runout is 0.4 mm {0.016 in}. If any position exceeds this, replace the propeller shaft.",
+      "Check each universal joint by turning it in the directions shown in Fig. 7. Feel for play and check that it rotates smoothly.",
+      "Joint initial torque (reference value) is 0.29-0.98 N·m {3.0-10 kgf·cm, 2.7-8.6 in·lbf}. If there is excessive play or initial torque, replace the propeller shaft."
+     ],
+     "cautions": [],
+     "notes": "The universal joints are not serviced separately; any out-of-spec runout, joint play or initial torque means replacing the propeller shaft assembly. The joint initial torque is a rotating-resistance reference value, not a fastener torque."
+    },
+    "hash": "7b497a5fcf71de22"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/driveshaft",
+    "sourceYears": "2008-2009",
+    "title": "Propeller Shaft Inspection",
+    "pageStart": 4,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Use a dial gauge to measure the runout of the propeller shaft at each position.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the propeller shaft.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Maximum runout",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4 mm {0.016 in}",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Runout Measuring Points",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the play and rotation of the joint by turning the universal joint in the direction shown by the arrow",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Initial torque (Reference value)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "29-0.98 N.m",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "{3.0-10 kgf.cm, 2.7-8.6 in.lbf}",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If there is excessive play or initial torque, replace the propeller shaft.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Inspecting Play & Rotation Of Joint By Turning Universal Joint In Direction",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Runout Measuring Points",
+      "page": 5
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Inspecting Play & Rotation Of Joint By Turning Universal Joint In Direction",
+      "page": 6
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "PROPELLER SHAFT INSPECTION",
+      "nm": "29-0.98",
+      "nmMin": 0.98,
+      "nmMax": 29,
+      "source": "text",
+      "page": 5
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the propeller shaft: check shaft runout with a dial gauge and check the universal joints for play and rotating (initial) torque. The shaft is replaced as an assembly if either check fails.",
+     "removeFirst": [
+      "Propeller shaft (inspection is shown with the shaft off the vehicle)"
+     ],
+     "specialTools": [
+      "Dial gauge (with stand/V-blocks or centers to support the shaft)",
+      "Torque gauge (to check joint initial torque, reference only)"
+     ],
+     "steps": [
+      "Support the propeller shaft so it can be rotated. Set a dial gauge at each of three positions per Fig. 6: near the front joint, at the center of the tube, and near the rear joint.",
+      "Rotate the shaft and read runout at each position. Maximum runout is 0.4 mm {0.016 in}. If any position exceeds this, replace the propeller shaft.",
+      "Check each universal joint by turning it in the directions shown in Fig. 7. Feel for play and check that it rotates smoothly.",
+      "Joint initial torque (reference value) is 0.29-0.98 N·m {3.0-10 kgf·cm, 2.7-8.6 in·lbf}. If there is excessive play or initial torque, replace the propeller shaft."
+     ],
+     "cautions": [],
+     "notes": "The universal joints are not serviced separately; any out-of-spec runout, joint play or initial torque means replacing the propeller shaft assembly. The joint initial torque is a rotating-resistance reference value, not a fastener torque."
+    },
+    "hash": "7b497a5fcf71de22"
+   }
+  }
+ }
+]

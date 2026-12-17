@@ -1,0 +1,2186 @@
+[
+ {
+  "slug": "symptom-troubleshooting-instrument-cluster",
+  "title": "Symptom Troubleshooting [Instrument Cluster]",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Symptom Troubleshooting [Instrument Cluster]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "SYMPTOM TROUBLESHOOTING TABLE",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "No. TROUBLESHOOTING ITEM REFERENCE",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "(See NO.1 FUEL GAUGE NEEDLE POSITION 1 Fuel gauge needle position incorrect INCORRECT .)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "(See NO.2 ALL METERS AND GAUGES DO NOT 2 All meters and gauges do not operate OPERATE .)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "(See NO.3 ABS WARNING LIGHT 3 ABS warning light illuminates ILLUMINATES .)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "4 MIL illuminates (See NO.4 MIL ILLUMINATES .)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "(See NO.5 BRAKE SYSTEM WARNING LIGHT 5 Brake system warning light illuminates ILLUMINATES .)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Instrument cluster illumination does not(See NO.6 INSTRUMENT CLUSTER 6 illuminateILLUMINATION DOES NOT ILLUMINATE .)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "(See NO.7 SPEEDOMETER INDICATION IS 7 Speedometer indication is defective DEFECTIVE .)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "(See NO.8 TACHOMETER INDICATION IS 8 Tachometer indication is defective DEFECTIVE .)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Water temperature gauge indication is(See NO.9 WATER TEMPERATURE GAUGE 9 defectiveINDICATION IS DEFECTIVE .)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "(See NO.10 OIL PRESSURE GAUGE Oil pressure gauge indication is defective INDICATION IS DEFECTIVE (OIL PRESSURE 10(oil pressure gauge needle does not move GAUGE NEEDLE DOES NOT MOVE FROM THE from the L position or less) L POSITION OR LESS) .)",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "NO.1 FUEL GAUGE NEEDLE POSITION 1 Fuel gauge needle position incorrect INCORRECT"
+     },
+     {
+      "text": "NO.2 ALL METERS AND GAUGES DO NOT 2 All meters and gauges do not operate OPERATE"
+     },
+     {
+      "text": "NO.3 ABS WARNING LIGHT 3 ABS warning light illuminates ILLUMINATES"
+     },
+     {
+      "text": "NO.4 MIL Illuminates",
+      "slug": "no-4-mil-illuminates"
+     },
+     {
+      "text": "NO.5 BRAKE SYSTEM WARNING LIGHT 5 Brake system warning light illuminates ILLUMINATES"
+     },
+     {
+      "text": "NO.6 INSTRUMENT CLUSTER 6 illuminateILLUMINATION DOES NOT ILLUMINATE"
+     },
+     {
+      "text": "NO.7 SPEEDOMETER INDICATION IS 7 Speedometer indication is defective DEFECTIVE"
+     },
+     {
+      "text": "NO.8 TACHOMETER INDICATION IS 8 Tachometer indication is defective DEFECTIVE"
+     },
+     {
+      "text": "NO.9 WATER TEMPERATURE GAUGE 9 defectiveINDICATION IS DEFECTIVE"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Index table for instrument cluster symptom troubleshooting on the NC MX-5 Miata. It lists 10 symptoms and points each one to its diagnostic procedure: 1 fuel gauge needle position incorrect, 2 all meters and gauges do not operate, 3 ABS warning light illuminates, 4 MIL illuminates, 5 brake system warning light illuminates, 6 instrument cluster illumination does not illuminate, 7 speedometer indication defective, 8 tachometer indication defective, 9 water temperature gauge indication defective, 10 oil pressure gauge indication defective (needle does not move from L position or less).",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "This is an index only. Go to the matching numbered symptom procedure (NO.1 to NO.10) for the actual diagnostic steps. The Quick Diagnostic Table heading begins at the bottom of the page, but its content is not included in this excerpt."
+    },
+    "hash": "5a6b1abf3b2b1cd1"
+   }
+  }
+ },
+ {
+  "slug": "quick-diagnostic-table-instrument-cluster",
+  "title": "Quick Diagnostic Table [Instrument Cluster]",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Quick Diagnostic Table [Instrument Cluster]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Instrument Cluster Quick Diagnostic Table",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Instrument Cluster Quick Diagnostic Table",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic matrix (Fig. 1) that cross-references the 10 instrument cluster symptoms against their possible causes, to narrow down which component, connector, fuse, or harness to check before going to the detailed NO.1–NO.10 symptom procedures. It is a reference chart with no work steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Every symptom lists two possible factors: poor connection or terminal damage at the instrument cluster connector, and the instrument cluster itself. Possible factors per symptom (my reading of the X marks in Fig. 1; check the chart if a column is unclear): (1) Fuel gauge needle position incorrect: fuel gauge sender unit connector poor connection or terminal damage; instrument cluster connector; fuel gauge sender unit; instrument cluster; sender unit improperly installed; open or short in the harness between cluster and GND; open or short in the harness between cluster and sender unit. (2) All meters and gauges do not operate: cluster connector; cluster; METER fuse; open or short in the IG1 power supply harness; open or short in the GND harness. (3) ABS warning light illuminates: cluster connector; cluster; ABS HU/CM or DSC HU/CM connector; ABS HU/CM or DSC HU/CM; CAN-L/CAN-H shorted to GND; open CAN-L/CAN-H; CAN-L and CAN-H shorted to each other. (4) MIL illuminates: cluster connector; cluster; the three CAN harness faults; PCM connector; PCM. (5) Brake system warning light illuminates: cluster connector; cluster; ABS/DSC HU/CM connector and unit; the three CAN harness faults; brake fluid level sensor connector and sensor; parking brake switch connector and switch. (6) Instrument cluster illumination does not illuminate: cluster connector; cluster; ROOM or ILLUMI fuse. (7) Speedometer indication defective: cluster connector; cluster; ABS/DSC HU/CM connector and unit; the three CAN harness faults; PCM connector; PCM. (8) Tachometer indication defective: cluster connector; cluster; the three CAN harness faults; PCM connector; PCM. (9) Water temperature gauge indication defective: same causes as the tachometer. (10) Oil pressure gauge needle does not move from L or below: same causes as the tachometer, plus oil pressure switch connector and oil pressure switch."
+    },
+    "hash": "393e603fdbdf11b9"
+   }
+  }
+ },
+ {
+  "slug": "no-1-fuel-gauge-needle-position-incorrect",
+  "title": "NO. 1 Fuel Gauge Needle Position Incorrect",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 1 Fuel Gauge Needle Position Incorrect",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "FUEL GAUGE NEEDLE POSITION INCORRECT POSSIBLE CAUSE TABLE",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "1 Fuel gauge needle position incorrect",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Fuel gauge sender unit malfunction",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster malfunction",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Connector or pin malfunction",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Fuel gauge sender unit is improperly installed",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE• Open or short circuit in wiring harness between instrument cluster and GND CAUSE",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in wiring harness between instrument cluster and fuel gauge sender unit",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position. Yes Troubleshooting completed.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that the fuel gauge needle does not move 1after ignition switch is turned off, or the display does not indicate F even though fuel tank is full. No Go to the next step.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Is the fuel gauge normal?",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Start the instrument cluster input/output check Yes Go to the next step. mode. 2",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Select the check code 22. No Go to Step 4.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Display value is 7-206 ?",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Perform the check code 23 inspection.Yes Replace the instrument cluster. 3",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any malfunction?No Go to the next step.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Perform the check code 22 inspection.Yes Go to the next step. 4",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any malfunction?No Go to Step 6.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the instrument cluster connector terminals for poor connection (such as damaged/pulled-outYes Replace the instrument cluster. pins, and corrosion).",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "5",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "No Repair or replace the terminal.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to LOCK position. Repair or replace the wiring harness",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the instrument cluster. 6Yesbetween the instrument cluster and",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the instrument cluster connector.GND.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for continuity between the following wiring harnesses.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• 2R terminal-GND",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• 2T terminal-GNDNo Go to the next step.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off. Yes Go to the next step.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the fuel gauge sender unit connector 7terminals for poor connection (such as damaged/pulled-out pins, and corrosion). No Repair or replace the terminal.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to LOCK position.Yes Go to the next step.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for continuity following the wiring harness between instrument cluster and fuel gauge sender",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "8unit.Repair or replace the wiring harness",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• 2R terminal-C terminalNobetween the instrument cluster and",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• 2T terminal-A terminalthe fuel gauge sender unit.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.Yes Inspect the fuel gauge sender unit. 9",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Is the fuel gauge sender unit installed properly?No Reinstall the fuel gauge sender unit.",
+      "page": 4
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting flow for an incorrect fuel gauge needle position (needle does not move after ignition off, or gauge does not read F with a full tank). Uses the instrument cluster input/output check mode (check codes 22 and 23) and continuity checks to isolate the fuel gauge sender unit, instrument cluster, connectors, or wiring harness.",
+     "removeFirst": [],
+     "specialTools": [
+      "Instrument cluster input/output check mode (built-in self-diagnostic, check codes 22 and 23)",
+      "Ohmmeter/multimeter for continuity checks"
+     ],
+     "steps": [
+      "Step 1: Ignition ON. Check whether the fuel gauge needle stays put after the ignition is switched off, or whether the gauge fails to read F with a full tank. If the gauge is normal, troubleshooting is complete. Otherwise go to Step 2.",
+      "Step 2: Enter instrument cluster input/output check mode and select check code 22. If the display value is 7-206, go to Step 3. If not, go to Step 4.",
+      "Step 3: Perform the check code 23 inspection. If there is a malfunction, replace the instrument cluster. If not, go to Step 4.",
+      "Step 4: Perform the check code 22 inspection. If there is a malfunction, go to Step 5. If not, go to Step 6.",
+      "Step 5: Ignition off. Inspect the instrument cluster connector terminals for damaged or pulled-out pins and corrosion. If the terminals are normal, replace the instrument cluster. If not, repair or replace the terminal.",
+      "Step 6: Ignition to LOCK. Remove the instrument cluster and disconnect its connector. Check continuity from terminal 2R to GND and from terminal 2T to GND. If there is continuity (a short to ground), repair or replace the harness between the cluster and GND. If there is none, go to Step 7.",
+      "Step 7: Ignition off. Inspect the fuel gauge sender unit connector terminals for poor connection (damaged or pulled-out pins, corrosion). If the terminals are bad, repair or replace them. If they are good, go to Step 8.",
+      "Step 8: Ignition to LOCK. Check continuity of the harness between the instrument cluster and the fuel gauge sender unit: cluster 2R to sender terminal C, and cluster 2T to sender terminal A. If either circuit is open, repair or replace the harness. If both have continuity, go to Step 9.",
+      "Step 9: Ignition off. Check that the fuel gauge sender unit is installed properly. If it is, inspect the fuel gauge sender unit. If it is not, reinstall it."
+     ],
+     "cautions": [
+      "Turn the ignition switch off or to LOCK before inspecting connectors, removing the instrument cluster, or doing continuity checks."
+     ],
+     "notes": "Possible causes: fuel gauge sender unit malfunction or improper installation; instrument cluster malfunction; connector or pin malfunction; open or short in the harness between the cluster and GND; open or short in the harness between the cluster and the fuel gauge sender unit. Cluster connector terminals used: 2R (to sender C) and 2T (to sender A)."
+    },
+    "hash": "fdabebcb3d1e952e"
+   }
+  }
+ },
+ {
+  "slug": "no-2-all-meters-and-gauges-do-not-operate",
+  "title": "NO. 2 All Meters and Gauges Do Not Operate",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 2 All Meters and Gauges Do Not Operate",
+    "pageStart": 4,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ALL METERS AND GAUGES DO NOT OPERATE POSSIBLE CAUSE TABLE",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "2 All meters and gauges do not operate",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster malfunction",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Connector or pin malfunction",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE• Fuse malfunction",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in power supply (IG1) wiring harness",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in GND wiring harness",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the following:Yes Troubleshooting completed.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Does the odometer/tripmeter 1illuminate?",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Does the fuel gauge operate? No Go to the next step.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Does the MIL turn off within approx. 3 s ?",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Yes Go to the next step.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Replace the fuse.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the METER fuse.• If the fuse is melted, inspect the 2",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Is the fuse normal?Nowiring harness for a short to ground. Repair or replace the wiring harness, then replace the fuse.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to LOCK position.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the instrument cluster.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the instrument cluster connector.Yes Go to the next step.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the voltage between instrument cluster wiring harness-side connector terminal 1G and terminal 1E.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage B+ ? 3",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the suspect wiring harness, then No repair or replace.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off. Yes Replace the instrument cluster.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the instrument cluster connector 4terminals for poor connection (such as damaged/pulled-out pins, and corrosion). No Repair or replace the terminal.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 5
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting for when all meters and gauges in the instrument cluster do not operate (odometer/tripmeter dark, fuel gauge dead, MIL behavior abnormal). Checks the METER fuse, the IG1 power supply and GND circuits at the cluster connector, and the connector terminals before condemning the instrument cluster.",
+     "removeFirst": [],
+     "specialTools": [
+      "Digital multimeter (voltage check)"
+     ],
+     "steps": [
+      "Step 1: Turn the ignition switch to ON. Check that the odometer/tripmeter illuminates, the fuel gauge operates, and the MIL turns off within approx. 3 s. If all are OK, troubleshooting is complete. If not, go to Step 2.",
+      "Step 2: Inspect the METER fuse. If it is OK, go to Step 3. If it is not, replace the fuse. If the fuse was melted, first find and repair the short to ground in the wiring harness, then replace the fuse.",
+      "Step 3: Turn the ignition switch to LOCK. Remove the instrument cluster and disconnect its connector. Turn the ignition switch to ON and measure the voltage between harness-side terminal 1G and terminal 1E. If you read B+, go to Step 4. If not, inspect the suspect wiring harness (IG1 power supply or GND) and repair or replace it.",
+      "Step 4: Turn the ignition switch off. Inspect the instrument cluster connector terminals for poor connection (damaged or pulled-out pins, corrosion). If the terminals are normal, replace the instrument cluster. If not, repair or replace the terminal."
+     ],
+     "cautions": [
+      "If the METER fuse is melted, repair the short to ground in the harness before installing a new fuse."
+     ],
+     "notes": "Possible causes: instrument cluster malfunction, connector or pin malfunction, fuse malfunction, open or short in the IG1 power supply harness, open or short in the GND harness. Terminal 1G is the IG1 feed and 1E is ground; the B+ reading checks both circuits at once."
+    },
+    "hash": "b48d4829c94154b5"
+   }
+  }
+ },
+ {
+  "slug": "no-3-abs-warning-light-illuminates",
+  "title": "NO. 3 ABS Warning Light Illuminates",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 3 ABS Warning Light Illuminates",
+    "pageStart": 5,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ABS WARNING LIGHT ILLUMINATES POSSIBLE CAUSE TABLE",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "3 ABS warning light illuminates",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM or DSC HU/CM malfunction",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster malfunction POSSIBLE CAUSE",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Connector or pin malfunction",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Short circuit in wiring harness between CAN-L, CAN-H and GND",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit in CAN wiring harness (CAN-L, CAN-H)",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• CAN wiring harness (CAN-L, CAN-H) short each other",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine.Yes Troubleshooting completed. 1",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Does the ABS warning light turn off?No Go to the next step.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Are there a number of warning lightsYes Go to Step 4. 2 illuminated?No Go to the next step.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Start the instrument cluster input/output checkInspect the ABS HU/CM or DSC Yes mode.HU/CM. 3",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Does the ABS warning light turn off with a check code other than 26?No Replace the instrument cluster.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable. Yes Go to the next step.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the DLC-2 4 terminals F and E. No Go to Step 6.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 54-66 ohms ?",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the wiring harness and CAN",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the DLC-2 terminals F and E for short Yessystem-related module. Repair or 5to power supply or GND. replace the malfunctioning part.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any malfunction? No Replace the instrument cluster.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the instrument cluster connector terminals for poor connection (such as damaged/pulled-out pins, and corrosion).Yes Go to the next step.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "6",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "No Repair or replace the terminal.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the wiring harness and CAN",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Yessystem-related module. Repair or 7 replace the malfunctioning part.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the instrument cluster connector terminals 1J and 1L.No Replace the instrument cluster.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 114-126 ohms ?",
+      "page": 7
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting for the ABS warning light staying illuminated. It isolates whether the cause is the ABS HU/CM or DSC HU/CM, the instrument cluster, connectors/pins, or a CAN bus wiring fault (short to GND, open, or CAN-L/CAN-H shorted together). This is a diagnostic chart, so the steps follow its yes/no decision flow.",
+     "removeFirst": [],
+     "specialTools": [
+      "Digital multimeter (ohmmeter)"
+     ],
+     "steps": [
+      "Step 1: Start the engine. If the ABS warning light turns off, troubleshooting is complete. If not, go to Step 2.",
+      "Step 2: Check whether a number of warning lights are illuminated. If yes, go to Step 4. If no, go to Step 3.",
+      "Step 3: Start the instrument cluster input/output check mode. If the ABS warning light turns off with a check code other than 26, inspect the ABS HU/CM or DSC HU/CM. If not, replace the instrument cluster.",
+      "Step 4: Disconnect the negative battery cable and measure resistance between DLC-2 terminals F and E. If it is 54-66 ohms, go to Step 5. If not, go to Step 6.",
+      "Step 5: Inspect DLC-2 terminals F and E for a short to power supply or GND. If there is a malfunction, inspect the wiring harness and CAN system-related modules, then repair or replace the faulty part. If there is none, replace the instrument cluster.",
+      "Step 6: Turn the ignition switch off and inspect the instrument cluster connector terminals for poor connection (damaged or pulled-out pins, corrosion). If they are normal, go to Step 7. If not, repair or replace the terminal.",
+      "Step 7: Disconnect the negative battery cable and measure resistance between instrument cluster connector terminals 1J and 1L; the spec is 114-126 ohms. If it is within spec, inspect the wiring harness and CAN system-related modules and repair or replace the faulty part. If it is out of spec, replace the instrument cluster."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before taking CAN resistance measurements at the DLC-2 or the instrument cluster connector."
+     ],
+     "notes": "The DLC-2 F-E reading of 54-66 ohms is the normal value with both CAN terminating resistors in parallel. The cluster 1J-1L reading of 114-126 ohms (about 120 ohms) corresponds to a single terminator. Check code 26 in the cluster input/output check mode points to the cluster/communication side."
+    },
+    "hash": "3448015983000b46"
+   }
+  }
+ },
+ {
+  "slug": "no-4-mil-illuminates",
+  "title": "NO. 4 MIL Illuminates",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 4 MIL Illuminates",
+    "pageStart": 7,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "MIL ILLUMINATES POSSIBLE CAUSE TABLE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "4 MIL illuminates",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• PCM malfunction",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster malfunction",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Connector or pin malfunction POSSIBLE CAUSE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Short circuit in wiring harness between CAN-L, CAN-H and GND",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit in CAN wiring harness (CAN-L, CAN-H)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• CAN wiring harness (CAN-L, CAN-H) short each other",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine.Yes Troubleshooting completed. 1",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Does the MIL turn off?No Go to the next step.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Are there a number of warning lightsYes Go to Step 4. 2 illuminated?No Go to the next step.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Start the instrument cluster input/output check Yes Inspect the PCM. mode. 3",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Does the MIL turn off with a check code other No Replace the instrument cluster. than 26?",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable. Yes Go to the next step.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the DLC-2 4 terminals F and E. No Go to Step 6.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 54-66 ohms ?",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the wiring harness and CAN",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the DLC-2 terminals F and E for short Yessystem-related module. Repair or 5to power supply or GND. replace the malfunctioning part.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any malfunction? No Replace the instrument cluster.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the instrument cluster connectorYes Go to the next step. terminals for poor connection (such as damaged/pulled-out pins, and corrosion).",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "6 No Repair or replace the terminal.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the instrument 7 replace the malfunctioning part. cluster connector terminals 1J and 1L.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 114-126 ohms ?No Replace the instrument cluster.",
+      "page": 8
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting for the MIL (check engine light) staying on in the instrument cluster. It walks through a diagnostic chart to tell a PCM fault from an instrument cluster fault or a CAN bus wiring/connector fault. This is a diagnostic chart, not a removal/installation procedure.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter/DMM for CAN line resistance checks"
+     ],
+     "steps": [
+      "Step 1: Start the engine. If the MIL turns off, troubleshooting is complete. If not, go to Step 2.",
+      "Step 2: If several warning lights are on, go to Step 4. If only the MIL is on, go to Step 3.",
+      "Step 3: Run the instrument cluster input/output check mode. If the MIL turns off with a check code other than 26, inspect the PCM. If not, replace the instrument cluster.",
+      "Step 4: Disconnect the negative battery cable. Measure resistance between DLC-2 terminals F and E (CAN). If it is 54-66 ohms, go to Step 5. If not, go to Step 6.",
+      "Step 5: Check DLC-2 terminals F and E for a short to power supply or GND. If shorted, inspect the wiring harness and CAN-related modules and repair or replace the faulty part. If not shorted, replace the instrument cluster.",
+      "Step 6: Turn the ignition off. Inspect the instrument cluster connector terminals for poor connection (damaged or pulled-out pins, corrosion). If normal, go to Step 7. If not, repair or replace the terminal.",
+      "Step 7: With the negative battery cable disconnected, measure resistance between instrument cluster connector terminals 1J and 1L. If it is 114-126 ohms, inspect the wiring harness and CAN-related modules and repair or replace the faulty part. If not, replace the instrument cluster."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before measuring CAN line resistance."
+     ],
+     "notes": "Possible causes: PCM malfunction; instrument cluster malfunction; connector or pin malfunction; CAN-L/CAN-H shorted to GND; open circuit in CAN-L/CAN-H; CAN-L and CAN-H shorted to each other. Spec values: 54-66 ohms at DLC-2 F-E (both terminating resistors in parallel); 114-126 ohms at cluster terminals 1J-1L."
+    },
+    "hash": "9a5456c8a029197e"
+   }
+  }
+ },
+ {
+  "slug": "no-5-brake-system-warning-light-illuminates",
+  "title": "NO. 5 Brake System Warning Light Illuminates",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 5 Brake System Warning Light Illuminates",
+    "pageStart": 8,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "BRAKE SYSTEM WARNING LIGHT ILLUMINATES POSSIBLE CAUSE TABLE",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "5 Brake system warning light illuminates",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM or DSC HU/CM malfunction",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Brake fluid level sensor malfunction",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Parking brake switch malfunction",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster malfunction POSSIBLE CAUSE",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Connector or pin malfunction",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Short circuit in wiring harness between CAN-L, CAN-H and GND",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit in CAN wiring harness (CAN-L, CAN-H)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• CAN wiring harness (CAN-L, CAN-H) short each other",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine.Yes Troubleshooting completed.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "1• Release the parking brake. No Go to the next step.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Does the brake system warning light turn off?",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Are there a number of warning lightsYes Go to Step 5. 2 illuminated?No Go to the next step.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Yes Add brake fluid. 3 • Does the brake fluid need replenishment? No Go to the next step.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Start the instrument cluster input/output checkYes Inspect the ABS HU/CM, DSC mode. HU/CM, brake fluid level sensor,",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Does the brake system warning light turn offparking brake switch or connectors. 4 with a check code other than 26?No Replace the instrument cluster.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable. Yes Go to the next step.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the DLC-2 5 terminals F and E. No Go to Step 7.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 54-66 ohms ?",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the DLC-2 terminals F and E for short 6 replace the malfunctioning part. to power supply or GND.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any malfunction?No Replace the instrument cluster.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the instrument cluster connector terminals for poor connection (such as damaged/pulled-out pins, and corrosion).Yes Go to the next step.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "7",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "No Repair or replace the terminal.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the instrument 8 replace the malfunctioning part. cluster connector terminals 1J and 1L.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 114-126 ohms ?No Replace the instrument cluster.",
+      "page": 9
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for a brake system warning light that stays on (Mazda MX-5 NC instrument cluster, symptom No. 5). It lists possible causes (ABS/DSC HU/CM, brake fluid level sensor, parking brake switch, instrument cluster, connectors/pins, CAN-L/CAN-H shorts or opens) and an 8-step Yes/No troubleshooting flow.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter/DMM for CAN resistance checks at DLC-2 and the instrument cluster connector"
+     ],
+     "steps": [],
+     "cautions": [
+      "Disconnect the negative battery cable before each resistance measurement (Steps 5, 6 and 8)."
+     ],
+     "notes": "Diagnostic flow summary: (1) Start the engine and release the parking brake. If the light goes off, the job is done. (2) If several warning lights are on, go to Step 5. (3) If the brake fluid is low, top it up. (4) Run the instrument cluster input/output check mode. If the light goes off with a check code other than 26, inspect the ABS HU/CM or DSC HU/CM, brake fluid level sensor, parking brake switch and connectors. Otherwise replace the cluster. (5) Measure the resistance between DLC-2 terminals F and E; spec is 54-66 ohms. If in spec, go to Step 6; if not, go to Step 7. (6) Check DLC-2 terminals F and E for a short to power or ground. If shorted, repair the CAN harness or module; if not, replace the cluster. (7) With the ignition off, inspect the cluster connector terminals for damaged or pulled-out pins and corrosion; repair as needed. (8) Measure the resistance between cluster connector terminals 1J and 1L; spec is 114-126 ohms. If in spec, inspect the CAN harness and modules; if not, replace the instrument cluster."
+    },
+    "hash": "4c6c53a006aa7a5d"
+   }
+  }
+ },
+ {
+  "slug": "no-6-instrument-cluster-illumination-does-not-illuminate",
+  "title": "NO. 6 Instrument Cluster Illumination Does Not Illuminate",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 6 Instrument Cluster Illumination Does Not Illuminate",
+    "pageStart": 9,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "INSTRUMENT CLUSTER ILLUMINATION DOES NOT ILLUMINATE POSSIBLE CAUSE TABLE",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "6 Instrument cluster illumination does not illuminate",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster malfunction",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE• Connector or pin malfunction",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Fuse malfunction",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the light switch to the TNS position.Yes Troubleshooting completed.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "1• Does the instrument cluster illumination No Go to the next step. turn on?",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Does the non-illumination include the entireYes Go to the next step. 2 instrument cluster?No Replace the instrument cluster.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Yes Go to the next step.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Replace the fuse.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the ROOM and ILLUMI fuse. 3 • If the fuse is melted, inspect the",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Are the fuses normal?No wiring harness for short to ground. Repair or replace the wiring harness, then replace the fuse.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the instrument cluster connector terminals for poor connection (such as damaged/pulled-out pins, and corrosion).Yes Replace the instrument cluster.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "4",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "No Repair or replace the terminal.",
+      "page": 10
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting chart for when the instrument cluster illumination does not light with the light switch in TNS. Possible causes: instrument cluster malfunction, connector or pin malfunction, fuse malfunction. The chart below is a diagnostic flow, not a repair procedure.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Step 1: Turn the light switch to TNS. Does the cluster illumination come on? Yes: troubleshooting complete. No: go to Step 2.",
+      "Step 2: Is the entire instrument cluster dark? Yes: go to Step 3. No (only part of it is dark): replace the instrument cluster.",
+      "Step 3: Inspect the ROOM and ILLUMI fuses. Normal: go to Step 4. Not normal: replace the fuse. If a fuse is melted, first check the wiring harness for a short to ground, repair or replace the harness, then replace the fuse.",
+      "Step 4: Turn the ignition switch off. Inspect the instrument cluster connector terminals (1A-1L) for poor connection, such as damaged or pulled-out pins and corrosion. Terminals normal: replace the instrument cluster. Not normal: repair or replace the terminal."
+     ],
+     "cautions": [],
+     "notes": "Covers only the No. 6 chart. Content before this heading (the end of No. 5) and after it (No. 7, speedometer) is not part of this procedure."
+    },
+    "hash": "356b32ac25a32cac"
+   }
+  }
+ },
+ {
+  "slug": "no-7-speedometer-indication-is-defective",
+  "title": "NO. 7 Speedometer Indication Is Defective",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 7 Speedometer Indication Is Defective",
+    "pageStart": 10,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "SPEEDOMETER INDICATION IS DEFECTIVE POSSIBLE CAUSE TABLE",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "7 Speedometer indication is defective",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM or DSC HU/CM malfunction",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• PCM malfunction",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster malfunction",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE• Connector or pin malfunction",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Short circuit in wiring harness between CAN-L, CAN-H and GND",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit in CAN wiring harness (CAN-L, CAN-H)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• CAN wiring harness (CAN-L, CAN-H) short each other",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine, and drive the vehicle. Yes Troubleshooting completed.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Does the speedometer needle move 1smoothly?",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Does the speedometer needle indicateNo Go to the next step. correct speed?",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Do the tachometer, the water temperatureYes Go to the next step. 2 gauge, and the oil pressure gauge operate normally?No Go to Step 4.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Start the instrument cluster input/output check Inspect the ABS HU/CM, DSC mode.Yes HU/CM, or connectors. 3• Inspect the speedometer using the check code",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "No Replace the instrument cluster.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Is the speedometer normal?",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine.Yes Inspect the PCM or connectors. 4",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Does the ABS warning light turn off?No Replace the instrument cluster.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable. Yes Go to the next step.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the DLC-2 5 terminals F and E. No Go to Step 7.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 54-66 ohms ?",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the DLC-2 terminals F and E for short 6 replace the malfunctioning part. to power supply or GND.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any malfunction?No Replace the instrument cluster.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Yes Go to the next step.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "7",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the instrument cluster connector No Repair or replace the terminal. terminals for poor connection (such as damaged/pulled-out pins, and corrosion).",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the instrument 8 replace the malfunctioning part. cluster connector terminals 1J and 1L.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 114-126 ohms ?No Replace the instrument cluster.",
+      "page": 12
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting chart for a speedometer that reads wrong or moves erratically; it isolates the fault to the ABS HU/CM or DSC HU/CM, PCM, instrument cluster, connectors or CAN wiring. Possible causes: ABS/DSC HU/CM, PCM or cluster malfunction, connector/pin fault, CAN-L/CAN-H shorted to ground or to each other, or an open in CAN-L/CAN-H.",
+     "removeFirst": [],
+     "specialTools": [
+      "Instrument cluster input/output check mode (speedometer check code 12)",
+      "Ohmmeter for DLC-2 and cluster connector resistance checks"
+     ],
+     "steps": [],
+     "cautions": [
+      "Disconnect the negative battery cable before taking resistance measurements at DLC-2 or the cluster connector.",
+      "Turn the ignition switch off before inspecting the cluster connector terminals."
+     ],
+     "notes": "Diagnostic flow: (1) Drive the vehicle. If the needle moves smoothly and reads correctly, troubleshooting is complete. (2) If the tachometer, water temperature gauge and oil pressure gauge work normally, go to 3; otherwise go to 4. (3) Run the cluster input/output check mode, code 12. If the speedometer is OK, inspect the ABS HU/CM, DSC HU/CM or connectors; if not, replace the cluster. (4) Start the engine. If the ABS warning light goes off, inspect the PCM or connectors; if it stays on, replace the cluster. (5) Battery negative disconnected: measure DLC-2 terminals F-E. If 54-66 ohms, go to 6; otherwise go to 7. (6) Check DLC-2 F and E for a short to power or GND. If found, repair the harness or CAN-related module; if none, replace the cluster. (7) Ignition off: check the cluster connector terminals for damaged or pulled-out pins and corrosion. Repair if bad; if OK, go to 8. (8) Battery negative disconnected: measure cluster connector terminals 1J-1L. If 114-126 ohms, inspect the harness and CAN-related modules; otherwise replace the cluster."
+    },
+    "hash": "2de77f434ffbb616"
+   }
+  }
+ },
+ {
+  "slug": "no-8-tachometer-indication-is-defective",
+  "title": "NO. 8 Tachometer Indication Is Defective",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 8 Tachometer Indication Is Defective",
+    "pageStart": 12,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "TACHOMETER INDICATION IS DEFECTIVE POSSIBLE CAUSE TABLE",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "8 Tachometer indication is defective",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• PCM malfunction",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster malfunction",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Connector or pin malfunction POSSIBLE CAUSE",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Short circuit in wiring harness between CAN-L, CAN-H and GND",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit in CAN wiring harness (CAN-L, CAN-H)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• CAN wiring harness (CAN-L, CAN-H) short each other",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine. Yes Troubleshooting completed.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Does the tachometer needle move 1smoothly?",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Does the tachometer needle indicateNo Go to the next step. correct engine speed?",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Do the speedometer, the water temperatureYes Go to the next step. 2 gauge, and the oil pressure gauge operate normally?No Go to Step 4.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Yes Inspect the PCM or connectors.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Start the instrument cluster input/output check 3 mode. No Replace the instrument cluster.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the tachometer using the check code 13.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Is the tachometer normal?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine.Yes Inspect the PCM or connectors. 4",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Does the ABS warning light turn off?No Replace the instrument cluster.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable. Yes Go to the next step.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the DLC-2 5 terminals F and E. No Go to Step 7.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 54-66 ohms ?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the DLC-2 terminals F and E for short 6 replace the malfunctioning part. to power supply or GND.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any malfunction?No Replace the instrument cluster.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the instrument cluster connector terminals for poor connection (such as damaged/pulled-out pins, and corrosion).Yes Go to the next step.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "7",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "No Repair or replace the terminal.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the instrument 8 replace the malfunctioning part. cluster connector terminals 1J and 1L.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 114-126 ohms ?No Replace the instrument cluster.",
+      "page": 13
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart (No. 8) for a tachometer that does not move smoothly or does not show correct engine speed. It lists possible causes (PCM, instrument cluster, connector/pin fault, CAN-H/CAN-L shorted to GND, open, or shorted to each other) and gives an 8-step yes/no inspection flow using the cluster input/output check mode, DLC-2 CAN resistance, and cluster connector checks. It contains no removal or installation steps.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter/multimeter (CAN line resistance checks)"
+     ],
+     "steps": [],
+     "cautions": [
+      "Disconnect the negative battery cable before taking any resistance measurement (Steps 5, 6 and 8)."
+     ],
+     "notes": "Diagnostic flow: (1) Start the engine. If the tach needle moves smoothly and reads correct rpm, troubleshooting is complete; if not, go to 2. (2) Check whether the speedometer, water temperature gauge and oil pressure gauge work normally. If yes, go to 3; if no, go to 4. (3) Run the instrument cluster input/output check mode, check code 13. If the tach is normal, inspect the PCM or connectors; if not, replace the instrument cluster. (4) Start the engine and see whether the ABS warning light turns off. If yes, inspect the PCM or connectors; if no, replace the instrument cluster. (5) With the battery negative disconnected, measure DLC-2 terminals F–E. If it reads 54-66 ohms, go to 6; if not, go to 7. (6) With the battery negative disconnected, check DLC-2 terminals F and E for a short to power or GND. If there is a fault, inspect the wiring harness and CAN system-related modules and repair or replace; if not, replace the instrument cluster. (7) With the ignition off, inspect the instrument cluster connector terminals for damaged or pulled-out pins and corrosion. If they are OK, go to 8; if not, repair or replace the terminal. (8) With the battery negative disconnected, measure cluster connector terminals 1J–1L. If it reads 114-126 ohms, inspect the wiring harness and CAN system-related modules and repair or replace; if not, replace the instrument cluster."
+    },
+    "hash": "ac19a59750a1982d"
+   }
+  }
+ },
+ {
+  "slug": "no-9-water-temperature-gauge-indication-is-defective",
+  "title": "NO. 9 Water Temperature Gauge Indication Is Defective",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 9 Water Temperature Gauge Indication Is Defective",
+    "pageStart": 13,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "WATER TEMPERATURE GAUGE INDICATION IS DEFECTIVE POSSIBLE CAUSE TABLE",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "9 Water temperature gauge indication is defective",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• PCM malfunction",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE• Instrument cluster malfunction",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Connector or pin malfunction",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Short circuit in wiring harness between CAN-L, CAN-H and GND",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit in CAN wiring harness (CAN-L, CAN-H)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• CAN wiring harness (CAN-L, CAN-H) short each other",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine.Yes Troubleshooting completed.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "1• Does the water temperature gauge needle move No Go to the next step. to medium range gradually and stay there?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Do the speedometer, the tachometer, and the oilYes Go to the next step. 2 pressure gauge operate normally?No Go to Step 4.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Start the instrument cluster input/output check Yes Inspect the PCM or connectors. mode.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "3• Inspect the water temperature gauge using the check code 25. No Replace the instrument cluster.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is the water temperature gauge normal?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine.Yes Inspect the PCM or connectors. 4",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Does the ABS warning light turn off?No Replace the instrument cluster.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable. Yes Go to the next step.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the DLC-2 5 terminals F and E. No Go to Step 7.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 54-66 ohms ?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the DLC-2 terminals F and E for short 6 replace the malfunctioning part. to power supply or GND.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any malfunction?No Replace the instrument cluster.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Yes Go to the next step.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "7",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the instrument cluster connector No Repair or replace the terminal. terminals for poor connection (such as damaged/pulled-out pins, and corrosion).",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the instrument 8 replace the malfunctioning part. cluster connector terminals 1J and 1L.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 114-126 ohms ?No Replace the instrument cluster.",
+      "page": 15
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for a water temperature gauge that reads wrong on the 2007 MX-5 (NC). The gauge is driven over CAN from the PCM. The chart lists the possible causes and gives an 8-step yes/no inspection flow. It has no removal or installation work. Possible causes: PCM malfunction, instrument cluster malfunction, connector or pin malfunction, CAN-L/CAN-H shorted to GND, open circuit in the CAN harness (CAN-L, CAN-H), or CAN-L and CAN-H shorted to each other.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter (for the DLC-2 and instrument cluster connector resistance checks)"
+     ],
+     "steps": [],
+     "cautions": [
+      "Disconnect the negative battery cable before measuring resistance at DLC-2 or at the instrument cluster connector.",
+      "Turn the ignition switch off before inspecting the instrument cluster connector terminals."
+     ],
+     "notes": "Diagnostic flow:\n1) Start the engine. If the water temperature gauge needle rises gradually to mid-range and stays there, troubleshooting is complete. If not, go to step 2.\n2) Check whether the speedometer, tachometer and oil pressure gauge all work. If yes, go to step 3. If no, go to step 4.\n3) Enter instrument cluster input/output check mode and test the gauge with check code 25. If the gauge works, inspect the PCM and connectors. If not, replace the instrument cluster.\n4) Start the engine. If the ABS warning light goes off, inspect the PCM and connectors. If it stays on, the chart says replace the instrument cluster.\n5) Battery negative disconnected: measure DLC-2 terminals F to E. Spec is 54-66 ohms. In spec, go to step 6. Out of spec, go to step 7.\n6) Check DLC-2 terminals F and E for a short to power or GND. If shorted, inspect and repair the wiring harness and CAN-related modules. If not, replace the instrument cluster.\n7) Ignition off: inspect the cluster connector terminals for damaged or pulled-out pins and corrosion. If good, go to step 8. If bad, repair or replace the terminal.\n8) Battery negative disconnected: measure cluster connector terminals 1J to 1L. Spec is 114-126 ohms. In spec, inspect and repair the wiring harness and CAN-related modules. Out of spec, replace the instrument cluster.\n\nThis section contains no torque specifications."
+    },
+    "hash": "0a24ecdd30868744"
+   }
+  }
+ },
+ {
+  "slug": "no-10-oil-pressure-gauge-indication-is-defective-oil-pressure-gauge-needle-does-not-move-f",
+  "title": "NO. 10 Oil Pressure Gauge Indication Is Defective (Oil Pressure Gauge Needle Does Not Move From the L Position or Less)",
+  "group": "instrument-cluster-troubleshooting",
+  "system": "electrical",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrument_cluster_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 10 Oil Pressure Gauge Indication Is Defective (Oil Pressure Gauge Needle Does Not Move From the L Position or Less)",
+    "pageStart": 15,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "OIL PRESSURE GAUGE INDICATION IS DEFECTIVE POSSIBLE CAUSE TABLE",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Oil pressure gauge indication is defective (oil pressure gauge needle does not 10 move from the L position or less)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• PCM malfunction",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster malfunction",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Oil pressure switch malfunction POSSIBLE",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Connector or pin malfunction CAUSE",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Short circuit in wiring harness between CAN-L, CAN-H and GND",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit in CAN wiring harness (CAN-L, CAN-H)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• CAN wiring harness (CAN-L, CAN-H) short each other",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine.Yes Troubleshooting completed.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "1• Does the oil pressure gauge needle indicate L No Go to the next step. position or more?",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Do the speedometer, the tachometer, and theYes Go to the next step. 2 water temperature gauge operate normally?No Go to Step 5.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Yes Add the engine oil. 3 • Does the engine oil need replenishment? No Go to the next step.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Start the instrument cluster input/output checkInspect the PCM, oil pressure switch,",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "mode.Yes or connectors. 4• Inspect the oil pressure gauge using the check code 28. No Replace the instrument cluster.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Is the oil pressure gauge normal?",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine.Yes Inspect the PCM or connectors. 5",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Does the ABS warning light turn off?No Go to the next step.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable. Yes Go to the next step.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the DLC-2 6 terminals F and E. No Go to Step 8.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 54-66 ohms ?",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the DLC-2 terminals F and E for short 7 replace the malfunctioning part. to power supply or GND.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any malfunction?No Replace the instrument cluster.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the instrument cluster connector terminals for poor connection (such as damaged/pulled-out pins, and corrosion).Yes Go to the next step.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Are the terminals normal?",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "8",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "No Repair or replace the terminal.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable.Inspect the wiring harness and CAN Yessystem-related module. Repair or",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the instrument 9 replace the malfunctioning part. cluster connector terminals 1J and 1L.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 114-126 ohms ?No Replace the instrument cluster.",
+      "page": 16
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting chart for an oil pressure gauge whose needle stays at or below the L position. It isolates the fault to low oil level, the instrument cluster, the PCM/oil pressure switch, connectors, or the CAN bus wiring (CAN-L/CAN-H opens, shorts to each other or to GND). Possible causes listed: PCM, instrument cluster, oil pressure switch, connector/pin, and CAN harness faults.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter/DMM for resistance checks at DLC-2 and the instrument cluster connector"
+     ],
+     "steps": [
+      "1. Start the engine. If the needle reads L or more, troubleshooting is complete. If not, go to step 2.",
+      "2. Check whether the speedometer, tachometer and water temperature gauge work normally. If yes, go to step 3. If no (CAN suspect), go to step 5.",
+      "3. Check whether the engine oil needs topping up. If yes, add engine oil. If no, go to step 4.",
+      "4. Enter the instrument cluster input/output check mode and test the oil pressure gauge with check code 28. If the gauge is normal, inspect the PCM, oil pressure switch or connectors. If it is not normal, replace the instrument cluster.",
+      "5. Start the engine and check whether the ABS warning light goes off. If yes, inspect the PCM or connectors. If no, go to step 6.",
+      "6. Disconnect the negative battery cable. Measure resistance between DLC-2 terminals F and E; spec is 54-66 ohms. If OK, go to step 7. If not, go to step 8.",
+      "7. With the negative battery cable disconnected, check DLC-2 terminals F and E for a short to power or GND. If a short is found, inspect the CAN harness and CAN-related modules and repair or replace as needed. If none is found, replace the instrument cluster.",
+      "8. Ignition off. Inspect the instrument cluster connector terminals for damaged or pulled-out pins and corrosion. If OK, go to step 9. If not, repair or replace the terminal.",
+      "9. Disconnect the negative battery cable. Measure resistance between instrument cluster connector terminals 1J and 1L; spec is 114-126 ohms. If within spec, inspect the CAN harness and CAN-related modules and repair or replace the faulty part. If out of spec, replace the instrument cluster."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before any resistance measurement at DLC-2 or the cluster connector."
+     ],
+     "notes": "Normal speedometer, tachometer and temperature gauge operation points away from the CAN bus; go to steps 3-4. Correct CAN resistance is 54-66 ohms at DLC-2 F-E (two terminators in parallel) and 114-126 ohms across cluster terminals 1J-1L. The cluster self-test for the oil gauge uses check code 28."
+    },
+    "hash": "d66d85037e42e59a"
+   }
+  }
+ }
+]

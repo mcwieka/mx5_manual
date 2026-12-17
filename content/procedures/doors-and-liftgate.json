@@ -1,0 +1,525 @@
+[
+ {
+  "slug": "doors-location-index",
+  "title": "Doors Location Index",
+  "group": "doors-and-liftgate",
+  "system": "body-interior",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/doors_and_liftgate",
+    "sourceYears": "2006-2007",
+    "title": "Doors Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Doors & Liftgate Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Doors & Liftgate Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only: Fig. 1 identifies where the door components are on the vehicle, callout 1 the door and callout 2 the door unit (the inner door module/panel area). It has no procedure steps; see DOOR REMOVAL/INSTALLATION and related sections for the work itself.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "This is a component locator only, with no torque values or work steps."
+    },
+    "hash": "5170a73cbb2f827a"
+   }
+  }
+ },
+ {
+  "slug": "door-removal-installation",
+  "title": "Door Removal/Installation",
+  "group": "doors-and-liftgate",
+  "system": "body-interior",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/doors_and_liftgate",
+    "sourceYears": "2006-2007",
+    "title": "Door Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "To remove the door stay (checker), remove the following parts:",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Door trim (See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Door speaker (See DOOR SPEAKER REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "To remove the door hinges, remove the following parts:",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Front bumper (See FRONT BUMPER REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Front combination lights (See FRONT COMBINATION LIGHT REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Side step molding (See SIDE STEP MOLDING REMOVAL ) (See SIDE STEP MOLDING INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Mad guard",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Front fender panel (See FRONT FENDER PANEL REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in the table.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Adjust the door. (See DOOR ADJUSTMENT .)",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Removing/Installing Door (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "CONNECTOR REMOVAL NOTE",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull down the lever in the direction indicated by the arrow and disconnect the connector.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Pulling Down Lever",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Removing/Installing Door (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Pulling Down Lever",
+      "page": 3
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Door Trim Removal/Installation",
+      "slug": "door-trim-removal-installation"
+     },
+     {
+      "text": "Door Speaker Removal/Installation",
+      "slug": "door-speaker-removal-installation"
+     },
+     {
+      "text": "Front Bumper Removal/Installation",
+      "slug": "front-bumper-removal-installation"
+     },
+     {
+      "text": "Front Combination Light Removal/Installation",
+      "slug": "front-combination-light-removal-installation"
+     },
+     {
+      "text": "Side Step Molding Installation",
+      "slug": "side-step-molding-installation"
+     },
+     {
+      "text": "Front Fender Panel Removal/Installation",
+      "slug": "front-fender-panel-removal-installation"
+     },
+     {
+      "text": "Door Adjustment",
+      "slug": "door-adjustment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Bolt A (callout 2)",
+      "nm": "13.7-19.6",
+      "kgf": "1.40-1.99 kgf·m",
+      "ftlbf": "10.2-14.4 ft·lbf",
+      "nmMin": 13.7,
+      "nmMax": 19.6,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Bolt B, door hinge to door (callout 3)",
+      "nm": "17.6-30.4",
+      "kgf": "1.80-3.09 kgf·m",
+      "ftlbf": "13.0-22.4 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 30.4,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Door stay (checker) nut (callout 5)",
+      "nm": "7.9-12.7",
+      "kgf": "80-130 kgf·cm",
+      "inlbf": "69-112 in·lbf",
+      "nmMin": 7.9,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Bolt C, door hinge to body (callout 7)",
+      "nm": "17.6-30.4",
+      "kgf": "1.80-3.09 kgf·m",
+      "ftlbf": "13.0-22.4 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 30.4,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the door from the body, along with the door stay (checker) and door hinges if required. Use it for door replacement, hinge or checker replacement, or when access behind the door is needed.",
+     "removeFirst": [
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "For door stay (checker) removal: Door trim",
+      "For door stay (checker) removal: Door speaker",
+      "For door hinge removal: Front bumper",
+      "For door hinge removal: Front combination lights",
+      "For door hinge removal: Side step molding",
+      "For door hinge removal: Mud guard (printed 'Mad guard')",
+      "For door hinge removal: Front fender panel"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "If removing the door stay (checker), first remove the door trim and door speaker.",
+      "If removing the door hinges, first remove the front bumper, front combination lights, side step molding, mud guard and front fender panel.",
+      "Disconnect the door connector (1). Pull its lever down in the direction of the arrow (Fig. 3), then separate the connector.",
+      "Remove Bolt A (2).",
+      "Support the door, remove the Bolt B hinge-to-door bolts (3), and lift off the door (4).",
+      "If needed, remove the nut (5) and the door stay (checker) (6) from inside the door.",
+      "If needed, remove the Bolt C hinge-to-body bolts (7) and the door hinges (8).",
+      "Install in the reverse order of removal and tighten fasteners to spec. Bolt C and Bolt B: 17.6–30.4 N·m. Bolt A: 13.7–19.6 N·m. Checker nut: 7.9–12.7 N·m.",
+      "Adjust the door (see DOOR ADJUSTMENT): check the gap and flush to the body, then loosen the hinge bolts or striker screws as needed, adjust, and retighten."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before disconnecting the door wiring connector.",
+      "Support the door while removing the hinge bolts so it does not fall and damage the paint or body."
+     ],
+     "notes": "Hinge-to-body bolts (Bolt C) are only reachable with the front fender panel removed. Always perform the door adjustment after installation. Removal order per Fig. 2 legend: Connector, Bolt A, Bolt B, Door, Nut, Door stay (checker), Bolt C, Door hinge."
+    },
+    "hash": "ea32caddc94a3d2d"
+   }
+  }
+ },
+ {
+  "slug": "door-adjustment",
+  "title": "Door Adjustment",
+  "group": "doors-and-liftgate",
+  "system": "body-interior",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/doors_and_liftgate",
+    "sourceYears": "2006-2007",
+    "title": "Door Adjustment",
+    "pageStart": 3,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the gap and height difference between the door and the body.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Loosen the door hinge installation bolts or the door lock striker installation screws, and adjust the door.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten the bolts or screws.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Gap & Height Difference Between Door & Body",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Standard clearance",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "A-A top and bottom (a): 3.1-5.0 mm {0.13-0.19 in}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "A-A middle (a): 3.3-5.2 mm {0.13-0.20 in}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "B-B top (b): -1.0-1.0 mm {-0.040-0.039 in}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "B-B bottom (b): -0.5-1.5 mm {-0.020-0.059 in}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "C-C top and bottom (c): 3.0-5.0 mm {0.12-0.19 in}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "C-C top (c): -1.0-1.0 mm {-0.040-0.039 in}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "C-C bottom (d): -0.5-1.5 mm {-0.020-0.059 in}",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Gap & Height Difference Between Door & Body",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks and corrects door fit (gap and flush/height difference to the body) by shifting the door on its hinges or moving the door lock striker. Use when the door is misaligned, after door/hinge replacement, or for wind noise or closing complaints.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Measure the gap and height difference between the door and the body at sections A-A, B-B and C-C (Fig. 4).",
+      "Compare with the standard clearances. A-A gap (a): top and bottom 3.1-5.0 mm {0.13-0.19 in}, middle 3.3-5.2 mm {0.13-0.20 in}.",
+      "B-B height difference (b): top -1.0-1.0 mm {-0.040-0.039 in}, bottom -0.5-1.5 mm {-0.020-0.059 in}.",
+      "C-C gap (c), top and bottom: 3.0-5.0 mm {0.12-0.19 in}. C-C top (c): -1.0-1.0 mm {-0.040-0.039 in}. C-C bottom (d): -0.5-1.5 mm {-0.020-0.059 in}.",
+      "Loosen the door hinge installation bolts or the door lock striker installation screws, then adjust the door position.",
+      "Tighten the bolts or screws, then re-measure to confirm all values are within specification."
+     ],
+     "cautions": [],
+     "notes": "The manual lists two different C-C top values (c: 3.0-5.0 mm for top and bottom, and c: -1.0-1.0 mm for top); these are recorded exactly as printed. No torque values are given in this section for the hinge bolts or striker screws; get them from the door/hinge or striker installation procedures."
+    },
+    "hash": "c130cecb7b151379"
+   }
+  }
+ },
+ {
+  "slug": "door-unit-removal-installation",
+  "title": "Door Unit Removal/Installation",
+  "group": "doors-and-liftgate",
+  "system": "body-interior",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/doors_and_liftgate",
+    "sourceYears": "2006-2007",
+    "title": "Door Unit Removal/Installation",
+    "pageStart": 4,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the following parts:",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Door trim (See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Door speaker (See DOOR SPEAKER REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the power outer mirror harness connector.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the door lock actuator connector.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the power window motor connector.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove screws A and B.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Pull the door unit outward and detach clips C.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the door unit.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Removing/Installing Door Unit",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Removing/Installing Door Unit",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Door Trim Removal/Installation",
+      "slug": "door-trim-removal-installation"
+     },
+     {
+      "text": "Door Speaker Removal/Installation",
+      "slug": "door-speaker-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes the door unit (the module panel carrying the power window regulator/motor, door lock actuator and power mirror harness routing) from the inner door. Needed to service the window regulator/motor or other components mounted on the door unit.",
+     "removeFirst": [
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Door trim (see DOOR TRIM REMOVAL/INSTALLATION)",
+      "Door speaker (see DOOR SPEAKER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Remove the door trim and the door speaker.",
+      "Disconnect the power outer mirror harness connector, the door lock actuator connector and the power window motor connector.",
+      "Remove screws A and B (Fig. 5: screws A and B are the two large screws in the lower center area; multiple B-marked screws are around the perimeter and center of the unit).",
+      "Pull the door unit outward to detach clips C (two clips near the center of the unit), then remove the door unit.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given for the door unit screws. Make sure all three connectors (mirror, lock actuator, window motor) are reconnected and clips C are fully seated before refitting the speaker and trim."
+    },
+    "hash": "a914e9ee649456b3"
+   }
+  }
+ }
+]

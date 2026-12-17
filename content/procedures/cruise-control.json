@@ -1,0 +1,132 @@
+[
+ {
+  "slug": "cruise-control-switch-inspection",
+  "title": "Cruise Control Switch Inspection [LF]",
+  "group": "cruise-control",
+  "system": "electrical",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cruise_control",
+    "sourceYears": "2006-2007",
+    "title": "Cruise Control Switch Inspection [LF]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the driver-side air bag module. (See DRIVER-SIDE AIR BAG MODULE REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the audio control switch connector. (See AUDIO CONTROL SWITCH REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Inspect for resistance and continuity between cruise control switch terminals B-C using a tester.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the cruise control switch. (See AUDIO CONTROL SWITCH REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Cruise Control Switch Terminals B & C",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "CRUISE CONTROL SWITCH RESISTANCE SPECIFICATION",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Switch condition Resistance (ohm)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "ON OFF button pressed Continuity",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "CANCEL button pressed 117-123",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "SET/- button pressed 666-694",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "RES/+ button pressed 2,156-2,244",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "No button pressed No continuity",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Cruise Control Switch Terminals B & C",
+      "page": 1
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Driver-Side Air Bag Module Removal/Installation",
+      "slug": "driver-side-air-bag-module-removal-installation"
+     },
+     {
+      "text": "Audio Control Switch Removal/Installation",
+      "slug": "audio-control-switch-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical check of the steering-wheel cruise control switch (part of the audio control switch assembly) by measuring resistance/continuity between switch terminals B and C with each button pressed. Use when cruise control will not engage, set, resume or cancel correctly.",
+     "removeFirst": [
+      "Negative battery cable (disconnect)",
+      "Driver-side air bag module (see DRIVER-SIDE AIR BAG MODULE REMOVAL/INSTALLATION)",
+      "Audio control switch connector (disconnect; see AUDIO CONTROL SWITCH REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Tester (ohmmeter/multimeter)"
+     ],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Remove the driver-side air bag module.",
+      "Disconnect the audio control switch connector.",
+      "Measure resistance/continuity between cruise control switch terminals B and C (switch side) for each button. ON OFF pressed: continuity. CANCEL pressed: 117-123 ohm. SET/- pressed: 666-694 ohm. RES/+ pressed: 2,156-2,244 ohm. No button pressed: no continuity.",
+      "If any reading is out of spec, replace the cruise control switch (see AUDIO CONTROL SWITCH REMOVAL/INSTALLATION).",
+      "Reassemble: reconnect the connector, reinstall the driver-side air bag module per its procedure, then reconnect the negative battery cable."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before removing the driver-side air bag module. Follow the air bag module removal/installation procedure to avoid accidental deployment."
+     ],
+     "notes": "Terminals B and C are on the cruise control switch connector, which has 8 terminals (A-H); refer to Fig. 1. The cruise control switch is serviced through the audio control switch removal/installation procedure."
+    },
+    "hash": "2889d62e6ec81387"
+   }
+  }
+ }
+]

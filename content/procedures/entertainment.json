@@ -1,0 +1,2777 @@
+[
+ {
+  "slug": "entertainment-location-index",
+  "title": "Entertainment Location Index",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Entertainment Location Index",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Entertainment Components",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Entertainment Components",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the MX-5 (NC) entertainment/audio system components (Fig. 1). No procedure steps; it shows where each component is mounted: audio control switch (steering wheel), center speaker (BOSE), AUDIOPILOT microphone (BOSE), accessory socket, center panel unit, tweeter (non-BOSE) / door upper speaker (BOSE), door speaker, rear speaker, manual antenna, audio amplifier (BOSE), and condenser.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 Audio control switch (steering wheel spoke); 2 Center speaker (BOSE, top center of dash); 3 AUDIOPILOT microphone (BOSE, lower dash left of center stack); 4 Accessory socket (lower center console); 5 Center panel unit (center stack); 6 Tweeter (without BOSE) / door upper speaker (with BOSE), upper door trim; 7 Door speaker (lower door); 8 Rear speaker (behind seats); 9 Manual antenna (rear); 10 Audio amplifier (BOSE, behind passenger seat area); 11 Condenser (rear, near trunk lid area)."
+    },
+    "hash": "806e6ed3ad32b823"
+   }
+  }
+ },
+ {
+  "slug": "center-panel-unit-removal-installation",
+  "title": "Center Panel Unit Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Center Panel Unit Removal/Installation",
+    "pageStart": 2,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. See BATTERY REMOVAL/INSTALLATION [LF] .",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the lower panel. See LOWER PANEL REMOVAL/INSTALLATION .",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the knee bolster. See KNEE BOLSTER REMOVAL/INSTALLATION .",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the side wall. See SIDE WALL REMOVAL/INSTALLATION .",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Check if the vehicle has the installation bolt or not at the position shown in the figure from the underside of the driver seat",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If the installation bolt is equipped, remove it.",
+      "page": 3
+     },
+     {
+      "kind": "caution",
+      "text": "The center panel unit may be damaged if it is pulled out with the installation bolt installed. Verify that the installation bolt is removed before pulling out the center panel unit.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Installation Bolt (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove in the order indicated in Fig. 3.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Center Panel Unit Assembly",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "caution",
+      "text": "• When installing the center panel unit, make sure that the wiring harness and antenna feeder are not caught between the unit and dashboard. If the wiring harness or the antenna feeder is caught between the unit and dashboard, it may cause malfunctions.",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "CENTER PANEL UNIT REMOVAL NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the center panel unit outward, detach clip A from the dashboard, and then remove the center panel unit.",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• Verify that bolt has been removed when pulling the center panel unit outward. If the center panel unit is pulled with bolt installed, stress will be applied to the connectors inside the panel which may cause a malfunction.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "When removing the center panel unit, disconnect the audio unit connector (24-pin) first to aid in disconnecting other connectors and the antenna plug.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Clip A",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Installation Bolt (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Center Panel Unit Assembly",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Clip A",
+      "page": 5
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Center panel unit installation bolt (at instrument panel bracket, if equipped)",
+      "nm": "6.9-9.8",
+      "kgf": "71-99 kgf·cm",
+      "inlbf": "62-86 in·lbf",
+      "nmMin": 6.9,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the center panel unit (audio unit with integrated climate control panel) from the dashboard, e.g. for audio unit replacement or access behind the center panel.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Lower panel",
+      "Knee bolster",
+      "Side wall"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the lower panel, knee bolster and side wall.",
+      "From the underside of the driver's side (near the instrument panel bracket), check whether an installation bolt is fitted; if it is, remove it.",
+      "Remove the screws (2) securing the center panel unit.",
+      "Pull the center panel unit outward, releasing the four clips A from the dashboard.",
+      "With the unit pulled out, disconnect the audio unit connector (24-pin) first, then the remaining connectors and the antenna feeder plug, and remove the unit.",
+      "Install in the reverse order of removal. Route the wiring harness and antenna feeder so they are not caught between the unit and dashboard. If equipped, tighten the installation bolt to 6.9-9.8 N·m {71-99 kgf·cm, 62-86 in·lbf}."
+     ],
+     "cautions": [
+      "Do not pull the center panel unit out with the installation bolt still fitted. Doing so can damage the unit and stress its internal connectors, causing a malfunction.",
+      "When installing, make sure the wiring harness and antenna feeder are not caught between the unit and dashboard, as this may cause malfunctions."
+     ],
+     "notes": "Not all vehicles have the installation bolt, so check for it before pulling the unit. Disconnecting the 24-pin audio connector first gives slack to reach the other connectors and the antenna plug."
+    },
+    "hash": "055222c2fb36e184"
+   }
+  }
+ },
+ {
+  "slug": "center-panel-unit-disassembly-assembly",
+  "title": "Center Panel Unit Disassembly/Assembly",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Center Panel Unit Disassembly/Assembly",
+    "pageStart": 5,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Before disassembling the center panel unit, spread a cloth on the floor to put the disassembled parts on. This protects the surface of the panel from scratches or dirt.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 5 .",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Exploded View Of Center Panel Unit Components",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "SCREW A ASSEMBLE NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten screws A at the position shown in Fig. 6 .",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Tightening Screws A",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Exploded View Of Center Panel Unit Components",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Tightening Screws A",
+      "page": 7
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Separates the removed center panel unit into the center panel, audio unit and climate control unit (e.g., to replace the audio unit or climate control unit), then reassembles it.",
+     "removeFirst": [
+      "Center panel unit (removed from dashboard per CENTER PANEL UNIT REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Spread a cloth on the floor or bench to lay the disassembled parts on.",
+      "Disassemble in Fig. 5 order: (1) remove screws A; (2) separate the audio unit; (3) remove the cover; (4) remove screw B; (5) remove the climate control unit; (6) the center panel remains.",
+      "Assemble in the reverse order of disassembly.",
+      "Screw A assembly note: install screws A at the two positions shown in Fig. 6, on the side of the audio unit near the center panel (upper and lower holes beside the slot)."
+     ],
+     "cautions": [
+      "Lay the parts on a cloth so the center panel surface does not get scratched or dirty."
+     ],
+     "notes": "No torque values are specified for screws A or B. Make sure screws A go into the correct holes shown in Fig. 6. The audio unit has its own separate disassembly procedure."
+    },
+    "hash": "c907cde1769a08ed"
+   }
+  }
+ },
+ {
+  "slug": "audio-unit-disassembly-assembly",
+  "title": "Audio Unit Disassembly/Assembly",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Audio Unit Disassembly/Assembly",
+    "pageStart": 7,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 7 .",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Exploded View Of Audio Unit Components",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 7",
+      "caption": "Exploded View Of Audio Unit Components",
+      "page": 8
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Separates the audio unit (removed from the vehicle) into its base unit, lower module and bracket, e.g. to replace the base unit or lower module, then reassembles it.",
+     "removeFirst": [
+      "Audio unit (removed from vehicle per AUDIO UNIT REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disassemble in the order shown in Fig. 7:",
+      "1. Remove the screws (callout 1) holding the lower module.",
+      "2. Remove the lower module from the base unit.",
+      "3. Separate the base unit.",
+      "4. Remove the screws (callout 4) holding the bracket.",
+      "5. Remove the bracket.",
+      "Assemble in the reverse order of disassembly."
+     ],
+     "cautions": [],
+     "notes": "No torque values or special installation notes are given for this procedure."
+    },
+    "hash": "47d55fc5db14e769"
+   }
+  }
+ },
+ {
+  "slug": "audio-amplifier-removal-installation",
+  "title": "Audio Amplifier Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Audio Amplifier Removal/Installation",
+    "pageStart": 9,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "EXCEPT POWER RETRACTABLE HARDTOP",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Front seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Back trim (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Seat belt set plate (See SEAT BELT REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Seat back crossmember assembly (See SEAT BACK CROSSMEMBER ASSEMBLY REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Rear side trim (See REAR SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Rear package trim (See REAR PACKAGE TRIM REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in the table.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Audio Amplifier (With Torque Specifications)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Front seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Back trim (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in the table.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Audio Amplifier",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Audio Amplifier (With Torque Specifications)",
+      "page": 10
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Audio Amplifier",
+      "page": 11
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Seat Back Bar Garnish Removal/Installation",
+      "slug": "seat-back-bar-garnish-removal-installation"
+     },
+     {
+      "text": "Back Trim Removal/Installation",
+      "slug": "back-trim-removal-installation"
+     },
+     {
+      "text": "Seat Belt Removal/Installation"
+     },
+     {
+      "text": "Seat Back Crossmember Assembly Removal/Installation",
+      "slug": "seat-back-crossmember-assembly-removal-installation"
+     },
+     {
+      "text": "Rear Side Trim Removal/Installation",
+      "slug": "rear-side-trim-removal-installation"
+     },
+     {
+      "text": "Rear Package Trim Removal/Installation",
+      "slug": "rear-package-trim-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Audio amplifier mounting bolt (except Power Retractable Hardtop)",
+      "nm": "6.9-9.8",
+      "kgf": "71-99 kgf·cm",
+      "inlbf": "62-86 in·lbf",
+      "nmMin": 6.9,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 10,
+      "figure": "Fig. 8"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the audio amplifier (Bose amplifier), which is mounted behind the seats. The soft-top (except Power Retractable Hardtop) and Power Retractable Hardtop (PRHT) versions use different trim removal lists and different fasteners.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (BATTERY REMOVAL/INSTALLATION [LF])",
+      "Except PRHT: Console, Quarter trim, Scuff plate, Tire house trim, Aeroboard, Front seat back bar garnish, Back trim, Seat belt set plate, Seat back crossmember assembly, Rear side trim, Rear package trim",
+      "PRHT: Console, Quarter trim, Scuff plate, Tire house trim, Aeroboard, Front seat back bar garnish, Back trim"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Except PRHT: remove the console, quarter trim, scuff plate, tire house trim, aeroboard, front seat back bar garnish, back trim, seat belt set plate, seat back crossmember assembly, rear side trim and rear package trim.",
+      "Except PRHT: disconnect the connector (1).",
+      "Except PRHT: remove the bolts (2).",
+      "Except PRHT: release the amplifier hooks from the body panel and remove the audio amplifier (3).",
+      "PRHT: remove the console, quarter trim, scuff plate, tire house trim, aeroboard, front seat back bar garnish and back trim.",
+      "PRHT: disconnect the connectors (1).",
+      "PRHT: remove the nuts (2).",
+      "PRHT: remove the audio amplifier (3).",
+      "Install in the reverse order of removal. Except PRHT: engage the hooks first, then tighten the bolts to 6.9-9.8 N·m {71-99 kgf·cm, 62-86 in·lbf}. Reconnect the negative battery cable."
+     ],
+     "cautions": [],
+     "notes": "No torque is given for the PRHT amplifier nuts (Fig. 9). The except-PRHT amplifier hangs on hooks on the body panel (Fig. 8)."
+    },
+    "hash": "7ce125b25fee3617"
+   }
+  }
+ },
+ {
+  "slug": "door-speaker-removal-installation",
+  "title": "Door Speaker Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Door Speaker Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the door trim. (See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 10 .",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Identifying Door Speaker",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "DOOR SPEAKER INSTALLATION NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the speaker with the wiring harness passing through the groove of the front door module.",
+      "page": 13
+     },
+     {
+      "kind": "caution",
+      "text": "• If the speaker is installed with the wiring harness out of the groove, an open circuit in the wiring harness could occur.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Removing Speaker With Wiring Harness Passing Groove Of Front Door Module",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "Identifying Door Speaker",
+      "page": 12
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Removing Speaker With Wiring Harness Passing Groove Of Front Door Module",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Door Trim Removal/Installation",
+      "slug": "door-trim-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the front door speaker (Standard or BOSE type) from the front door module, for replacing a failed speaker or gaining access behind it.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (See BATTERY REMOVAL/INSTALLATION [LF])",
+      "Door trim (See DOOR TRIM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the door trim.",
+      "Remove the four screws securing the door speaker (Standard and BOSE layouts both use screws).",
+      "Pull the door speaker out of the front door module.",
+      "Disconnect the speaker connector and remove the speaker.",
+      "Install in the reverse order of removal: reconnect the connector and route the speaker wiring harness through the groove in the front door module before seating the speaker. Then fit the screws, door trim, negative battery cable and battery cover."
+     ],
+     "cautions": [
+      "Keep the speaker wiring harness seated in the groove of the front door module when installing the speaker. If the harness is outside the groove it can be pinched, causing an open circuit."
+     ],
+     "notes": "Two speaker types are fitted: Standard and BOSE. The removal sequence is the same for both (screws, speaker, connector). The procedure gives no torque specifications."
+    },
+    "hash": "37ee3e15ec98770b"
+   }
+  }
+ },
+ {
+  "slug": "door-speaker-inspection",
+  "title": "Door Speaker Inspection",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Door Speaker Inspection",
+    "pageStart": 13,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the resistance between door speaker terminals.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If the resistance is not within the specification, replace the door speaker.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Resistance",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 4 ohms",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "BOSE: 1 ohm",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect a 1.5 V battery to the door speaker and verify that noise is heard from the door speaker.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If no noise is heard, replace the door speaker.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Identifying Door Speaker Connector & Terminals",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Identifying Door Speaker Connector & Terminals",
+      "page": 14
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the door speaker: measure coil resistance between the two speaker terminals and confirm the speaker produces noise when a 1.5 V battery is applied. Use when a door speaker is suspected of having no output or distorted output.",
+     "removeFirst": [
+      "Door speaker (removed from front door module)"
+     ],
+     "specialTools": [
+      "Ohmmeter",
+      "1.5 V battery"
+     ],
+     "steps": [
+      "Measure resistance between door speaker terminals A and B (see Fig. 12 for connector/terminal ID). Spec: Standard audio 4 ohms; BOSE 1 ohm. Replace the speaker if out of spec.",
+      "Connect a 1.5 V battery across the speaker terminals and verify noise is heard from the speaker. Replace the speaker if no noise is heard."
+     ],
+     "cautions": [],
+     "notes": "Resistance spec differs by audio system: 4 ohms for standard speakers, 1 ohm for BOSE. Use only a 1.5 V battery for the noise check. When reinstalling, route the speaker wiring harness through the groove in the front door module to avoid an open circuit."
+    },
+    "hash": "649473ba10d6bb7f"
+   }
+  }
+ },
+ {
+  "slug": "door-upper-speaker-inspection",
+  "title": "Door Upper Speaker Inspection",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Door Upper Speaker Inspection",
+    "pageStart": 14,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for resistance between the door upper speaker terminals using an ohmmeter.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If the resistance is not within the specification, replace the door upper speaker.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Identifying Door Upper Speaker Terminals",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Identifying Door Upper Speaker Terminals",
+      "page": 15
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the door upper (tweeter) speaker coil by measuring resistance across its two terminals with an ohmmeter. Use it when a door upper speaker is silent or distorted, to decide whether the speaker needs replacing.",
+     "removeFirst": [
+      "Access to the door upper speaker connector/terminals (speaker removed or exposed per door upper speaker removal procedure)"
+     ],
+     "specialTools": [
+      "Ohmmeter"
+     ],
+     "steps": [
+      "Disconnect the door upper speaker connector to access speaker terminals A and B (see Fig. 14 for terminal locations on the speaker).",
+      "Measure resistance between terminal A and terminal B under any condition: specification 3.6 ohms.",
+      "If resistance is not within specification, replace the door upper speaker."
+     ],
+     "cautions": [],
+     "notes": "Terminal identification: A and B per Fig. 14 (speaker body). The spec table (Fig. 13) gives a single nominal value of 3.6 ohms with no tolerance stated."
+    },
+    "hash": "4f28d96784030e15"
+   }
+  }
+ },
+ {
+  "slug": "rear-speaker-removal-installation",
+  "title": "Rear Speaker Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Rear Speaker Removal/Installation",
+    "pageStart": 15,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Front seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Back trim (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 15 .",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Identifying Rear Speaker (With Torque Specifications)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 16
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "Identifying Rear Speaker (With Torque Specifications)",
+      "page": 16
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Seat Back Bar Garnish Removal/Installation",
+      "slug": "seat-back-bar-garnish-removal-installation"
+     },
+     {
+      "text": "Back Trim Removal/Installation",
+      "slug": "back-trim-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear speaker bracket nut (callout 2)",
+      "nm": "7.8-11.8",
+      "kgf": "80-120 kgf·cm",
+      "inlbf": "70-104 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 11.8,
+      "source": "figure",
+      "page": 16,
+      "figure": "Fig. 15"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear (seat-back area) speakers, including the speaker bracket. Construction differs between BOSE and non-BOSE systems. Needed for speaker replacement or access behind the back trim.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Console",
+      "Quarter trim",
+      "Scuff plate",
+      "Tire house trim",
+      "Aeroboard",
+      "Front seat back bar garnish",
+      "Back trim"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove, in order: console, quarter trim, scuff plate, tire house trim, aeroboard, front seat back bar garnish, back trim.",
+      "Disconnect the speaker connector (1).",
+      "Remove the bracket nuts (2).",
+      "Remove the bracket (3). With BOSE this is the bracket only. Without BOSE the bracket and rear speaker come out as one unit.",
+      "With BOSE: remove the screws (4) and separate the rear speaker (5) from the bracket.",
+      "Install in the reverse order of removal. Tighten the bracket nuts to 7.8–11.8 N·m {80–120 kgf·cm, 70–104 in·lbf}."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before starting work."
+     ],
+     "notes": "Without BOSE, the speaker is not separated from the bracket; the bracket and speaker are serviced as one unit. Rear speaker resistance can be checked with an ohmmeter (see REAR SPEAKER INSPECTION)."
+    },
+    "hash": "00e02d7ca8beea9f"
+   }
+  }
+ },
+ {
+  "slug": "rear-speaker-inspection",
+  "title": "Rear Speaker Inspection",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Rear Speaker Inspection",
+    "pageStart": 16,
+    "pageEnd": 18,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for resistance between the rear speaker terminals using an ohmmeter.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If the resistance is not within the specification, replace the rear speaker.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Rear Speaker Continuity Table",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Identifying Rear Speaker Terminals",
+      "page": 18
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 16",
+      "caption": "Rear Speaker Continuity Table",
+      "page": 17
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Identifying Rear Speaker Terminals",
+      "page": 18
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the rear speaker voice coil by measuring resistance across its two terminals with an ohmmeter; replace the speaker if out of spec. Used when diagnosing a dead, weak or distorted rear speaker.",
+     "removeFirst": [
+      "Rear speaker (see REAR SPEAKER REMOVAL/INSTALLATION) or access to its connector/terminals"
+     ],
+     "specialTools": [
+      "Ohmmeter"
+     ],
+     "steps": [
+      "Measure resistance between rear speaker terminals A and B with an ohmmeter (standard: spade terminals A and B on the speaker frame; BOSE: terminals A and B of the speaker connector, see Fig. 17).",
+      "Specification under any condition: 8 ohms (standard), 3 6 ohms as printed for BOSE (reads as 3.6 ohms, confirm against the manual).",
+      "If the resistance is not within specification, replace the rear speaker."
+     ],
+     "cautions": [],
+     "notes": "The BOSE value is printed as '3 6 ohms' in Fig. 16. It most likely means 3.6 ohms, but this cannot be confirmed from the excerpt."
+    },
+    "hash": "f69190277ec65b35"
+   }
+  }
+ },
+ {
+  "slug": "center-speaker-removal-installation",
+  "title": "Center Speaker Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Center Speaker Removal/Installation",
+    "pageStart": 18,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in Fig. 18 .",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Center Speaker",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "CENTER SPEAKER COVER REMOVAL NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Insert a tape-wrapped flathead screwdriver into the service hole.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pry with the screwdriver in the direction shown by the arrow to remove the center speaker cover.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Inserting Tape-Wrapped Flathead Screwdriver Into Service Hole",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Center Speaker",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Inserting Tape-Wrapped Flathead Screwdriver Into Service Hole",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the dash-top center speaker (behind the center speaker cover on top of the instrument panel), e.g. for replacement after a failed center speaker inspection.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Tape-wrapped flathead screwdriver (for prying off the center speaker cover)"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the center speaker cover: insert a tape-wrapped flathead screwdriver into the service hole and pry in the direction of the arrow (Fig. 19) to release the cover.",
+      "Remove the screws (2) securing the center speaker.",
+      "Lift out the center speaker and disconnect its connector.",
+      "Install in the reverse order of removal: connect the connector, fit the speaker, install the screws, press the cover into place, reconnect the negative battery cable and refit the battery cover."
+     ],
+     "cautions": [
+      "Wrap the screwdriver tip with tape before prying so the cover and dashboard are not scratched or damaged."
+     ],
+     "notes": "Fig. 18 removal order: 1 Center speaker cover, 2 Screw, 3 Center speaker, 4 Connector. No torque values are specified for this procedure."
+    },
+    "hash": "5efdb14614e37425"
+   }
+  }
+ },
+ {
+  "slug": "center-speaker-inspection",
+  "title": "Center Speaker Inspection",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Center Speaker Inspection",
+    "pageStart": 20,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the resistance between center speaker terminals.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If the resistance is not within the specification, replace the center speaker.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Resistance",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "6 ohms",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect a 1.5 V battery to the center speaker and verify that noise is heard from the center speaker.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If no noise is heard, replace the center speaker.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Identifying Center Speaker Terminals & Connector",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Identifying Center Speaker Terminals & Connector",
+      "page": 21
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the center (dash) speaker: measure voice-coil resistance and confirm it produces sound when pulsed with a 1.5 V battery. Use when the center speaker is silent or distorted; replace the speaker if it fails either check.",
+     "removeFirst": [
+      "Center speaker (see CENTER SPEAKER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Ohmmeter/DMM",
+      "1.5 V battery with jumper leads"
+     ],
+     "steps": [
+      "Measure resistance between center speaker terminals A and B (see Fig. 20 for terminal/connector identification). Spec: 3.6 ohms. If out of spec, replace the center speaker.",
+      "Connect a 1.5 V battery across the center speaker terminals and verify noise (click/pop) is heard. If no noise, replace the center speaker."
+     ],
+     "cautions": [],
+     "notes": "Use only a 1.5 V source for the noise check. Terminals A and B are identified in Fig. 20."
+    },
+    "hash": "94205b94db82de13"
+   }
+  }
+ },
+ {
+  "slug": "tweeter-removal-installation",
+  "title": "Tweeter Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Tweeter Removal/Installation",
+    "pageStart": 21,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the door trim. (See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the connector.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the screws.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the tweeter/door upper speaker.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Identifying Tweeter/Door Upper Speaker",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 21",
+      "caption": "Identifying Tweeter/Door Upper Speaker",
+      "page": 22
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Door Trim Removal/Installation",
+      "slug": "door-trim-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the tweeter (door upper speaker), which is mounted to the back of the door trim panel. Needed when replacing a faulty tweeter or when the door trim is serviced.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Door trim (see DOOR TRIM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the door trim.",
+      "Disconnect the tweeter connector.",
+      "Remove the two screws securing the tweeter/door upper speaker to the door trim.",
+      "Remove the tweeter/door upper speaker.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before working on the audio wiring."
+     ],
+     "notes": "The tweeter is screwed to the inside of the door trim panel (Fig. 21). If the tweeter is suspect, check it per TWEETER INSPECTION: resistance between terminals A and B should be 4 ohms under any condition."
+    },
+    "hash": "5bb991f79b3c375e"
+   }
+  }
+ },
+ {
+  "slug": "tweeter-inspection",
+  "title": "Tweeter Inspection",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Tweeter Inspection",
+    "pageStart": 22,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for resistance between the tweeter terminals using an ohmmeter.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• If the resistance is not within the specification, replace the tweeter.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Tweeter Continuity Table",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Identifying Tweeter Terminals",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 22",
+      "caption": "Tweeter Continuity Table",
+      "page": 22
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Identifying Tweeter Terminals",
+      "page": 23
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the door tweeter (door upper speaker) by measuring resistance across its two terminals; replace the tweeter if the reading is out of specification.",
+     "removeFirst": [
+      "Tweeter/door upper speaker (removed from door trim, 2 screws)"
+     ],
+     "specialTools": [
+      "Ohmmeter"
+     ],
+     "steps": [
+      "Measure resistance between tweeter terminals A and B with an ohmmeter (Fig. 23 shows terminal locations).",
+      "Specification (any condition): approx. 4 ohms between A and B.",
+      "If resistance is not within specification, replace the tweeter."
+     ],
+     "cautions": [],
+     "notes": "Test condition is 'under any condition'; no torque values in this section."
+    },
+    "hash": "cf78a4b4948f7b03"
+   }
+  }
+ },
+ {
+  "slug": "condenser-removal-installation",
+  "title": "Condenser Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 14,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Condenser Removal/Installation",
+    "pageStart": 23,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Front seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Back trim (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Seat belt set plate (See SEAT BELT REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Seat back crossmember assembly (See SEAT BACK CROSSMEMBER ASSEMBLY",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Rear side trim (See REAR SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Rear package trim (See REAR PACKAGE TRIM REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 24 .",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Identifying Condenser (With Torque Specifications)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 24",
+      "caption": "Identifying Condenser (With Torque Specifications)",
+      "page": 24
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Seat Back Bar Garnish Removal/Installation",
+      "slug": "seat-back-bar-garnish-removal-installation"
+     },
+     {
+      "text": "Back Trim Removal/Installation",
+      "slug": "back-trim-removal-installation"
+     },
+     {
+      "text": "Seat Belt Removal/Installation"
+     },
+     {
+      "text": "Rear Side Trim Removal/Installation",
+      "slug": "rear-side-trim-removal-installation"
+     },
+     {
+      "text": "Rear Package Trim Removal/Installation",
+      "slug": "rear-package-trim-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Condenser mounting bolt (callout 2)",
+      "nm": "6.9-9.8",
+      "kgf": "71-99 kgf·cm",
+      "inlbf": "62-86 in·lbf",
+      "nmMin": 6.9,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 24,
+      "figure": "Fig. 24"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the audio system condenser (noise-suppression capacitor) mounted behind the rear trim panels in the cabin, behind the seats. Do this when replacing the condenser or tracing audio noise.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Console",
+      "Quarter trim",
+      "Scuff plate",
+      "Tire house trim",
+      "Aeroboard",
+      "Front seat back bar garnish",
+      "Back trim",
+      "Seat belt set plate",
+      "Seat back crossmember assembly",
+      "Rear side trim",
+      "Rear package trim"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove, in order: console, quarter trim, scuff plate, tire house trim, aeroboard, front seat back bar garnish, back trim, seat belt set plate, seat back crossmember assembly, rear side trim, rear package trim.",
+      "Disconnect the condenser connector.",
+      "Remove the condenser mounting bolt.",
+      "Remove the condenser.",
+      "Install in reverse order of removal. Tighten the condenser bolt to 6.9-9.8 N·m {71-99 kgf·cm, 62-86 in·lbf}."
+     ],
+     "cautions": [],
+     "notes": "The condenser bolt also grounds the condenser. Make sure the mounting surface is clean so it makes good electrical contact."
+    },
+    "hash": "2c6005c79a400857"
+   }
+  }
+ },
+ {
+  "slug": "audiopilot-microphone-removal-installation",
+  "title": "Audiopilot Microphone Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 15,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Audiopilot Microphone Removal/Installation",
+    "pageStart": 24,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• \"AudioPilot\" is a registered trademark of Bose Corporation.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in Fig. 25 .",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Identifying Audiopilot Microphone",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Identifying Audiopilot Microphone",
+      "page": 25
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the Bose AudioPilot microphone, which is mounted with a single screw under the dash on the driver's side, below and to the left of the center stack. Done when replacing a faulty microphone or when it is in the way of other dash work.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (See BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the microphone connector (1).",
+      "Remove the screw (2).",
+      "Remove the AudioPilot microphone (3).",
+      "Install in the reverse order of removal: mount the microphone, install the screw, and reconnect the connector. Then reconnect the negative battery cable and refit the battery cover."
+     ],
+     "cautions": [],
+     "notes": "\"AudioPilot\" is a registered trademark of Bose Corporation. No torque value is specified for the microphone screw."
+    },
+    "hash": "66a3f292dc08fe63"
+   }
+  }
+ },
+ {
+  "slug": "manual-antenna-removal-installation",
+  "title": "Manual Antenna Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 16,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Manual Antenna Removal/Installation",
+    "pageStart": 25,
+    "pageEnd": 27,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the jack.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 26 .",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Identifying Manual Antenna (With Torque Specifications)",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 26
+     },
+     {
+      "kind": "heading",
+      "text": "MOUNTING NUT REMOVAL NOTE",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Use snap-ring pliers to remove the mounting nut.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Removing Mounting Nut Using Snap Ring Pliers",
+      "page": 27
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 26",
+      "caption": "Identifying Manual Antenna (With Torque Specifications)",
+      "page": 26
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Removing Mounting Nut Using Snap Ring Pliers",
+      "page": 27
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Antenna mounting nut (callout 2)",
+      "nm": "1.0-2.9",
+      "kgf": "11-29 kgf·cm",
+      "inlbf": "8.9-25 in·lbf",
+      "nmMin": 1,
+      "nmMax": 2.9,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 26"
+     },
+     {
+      "fastener": "Manual antenna nut (callout 5)",
+      "nm": "7.8-11.8",
+      "kgf": "80-120 kgf·cm",
+      "inlbf": "70-104 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 11.8,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 26"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the manual (rod-type) radio antenna mounted at the rear body. The antenna assembly has a built-in amplifier. Do this when replacing the antenna, rod, or amplifier.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Jack"
+     ],
+     "specialTools": [
+      "Snap-ring pliers (to turn the antenna mounting nut)"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the jack.",
+      "Unscrew and remove the antenna rod.",
+      "Remove the mounting nut by turning it with snap-ring pliers engaged in the nut (Fig. 27).",
+      "Remove the spacer.",
+      "Disconnect the antenna connector.",
+      "Remove the nut and take out the manual antenna.",
+      "Install in the reverse order of removal. Torque the antenna nut to 7.8–11.8 N·m and the mounting nut to 1.0–2.9 N·m."
+     ],
+     "cautions": [],
+     "notes": "The mounting nut takes a very low torque (1.0–2.9 N·m / 8.9–25 in·lbf). Do not overtighten it. The antenna amplifier is built into the manual antenna."
+    },
+    "hash": "a9075929714f5990"
+   }
+  }
+ },
+ {
+  "slug": "manual-antenna-inspection",
+  "title": "Manual Antenna Inspection",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 17,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Manual Antenna Inspection",
+    "pageStart": 27,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• A amplifier is built into the manual antenna.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "ANTENNA AMPLIFIER",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn on the audio unit and radio, and measure the voltage at manual antenna connector terminal C.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is B+, go to the next step.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not B+, inspect the audio unit or the antenna feeder.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Identifying Manual Antenna Connector Terminal",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "FEEDER",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the manual antenna connector.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Inspect for continuity between the manual antenna terminals using an ohmmeter.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the manual antenna.",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Feeder Continuity Table",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Identifying Manual Antenna Terminals",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 28",
+      "caption": "Identifying Manual Antenna Connector Terminal",
+      "page": 28
+     },
+     {
+      "label": "Fig. 29",
+      "caption": "Feeder Continuity Table",
+      "page": 29
+     },
+     {
+      "label": "Fig. 30",
+      "caption": "Identifying Manual Antenna Terminals",
+      "page": 29
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the manual (mast) antenna, which has a built-in amplifier. First confirm the amplifier is getting power. Then check continuity of the antenna's feeder lead with the connector unplugged.",
+     "removeFirst": [
+      "Battery cover (for the feeder check)",
+      "Negative battery cable disconnected (see BATTERY REMOVAL/INSTALLATION [LF]) (for the feeder check)"
+     ],
+     "specialTools": [
+      "Voltmeter",
+      "Ohmmeter"
+     ],
+     "steps": [
+      "Antenna amplifier: with the audio unit and radio ON, measure the voltage at manual antenna connector terminal C (Fig. 28). If it is B+, go on to the feeder check. If it is not B+, inspect the audio unit or the antenna feeder.",
+      "Feeder: remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the manual antenna connector.",
+      "Use an ohmmeter to check continuity between the manual antenna terminals (Fig. 29/30). Terminal A is the center contact at the top of the antenna. Terminal B is the outer body/flange. D and E are at the antenna-side connector.",
+      "Step 1: there must be continuity between A and D.",
+      "Step 2: there must be continuity between B and E.",
+      "If either result is not as specified, replace the manual antenna.",
+      "Reconnect the antenna connector and the negative battery cable, and refit the battery cover."
+     ],
+     "cautions": [],
+     "notes": "The amplifier is built into the manual antenna and cannot be serviced separately; replace the antenna as an assembly. Terminal locations come from Fig. 28 (harness-side connector C/D/E) and Fig. 30 (antenna-side A/B/D/E)."
+    },
+    "hash": "7444bed8bbf46f93"
+   }
+  }
+ },
+ {
+  "slug": "antenna-feeder-location",
+  "title": "Antenna Feeder Location",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 18,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Antenna Feeder Location",
+    "pageStart": 29,
+    "pageEnd": 30,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Identifying Antenna Feeder",
+      "page": 30
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 31",
+      "caption": "Identifying Antenna Feeder",
+      "page": 30
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only: Fig. 31 shows the routing of the AM/FM antenna feeders on the NC MX-5. AM/FM antenna feeder No.1 runs from the radio area along the left side (driver's side in the figure) of the cabin. AM/FM antenna feeder No.2 runs along the side sill and rear body to the antenna at the rear fender. There are no procedure steps or torque values in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Callout 1 = AM/FM antenna feeder No.1, callout 2 = AM/FM antenna feeder No.2. Inspection of feeder No.1 is a continuity check per Fig. 32 (A–E, B–F, C–D under any condition); it is covered in the following procedure."
+    },
+    "hash": "2fcab532dc3c57ef"
+   }
+  }
+ },
+ {
+  "slug": "am-fm-antenna-feeder-no-1-inspection",
+  "title": "Am/Fm Antenna Feeder NO.1 Inspection",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 19,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Am/Fm Antenna Feeder NO.1 Inspection",
+    "pageStart": 30,
+    "pageEnd": 31,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity is as indicated in Fig. 32 .",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in the table, replace the AM/FM antenna feeder No.1.",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: AM/FM Antenna Feeder No. 1 Continuity Table",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Identifying AM/FM Antenna Feeder No. 1 Terminals & Connectors",
+      "page": 31
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 32",
+      "caption": "AM/FM Antenna Feeder No. 1 Continuity Table",
+      "page": 30
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Identifying AM/FM Antenna Feeder No. 1 Terminals & Connectors",
+      "page": 31
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Continuity check of AM/FM antenna feeder No.1 (the feeder running from the audio unit area toward antenna feeder No.2) to decide whether it must be replaced. Performed with the feeder disconnected, using an ohmmeter across the terminals shown in Fig. 33.",
+     "removeFirst": [
+      "AM/FM antenna feeder No.1 disconnected (or removed) so its terminals are accessible"
+     ],
+     "specialTools": [
+      "Ohmmeter / multimeter"
+     ],
+     "steps": [
+      "Identify feeder No.1 terminals per Fig. 33: A = antenna plug center pin, B = antenna plug outer shell, C = single-pin connector on the branch lead, D/E/F = connector at the far end (E is the inner terminal, F the surrounding shield).",
+      "Under any condition, verify continuity: A–E, B–F, C–D.",
+      "If continuity is not as specified in the table (Fig. 32), replace AM/FM antenna feeder No.1."
+     ],
+     "cautions": [],
+     "notes": "Only continuity is specified; no resistance values are given. The next section (Feeder No.2 inspection) uses a different table — do not mix them up."
+    },
+    "hash": "e28242a94d13ea52"
+   }
+  }
+ },
+ {
+  "slug": "am-fm-antenna-feeder-no-2-inspection",
+  "title": "Am/Fm Antenna Feeder NO.2 Inspection",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 20,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Am/Fm Antenna Feeder NO.2 Inspection",
+    "pageStart": 31,
+    "pageEnd": 32,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity is as indicated in the table.",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 34 , replace the AM/FM antenna feeder No.2.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: AM/FM Antenna Feeder No. 2 Continuity Table",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Identifying AM/FM Antenna Feeder No. 2 Terminals & Connectors",
+      "page": 32
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 34",
+      "caption": "AM/FM Antenna Feeder No. 2 Continuity Table",
+      "page": 32
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Identifying AM/FM Antenna Feeder No. 2 Terminals & Connectors",
+      "page": 32
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Continuity check of AM/FM antenna feeder No.2 (the extension lead between antenna and feeder No.1/audio unit) to confirm it is not open or shorted; replace the feeder if continuity is not as specified.",
+     "removeFirst": [
+      "AM/FM antenna feeder No.2 (disconnected/removed so both connectors are accessible)"
+     ],
+     "specialTools": [
+      "Ohmmeter / DMM for continuity check"
+     ],
+     "steps": [
+      "Identify terminals per Fig. 35: one connector has terminals A, B and C; the other connector has terminals D, E and F.",
+      "Check continuity under any condition: A to D, B to E, and C to F must each have continuity (Fig. 34).",
+      "If continuity is not as indicated, replace AM/FM antenna feeder No.2."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications apply. Terminal letters are per Fig. 35 (feeder No.2), not Fig. 33 (feeder No.1). Probe the connectors from the direction shown by the arrow in the inset."
+    },
+    "hash": "18b2114508822de8"
+   }
+  }
+ },
+ {
+  "slug": "audio-control-switch-removal-installation",
+  "title": "Audio Control Switch Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 21,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Audio Control Switch Removal/Installation",
+    "pageStart": 32,
+    "pageEnd": 33,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• For vehicles with the cruise control system, the audio control switch harness and the cruise control switch harness are united, therefore they cannot be separated.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the driver-side air bag module. (See DRIVER-SIDE AIR BAG MODULE REMOVAL/INSTALLATION .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the steering wheel. (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 36 .",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Removing Driver-Side Air Bag Module",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 33
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 36",
+      "caption": "Removing Driver-Side Air Bag Module",
+      "page": 33
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Driver-Side Air Bag Module Removal/Installation",
+      "slug": "driver-side-air-bag-module-removal-installation"
+     },
+     {
+      "text": "Steering Wheel and Column Removal/Installation",
+      "slug": "steering-wheel-and-column-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the steering-wheel-mounted audio control switch. The steering wheel has to come off the car, then the switch is removed from the wheel after taking off the cover.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Driver-side air bag module (see DRIVER-SIDE AIR BAG MODULE REMOVAL/INSTALLATION)",
+      "Steering wheel (see STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the driver-side air bag module.",
+      "Remove the steering wheel.",
+      "Following Fig. 36, remove from the steering wheel in this order: Screw A, then the steering shift switches (AT vehicles), then Screw B, then the cover, then Screw C, then the audio control switch. Disconnect connectors A and B as needed.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before removing the driver-side air bag module. Follow the air bag module procedure for handling and storage."
+     ],
+     "notes": "On vehicles with cruise control, the audio control switch harness and the cruise control switch harness are one assembly and cannot be separated. No torque values are given in this section."
+    },
+    "hash": "92265b4cc919cdeb"
+   }
+  }
+ },
+ {
+  "slug": "audio-control-switch-inspection",
+  "title": "Audio Control Switch Inspection",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 22,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Audio Control Switch Inspection",
+    "pageStart": 33,
+    "pageEnd": 34,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the resistance and continuity between the audio control switch terminals.",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "• If the resistance and continuity are not as indicated in the tables, replace the audio control switch.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Audio Control Switch Continuity Table",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Identifying Audio Control Switch Terminals & Connector",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "AUDIO CONTROL SWITCH POSITION RESISTANCE",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "Switch position Resistance (ohm)",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "VOL- switch ON 51-56",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "VOL+ switch ON 140-154",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "SEEK-switch ON 286-315",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "SEEK- switch ON 534-589",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "MODE switch ON 985-1,080",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "MUTE switch ON 1,940-2,130",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "OFF 4,800-5,290",
+      "page": 34
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 37",
+      "caption": "Audio Control Switch Continuity Table",
+      "page": 33
+     },
+     {
+      "label": "Fig. 38",
+      "caption": "Identifying Audio Control Switch Terminals & Connector",
+      "page": 34
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the steering-wheel audio control switch. It verifies the illumination diode between terminals D and E and the resistance ladder between terminals G and H for each button position. Replace the switch if any reading is out of specification.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter/multimeter with diode test function"
+     ],
+     "steps": [
+      "Access the audio control switch connector (terminals A–H, see Fig. 38).",
+      "Check terminals D–E (illumination LED with series resistor). The diode symbol in the table points from D to E, so expect continuity in that direction only.",
+      "Measure resistance between terminals G and H with each button pressed in turn: VOL- 51–56 Ω; VOL+ 140–154 Ω; SEEK+ 286–315 Ω; SEEK- 534–589 Ω; MODE 985–1,080 Ω; MUTE 1,940–2,130 Ω; no button pressed (OFF) 4,800–5,290 Ω.",
+      "If any continuity or resistance reading is not as specified, replace the audio control switch."
+     ],
+     "cautions": [],
+     "notes": "The manual's resistance table prints both the 286–315 Ω and 534–589 Ω rows as 'SEEK-'. By the circuit diagram's button order (VOL-, VOL+, SEEK+, SEEK-, MODE, MUTE), 286–315 Ω is SEEK+. Terminals A, B, C and F are not used in this check. The switch is mounted in the steering wheel behind the driver-side air bag module. Access is per the preceding removal procedure (Fig. 36), so follow air bag handling precautions when getting to it."
+    },
+    "hash": "0f7cf60d9e1449c6"
+   }
+  }
+ },
+ {
+  "slug": "accessory-socket-removal-installation",
+  "title": "Accessory Socket Removal/Installation",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 23,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Accessory Socket Removal/Installation",
+    "pageStart": 34,
+    "pageEnd": 37,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the console. (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the side wall. (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the console panel. (See CONSOLE PANEL REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove in the order indicated in Fig. 39 .",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Identifying Accessory Socket",
+      "page": 35
+     },
+     {
+      "kind": "heading",
+      "text": "ACCESSORY SOCKET REMOVAL NOTE",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "While pressing a tape-wrapped flathead screwdriver against the cap projection, pull the accessory socket outward.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 40: Removing Accessory Socket",
+      "page": 36
+     },
+     {
+      "kind": "heading",
+      "text": "CAP REMOVAL NOTE",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "While pressing the tabs, pull the cap outwards.",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 41: Pulling Cap Outwards When Pressing Tabs",
+      "page": 37
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 39",
+      "caption": "Identifying Accessory Socket",
+      "page": 35
+     },
+     {
+      "label": "Fig. 40",
+      "caption": "Removing Accessory Socket",
+      "page": 36
+     },
+     {
+      "label": "Fig. 41",
+      "caption": "Pulling Cap Outwards When Pressing Tabs",
+      "page": 37
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Console Panel Removal/Installation",
+      "slug": "console-panel-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the center console accessory (power) socket and its cap from the console panel, e.g. for replacement of a faulty socket.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Console (see CONSOLE REMOVAL/INSTALLATION)",
+      "Side wall (see SIDE WALL REMOVAL/INSTALLATION)",
+      "Console panel (see CONSOLE PANEL REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Tape-wrapped flathead screwdriver"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the console, side wall and console panel.",
+      "Remove the accessory socket (1): press a tape-wrapped flathead screwdriver inside the socket against the cap projection to release it and pull the socket outward.",
+      "Remove the cap (2): press the tabs and pull the cap outward from the console panel.",
+      "Install in the reverse order of removal (cap first, then accessory socket), then reconnect the negative battery cable."
+     ],
+     "cautions": [],
+     "notes": "Wrap the screwdriver tip with tape to avoid damaging the socket/cap. After removal, the socket can be checked for continuity per ACCESSORY SOCKET INSPECTION (Fig. 42); replace the socket if no continuity."
+    },
+    "hash": "30994945e27cc3d7"
+   }
+  }
+ },
+ {
+  "slug": "accessory-socket-inspection",
+  "title": "Accessory Socket Inspection",
+  "group": "entertainment",
+  "system": "electrical",
+  "order": 24,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/entertainment",
+    "sourceYears": "2006-2007",
+    "title": "Accessory Socket Inspection",
+    "pageStart": 37,
+    "pageEnd": 38,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect a tester as shown in Fig. 42 and verify that there is continuity.",
+      "page": 37
+     },
+     {
+      "kind": "text",
+      "text": "• If the continuity cannot be verified, replace the accessory socket.",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 42: Identifying Accessory Socket Terminals & Connector",
+      "page": 38
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 42",
+      "caption": "Identifying Accessory Socket Terminals & Connector",
+      "page": 38
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Continuity check of the accessory (power) socket, done when the socket does not supply power. An ohmmeter is connected between the socket's connector terminals C and B (through the socket element) to confirm the internal circuit is intact.",
+     "removeFirst": [
+      "Accessory socket (removed from the vehicle so its connector terminals are accessible)"
+     ],
+     "specialTools": [
+      "Tester/ohmmeter (continuity)"
+     ],
+     "steps": [
+      "Connect the tester between accessory socket connector terminals C and B (Fig. 42). The circuit runs from terminal C through the socket to terminal B.",
+      "Verify there is continuity between terminals C and B.",
+      "If there is no continuity, replace the accessory socket."
+     ],
+     "cautions": [],
+     "notes": "In the connector face view (Fig. 42), terminal C is top-left, the top-right cavity (*) is unused, and terminal B is on the bottom."
+    },
+    "hash": "0ab4b9659f8215fa"
+   }
+  }
+ }
+]

@@ -1,0 +1,4749 @@
+[
+ {
+  "slug": "rear-suspension-location-index",
+  "title": "Rear Suspension Location Index",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Suspension Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Rear Suspension Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Rear Suspension Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the NC MX-5 rear suspension (Fig. 1). It identifies the main rear suspension components and contains no procedure steps: 1 rear shock absorber and coil spring, 2 rear shock absorber, 3 rear trailing link, 4 rear lateral link, 5 toe control link, 6 rear stabilizer, 7 stabilizer control link, 8 rear crossmember.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Reference only. Removal and installation details for each component are in their own procedures, for example REAR SHOCK ABSORBER AND COIL SPRING REMOVAL/INSTALLATION."
+    },
+    "hash": "28ecbad9db7499d2"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Suspension Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Rear Suspension Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Rear Suspension Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the NC MX-5 rear suspension (Fig. 1). It identifies the main rear suspension components and contains no procedure steps: 1 rear shock absorber and coil spring, 2 rear shock absorber, 3 rear trailing link, 4 rear lateral link, 5 toe control link, 6 rear stabilizer, 7 stabilizer control link, 8 rear crossmember.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Reference only. Removal and installation details for each component are in their own procedures, for example REAR SHOCK ABSORBER AND COIL SPRING REMOVAL/INSTALLATION."
+    },
+    "hash": "28ecbad9db7499d2"
+   }
+  }
+ },
+ {
+  "slug": "rear-shock-absorber-and-coil-spring-removal-installation",
+  "title": "Rear Shock Absorber and Coil Spring Removal/Installation",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 1,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Shock Absorber and Coil Spring Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before operations, remove the ABS wheel-speed sensor (axle side), and move the sensor away from the harnesses.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When working on the left side, remove the fuel tank protector. (See FUEL TANK REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Rear Shock Absorber & Coil Spring (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "CALIPER REMOVAL NOTE",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the caliper, and hang the cable out of the way.",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Rear Shock Absorber & Coil Spring (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Fuel Tank Removal/Installation [LF]",
+      "slug": "fuel-tank-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear shock absorber upper mounting nut",
+      "nm": "46.1-53.8",
+      "kgf": "4.71-6.40 kgf·m",
+      "ftlbf": "34.1-46.3 ft·lbf",
+      "nmMin": 46.1,
+      "nmMax": 53.8,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Rear shock absorber upper mount bolt (on mount flange)",
+      "nm": "23.5-31.7",
+      "kgf": "2.40-3.23 kgf·m",
+      "ftlbf": "17.4-23.3 ft·lbf",
+      "nmMin": 23.5,
+      "nmMax": 31.7,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Rear shock absorber lower bolt (callout 5)",
+      "nm": "88.0-119.0",
+      "kgf": "8.98-12.13 kgf·m",
+      "ftlbf": "64.91-87.86 ft·lbf",
+      "nmMin": 88,
+      "nmMax": 119,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Rear lateral link (upper) bolt (callout 3)",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Stabilizer control link upper nut (callout 4)",
+      "nm": "43.1-60.8",
+      "kgf": "4.40-6.19 kgf·m",
+      "ftlbf": "31.8-44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 60.8,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Caliper mounting bolt (callout 2)",
+      "nm": "49.0-68.6",
+      "kgf": "5.00-6.99 kgf·m",
+      "ftlbf": "36.2-50.53 ft·lbf",
+      "nmMin": 49,
+      "nmMax": 68.6,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear shock absorber and coil spring as an assembly. Needed for shock or spring replacement, or as the first step before disassembling the assembly.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove it and move it away from the harnesses",
+      "Fuel tank protector (left side only; see FUEL TANK REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the axle-side ABS wheel-speed sensor and move it clear of the harnesses. On the left side, also remove the fuel tank protector.",
+      "Disconnect the parking brake cable (1). A clip in this area is marked 'R' in Fig. 2.",
+      "Remove the caliper (2) and hang it out of the way. Do not let it hang on the brake hose or cable.",
+      "Remove the rear lateral link (upper) bolt (3).",
+      "Remove the stabilizer control link upper nut (4).",
+      "Remove the rear shock absorber lower bolt (5).",
+      "Remove the upper mounting nuts/bolt and take out the rear shock absorber and coil spring assembly (6).",
+      "Install in the reverse order of removal. Tighten the upper mount to 46.1-53.8 N·m (nut) and 23.5-31.7 N·m (bolt).",
+      "Tighten the remaining fasteners: shock lower bolt 88.0-119.0 N·m, lateral link (upper) bolt 75.5-102.0 N·m, stabilizer control link upper nut 43.1-60.8 N·m, caliper bolts 49.0-68.6 N·m.",
+      "Reconnect the parking brake cable and reinstall the ABS sensor and, on the left side, the fuel tank protector."
+     ],
+     "cautions": [
+      "Remove the axle-side ABS wheel-speed sensor and move it away from the harnesses before starting. If the harness is pulled by mistake, it can open-circuit."
+     ],
+     "notes": "A part near the parking brake cable is marked 'R' in Fig. 2. In Mazda figures this normally means replace with a new part. The kgf·m range printed for the upper nut (4.71-6.40) does not match its N·m value; use the N·m value. Consider checking rear wheel alignment after reassembly."
+    },
+    "hash": "d9cb5e224561ff2c"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Shock Absorber and Coil Spring Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before operations, remove the ABS wheel-speed sensor (axle side), and move the sensor away from the harnesses.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When working on the left side, remove the fuel tank protector. (See FUEL TANK REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Rear Shock Absorber & Coil Spring (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "CALIPER REMOVAL NOTE",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the caliper, and hang the cable out of the way.",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Rear Shock Absorber & Coil Spring (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Fuel Tank Removal/Installation [LF]",
+      "slug": "fuel-tank-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear shock absorber upper mounting nut",
+      "nm": "46.1-53.8",
+      "kgf": "4.71-6.40 kgf·m",
+      "ftlbf": "34.1-46.3 ft·lbf",
+      "nmMin": 46.1,
+      "nmMax": 53.8,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Rear shock absorber upper mount bolt (on mount flange)",
+      "nm": "23.5-31.7",
+      "kgf": "2.40-3.23 kgf·m",
+      "ftlbf": "17.4-23.3 ft·lbf",
+      "nmMin": 23.5,
+      "nmMax": 31.7,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Rear shock absorber lower bolt (callout 5)",
+      "nm": "88.0-119.0",
+      "kgf": "8.98-12.13 kgf·m",
+      "ftlbf": "64.91-87.86 ft·lbf",
+      "nmMin": 88,
+      "nmMax": 119,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Rear lateral link (upper) bolt (callout 3)",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Stabilizer control link upper nut (callout 4)",
+      "nm": "43.1-60.8",
+      "kgf": "4.40-6.19 kgf·m",
+      "ftlbf": "31.8-44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 60.8,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Caliper mounting bolt (callout 2)",
+      "nm": "49.0-68.6",
+      "kgf": "5.00-6.99 kgf·m",
+      "ftlbf": "36.2-50.53 ft·lbf",
+      "nmMin": 49,
+      "nmMax": 68.6,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear shock absorber and coil spring as an assembly. Needed for shock or spring replacement, or as the first step before disassembling the assembly.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove it and move it away from the harnesses",
+      "Fuel tank protector (left side only; see FUEL TANK REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the axle-side ABS wheel-speed sensor and move it clear of the harnesses. On the left side, also remove the fuel tank protector.",
+      "Disconnect the parking brake cable (1). A clip in this area is marked 'R' in Fig. 2.",
+      "Remove the caliper (2) and hang it out of the way. Do not let it hang on the brake hose or cable.",
+      "Remove the rear lateral link (upper) bolt (3).",
+      "Remove the stabilizer control link upper nut (4).",
+      "Remove the rear shock absorber lower bolt (5).",
+      "Remove the upper mounting nuts/bolt and take out the rear shock absorber and coil spring assembly (6).",
+      "Install in the reverse order of removal. Tighten the upper mount to 46.1-53.8 N·m (nut) and 23.5-31.7 N·m (bolt).",
+      "Tighten the remaining fasteners: shock lower bolt 88.0-119.0 N·m, lateral link (upper) bolt 75.5-102.0 N·m, stabilizer control link upper nut 43.1-60.8 N·m, caliper bolts 49.0-68.6 N·m.",
+      "Reconnect the parking brake cable and reinstall the ABS sensor and, on the left side, the fuel tank protector."
+     ],
+     "cautions": [
+      "Remove the axle-side ABS wheel-speed sensor and move it away from the harnesses before starting. If the harness is pulled by mistake, it can open-circuit."
+     ],
+     "notes": "A part near the parking brake cable is marked 'R' in Fig. 2. In Mazda figures this normally means replace with a new part. The kgf·m range printed for the upper nut (4.71-6.40) does not match its N·m value; use the N·m value. Consider checking rear wheel alignment after reassembly."
+    },
+    "hash": "d9cb5e224561ff2c"
+   }
+  }
+ },
+ {
+  "slug": "rear-shock-absorber-and-coil-spring-disassembly-assembly",
+  "title": "Rear Shock Absorber and Coil Spring Disassembly/Assembly",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 2,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Shock Absorber and Coil Spring Disassembly/Assembly",
+    "pageStart": 2,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Removing/installing the shock absorber and coil spring is dangerous. The shock absorber and coil spring could fly off and cause injury or death, and damage the vehicle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear shock absorber and coil spring. (See REAR SHOCK ABSORBER AND COIL SPRING REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 3 .",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Rear Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "PISTON ROD NUT REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "warning",
+      "text": "• Before removing the piston rod nut, secure the shock absorber and spring in the SSTs. Otherwise, the shock absorber and spring could fly off under tremendous pressure and cause serious injury or death, or damage to the vehicle.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the SSTs using cloth to prevent the spring from being damaged.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using the SSTs, compress the coil spring and remove the piston rod nut.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Removing Piston Rod Nut",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "COIL SPRING INSTALLATION NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the coil spring to the SSTs using cloth.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using the SSTs, compress the coil spring.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the shock absorber so that the lower end of the coil spring is seated on the step of the lower spring seat.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Compressing Coil Spring Using SSTs",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "COLLAR INSTALLATION NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the collar so that the tapered side is facing downward as shown in Fig. 6 .",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Installing Collar Tapered Side Down",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "SPRING SEAT RUBBER INSTALLATION NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the spring seat rubber to the upper spring seat as shown in Fig. 7 .",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Installing Spring Seat Rubber To Upper Spring Seat",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "UPPER SPRING SEAT INSTALLATION NOTE",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the coil spring with the lead lower end of the lower spring seat facing the direction shown in Fig. 8 .",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Installing Coil Spring",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Rear Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Removing Piston Rod Nut",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Compressing Coil Spring Using SSTs",
+      "page": 5
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Installing Collar Tapered Side Down",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Installing Spring Seat Rubber To Upper Spring Seat",
+      "page": 7
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Installing Coil Spring",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Shock Absorber and Coil Spring Removal/Installation",
+      "slug": "rear-shock-absorber-and-coil-spring-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Piston rod nut (Fig. 3 callout 1, replace)",
+      "nm": "38.1-46.1",
+      "kgf": "3.89-4.70 kgf·m",
+      "ftlbf": "28.2-34.0 ft·lbf",
+      "nmMin": 38.1,
+      "nmMax": 46.1,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     }
+    ],
+    "summary": {
+     "overview": "Strips the removed rear coil-over unit into its spring, shock and upper mount parts, and rebuilds it, using the SST spring compressor. Use it when replacing the shock absorber, coil spring, bound stopper, bushings or mount parts.",
+     "removeFirst": [
+      "Rear shock absorber and coil spring (see REAR SHOCK ABSORBER AND COIL SPRING REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "SST 49 T034 1A0 (coil spring compressor)",
+      "Shop cloth to protect the spring coating in the SST"
+     ],
+     "steps": [
+      "Remove the rear shock absorber and coil spring from the vehicle.",
+      "Set the assembly in SST 49 T034 1A0, with cloth between the jaws and the spring. Compress the coil spring until it is fully secured in the SST, then remove the piston rod nut.",
+      "Remove the remaining parts in this order: retainer, bushing, upper spring seat, spring seat rubber, spacer, bushing, bound stopper and stopper casing, coil spring, rear shock absorber.",
+      "If needed, separate the bound stopper assembly into the bound stopper, collar and stopper casing.",
+      "Assemble in the reverse order of removal.",
+      "Collar: install it with the tapered side facing downward (Fig. 6).",
+      "Spring seat rubber: fit it to the upper spring seat as shown in Fig. 7, seated and aligned with the seat.",
+      "Coil spring: set the spring in the SST using cloth and compress it. Install the shock absorber so the lower end of the coil spring sits on the step of the lower spring seat.",
+      "Upper spring seat orientation (Fig. 8): position the upper spring seat relative to the lead lower end of the lower spring seat (on the shock body). The specified angle is 63.3°–73.3° on both RH and LH, mirrored, with the reference toward the outer side.",
+      "Install a NEW piston rod nut and tighten it to 38.1–46.1 N·m {3.89–4.70 kgf·m, 28.2–34.0 ft·lbf} with the spring held in the SST. Then release the SST slowly and evenly.",
+      "Inspect the rear shock absorber the same way as the front shock absorber (see FRONT SHOCK ABSORBER INSPECTION)."
+     ],
+     "cautions": [
+      "Removing or installing the shock absorber and coil spring is dangerous. The spring and shock can fly off and cause injury, death or vehicle damage.",
+      "Secure the shock absorber and spring in the SST before loosening the piston rod nut. The spring is under tremendous pressure.",
+      "Use cloth between the SST and the coil spring to avoid damaging the spring."
+     ],
+     "notes": "The piston rod nut is marked 'R' and must be replaced with a new one. Check the RH/LH upper spring seat orientation (63.3°–73.3°, Fig. 8) before final tightening, so the mount lines up with the body when installed. The Fig. 2 torques belong to the removal/installation procedure and are not listed here."
+    },
+    "hash": "193a1067402c340c"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Shock Absorber and Coil Spring Disassembly/Assembly",
+    "pageStart": 2,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Removing/installing the shock absorber and coil spring is dangerous. The shock absorber and coil spring could fly off and cause injury or death, and damage the vehicle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear shock absorber and coil spring. (See REAR SHOCK ABSORBER AND COIL SPRING REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 3 .",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Rear Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "PISTON ROD NUT REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "warning",
+      "text": "• Before removing the piston rod nut, secure the shock absorber and spring in the SSTs. Otherwise, the shock absorber and spring could fly off under tremendous pressure and cause serious injury or death, or damage to the vehicle.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the SSTs using cloth to prevent the spring from being damaged.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using the SSTs, compress the coil spring and remove the piston rod nut.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Removing Piston Rod Nut",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "COIL SPRING INSTALLATION NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the coil spring to the SSTs using cloth.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using the SSTs, compress the coil spring.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the shock absorber so that the lower end of the coil spring is seated on the step of the lower spring seat.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Compressing Coil Spring Using SSTs",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "COLLAR INSTALLATION NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the collar so that the tapered side is facing downward as shown in Fig. 6 .",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: View Of Collar Tapered Side Down",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "SPRING SEAT RUBBER INSTALLATION NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the spring seat rubber to the upper spring seat as shown in Fig. 7 .",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: View Of Spring Seat Rubber & Upper Spring Seat",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "UPPER SPRING SEAT INSTALLATION NOTE",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the coil spring with the lead lower end of the lower spring seat facing the direction shown in Fig. 8 .",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Spring Seat Facing",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Rear Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Removing Piston Rod Nut",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Compressing Coil Spring Using SSTs",
+      "page": 5
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "View Of Collar Tapered Side Down",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "View Of Spring Seat Rubber & Upper Spring Seat",
+      "page": 7
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Spring Seat Facing",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Shock Absorber and Coil Spring Removal/Installation",
+      "slug": "rear-shock-absorber-and-coil-spring-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Piston rod nut (callout 1, replace)",
+      "nm": "38.1-46.1",
+      "kgf": "3.89-4.70 kgf·m",
+      "ftlbf": "28.2-34.0 ft·lbf",
+      "nmMin": 38.1,
+      "nmMax": 46.1,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     }
+    ],
+    "summary": {
+     "overview": "Disassembles a removed rear shock absorber and coil spring assembly into its shock, spring, seats, bushings and bound stopper, and reassembles it. Use it when replacing the rear shock, spring, bound stopper or mount components.",
+     "removeFirst": [
+      "Rear shock absorber and coil spring assembly (see REAR SHOCK ABSORBER AND COIL SPRING REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "SST 49 T034 1A0 (coil spring compressor)"
+     ],
+     "steps": [
+      "Wrap cloth around the coil spring where the SST jaws contact it, then mount the assembly in SST 49 T034 1A0.",
+      "Compress the coil spring with the SST until spring load is off the upper seat, then remove the piston rod nut.",
+      "Remove the remaining parts in this order: retainer, bushing, upper spring seat, spring seat rubber, spacer, bushing, bound stopper and stopper casing (bound stopper, collar, stopper casing), coil spring, then the rear shock absorber.",
+      "Assemble in the reverse order of removal.",
+      "Bound stopper: install the collar with its tapered side facing downward (Fig. 6).",
+      "Coil spring: set the spring in the SST with cloth protection and compress it. Install the shock absorber so the lower end of the coil spring sits on the step of the lower spring seat.",
+      "Spring seat rubber: fit it to the upper spring seat in the orientation shown in Fig. 7, indexed to the stud side of the seat.",
+      "Upper spring seat: clock it relative to the lead lower end of the lower spring seat as shown in Fig. 8. The upper seat stud sits 63.3°–73.3° from the lead-end line, toward the outer side of the vehicle (RH and LH are mirror images).",
+      "Install a new piston rod nut and tighten to 38.1–46.1 N·m {3.89–4.70 kgf·m, 28.2–34.0 ft·lbf}, then release the SST slowly."
+     ],
+     "cautions": [
+      "Removing or installing the shock absorber and coil spring is dangerous. The shock and spring can fly off and cause injury, death or vehicle damage.",
+      "Secure the shock absorber and spring in the SST and compress the spring before loosening the piston rod nut. The spring is under tremendous pressure.",
+      "Use cloth between the SST and the spring so the spring coating is not damaged."
+     ],
+     "notes": "The piston rod nut is marked 'R' (replace) in Fig. 3, so it is one-time use. If the upper spring seat is clocked wrong relative to the lower spring seat lead end (63.3°–73.3°), the assembly will not fit correctly in the vehicle. Inspect the rear shock in the same way as the front shock (FRONT SHOCK ABSORBER INSPECTION)."
+    },
+    "hash": "d73dd37ecf33294b"
+   }
+  }
+ },
+ {
+  "slug": "rear-shock-absorber-inspection",
+  "title": "Rear Shock Absorber Inspection",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 3,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Shock Absorber Inspection",
+    "pageStart": 8,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the rear shock absorber in the same way as the front shock absorber. (See FRONT SHOCK ABSORBER INSPECTION .)",
+      "page": 8
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Front Shock Absorber Inspection",
+      "slug": "front-shock-absorber-inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the rear shock absorber. The manual gives no separate rear procedure. It says to inspect the rear shock absorber the same way as the front shock absorber.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect the rear shock absorber using the same method as the front shock absorber (see FRONT SHOCK ABSORBER INSPECTION)."
+     ],
+     "cautions": [],
+     "notes": "This excerpt contains no inspection criteria of its own. Use the FRONT SHOCK ABSORBER INSPECTION procedure for the actual checks. Fig. 8 on this page (coil spring installation, 63.3°–73.3° alignment of the lower spring seat lead end) belongs to the preceding procedure, not this one."
+    },
+    "hash": "3a1b78ca98e007be"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Shock Absorber Inspection",
+    "pageStart": 8,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the rear shock absorber in the same way as the front shock absorber. (See FRONT SHOCK ABSORBER INSPECTION .)",
+      "page": 8
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Front Shock Absorber Inspection",
+      "slug": "front-shock-absorber-inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the rear shock absorber. The manual gives no separate rear procedure. It says to inspect the rear shock absorber the same way as the front shock absorber.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Inspect the rear shock absorber using the same method as the front shock absorber (see FRONT SHOCK ABSORBER INSPECTION)."
+     ],
+     "cautions": [],
+     "notes": "This excerpt contains no inspection criteria of its own. Use the FRONT SHOCK ABSORBER INSPECTION procedure for the actual checks. Fig. 8 on this page (coil spring installation, 63.3°–73.3° alignment of the lower spring seat lead end) belongs to the preceding procedure, not this one."
+    },
+    "hash": "3a1b78ca98e007be"
+   }
+  }
+ },
+ {
+  "slug": "rear-shock-absorber-disposal",
+  "title": "Rear Shock Absorber Disposal",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 4,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Shock Absorber Disposal",
+    "pageStart": 9,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Dispose of the rear shock absorber in the same way as the front shock absorber. (See FRONT SHOCK ABSORBER DISPOSAL )",
+      "page": 9
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Disposal of a removed rear shock absorber. The rear unit is disposed of in the same way as the front shock absorber; the actual method is given in the FRONT SHOCK ABSORBER DISPOSAL procedure.",
+     "removeFirst": [
+      "Rear shock absorber (removed from vehicle)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Dispose of the rear shock absorber using the same method as the front shock absorber (see FRONT SHOCK ABSORBER DISPOSAL)."
+     ],
+     "cautions": [],
+     "notes": "This excerpt contains no disposal details of its own. Refer to FRONT SHOCK ABSORBER DISPOSAL for the method and its safety precautions. The shock is gas-charged, so follow that procedure before scrapping it."
+    },
+    "hash": "e31d323c094fb82a"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Shock Absorber Disposal",
+    "pageStart": 9,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Dispose of the rear shock absorber in the same way as the front shock absorber. (See FRONT SHOCK ABSORBER DISPOSAL )",
+      "page": 9
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Disposal of a removed rear shock absorber. The rear unit is disposed of in the same way as the front shock absorber; the actual method is given in the FRONT SHOCK ABSORBER DISPOSAL procedure.",
+     "removeFirst": [
+      "Rear shock absorber (removed from vehicle)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Dispose of the rear shock absorber using the same method as the front shock absorber (see FRONT SHOCK ABSORBER DISPOSAL)."
+     ],
+     "cautions": [],
+     "notes": "This excerpt contains no disposal details of its own. Refer to FRONT SHOCK ABSORBER DISPOSAL for the method and its safety precautions. The shock is gas-charged, so follow that procedure before scrapping it."
+    },
+    "hash": "e31d323c094fb82a"
+   }
+  }
+ },
+ {
+  "slug": "rear-lateral-link-upper-removal-installation",
+  "title": "Rear Lateral Link (Upper) Removal/Installation",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 5,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Lateral Link (Upper) Removal/Installation",
+    "pageStart": 9,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before operations, remove the ABS wheel-speed sensor (axle side) and move the sensor away from the harnesses.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 9 .",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Rear Lateral Link (Upper) Components (With Torque Specifications)",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "REAR LATERAL LINK (UPPER) BALL JOINT REMOVAL NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using the SST , disconnect the rear lateral link (upper) ball joint.",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• When removing the rear lateral link (upper) ball joint, the rear knuckle bushing may also come off. If it comes off, replace the rear knuckle.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Disconnecting Rear Lateral Link (Upper) Ball Joint Using SST",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "DUST BOOT INSTALLATION NOTE",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wipe the grease off the ball joint stud.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Fill the inside of the new dust boot with grease.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Using the SST , install the dust boot to the ball joint.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Wipe off the excess grease.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Installing Dust Boot To Ball Joint Using SST",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Rear Lateral Link (Upper) Components (With Torque Specifications)",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Disconnecting Rear Lateral Link (Upper) Ball Joint Using SST",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Installing Dust Boot To Ball Joint Using SST",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear lateral link (upper) mounting fastener at the left callout in Fig. 9 (inboard/body side of link; exact fastener not labeled in legend)",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 10,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Nut marked R (one-time use) at the lower-right callout near the brake disc in Fig. 9 (likely the rear lateral link (upper) ball joint nut; not labeled in legend)",
+      "nm": "109-135",
+      "kgf": "11.12-13.76 kgf·m",
+      "ftlbf": "80.40-99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 135,
+      "source": "figure",
+      "page": 10,
+      "figure": "Fig. 9"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear lateral link (upper), including disconnecting its ball joint from the rear knuckle and replacing the ball joint dust boot. Done when replacing the link or its boot. Check rear wheel alignment afterward.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side), moved away from the harnesses"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, for disconnecting the rear lateral link (upper) ball joint)",
+      "SST 49 H028 301 (dust boot installer)",
+      "Grease (to fill new dust boot)"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and move it away from the harnesses.",
+      "Disconnect the rear lateral link (upper) ball joint using SST 49 T028 3A0. If the rear knuckle bushing comes off with the ball joint, replace the rear knuckle.",
+      "Remove the rear lateral link (upper).",
+      "Remove the dust boot.",
+      "Dust boot installation: wipe the grease off the ball joint stud, fill the inside of a NEW dust boot with grease, press the boot onto the ball joint with SST 49 H028 301, then wipe off excess grease.",
+      "Install in the reverse order of removal. Use a new nut where marked R. Tighten the fasteners to the Fig. 9 torques: 75.5-102.0 N·m and 109-135 N·m.",
+      "Reinstall the ABS wheel-speed sensor.",
+      "Inspect the rear wheel alignment."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) and move it clear of the harnesses before starting. If the harness is pulled by mistake it can open-circuit."
+     ],
+     "notes": "The dust boot is replaced with a new one (marked R) and packed with grease. The nut marked R in Fig. 9 is one-time use. If the rear knuckle bushing comes out while separating the ball joint, replace the knuckle. Wheel alignment must be checked after installation."
+    },
+    "hash": "291a0a5bb272f65d"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Lateral Link (Upper) Removal/Installation",
+    "pageStart": 9,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before operations, remove the ABS wheel-speed sensor (axle side) and move the sensor away from the harnesses.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 9 .",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Rear Lateral Link (Upper) Components (With Torque Specifications)",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "REAR LATERAL LINK (UPPER) BALL JOINT REMOVAL NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using the SST , disconnect the rear lateral link (upper) ball joint.",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• When removing the rear lateral link (upper) ball joint, the rear knuckle bushing may also come off. If it comes off, replace the rear knuckle.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Disconnecting Rear Lateral Link (Upper) Ball Joint Using SST",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "DUST BOOT INSTALLATION NOTE",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wipe the grease off the ball joint stud.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Fill the inside of the new dust boot with grease.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Using the SST , install the dust boot to the ball joint.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Wipe off the excess grease.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Installing Dust Boot To Ball Joint Using SST",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Rear Lateral Link (Upper) Components (With Torque Specifications)",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Disconnecting Rear Lateral Link (Upper) Ball Joint Using SST",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Installing Dust Boot To Ball Joint Using SST",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear lateral link (upper) mounting fastener at the left callout in Fig. 9 (inboard/body side of link; exact fastener not labeled in legend)",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 10,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Nut marked R (one-time use) at the lower-right callout near the brake disc in Fig. 9 (likely the rear lateral link (upper) ball joint nut; not labeled in legend)",
+      "nm": "109-135",
+      "kgf": "11.12-13.76 kgf·m",
+      "ftlbf": "80.40-99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 135,
+      "source": "figure",
+      "page": 10,
+      "figure": "Fig. 9"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear lateral link (upper), including disconnecting its ball joint from the rear knuckle and replacing the ball joint dust boot. Done when replacing the link or its boot. Check rear wheel alignment afterward.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side), moved away from the harnesses"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, for disconnecting the rear lateral link (upper) ball joint)",
+      "SST 49 H028 301 (dust boot installer)",
+      "Grease (to fill new dust boot)"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and move it away from the harnesses.",
+      "Disconnect the rear lateral link (upper) ball joint using SST 49 T028 3A0. If the rear knuckle bushing comes off with the ball joint, replace the rear knuckle.",
+      "Remove the rear lateral link (upper).",
+      "Remove the dust boot.",
+      "Dust boot installation: wipe the grease off the ball joint stud, fill the inside of a NEW dust boot with grease, press the boot onto the ball joint with SST 49 H028 301, then wipe off excess grease.",
+      "Install in the reverse order of removal. Use a new nut where marked R. Tighten the fasteners to the Fig. 9 torques: 75.5-102.0 N·m and 109-135 N·m.",
+      "Reinstall the ABS wheel-speed sensor.",
+      "Inspect the rear wheel alignment."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) and move it clear of the harnesses before starting. If the harness is pulled by mistake it can open-circuit."
+     ],
+     "notes": "The dust boot is replaced with a new one (marked R) and packed with grease. The nut marked R in Fig. 9 is one-time use. If the rear knuckle bushing comes out while separating the ball joint, replace the knuckle. Wheel alignment must be checked after installation."
+    },
+    "hash": "291a0a5bb272f65d"
+   }
+  }
+ },
+ {
+  "slug": "rear-lateral-link-upper-inspection",
+  "title": "Rear Lateral Link (Upper) Inspection",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 6,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Lateral Link (Upper) Inspection",
+    "pageStart": 12,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear lateral link (upper) from the vehicle. (See REAR LATERAL LINK (UPPER) REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the link for bending or damage. If there is any malfunction, replace the link.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for looseness. If there is any malfunction, replace the ball joint.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Rear lateral link (upper) ball joint rotational torque",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4-2.8 N.m {5-28 kgf.cm, 4-24 in.lbf}",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the rear lateral link (upper). (See REAR LATERAL LINK (UPPER) REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Lateral Link (Upper) Removal/Installation",
+      "slug": "rear-lateral-link-upper-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "REAR LATERAL LINK (UPPER) INSPECTION",
+      "nm": "4-2.8",
+      "kgf": "5-28 kgf.cm",
+      "inlbf": "4-24 in.lbf",
+      "nmMin": 2.8,
+      "nmMax": 4,
+      "source": "text",
+      "page": 12
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the rear lateral link (upper) after removal from the vehicle: check the link body for bending or damage, check the ball joint for looseness, and measure the ball-joint rotational torque to decide whether the link must be replaced.",
+     "removeFirst": [
+      "Rear lateral link (upper) (see REAR LATERAL LINK (UPPER) REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench (to engage ball-joint stud)",
+      "Low-range torque wrench (in·lbf / kgf·cm scale) for rotational torque measurement"
+     ],
+     "steps": [
+      "Remove the rear lateral link (upper) from the vehicle.",
+      "Inspect the link for bending or damage; replace the link if any is found.",
+      "Inspect the ball joint for looseness; replace the ball joint if any is found.",
+      "Rotate the ball joint 5 times to settle it.",
+      "Measure ball-joint rotational torque with an Allen wrench in the stud and a torque wrench (Fig. 12). Spec: 0.4-2.8 N·m {5-28 kgf·cm, 4-24 in·lbf}.",
+      "If rotational torque is out of spec, replace the rear lateral link (upper)."
+     ],
+     "cautions": [],
+     "notes": "The 0.4-2.8 N·m {5-28 kgf·cm, 4-24 in·lbf} value is a ball-joint rotational (turning) torque measurement spec, not a fastener tightening torque. Out-of-spec rotational torque means replacing the whole upper lateral link. Check rear wheel alignment after the link is reinstalled, per the removal/installation procedure."
+    },
+    "hash": "0a70a857147d1bfd"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Lateral Link (Upper) Inspection",
+    "pageStart": 12,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear lateral link (upper) from the vehicle. (See REAR LATERAL LINK (UPPER) REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the link for bending or damage. If there is any malfunction, replace the link.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for looseness. If there is any malfunction, replace the ball joint.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Rear lateral link (upper) ball joint rotational torque",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4-2.8 N.m {5-28 kgf.cm, 4-24 in.lbf}",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the rear lateral link (upper). (See REAR LATERAL LINK (UPPER) REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Lateral Link (Upper) Removal/Installation",
+      "slug": "rear-lateral-link-upper-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "REAR LATERAL LINK (UPPER) INSPECTION",
+      "nm": "4-2.8",
+      "kgf": "5-28 kgf.cm",
+      "inlbf": "4-24 in.lbf",
+      "nmMin": 2.8,
+      "nmMax": 4,
+      "source": "text",
+      "page": 12
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the rear lateral link (upper) after removal from the vehicle: check the link body for bending or damage, check the ball joint for looseness, and measure the ball-joint rotational torque to decide whether the link must be replaced.",
+     "removeFirst": [
+      "Rear lateral link (upper) (see REAR LATERAL LINK (UPPER) REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench (to engage ball-joint stud)",
+      "Low-range torque wrench (in·lbf / kgf·cm scale) for rotational torque measurement"
+     ],
+     "steps": [
+      "Remove the rear lateral link (upper) from the vehicle.",
+      "Inspect the link for bending or damage; replace the link if any is found.",
+      "Inspect the ball joint for looseness; replace the ball joint if any is found.",
+      "Rotate the ball joint 5 times to settle it.",
+      "Measure ball-joint rotational torque with an Allen wrench in the stud and a torque wrench (Fig. 12). Spec: 0.4-2.8 N·m {5-28 kgf·cm, 4-24 in·lbf}.",
+      "If rotational torque is out of spec, replace the rear lateral link (upper)."
+     ],
+     "cautions": [],
+     "notes": "The 0.4-2.8 N·m {5-28 kgf·cm, 4-24 in·lbf} value is a ball-joint rotational (turning) torque measurement spec, not a fastener tightening torque. Out-of-spec rotational torque means replacing the whole upper lateral link. Check rear wheel alignment after the link is reinstalled, per the removal/installation procedure."
+    },
+    "hash": "0a70a857147d1bfd"
+   }
+  }
+ },
+ {
+  "slug": "rear-lateral-link-lower-removal-installation",
+  "title": "Rear Lateral Link (Lower) Removal/Installation",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 7,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Lateral Link (Lower) Removal/Installation",
+    "pageStart": 13,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 13 .",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Identifying Rear Lateral Link (Lower) Components (With Torque Specifications)",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "REAR LATERAL LINK (LOWER) BALL JOINT REMOVAL NOTE",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using the SST , disconnect the ball joint.",
+      "page": 14
+     },
+     {
+      "kind": "note",
+      "text": "• When removing the rear lateral link (lower) ball joint, the rear knuckle bushing may also come off. If it comes off, replace the rear knuckle.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Disconnecting Ball Joint Using SST",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "DUST BOOT INSTALLATION NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wipe the grease off the ball joint stud.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Fill the inside of the new dust boot with grease.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Using the SST , install the dust boot to the ball joint.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Wipe off the excess grease.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Installing Dust Boot To Ball Joint Using SST",
+      "page": 16
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Identifying Rear Lateral Link (Lower) Components (With Torque Specifications)",
+      "page": 14
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Disconnecting Ball Joint Using SST",
+      "page": 15
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Installing Dust Boot To Ball Joint Using SST",
+      "page": 16
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear lateral link (lower) inner mounting nut (crossmember side)",
+      "nm": "117.7–137.3",
+      "kgf": "12.01–14.00 kgf·m",
+      "ftlbf": "86.9–101.2 ft·lbf",
+      "nmMin": 117.7,
+      "nmMax": 117.7,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Rear lateral link (lower) ball joint nut at rear knuckle (marked R, replace)",
+      "nm": "109–135",
+      "kgf": "11.12–13.76 kgf·m",
+      "ftlbf": "80.40–99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Stabilizer control link lower nut (callout 1)",
+      "nm": "43.1–60.8",
+      "kgf": "4.40–6.19 kgf·m",
+      "ftlbf": "31.8–44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 13"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear lateral link (lower), including its ball joint and dust boot, on the NC MX-5. Needed for link or ball joint replacement, dust boot replacement, or link inspection. Rear wheel alignment must be checked afterward.",
+     "removeFirst": [
+      "Rear wheel (implied for access; not listed in the excerpt)"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, for disconnecting the ball joint from the rear knuckle)",
+      "SST 49 H028 301 (dust boot installer)"
+     ],
+     "steps": [
+      "Remove the stabilizer control link lower nut (callout 1) and disconnect the stabilizer control link from the lateral link.",
+      "Remove the ball joint nut and disconnect the rear lateral link (lower) ball joint from the rear knuckle using SST 49 T028 3A0. If the rear knuckle bushing comes out with the ball joint, replace the rear knuckle.",
+      "Remove the inner mounting bolt, washer and nut at the crossmember. Remove the rear lateral link (lower). Note the orientation: link ends A and B match points A and B on the vehicle.",
+      "If replacing the dust boot, remove the old boot.",
+      "Dust boot installation: wipe the old grease off the ball joint stud. Fill the inside of a new dust boot with grease. Press the boot onto the ball joint with SST 49 H028 301. Wipe off the excess grease.",
+      "Install in the reverse order of removal. Use a new ball joint nut and tighten it to 109–135 N·m. Tighten the inner mounting nut to 117.7–137.3 N·m and the stabilizer control link lower nut to 43.1–60.8 N·m.",
+      "Inspect the rear wheel alignment (see REAR WHEEL ALIGNMENT)."
+     ],
+     "cautions": [
+      "If the rear knuckle bushing comes off with the ball joint during removal, replace the rear knuckle.",
+      "The ball joint nut and the dust boot are marked 'R': replace them with new parts. Do not reuse them."
+     ],
+     "notes": "Install the link with ends A and B matching their marks on the vehicle. Pack the new dust boot with grease before fitting it. A wheel alignment check is required after installation."
+    },
+    "hash": "a5aead51f8c9944e"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Lateral Link (Lower) Removal/Installation",
+    "pageStart": 13,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 13 .",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Identifying Rear Lateral Link (Lower) Components (With Torque Specifications)",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "REAR LATERAL LINK (LOWER) BALL JOINT REMOVAL NOTE",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using the SST , disconnect the ball joint.",
+      "page": 14
+     },
+     {
+      "kind": "note",
+      "text": "• When removing the rear lateral link (lower) ball joint, the rear knuckle bushing may also come off. If it comes off, replace the rear knuckle.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Disconnecting Ball Joint Using SST",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "DUST BOOT INSTALLATION NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wipe the grease off the ball joint stud.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Fill the inside of the new dust boot with grease.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Using the SST , install the dust boot to the ball joint.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Wipe off the excess grease.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Installing Dust Boot To Ball Joint Using SST",
+      "page": 16
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Identifying Rear Lateral Link (Lower) Components (With Torque Specifications)",
+      "page": 14
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Disconnecting Ball Joint Using SST",
+      "page": 15
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Installing Dust Boot To Ball Joint Using SST",
+      "page": 16
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear lateral link (lower) inner mounting nut (crossmember side)",
+      "nm": "117.7–137.3",
+      "kgf": "12.01–14.00 kgf·m",
+      "ftlbf": "86.9–101.2 ft·lbf",
+      "nmMin": 117.7,
+      "nmMax": 117.7,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Rear lateral link (lower) ball joint nut at rear knuckle (marked R, replace)",
+      "nm": "109–135",
+      "kgf": "11.12–13.76 kgf·m",
+      "ftlbf": "80.40–99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Stabilizer control link lower nut (callout 1)",
+      "nm": "43.1–60.8",
+      "kgf": "4.40–6.19 kgf·m",
+      "ftlbf": "31.8–44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 13"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear lateral link (lower), including its ball joint and dust boot, on the NC MX-5. Needed for link or ball joint replacement, dust boot replacement, or link inspection. Rear wheel alignment must be checked afterward.",
+     "removeFirst": [
+      "Rear wheel (implied for access; not listed in the excerpt)"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, for disconnecting the ball joint from the rear knuckle)",
+      "SST 49 H028 301 (dust boot installer)"
+     ],
+     "steps": [
+      "Remove the stabilizer control link lower nut (callout 1) and disconnect the stabilizer control link from the lateral link.",
+      "Remove the ball joint nut and disconnect the rear lateral link (lower) ball joint from the rear knuckle using SST 49 T028 3A0. If the rear knuckle bushing comes out with the ball joint, replace the rear knuckle.",
+      "Remove the inner mounting bolt, washer and nut at the crossmember. Remove the rear lateral link (lower). Note the orientation: link ends A and B match points A and B on the vehicle.",
+      "If replacing the dust boot, remove the old boot.",
+      "Dust boot installation: wipe the old grease off the ball joint stud. Fill the inside of a new dust boot with grease. Press the boot onto the ball joint with SST 49 H028 301. Wipe off the excess grease.",
+      "Install in the reverse order of removal. Use a new ball joint nut and tighten it to 109–135 N·m. Tighten the inner mounting nut to 117.7–137.3 N·m and the stabilizer control link lower nut to 43.1–60.8 N·m.",
+      "Inspect the rear wheel alignment (see REAR WHEEL ALIGNMENT)."
+     ],
+     "cautions": [
+      "If the rear knuckle bushing comes off with the ball joint during removal, replace the rear knuckle.",
+      "The ball joint nut and the dust boot are marked 'R': replace them with new parts. Do not reuse them."
+     ],
+     "notes": "Install the link with ends A and B matching their marks on the vehicle. Pack the new dust boot with grease before fitting it. A wheel alignment check is required after installation."
+    },
+    "hash": "a5aead51f8c9944e"
+   }
+  }
+ },
+ {
+  "slug": "rear-lateral-link-lower-inspection",
+  "title": "Rear Lateral Link (Lower) Inspection",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 8,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Lateral Link (Lower) Inspection",
+    "pageStart": 16,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear lateral link (lower) from the vehicle. (See REAR LATERAL LINK (LOWER) REMOVAL/INSTALLATION .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the link for bending or damage. If there is any malfunction, replace the link.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for looseness. If there is any malfunction, replace the ball joint.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Rear lateral link (lower) ball joint rotational torque",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4-2.8 N.m {5-28 kgf.cm, 4-24 in.lbf}",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the rear lateral link (lower). (See REAR LATERAL LINK (LOWER) REMOVAL/INSTALLATION .)",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 16",
+      "caption": "Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 17
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Lateral Link (Lower) Removal/Installation",
+      "slug": "rear-lateral-link-lower-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "REAR LATERAL LINK (LOWER) INSPECTION",
+      "nm": "4-2.8",
+      "kgf": "5-28 kgf.cm",
+      "inlbf": "4-24 in.lbf",
+      "nmMin": 2.8,
+      "nmMax": 4,
+      "source": "text",
+      "page": 16
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the rear lateral link (lower): check the link for bending or damage and the ball joint for looseness and correct rotational torque. Do this when diagnosing rear suspension noise, looseness, or alignment problems, or after impact damage.",
+     "removeFirst": [
+      "Rear lateral link (lower) (see REAR LATERAL LINK (LOWER) REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench and torque wrench (low-range, in·lbf/N·m) for ball-joint rotational torque"
+     ],
+     "steps": [
+      "Remove the rear lateral link (lower) from the vehicle.",
+      "Inspect the link for bending or damage. Replace the link if any is found.",
+      "Check the ball joint for looseness. Replace the ball joint if any is found.",
+      "Rotate the ball joint 5 times to seat it.",
+      "Measure ball-joint rotational torque with an Allen wrench and torque wrench (Fig. 16). Spec: 0.4-2.8 N·m {5-28 kgf·cm, 4-24 in·lbf}.",
+      "If the reading is out of spec, replace the rear lateral link (lower)."
+     ],
+     "cautions": [],
+     "notes": "The 0.4-2.8 N·m figure is a ball-joint rotational (turning) torque spec, not a fastener tightening torque. After reinstalling the link, follow the removal/installation procedure, including the rear wheel alignment check."
+    },
+    "hash": "6a3ea4c23ce5cc07"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Lateral Link (Lower) Inspection",
+    "pageStart": 16,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear lateral link (lower) from the vehicle. (See REAR LATERAL LINK (LOWER) REMOVAL/INSTALLATION .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the link for bending or damage. If there is any malfunction, replace the link.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for looseness. If there is any malfunction, replace the ball joint.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Rear lateral link (lower) ball joint rotational torque",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4-2.8 N.m {5-28 kgf.cm, 4-24 in.lbf}",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the rear lateral link (lower). (See REAR LATERAL LINK (LOWER) REMOVAL/INSTALLATION .)",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 16",
+      "caption": "Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 17
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Lateral Link (Lower) Removal/Installation",
+      "slug": "rear-lateral-link-lower-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "REAR LATERAL LINK (LOWER) INSPECTION",
+      "nm": "4-2.8",
+      "kgf": "5-28 kgf.cm",
+      "inlbf": "4-24 in.lbf",
+      "nmMin": 2.8,
+      "nmMax": 4,
+      "source": "text",
+      "page": 16
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the rear lateral link (lower): check the link for bending or damage and the ball joint for looseness and correct rotational torque. Do this when diagnosing rear suspension noise, looseness, or alignment problems, or after impact damage.",
+     "removeFirst": [
+      "Rear lateral link (lower) (see REAR LATERAL LINK (LOWER) REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench and torque wrench (low-range, in·lbf/N·m) for ball-joint rotational torque"
+     ],
+     "steps": [
+      "Remove the rear lateral link (lower) from the vehicle.",
+      "Inspect the link for bending or damage. Replace the link if any is found.",
+      "Check the ball joint for looseness. Replace the ball joint if any is found.",
+      "Rotate the ball joint 5 times to seat it.",
+      "Measure ball-joint rotational torque with an Allen wrench and torque wrench (Fig. 16). Spec: 0.4-2.8 N·m {5-28 kgf·cm, 4-24 in·lbf}.",
+      "If the reading is out of spec, replace the rear lateral link (lower)."
+     ],
+     "cautions": [],
+     "notes": "The 0.4-2.8 N·m figure is a ball-joint rotational (turning) torque spec, not a fastener tightening torque. After reinstalling the link, follow the removal/installation procedure, including the rear wheel alignment check."
+    },
+    "hash": "6a3ea4c23ce5cc07"
+   }
+  }
+ },
+ {
+  "slug": "toe-control-link-removal-installation",
+  "title": "Toe Control Link Removal/Installation",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 9,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Toe Control Link Removal/Installation",
+    "pageStart": 17,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 17 .",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Identifying Toe Control Link (With Torque Specifications)",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "DUST BOOT INSTALLATION NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wipe the grease off the ball joint stud.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Fill the inside of the new dust boot with grease.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Using the SST , install the dust boot to the ball joint.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Wipe off the excess grease.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Installing Dust Boot To Ball Joint Using SST",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "TOE CONTROL LINK BALL JOINT INSTALLATION NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the toe control link ball joint so that the ball joint stud projection is within -2-4 mm {-0.08-0.15 in}.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Installing Toe Control Link Ball Joint",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Identifying Toe Control Link (With Torque Specifications)",
+      "page": 18
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Installing Dust Boot To Ball Joint Using SST",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Installing Toe Control Link Ball Joint",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Toe control link inner mounting nut (with washer, at crossmember)",
+      "nm": "70.0-95.0",
+      "kgf": "7.14-9.68 kgf·m",
+      "ftlbf": "51.7-70.03 ft·lbf",
+      "nmMin": 70,
+      "nmMax": 95,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 17"
+     },
+     {
+      "fastener": "Toe control link ball joint nut (at knuckle)",
+      "nm": "31.3-42.1",
+      "kgf": "3.20-42.9 kgf·m (as printed; likely misprint of 4.29)",
+      "ftlbf": "23.1-31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 42.1,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 17"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the rear toe control link, including its ball joint and dust boot. Do this when replacing a bent or damaged link, a loose or out-of-spec ball joint, or a torn dust boot. A rear wheel alignment check is required afterward.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 T028 302 (dust boot installer)"
+     ],
+     "steps": [
+      "Remove in the order shown in Fig. 17: (1) toe control link ball joint (nut at the knuckle), (2) toe control link (inner bolt and nut with washer at the crossmember), (3) dust boot.",
+      "Install in the reverse order of removal.",
+      "Dust boot: wipe the old grease off the ball joint stud. Fill the inside of a NEW dust boot with grease. Press the boot onto the ball joint with SST 49 T028 302, then wipe off the excess grease.",
+      "Ball joint: install the toe control link ball joint so the ball joint stud projection is within -2 to 4 mm {-0.08 to 0.15 in} (Fig. 19).",
+      "Tighten the ball joint nut to 31.3-42.1 N·m.",
+      "Tighten the inner toe control link mounting nut to 70.0-95.0 N·m.",
+      "Inspect and adjust the rear wheel alignment (see REAR WHEEL ALIGNMENT)."
+     ],
+     "cautions": [
+      "The dust boot is marked R (replace). Always install a new boot packed with grease; do not reuse the old one.",
+      "The toe control link sets rear toe, so the rear wheel alignment must be checked after installation."
+     ],
+     "notes": "Assignment of the two Fig. 17 torque values comes from the callout positions. The 70.0-95.0 N·m value is the nut and washer on the inner bolt at the crossmember. The 31.3-42.1 N·m value is the nut on the ball joint stud at the knuckle. Fig. 17 prints the kgf·m range for the ball joint nut as '3.20-42.9', which is likely a misprint of 4.29; it is recorded here as printed."
+    },
+    "hash": "c2a1b536d84cc16d"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Toe Control Link Removal/Installation",
+    "pageStart": 17,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 17 .",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Identifying Toe Control Link (With Torque Specifications)",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "DUST BOOT INSTALLATION NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wipe the grease off the ball joint stud.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Fill the inside of the new dust boot with grease.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Using the SST , install the dust boot to the ball joint.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Wipe off the excess grease.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Installing Dust Boot To Ball Joint Using SST",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "TOE CONTROL LINK BALL JOINT INSTALLATION NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the toe control link ball joint so that the ball joint stud projection is within -2-4 mm {-0.08-0.15 in}.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: View Of Toe Control Link Ball Joint",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Identifying Toe Control Link (With Torque Specifications)",
+      "page": 18
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Installing Dust Boot To Ball Joint Using SST",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "View Of Toe Control Link Ball Joint",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Toe control link crossmember-side (inner bushing) bolt nut",
+      "nm": "70.0-95.0",
+      "kgf": "7.14-9.68 kgf·m",
+      "ftlbf": "51.7-70.03 ft·lbf",
+      "nmMin": 70,
+      "nmMax": 95,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 17"
+     },
+     {
+      "fastener": "Toe control link ball joint clamp (pinch) bolt nut at knuckle (kgf value printed as '3.20-42.9', apparent misprint)",
+      "nm": "31.3-42.1",
+      "kgf": "3.20-42.9 kgf·m",
+      "ftlbf": "23.1-31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 42.1,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 17"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the rear toe control link, including replacement of the ball joint dust boot. Use it when the link, ball joint or boot is damaged, or when the link must come off for inspection. Rear wheel alignment must be checked afterwards.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 T028 302 (dust boot installer)"
+     ],
+     "steps": [
+      "Disconnect the toe control link ball joint (1) from the knuckle by removing the clamp bolt and nut that hold the ball stud in the knuckle.",
+      "Remove the bolt and nut (with washer) at the crossmember-side bushing and remove the toe control link (2).",
+      "If replacing the dust boot, remove the dust boot (3) from the ball joint.",
+      "Dust boot installation: wipe the grease off the ball joint stud. Fill the inside of a NEW dust boot with grease. Press it onto the ball joint with SST 49 T028 302, then wipe off the excess grease.",
+      "Install in the reverse order of removal.",
+      "Toe control link ball joint installation: seat the ball stud in the knuckle so the stud projection is within -2 to 4 mm {-0.08 to 0.15 in} (Fig. 19). Then tighten the clamp bolt nut to 31.3-42.1 N·m.",
+      "Tighten the crossmember-side link bolt nut to 70.0-95.0 N·m {7.14-9.68 kgf·m, 51.7-70.03 ft·lbf}.",
+      "Inspect the rear wheel alignment (see REAR WHEEL ALIGNMENT)."
+     ],
+     "cautions": [
+      "The dust boot is a one-time-use part (marked R). Always install a new, grease-filled boot."
+     ],
+     "notes": "The manual gives no separate removal steps beyond the figure order (ball joint, link, dust boot). Removing the rear wheel and supporting the vehicle are implied but not stated. Fastener names for the torque values are inferred from their positions in Fig. 17. Rear wheel alignment must be checked after installation."
+    },
+    "hash": "616a91a211250b0c"
+   }
+  }
+ },
+ {
+  "slug": "toe-control-link-inspection",
+  "title": "Toe Control Link Inspection",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 10,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Toe Control Link Inspection",
+    "pageStart": 20,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the toe control link from the vehicle. (See TOE CONTROL LINK REMOVAL/INSTALLATION .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the lateral link for bending or damage. If there is any malfunction, replace the lateral link.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for looseness. If there is any malfunction, replace the ball joint.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the SST to the ball stud, and measure the ball joint rotational torque using a pull scale.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Toe control link ball joint rotational torque 0.3-2.2 N.m {4-22 kgf.cm, 3-19 in.lbf}",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Pull scale reading: 3-22 N {0.3-2.2 kgf, 0.7-4.9 lbf}",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the toe control link. (See TOE CONTROL LINK REMOVAL/INSTALLATION .)",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Measuring Ball Joint Rotational Torque Using Pull Scale",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Measuring Ball Joint Rotational Torque Using Pull Scale",
+      "page": 21
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Toe Control Link Removal/Installation",
+      "slug": "toe-control-link-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Toe control link ball joint rotational torque",
+      "nm": "0.3-2.2",
+      "kgf": "4-22 kgf.cm",
+      "inlbf": "3-19 in.lbf",
+      "nmMin": 0.3,
+      "nmMax": 2.2,
+      "source": "text",
+      "page": 20
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the rear toe control link: check the link body for bending or damage, check the ball joint for looseness, and measure ball joint rotational torque with a pull scale to decide whether the link must be replaced.",
+     "removeFirst": [
+      "Toe control link (see TOE CONTROL LINK REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "SST 49 0180 510B (ball joint rotational torque attachment, used with pull scale)",
+      "Pull scale"
+     ],
+     "steps": [
+      "Remove the toe control link from the vehicle (see TOE CONTROL LINK REMOVAL/INSTALLATION).",
+      "Inspect the link for bending or damage; replace if faulty. The manual says 'lateral link' here, which is likely a carry-over wording error.",
+      "Inspect the ball joint for looseness; replace the ball joint if faulty.",
+      "Rotate the ball joint 5 times to settle it.",
+      "Install SST 49 0180 510B on the ball stud and pull with a pull scale to measure rotational torque. Spec: 0.3-2.2 N·m {4-22 kgf·cm, 3-19 in·lbf}. Pull scale reading: 3-22 N {0.3-2.2 kgf, 0.7-4.9 lbf}.",
+      "If the reading is out of specification, replace the toe control link (see TOE CONTROL LINK REMOVAL/INSTALLATION)."
+     ],
+     "cautions": [],
+     "notes": "The rotational torque value is a measurement spec, not a fastener tightening torque. Fig. 19 (ball joint installation, -2 to -4 mm) belongs to the preceding procedure. Fig. 20 shows the SST and pull scale setup. After reinstalling the link, check rear wheel alignment as required by the removal/installation procedure."
+    },
+    "hash": "d97f0e7ce94ea8ff"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Toe Control Link Inspection",
+    "pageStart": 20,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the toe control link from the vehicle. (See TOE CONTROL LINK REMOVAL/INSTALLATION .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the lateral link for bending or damage. If there is any malfunction, replace the lateral link.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for looseness. If there is any malfunction, replace the ball joint.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the SST to the ball stud, and measure the ball joint rotational torque using a pull scale.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Toe control link ball joint rotational torque 0.3-2.2 N.m {4-22 kgf.cm, 3-19 in.lbf}",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Pull scale reading: 3-22 N {0.3-2.2 kgf, 0.7-4.9 lbf}",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the toe control link. (See TOE CONTROL LINK REMOVAL/INSTALLATION .)",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Measuring Ball Joint Rotational Torque Using Pull Scale",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Measuring Ball Joint Rotational Torque Using Pull Scale",
+      "page": 21
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Toe Control Link Removal/Installation",
+      "slug": "toe-control-link-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Toe control link ball joint rotational torque",
+      "nm": "0.3-2.2",
+      "kgf": "4-22 kgf.cm",
+      "inlbf": "3-19 in.lbf",
+      "nmMin": 0.3,
+      "nmMax": 2.2,
+      "source": "text",
+      "page": 20
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the rear toe control link: check the link body for bending or damage, check the ball joint for looseness, and measure ball joint rotational torque with a pull scale to decide whether the link must be replaced.",
+     "removeFirst": [
+      "Toe control link (see TOE CONTROL LINK REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "SST 49 0180 510B (ball joint rotational torque attachment, used with pull scale)",
+      "Pull scale"
+     ],
+     "steps": [
+      "Remove the toe control link from the vehicle (see TOE CONTROL LINK REMOVAL/INSTALLATION).",
+      "Inspect the link for bending or damage; replace if faulty. The manual says 'lateral link' here, which is likely a carry-over wording error.",
+      "Inspect the ball joint for looseness; replace the ball joint if faulty.",
+      "Rotate the ball joint 5 times to settle it.",
+      "Install SST 49 0180 510B on the ball stud and pull with a pull scale to measure rotational torque. Spec: 0.3-2.2 N·m {4-22 kgf·cm, 3-19 in·lbf}. Pull scale reading: 3-22 N {0.3-2.2 kgf, 0.7-4.9 lbf}.",
+      "If the reading is out of specification, replace the toe control link (see TOE CONTROL LINK REMOVAL/INSTALLATION)."
+     ],
+     "cautions": [],
+     "notes": "The rotational torque value is a measurement spec, not a fastener tightening torque. Fig. 19 (ball joint installation, -2 to -4 mm) belongs to the preceding procedure. Fig. 20 shows the SST and pull scale setup. After reinstalling the link, check rear wheel alignment as required by the removal/installation procedure."
+    },
+    "hash": "d97f0e7ce94ea8ff"
+   }
+  }
+ },
+ {
+  "slug": "rear-trailing-link-upper-removal-installation",
+  "title": "Rear Trailing Link (Upper) Removal/Installation",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 11,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Trailing Link (Upper) Removal/Installation",
+    "pageStart": 21,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 21 .",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Identifying Rear Trailing Link (Upper) (With Torque Specifications)",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "REAR TRAILING LINK (UPPER) BALL JOINT REMOVAL NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using the SST, disconnect the ball joint.",
+      "page": 22
+     },
+     {
+      "kind": "note",
+      "text": "• When removing the rear trailing link (upper) ball joint, the rear knuckle bushing may also come off. If it comes off, replace the rear knuckle.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Disconnecting Ball Joint Using SST",
+      "page": 23
+     },
+     {
+      "kind": "heading",
+      "text": "DUST BOOT INSTALLATION NOTE",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wipe the grease off the ball joint stud.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Fill the inside of the new dust boot with grease.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Using the SST, install the dust boot to the ball joint.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Wipe off the excess grease.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Installing Dust Boot To Ball Joint Using SST",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 21",
+      "caption": "Identifying Rear Trailing Link (Upper) (With Torque Specifications)",
+      "page": 22
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Disconnecting Ball Joint Using SST",
+      "page": 23
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Installing Dust Boot To Ball Joint Using SST",
+      "page": 24
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear trailing link (upper) body-side mounting bolt/nut (bracket marked A/B)",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 21"
+     },
+     {
+      "fastener": "Rear trailing link (upper) ball joint nut at rear knuckle (replace)",
+      "nm": "73.5-93.5",
+      "kgf": "7.50-9.53 kgf·m",
+      "ftlbf": "54.3-68.9 ft·lbf",
+      "nmMin": 73.5,
+      "nmMax": 93.5,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 21"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear upper trailing link, including disconnecting its ball joint from the rear knuckle and replacing the ball joint dust boot. Use it when replacing the link, the ball joint, or the dust boot. Rear wheel alignment must be checked afterward.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, to disconnect the upper trailing link ball joint from the knuckle)",
+      "SST 49 D034 201 (dust boot installer)"
+     ],
+     "steps": [
+      "Remove the rear trailing link (upper) ball joint nut at the rear knuckle, then disconnect the ball joint using SST 49 T028 3A0. If the rear knuckle bushing comes out with the ball joint, replace the rear knuckle.",
+      "Remove the body-side mounting bolt and nut, then remove the rear trailing link (upper).",
+      "Remove the dust boot from the ball joint if it is being replaced.",
+      "Dust boot installation: wipe the old grease off the ball joint stud. Fill the inside of a NEW dust boot with grease. Press the boot onto the ball joint with SST 49 D034 201, then wipe off the excess grease.",
+      "Install in the reverse order of removal. Orient the link so marks A and B on the link match A and B on the body bracket.",
+      "Tighten the body-side mounting bolt/nut to 75.5-102.0 N·m {7.70-10.40 kgf·m, 55.69-75.23 ft·lbf}.",
+      "Tighten a NEW ball joint nut at the knuckle to 73.5-93.5 N·m {7.50-9.53 kgf·m, 54.3-68.9 ft·lbf}.",
+      "Inspect the rear wheel alignment (see REAR WHEEL ALIGNMENT)."
+     ],
+     "cautions": [
+      "When the ball joint is pulled, the rear knuckle bushing may come out with it. If it does, the rear knuckle must be replaced."
+     ],
+     "notes": "The ball joint nut and the dust boot are marked 'R' in Fig. 21: replace them with new parts. The dust boot gets packed with grease on installation. A rear wheel alignment check is required after installation. The manual lists no prerequisite removals; in practice the vehicle is raised and the rear wheel removed for access."
+    },
+    "hash": "3f326e0b5210b3e5"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Trailing Link (Upper) Removal/Installation",
+    "pageStart": 21,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 21 .",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Identifying Rear Trailing Link (Upper) (With Torque Specifications)",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "REAR TRAILING LINK (UPPER) BALL JOINT REMOVAL NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using the SST, disconnect the ball joint.",
+      "page": 22
+     },
+     {
+      "kind": "note",
+      "text": "• When removing the rear trailing link (upper) ball joint, the rear knuckle bushing may also come off. If it comes off, replace the rear knuckle.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Disconnecting Ball Joint Using SST",
+      "page": 23
+     },
+     {
+      "kind": "heading",
+      "text": "DUST BOOT INSTALLATION NOTE",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wipe the grease off the ball joint stud.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Fill the inside of the new dust boot with grease.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Using the SST, install the dust boot to the ball joint.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Wipe off the excess grease.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Installing Dust Boot To Ball Joint Using SST",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 21",
+      "caption": "Identifying Rear Trailing Link (Upper) (With Torque Specifications)",
+      "page": 22
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Disconnecting Ball Joint Using SST",
+      "page": 23
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Installing Dust Boot To Ball Joint Using SST",
+      "page": 24
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear trailing link (upper) body-side mounting bolt/nut (bracket marked A/B)",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 21"
+     },
+     {
+      "fastener": "Rear trailing link (upper) ball joint nut at rear knuckle (replace)",
+      "nm": "73.5-93.5",
+      "kgf": "7.50-9.53 kgf·m",
+      "ftlbf": "54.3-68.9 ft·lbf",
+      "nmMin": 73.5,
+      "nmMax": 93.5,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 21"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear upper trailing link, including disconnecting its ball joint from the rear knuckle and replacing the ball joint dust boot. Use it when replacing the link, the ball joint, or the dust boot. Rear wheel alignment must be checked afterward.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, to disconnect the upper trailing link ball joint from the knuckle)",
+      "SST 49 D034 201 (dust boot installer)"
+     ],
+     "steps": [
+      "Remove the rear trailing link (upper) ball joint nut at the rear knuckle, then disconnect the ball joint using SST 49 T028 3A0. If the rear knuckle bushing comes out with the ball joint, replace the rear knuckle.",
+      "Remove the body-side mounting bolt and nut, then remove the rear trailing link (upper).",
+      "Remove the dust boot from the ball joint if it is being replaced.",
+      "Dust boot installation: wipe the old grease off the ball joint stud. Fill the inside of a NEW dust boot with grease. Press the boot onto the ball joint with SST 49 D034 201, then wipe off the excess grease.",
+      "Install in the reverse order of removal. Orient the link so marks A and B on the link match A and B on the body bracket.",
+      "Tighten the body-side mounting bolt/nut to 75.5-102.0 N·m {7.70-10.40 kgf·m, 55.69-75.23 ft·lbf}.",
+      "Tighten a NEW ball joint nut at the knuckle to 73.5-93.5 N·m {7.50-9.53 kgf·m, 54.3-68.9 ft·lbf}.",
+      "Inspect the rear wheel alignment (see REAR WHEEL ALIGNMENT)."
+     ],
+     "cautions": [
+      "When the ball joint is pulled, the rear knuckle bushing may come out with it. If it does, the rear knuckle must be replaced."
+     ],
+     "notes": "The ball joint nut and the dust boot are marked 'R' in Fig. 21: replace them with new parts. The dust boot gets packed with grease on installation. A rear wheel alignment check is required after installation. The manual lists no prerequisite removals; in practice the vehicle is raised and the rear wheel removed for access."
+    },
+    "hash": "3f326e0b5210b3e5"
+   }
+  }
+ },
+ {
+  "slug": "rear-trailing-link-upper-inspection",
+  "title": "Rear Trailing Link (Upper) Inspection",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 12,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Trailing Link (Upper) Inspection",
+    "pageStart": 24,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear trailing link (upper) from the vehicle. (See REAR TRAILING LINK (UPPER) REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the link or bending or damage. If there is any malfunction, replace the rear trailing link (upper).",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for looseness. If there is any malfunction, replace the ball joint.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Rear trailing link (upper) ball joint rotational torque",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4-3.3 N.m {5-33 kgf.cm, 4-29 in.lbf}",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the rear trailing link (upper). (See REAR TRAILING LINK (UPPER) REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 24",
+      "caption": "Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 25
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Trailing Link (Upper) Removal/Installation",
+      "slug": "rear-trailing-link-upper-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "REAR TRAILING LINK (UPPER) INSPECTION",
+      "nm": "4-3.3",
+      "kgf": "5-33 kgf.cm",
+      "inlbf": "4-29 in.lbf",
+      "nmMin": 3.3,
+      "nmMax": 4,
+      "source": "text",
+      "page": 24
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the removed rear trailing link (upper): visual check for bending or damage, ball joint looseness check, and a ball joint rotational (preload) torque measurement to decide whether the link must be replaced.",
+     "removeFirst": [
+      "Rear trailing link (upper) (see REAR TRAILING LINK (UPPER) REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench to fit the ball joint stud",
+      "Low-range torque wrench (in·lbf) for measuring rotational torque"
+     ],
+     "steps": [
+      "Remove the rear trailing link (upper) from the vehicle.",
+      "Inspect the link for bending or damage. Replace the rear trailing link (upper) if any is found.",
+      "Check the ball joint for looseness. Replace the ball joint if it is loose.",
+      "Rotate the ball joint stud 5 times to seat it before measuring.",
+      "Fit an Allen wrench in the stud and use a torque wrench to measure the ball joint rotational torque (Fig. 24). Spec: 0.4-3.3 N·m {5-33 kgf·cm, 4-29 in·lbf}.",
+      "If the rotational torque is out of spec, replace the rear trailing link (upper)."
+     ],
+     "cautions": [],
+     "notes": "The 0.4-3.3 N·m {5-33 kgf·cm, 4-29 in·lbf} value is the ball joint rotational (turning) torque spec, not a fastener tightening torque. This section has no tightening torques; for those, see REAR TRAILING LINK (UPPER) REMOVAL/INSTALLATION."
+    },
+    "hash": "46a851d067e5e540"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Trailing Link (Upper) Inspection",
+    "pageStart": 24,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear trailing link (upper) from the vehicle. (See REAR TRAILING LINK (UPPER) REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the link or bending or damage. If there is any malfunction, replace the rear trailing link (upper).",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for looseness. If there is any malfunction, replace the ball joint.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Rear trailing link (upper) ball joint rotational torque",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4-3.3 N.m {5-33 kgf.cm, 4-29 in.lbf}",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the rear trailing link (upper). (See REAR TRAILING LINK (UPPER) REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 24",
+      "caption": "Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 25
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Trailing Link (Upper) Removal/Installation",
+      "slug": "rear-trailing-link-upper-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "REAR TRAILING LINK (UPPER) INSPECTION",
+      "nm": "4-3.3",
+      "kgf": "5-33 kgf.cm",
+      "inlbf": "4-29 in.lbf",
+      "nmMin": 3.3,
+      "nmMax": 4,
+      "source": "text",
+      "page": 24
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the removed rear trailing link (upper): visual check for bending or damage, ball joint looseness check, and a ball joint rotational (preload) torque measurement to decide whether the link must be replaced.",
+     "removeFirst": [
+      "Rear trailing link (upper) (see REAR TRAILING LINK (UPPER) REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench to fit the ball joint stud",
+      "Low-range torque wrench (in·lbf) for measuring rotational torque"
+     ],
+     "steps": [
+      "Remove the rear trailing link (upper) from the vehicle.",
+      "Inspect the link for bending or damage. Replace the rear trailing link (upper) if any is found.",
+      "Check the ball joint for looseness. Replace the ball joint if it is loose.",
+      "Rotate the ball joint stud 5 times to seat it before measuring.",
+      "Fit an Allen wrench in the stud and use a torque wrench to measure the ball joint rotational torque (Fig. 24). Spec: 0.4-3.3 N·m {5-33 kgf·cm, 4-29 in·lbf}.",
+      "If the rotational torque is out of spec, replace the rear trailing link (upper)."
+     ],
+     "cautions": [],
+     "notes": "The 0.4-3.3 N·m {5-33 kgf·cm, 4-29 in·lbf} value is the ball joint rotational (turning) torque spec, not a fastener tightening torque. This section has no tightening torques; for those, see REAR TRAILING LINK (UPPER) REMOVAL/INSTALLATION."
+    },
+    "hash": "46a851d067e5e540"
+   }
+  }
+ },
+ {
+  "slug": "rear-trailing-link-lower-removal-installation",
+  "title": "Rear Trailing Link (Lower) Removal/Installation",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 13,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Trailing Link (Lower) Removal/Installation",
+    "pageStart": 25,
+    "pageEnd": 26,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 25 .",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Identifying Rear Trailing Link (Lower) (With Torque Specifications)",
+      "page": 26
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Identifying Rear Trailing Link (Lower) (With Torque Specifications)",
+      "page": 26
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Toe control link outer bolt (callout 1)",
+      "nm": "31.3-42.1",
+      "kgf": "3.20-42.9 kgf·m (as printed; likely misprint)",
+      "ftlbf": "23.1-31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 42.1,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Rear trailing link (lower) outer bolt",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Rear trailing link (lower) inner bolt",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear lower trailing link, which runs from the body/crossmember area forward of the wheel to the rear knuckle. Done when replacing the link or its bushings, or when it must come off for other rear suspension work. Rear wheel alignment must be checked afterward.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the toe control link outer bolt to free the toe control link from the knuckle (Fig. 25, item 1).",
+      "Remove the rear trailing link (lower) outer bolt at the knuckle (item 2).",
+      "Remove the rear trailing link (lower) inner bolt at the body end (item 3).",
+      "Remove the rear trailing link (lower) (item 4).",
+      "Install in the reverse order of removal.",
+      "Torque the rear trailing link (lower) inner and outer bolts to 75.5-102.0 N·m {7.70-10.40 kgf·m, 55.69-75.23 ft·lbf}.",
+      "Torque the toe control link outer bolt to 31.3-42.1 N·m {23.1-31.0 ft·lbf}.",
+      "Inspect the rear wheel alignment (see REAR WHEEL ALIGNMENT)."
+     ],
+     "cautions": [],
+     "notes": "The figure prints the toe control link outer bolt kgf·m value as '3.20-42.9'. The upper figure is almost certainly a misprint for 4.29 kgf·m, so use the N·m value. Rear wheel alignment inspection is required after installation."
+    },
+    "hash": "9394bbf16c92da2e"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Trailing Link (Lower) Removal/Installation",
+    "pageStart": 25,
+    "pageEnd": 26,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 25 .",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Identifying Rear Trailing Link (Lower) (With Torque Specifications)",
+      "page": 26
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Identifying Rear Trailing Link (Lower) (With Torque Specifications)",
+      "page": 26
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Toe control link outer bolt (callout 1)",
+      "nm": "31.3-42.1",
+      "kgf": "3.20-42.9 kgf·m (as printed; likely misprint)",
+      "ftlbf": "23.1-31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 42.1,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Rear trailing link (lower) outer bolt",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Rear trailing link (lower) inner bolt",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear lower trailing link, which runs from the body/crossmember area forward of the wheel to the rear knuckle. Done when replacing the link or its bushings, or when it must come off for other rear suspension work. Rear wheel alignment must be checked afterward.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the toe control link outer bolt to free the toe control link from the knuckle (Fig. 25, item 1).",
+      "Remove the rear trailing link (lower) outer bolt at the knuckle (item 2).",
+      "Remove the rear trailing link (lower) inner bolt at the body end (item 3).",
+      "Remove the rear trailing link (lower) (item 4).",
+      "Install in the reverse order of removal.",
+      "Torque the rear trailing link (lower) inner and outer bolts to 75.5-102.0 N·m {7.70-10.40 kgf·m, 55.69-75.23 ft·lbf}.",
+      "Torque the toe control link outer bolt to 31.3-42.1 N·m {23.1-31.0 ft·lbf}.",
+      "Inspect the rear wheel alignment (see REAR WHEEL ALIGNMENT)."
+     ],
+     "cautions": [],
+     "notes": "The figure prints the toe control link outer bolt kgf·m value as '3.20-42.9'. The upper figure is almost certainly a misprint for 4.29 kgf·m, so use the N·m value. Rear wheel alignment inspection is required after installation."
+    },
+    "hash": "9394bbf16c92da2e"
+   }
+  }
+ },
+ {
+  "slug": "rear-stabilizer-removal-installation",
+  "title": "Rear Stabilizer Removal/Installation",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 14,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Stabilizer Removal/Installation",
+    "pageStart": 26,
+    "pageEnd": 30,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 26.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Identifying Rear Stabilizer (With Torque Specifications)",
+      "page": 27
+     },
+     {
+      "kind": "heading",
+      "text": "REAR STABILIZER INSTALLATION NOTE",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the rear stabilizer so that the identification mark is on the right side of the vehicle.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Identifying Identification Mark",
+      "page": 28
+     },
+     {
+      "kind": "heading",
+      "text": "STABILIZER CONTROL LINK INSTALLATION NOTE",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the stabilizer control link in the proper angle as shown in Fig. 28 .",
+      "page": 28
+     },
+     {
+      "kind": "caution",
+      "text": "• Be sure to install the stabilizer control link in the proper position. If it is not installed properly, the stabilizer control link may interfere with peripheral components when driving, causing damage to each other.",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Precaution For Stabilizer Control Link (1 Of 2)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Place the vehicle on, the ground and verify that the stabilizer control link is installed in the angle shown in Fig. 29 .",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Precaution For Stabilizer Control Link (2 Of 2)",
+      "page": 30
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 26",
+      "caption": "Identifying Rear Stabilizer (With Torque Specifications)",
+      "page": 27
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Identifying Identification Mark",
+      "page": 28
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Precaution For Stabilizer Control Link (1 Of 2)",
+      "page": 29
+     },
+     {
+      "label": "Fig. 29",
+      "caption": "Precaution For Stabilizer Control Link (2 Of 2)",
+      "page": 30
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Stabilizer control link nut",
+      "nm": "43.1-60.8",
+      "kgf": "4.40-6.19 kgf·m",
+      "ftlbf": "31.8-44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 60.8,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 26"
+     },
+     {
+      "fastener": "Stabilizer bracket bolt/nut",
+      "nm": "17.6-26.5",
+      "kgf": "1.80-2.70 kgf·m",
+      "ftlbf": "13.0-19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.5,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 26"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the rear stabilizer bar, its control links, brackets and bushings, for example to replace worn bushings, a damaged bar or control links.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the stabilizer control link (1).",
+      "Remove the stabilizer bracket (2): bracket bolt/nut 17.6-26.5 N·m {1.80-2.70 kgf·m, 13.0-19.5 ft·lbf}.",
+      "Remove the bushing (3).",
+      "Remove the rear stabilizer (4).",
+      "Install in the reverse order of removal.",
+      "Apply grease to the stabilizer bushings, as indicated by the grease symbol in Fig. 26.",
+      "Install the rear stabilizer so that the identification mark (paint mark at the bar bend) is on the RIGHT side of the vehicle.",
+      "Install the stabilizer bracket and tighten to 17.6-26.5 N·m {1.80-2.70 kgf·m, 13.0-19.5 ft·lbf}.",
+      "Install the stabilizer control link at the correct angle shown in Fig. 28 ('GOOD' = link standing roughly upright between the bar end and the lower arm, not lying flat/angled). Tighten the control link nut to 43.1-60.8 N·m {4.40-6.19 kgf·m, 31.8-44.8 ft·lbf}.",
+      "Lower the vehicle onto the ground and verify that the control link sits at the angle shown in Fig. 29."
+     ],
+     "cautions": [
+      "Install the stabilizer control link in the correct position and angle. If it is installed wrong, the link can hit surrounding components while driving and damage both the link and those parts."
+     ],
+     "notes": "The identification mark on the bar goes on the right side of the vehicle. Fig. 26 shows the 43.1-60.8 N·m value at only one control link nut location; the figure does not show whether it applies to both link ends. Check the control link angle with the vehicle resting on its wheels."
+    },
+    "hash": "3f5382941c93432a"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Stabilizer Removal/Installation",
+    "pageStart": 26,
+    "pageEnd": 30,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 26.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Identifying Rear Stabilizer (With Torque Specifications)",
+      "page": 27
+     },
+     {
+      "kind": "heading",
+      "text": "REAR STABILIZER INSTALLATION NOTE",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the rear stabilizer so that the identification mark is on the right side of the vehicle.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Identifying Identification Mark",
+      "page": 28
+     },
+     {
+      "kind": "heading",
+      "text": "STABILIZER CONTROL LINK INSTALLATION NOTE",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the stabilizer control link in the proper angle as shown in Fig. 28 .",
+      "page": 28
+     },
+     {
+      "kind": "caution",
+      "text": "• Be sure to install the stabilizer control link in the proper position. If it is not installed properly, the stabilizer control link may interfere with peripheral components when driving, causing damage to each other.",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Precaution For Stabilizer Control Link (1 Of 2)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Place the vehicle on, the ground and verify that the stabilizer control link is installed in the angle shown in Fig. 29 .",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Precaution For Stabilizer Control Link (2 Of 2)",
+      "page": 30
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 26",
+      "caption": "Identifying Rear Stabilizer (With Torque Specifications)",
+      "page": 27
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Identifying Identification Mark",
+      "page": 28
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Precaution For Stabilizer Control Link (1 Of 2)",
+      "page": 29
+     },
+     {
+      "label": "Fig. 29",
+      "caption": "Precaution For Stabilizer Control Link (2 Of 2)",
+      "page": 30
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Stabilizer control link nut",
+      "nm": "43.1-60.8",
+      "kgf": "4.40-6.19 kgf·m",
+      "ftlbf": "31.8-44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 60.8,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 26"
+     },
+     {
+      "fastener": "Stabilizer bracket bolt/nut",
+      "nm": "17.6-26.5",
+      "kgf": "1.80-2.70 kgf·m",
+      "ftlbf": "13.0-19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.5,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 26"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the rear stabilizer bar, its control links, brackets and bushings, for example to replace worn bushings, a damaged bar or control links.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the stabilizer control link (1).",
+      "Remove the stabilizer bracket (2): bracket bolt/nut 17.6-26.5 N·m {1.80-2.70 kgf·m, 13.0-19.5 ft·lbf}.",
+      "Remove the bushing (3).",
+      "Remove the rear stabilizer (4).",
+      "Install in the reverse order of removal.",
+      "Apply grease to the stabilizer bushings, as indicated by the grease symbol in Fig. 26.",
+      "Install the rear stabilizer so that the identification mark (paint mark at the bar bend) is on the RIGHT side of the vehicle.",
+      "Install the stabilizer bracket and tighten to 17.6-26.5 N·m {1.80-2.70 kgf·m, 13.0-19.5 ft·lbf}.",
+      "Install the stabilizer control link at the correct angle shown in Fig. 28 ('GOOD' = link standing roughly upright between the bar end and the lower arm, not lying flat/angled). Tighten the control link nut to 43.1-60.8 N·m {4.40-6.19 kgf·m, 31.8-44.8 ft·lbf}.",
+      "Lower the vehicle onto the ground and verify that the control link sits at the angle shown in Fig. 29."
+     ],
+     "cautions": [
+      "Install the stabilizer control link in the correct position and angle. If it is installed wrong, the link can hit surrounding components while driving and damage both the link and those parts."
+     ],
+     "notes": "The identification mark on the bar goes on the right side of the vehicle. Fig. 26 shows the 43.1-60.8 N·m value at only one control link nut location; the figure does not show whether it applies to both link ends. Check the control link angle with the vehicle resting on its wheels."
+    },
+    "hash": "3f5382941c93432a"
+   }
+  }
+ },
+ {
+  "slug": "rear-stabilizer-control-link-inspection",
+  "title": "Rear Stabilizer Control Link Inspection",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 15,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Stabilizer Control Link Inspection",
+    "pageStart": 30,
+    "pageEnd": 31,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the stabilizer control link from the vehicle. (See REAR STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the link for bending or damage. If there is any malfunction, replace the link.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Rotate the ball joint 10 times, and rock the ball joint 10 times.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "Stabilizer control link ball joint rotational torque",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "23-0.47 N.m {2.35-4.79 kgf.cm, 2.04-4.15 in.lbf}",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the stabilizer control link ball joint. (See REAR STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 31
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 30",
+      "caption": "Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 31
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Stabilizer Removal/Installation",
+      "slug": "rear-stabilizer-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "REAR STABILIZER CONTROL LINK INSPECTION",
+      "nm": "23-0.47",
+      "kgf": "2.35-4.79 kgf.cm",
+      "inlbf": "2.04-4.15 in.lbf",
+      "nmMin": 0.47,
+      "nmMax": 23,
+      "source": "text",
+      "page": 30
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the rear stabilizer control link: check the link for bending or damage and measure the ball-joint rotational torque to decide whether the link must be replaced.",
+     "removeFirst": [
+      "Rear stabilizer control link (see REAR STABILIZER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench (to hold or turn the ball-joint stud)",
+      "Low-range torque wrench capable of reading about 0.2-0.5 N·m (2-4 in·lbf)"
+     ],
+     "steps": [
+      "Remove the stabilizer control link from the vehicle (see REAR STABILIZER REMOVAL/INSTALLATION).",
+      "Inspect the link for bending or damage. Replace the link if any fault is found.",
+      "Pre-condition the ball joint: rotate it 10 times, then rock it 10 times.",
+      "Measure the ball-joint rotational torque with an Allen wrench and torque wrench (Fig. 30). The spec is 0.23-0.47 N·m {2.35-4.79 kgf·cm, 2.04-4.15 in·lbf}.",
+      "If the reading is out of spec, replace the stabilizer control link (ball joint) per REAR STABILIZER REMOVAL/INSTALLATION."
+     ],
+     "cautions": [],
+     "notes": "0.23-0.47 N·m is a ball-joint rotational (turning-resistance) inspection spec, not a fastener tightening torque. Do the 10 rotations and 10 rocking movements before measuring so the reading is valid. When reinstalling, observe the correct link orientation shown in the preceding 'Precaution For Stabilizer Control Link' figures (Fig. 28/29, GOOD vs NO GOOD)."
+    },
+    "hash": "6c2e7d5d1f0ab5af"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Stabilizer Control Link Inspection",
+    "pageStart": 30,
+    "pageEnd": 31,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the stabilizer control link from the vehicle. (See REAR STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the link for bending or damage. If there is any malfunction, replace the link.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Rotate the ball joint 10 times, and rock the ball joint 10 times.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "Stabilizer control link ball joint rotational torque",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "23-0.47 N.m {2.35-4.79 kgf.cm, 2.04-4.15 in.lbf}",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the stabilizer control link ball joint. (See REAR STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 31
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 30",
+      "caption": "Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 31
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Stabilizer Removal/Installation",
+      "slug": "rear-stabilizer-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "REAR STABILIZER CONTROL LINK INSPECTION",
+      "nm": "23-0.47",
+      "kgf": "2.35-4.79 kgf.cm",
+      "inlbf": "2.04-4.15 in.lbf",
+      "nmMin": 0.47,
+      "nmMax": 23,
+      "source": "text",
+      "page": 30
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the rear stabilizer control link: check the link for bending or damage and measure the ball-joint rotational torque to decide whether the link must be replaced.",
+     "removeFirst": [
+      "Rear stabilizer control link (see REAR STABILIZER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench (to hold or turn the ball-joint stud)",
+      "Low-range torque wrench capable of reading about 0.2-0.5 N·m (2-4 in·lbf)"
+     ],
+     "steps": [
+      "Remove the stabilizer control link from the vehicle (see REAR STABILIZER REMOVAL/INSTALLATION).",
+      "Inspect the link for bending or damage. Replace the link if any fault is found.",
+      "Pre-condition the ball joint: rotate it 10 times, then rock it 10 times.",
+      "Measure the ball-joint rotational torque with an Allen wrench and torque wrench (Fig. 30). The spec is 0.23-0.47 N·m {2.35-4.79 kgf·cm, 2.04-4.15 in·lbf}.",
+      "If the reading is out of spec, replace the stabilizer control link (ball joint) per REAR STABILIZER REMOVAL/INSTALLATION."
+     ],
+     "cautions": [],
+     "notes": "0.23-0.47 N·m is a ball-joint rotational (turning-resistance) inspection spec, not a fastener tightening torque. Do the 10 rotations and 10 rocking movements before measuring so the reading is valid. When reinstalling, observe the correct link orientation shown in the preceding 'Precaution For Stabilizer Control Link' figures (Fig. 28/29, GOOD vs NO GOOD)."
+    },
+    "hash": "6c2e7d5d1f0ab5af"
+   }
+  }
+ },
+ {
+  "slug": "rear-crossmember-removal-installation",
+  "title": "Rear Crossmember Removal/Installation",
+  "group": "rear-suspension",
+  "system": "suspension-steering",
+  "order": 16,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Rear Crossmember Removal/Installation",
+    "pageStart": 31,
+    "pageEnd": 36,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before operations, remove the ABS wheel-speed sensor (axle side) and move the sensor away from the harnesses.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the exhaust pipe. (See EXHAUST SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the propeller shaft. (See PROPELLER SHAFT REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the power plant frame. (See TRANSMISSION REMOVAL/INSTALLATION [M15M-D] .) (See TRANSMISSION REMOVAL/INSTALLATION [P66M-D] .) (See AUTOMATIC TRANSMISSION REMOVAL/INSTALLATION [SJ6A-EL] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the rear drive shaft. (See REAR DRIVE SHAFT REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the rear differential. (See REAR DIFFERENTIAL REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove in the order indicated in the table.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Identifying Rear Crossmember Components (With Torque Specifications)",
+      "page": 32
+     },
+     {
+      "kind": "heading",
+      "text": "REAR AXLE COMPONENT REMOVAL NOTE",
+      "page": 32
+     },
+     {
+      "kind": "note",
+      "text": "• When removing the ball joints, the rear knuckle bushings may also come off. If they come off, replace the rear knuckle.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Support the knuckle using a jack.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using the SST , disconnect the rear trailing link (upper) ball joint.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the rear trailing link (lower) outer bolt.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Disconnecting Rear Trailing Link (Upper) Ball Joint Using SST",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Using the SST , disconnect the rear lateral link (upper) ball joint.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Disconnecting Rear Lateral Link (Upper) Ball Joint Using SST",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Using the SST , disconnect the rear lateral link (lower) ball joint.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the toe control link outer bolt.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the shock absorber lower bolt.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the rear axle component.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Disconnecting Rear Lateral Link (Lower) Ball Joint Using SST",
+      "page": 35
+     },
+     {
+      "kind": "heading",
+      "text": "REAR CROSSMEMBER COMPONENT REMOVAL NOTE",
+      "page": 35
+     },
+     {
+      "kind": "warning",
+      "text": "• Be sure that the crossmember component is securely supported by the jack. If not securely supported, the crossmember component could fall, resulting in serious injury or death, and damage to the vehicle.",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Support the rear crossmember with the jack, and remove the bolt.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Supporting Rear Crossmember With Jack",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the rear crossmember component.",
+      "page": 36
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 31",
+      "caption": "Identifying Rear Crossmember Components (With Torque Specifications)",
+      "page": 32
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Disconnecting Rear Trailing Link (Upper) Ball Joint Using SST",
+      "page": 33
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Disconnecting Rear Lateral Link (Upper) Ball Joint Using SST",
+      "page": 34
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Disconnecting Rear Lateral Link (Lower) Ball Joint Using SST",
+      "page": 35
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Supporting Rear Crossmember With Jack",
+      "page": 36
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Exhaust System Removal/Installation [LF]",
+      "slug": "exhaust-system-removal-installation"
+     },
+     {
+      "text": "Propeller Shaft Removal/Installation",
+      "slug": "propeller-shaft-removal-installation"
+     },
+     {
+      "text": "Transmission Removal/Installation [M15M-D]"
+     },
+     {
+      "text": "Transmission Removal/Installation [P66M-D]"
+     },
+     {
+      "text": "Automatic Transmission Removal/Installation [SJ6A-El]"
+     },
+     {
+      "text": "Rear Drive Shaft Removal/Installation",
+      "slug": "rear-drive-shaft-removal-installation"
+     },
+     {
+      "text": "Rear Differential Removal/Installation",
+      "slug": "rear-differential-removal-installation"
+     },
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear stabilizer bushing bracket bolts",
+      "nm": "17.6–26.5",
+      "kgf": "1.80–2.70 kgf·m",
+      "ftlbf": "13.0–19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 17.6,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Stabilizer control link nut (stabilizer end)",
+      "nm": "43.1–60.8",
+      "kgf": "4.40–6.19 kgf·m",
+      "ftlbf": "31.8–44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Stabilizer control link nut at rear lateral link (lower)",
+      "nm": "43.1–60.8",
+      "kgf": "4.40–6.19 kgf·m",
+      "ftlbf": "31.8–44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Rear crossmember component mounting nut (upper, with washer)",
+      "nm": "93.1–131.3",
+      "kgf": "9.50–13.38 kgf·m",
+      "ftlbf": "68.07–96.84 ft·lbf",
+      "nmMin": 93.1,
+      "nmMax": 93.1,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Rear crossmember component mounting nuts (left front/rear positions)",
+      "nm": "93.1–131.3",
+      "kgf": "9.50–13.38 kgf·m",
+      "ftlbf": "68.67–96.84 ft·lbf",
+      "nmMin": 93.1,
+      "nmMax": 93.1,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Stopper plate upper bolt",
+      "nm": "93.1–131.3",
+      "kgf": "9.50–13.38 kgf·m",
+      "ftlbf": "68.67–96.84 ft·lbf",
+      "nmMin": 93.1,
+      "nmMax": 93.1,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Stopper plate lower bolt",
+      "nm": "62.7–93.1",
+      "kgf": "6.40–9.49 kgf·m",
+      "ftlbf": "46.3–68.6 ft·lbf",
+      "nmMin": 62.7,
+      "nmMax": 62.7,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Parking brake cable bracket bolts",
+      "nm": "18.6–25.5",
+      "kgf": "1.90–2.60 kgf·m",
+      "ftlbf": "13.8–18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Link inner mounting bolts at crossmember (rear lateral link upper area and other link pivots; exact link assignment unclear in figure)",
+      "nm": "75.5–102.0",
+      "kgf": "7.70–10.40 kgf·m",
+      "ftlbf": "55.69–75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 75.5,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Inner mounting nut near rear lateral link (upper) (callout 8), at crossmember",
+      "nm": "117.7–137.3",
+      "kgf": "12.01–14.00 kgf·m",
+      "ftlbf": "86.9–101.2 ft·lbf",
+      "nmMin": 117.7,
+      "nmMax": 117.7,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Rear trailing link (lower) bolt (callout 7)",
+      "nm": "75.5–102.0",
+      "kgf": "7.70–10.40 kgf·m",
+      "ftlbf": "55.697–5.23 ft·lbf (as printed, likely misprint)",
+      "nmMin": 75.5,
+      "nmMax": 75.5,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Ball joint nut at rear axle component, marked R (left callout at knuckle)",
+      "nm": "73.5–93.5",
+      "kgf": "7.50–9.53 kgf·m",
+      "ftlbf": "54.3–68.9 ft·lbf",
+      "nmMin": 73.5,
+      "nmMax": 73.5,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Ball joint nut at rear axle component, marked R (right callout at knuckle)",
+      "nm": "109–135",
+      "kgf": "11.12–13.76 kgf·m",
+      "ftlbf": "80.40–99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Fastener at lower knuckle near callout E (rear lateral link (lower) ball joint area; exact identity unclear)",
+      "nm": "31.3–42.1",
+      "kgf": "3.20–4.29 kgf·m",
+      "ftlbf": "23.1–31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 31.3,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the complete rear crossmember assembly (subframe with trailing, lateral and toe control links), along with the rear stabilizer, rear axle components (knuckle/hub), parking brake cable and stopper plates. Use it for crossmember replacement or for access to subframe-mounted parts and bushings. Rear wheel alignment must be checked afterward.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side), moved away from the harnesses",
+      "Exhaust pipe (EXHAUST SYSTEM REMOVAL/INSTALLATION [LF])",
+      "Propeller shaft",
+      "Power plant frame (per TRANSMISSION REMOVAL/INSTALLATION [M15M-D] / [P66M-D] or AUTOMATIC TRANSMISSION REMOVAL/INSTALLATION [SJ6A-EL])",
+      "Rear drive shaft",
+      "Rear differential"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller)",
+      "Jack (to support the knuckle and the crossmember)"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and move it clear of the harnesses.",
+      "Remove the exhaust pipe, propeller shaft, power plant frame, rear drive shafts and rear differential.",
+      "Remove the rear stabilizer (bracket bolts and stabilizer link nuts).",
+      "Remove the rear axle component (knuckle). First support the knuckle with a jack.",
+      "Knuckle: disconnect the rear trailing link (upper) ball joint with SST 49 T028 3A0, then remove the rear trailing link (lower) outer bolt.",
+      "Knuckle: disconnect the rear lateral link (upper) ball joint and then the rear lateral link (lower) ball joint, both with SST 49 T028 3A0.",
+      "Knuckle: remove the toe control link outer bolt and the shock absorber lower bolt, then remove the rear axle component.",
+      "Remove the parking brake cable bracket bolts and the parking brake cable.",
+      "Remove the stopper plates.",
+      "Remove the rear crossmember component: support the rear crossmember securely with a jack, remove the mounting bolts/nuts, then lower the component away.",
+      "On the bench, remove the rear trailing link (upper), rear trailing link (lower), rear lateral link (upper), rear lateral link (lower) and toe control link from the rear crossmember.",
+      "Install in the reverse order of removal. Tighten all fasteners to the Fig. 31 specifications and replace the nuts marked R.",
+      "Inspect and adjust the rear wheel alignment."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) before starting. If the harness is pulled by mistake, the wiring can go open circuit.",
+      "WARNING: the crossmember component must be securely supported by the jack. If it falls, it can cause serious injury or death and damage the vehicle.",
+      "When disconnecting the ball joints, the rear knuckle bushings may also come out. If they do, replace the rear knuckle."
+     ],
+     "notes": "Nuts marked R in Fig. 31 are one-time-use; replace them. Rear wheel alignment inspection is required after installation. Several torque callouts in Fig. 31 are not tied to a legend item, so their fastener identification is approximate. Two printed values look like misprints and are recorded as printed: '68.07' (others read 68.67) and '55.697—5.23' (likely 55.69–75.23 ft·lbf)."
+    },
+    "hash": "6231ad33e786ccd1"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Rear Crossmember Removal/Installation",
+    "pageStart": 31,
+    "pageEnd": 36,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before operations, remove the ABS wheel-speed sensor (axle side) and move the sensor away from the harnesses.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the exhaust pipe. (See EXHAUST SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the propeller shaft. (See PROPELLER SHAFT REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the power plant frame. (See TRANSMISSION REMOVAL/INSTALLATION [M15M-D] .) (See TRANSMISSION REMOVAL/INSTALLATION [P66M-D] .) (See AUTOMATIC TRANSMISSION REMOVAL/INSTALLATION [SJ6A-EL] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the rear drive shaft. (See REAR DRIVE SHAFT REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the rear differential. (See REAR DIFFERENTIAL REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove in the order indicated in the table.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Inspect the rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Identifying Rear Crossmember Components (With Torque Specifications)",
+      "page": 32
+     },
+     {
+      "kind": "heading",
+      "text": "REAR AXLE COMPONENT REMOVAL NOTE",
+      "page": 32
+     },
+     {
+      "kind": "note",
+      "text": "• When removing the ball joints, the rear knuckle bushings may also come off. If they come off, replace the rear knuckle.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Support the knuckle using a jack.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using the SST , disconnect the rear trailing link (upper) ball joint.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the rear trailing link (lower) outer bolt.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Disconnecting Rear Trailing Link (Upper) Ball Joint Using SST",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Using the SST , disconnect the rear lateral link (upper) ball joint.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Disconnecting Rear Lateral Link (Upper) Ball Joint Using SST",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Using the SST , disconnect the rear lateral link (lower) ball joint.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the toe control link outer bolt.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the shock absorber lower bolt.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the rear axle component.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Disconnecting Rear Lateral Link (Lower) Ball Joint Using SST",
+      "page": 35
+     },
+     {
+      "kind": "heading",
+      "text": "REAR CROSSMEMBER COMPONENT REMOVAL NOTE",
+      "page": 35
+     },
+     {
+      "kind": "warning",
+      "text": "• Be sure that the crossmember component is securely supported by the jack. If not securely supported, the crossmember component could fall, resulting in serious injury or death, and damage to the vehicle.",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Support the rear crossmember with the jack, and remove the bolt.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Supporting Rear Crossmember With Jack",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the rear crossmember component.",
+      "page": 36
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 31",
+      "caption": "Identifying Rear Crossmember Components (With Torque Specifications)",
+      "page": 32
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Disconnecting Rear Trailing Link (Upper) Ball Joint Using SST",
+      "page": 33
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Disconnecting Rear Lateral Link (Upper) Ball Joint Using SST",
+      "page": 34
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Disconnecting Rear Lateral Link (Lower) Ball Joint Using SST",
+      "page": 35
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Supporting Rear Crossmember With Jack",
+      "page": 36
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Exhaust System Removal/Installation [LF]",
+      "slug": "exhaust-system-removal-installation"
+     },
+     {
+      "text": "Propeller Shaft Removal/Installation",
+      "slug": "propeller-shaft-removal-installation"
+     },
+     {
+      "text": "Transmission Removal/Installation [M15M-D]"
+     },
+     {
+      "text": "Transmission Removal/Installation [P66M-D]"
+     },
+     {
+      "text": "Automatic Transmission Removal/Installation [SJ6A-El]"
+     },
+     {
+      "text": "Rear Drive Shaft Removal/Installation",
+      "slug": "rear-drive-shaft-removal-installation"
+     },
+     {
+      "text": "Rear Differential Removal/Installation",
+      "slug": "rear-differential-removal-installation"
+     },
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear stabilizer bushing bracket bolts",
+      "nm": "17.6–26.5",
+      "kgf": "1.80–2.70 kgf·m",
+      "ftlbf": "13.0–19.5 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 17.6,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Stabilizer control link nut (stabilizer end)",
+      "nm": "43.1–60.8",
+      "kgf": "4.40–6.19 kgf·m",
+      "ftlbf": "31.8–44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Stabilizer control link nut at rear lateral link (lower)",
+      "nm": "43.1–60.8",
+      "kgf": "4.40–6.19 kgf·m",
+      "ftlbf": "31.8–44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Rear crossmember component mounting nut (upper, with washer)",
+      "nm": "93.1–131.3",
+      "kgf": "9.50–13.38 kgf·m",
+      "ftlbf": "68.07–96.84 ft·lbf",
+      "nmMin": 93.1,
+      "nmMax": 93.1,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Rear crossmember component mounting nuts (left front/rear positions)",
+      "nm": "93.1–131.3",
+      "kgf": "9.50–13.38 kgf·m",
+      "ftlbf": "68.67–96.84 ft·lbf",
+      "nmMin": 93.1,
+      "nmMax": 93.1,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Stopper plate upper bolt",
+      "nm": "93.1–131.3",
+      "kgf": "9.50–13.38 kgf·m",
+      "ftlbf": "68.67–96.84 ft·lbf",
+      "nmMin": 93.1,
+      "nmMax": 93.1,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Stopper plate lower bolt",
+      "nm": "62.7–93.1",
+      "kgf": "6.40–9.49 kgf·m",
+      "ftlbf": "46.3–68.6 ft·lbf",
+      "nmMin": 62.7,
+      "nmMax": 62.7,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Parking brake cable bracket bolts",
+      "nm": "18.6–25.5",
+      "kgf": "1.90–2.60 kgf·m",
+      "ftlbf": "13.8–18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Link inner mounting bolts at crossmember (rear lateral link upper area and other link pivots; exact link assignment unclear in figure)",
+      "nm": "75.5–102.0",
+      "kgf": "7.70–10.40 kgf·m",
+      "ftlbf": "55.69–75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 75.5,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Inner mounting nut near rear lateral link (upper) (callout 8), at crossmember",
+      "nm": "117.7–137.3",
+      "kgf": "12.01–14.00 kgf·m",
+      "ftlbf": "86.9–101.2 ft·lbf",
+      "nmMin": 117.7,
+      "nmMax": 117.7,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Rear trailing link (lower) bolt (callout 7)",
+      "nm": "75.5–102.0",
+      "kgf": "7.70–10.40 kgf·m",
+      "ftlbf": "55.697–5.23 ft·lbf (as printed, likely misprint)",
+      "nmMin": 75.5,
+      "nmMax": 75.5,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Ball joint nut at rear axle component, marked R (left callout at knuckle)",
+      "nm": "73.5–93.5",
+      "kgf": "7.50–9.53 kgf·m",
+      "ftlbf": "54.3–68.9 ft·lbf",
+      "nmMin": 73.5,
+      "nmMax": 73.5,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Ball joint nut at rear axle component, marked R (right callout at knuckle)",
+      "nm": "109–135",
+      "kgf": "11.12–13.76 kgf·m",
+      "ftlbf": "80.40–99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Fastener at lower knuckle near callout E (rear lateral link (lower) ball joint area; exact identity unclear)",
+      "nm": "31.3–42.1",
+      "kgf": "3.20–4.29 kgf·m",
+      "ftlbf": "23.1–31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 31.3,
+      "source": "figure",
+      "page": 32,
+      "figure": "Fig. 31"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the complete rear crossmember assembly (subframe with trailing, lateral and toe control links), along with the rear stabilizer, rear axle components (knuckle/hub), parking brake cable and stopper plates. Use it for crossmember replacement or for access to subframe-mounted parts and bushings. Rear wheel alignment must be checked afterward.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side), moved away from the harnesses",
+      "Exhaust pipe (EXHAUST SYSTEM REMOVAL/INSTALLATION [LF])",
+      "Propeller shaft",
+      "Power plant frame (per TRANSMISSION REMOVAL/INSTALLATION [M15M-D] / [P66M-D] or AUTOMATIC TRANSMISSION REMOVAL/INSTALLATION [SJ6A-EL])",
+      "Rear drive shaft",
+      "Rear differential"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller)",
+      "Jack (to support the knuckle and the crossmember)"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and move it clear of the harnesses.",
+      "Remove the exhaust pipe, propeller shaft, power plant frame, rear drive shafts and rear differential.",
+      "Remove the rear stabilizer (bracket bolts and stabilizer link nuts).",
+      "Remove the rear axle component (knuckle). First support the knuckle with a jack.",
+      "Knuckle: disconnect the rear trailing link (upper) ball joint with SST 49 T028 3A0, then remove the rear trailing link (lower) outer bolt.",
+      "Knuckle: disconnect the rear lateral link (upper) ball joint and then the rear lateral link (lower) ball joint, both with SST 49 T028 3A0.",
+      "Knuckle: remove the toe control link outer bolt and the shock absorber lower bolt, then remove the rear axle component.",
+      "Remove the parking brake cable bracket bolts and the parking brake cable.",
+      "Remove the stopper plates.",
+      "Remove the rear crossmember component: support the rear crossmember securely with a jack, remove the mounting bolts/nuts, then lower the component away.",
+      "On the bench, remove the rear trailing link (upper), rear trailing link (lower), rear lateral link (upper), rear lateral link (lower) and toe control link from the rear crossmember.",
+      "Install in the reverse order of removal. Tighten all fasteners to the Fig. 31 specifications and replace the nuts marked R.",
+      "Inspect and adjust the rear wheel alignment."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) before starting. If the harness is pulled by mistake, the wiring can go open circuit.",
+      "WARNING: the crossmember component must be securely supported by the jack. If it falls, it can cause serious injury or death and damage the vehicle.",
+      "When disconnecting the ball joints, the rear knuckle bushings may also come out. If they do, replace the rear knuckle."
+     ],
+     "notes": "Nuts marked R in Fig. 31 are one-time-use; replace them. Rear wheel alignment inspection is required after installation. Several torque callouts in Fig. 31 are not tied to a legend item, so their fastener identification is approximate. Two printed values look like misprints and are recorded as printed: '68.07' (others read 68.67) and '55.697—5.23' (likely 55.69–75.23 ft·lbf)."
+    },
+    "hash": "6231ad33e786ccd1"
+   }
+  }
+ }
+]

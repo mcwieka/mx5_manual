@@ -1,0 +1,1190 @@
+[
+ {
+  "slug": "ignition-system-location-index",
+  "title": "Ignition System Location Index [LF]",
+  "group": "ignition-system",
+  "system": "electrical",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/ignition_system",
+    "sourceYears": "2006-2007",
+    "title": "Ignition System Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Ignition System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Ignition System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the LF engine ignition system. Fig. 1 shows where the ignition coils (1) sit on top of the engine, above the spark plugs (2) in the cylinder head plug holes, viewed from the left front of the engine bay near the battery. No procedure steps; refer to the Ignition Coil Removal/Installation and spark plug procedures for service.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 = Ignition coil, 2 = Spark plug. The coils mount directly over the spark plugs, under the plug hole plate."
+    },
+    "hash": "3f6d2e638d45b99e"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/ignition_system",
+    "sourceYears": "2008-2009",
+    "title": "Ignition System Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Ignition System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Ignition System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the LF engine ignition system. Fig. 1 shows where the ignition coils (1) sit on top of the engine, above the spark plugs (2) in the cylinder head plug holes, viewed from the left front of the engine bay near the battery. No procedure steps; refer to the Ignition Coil Removal/Installation and spark plug procedures for service.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 = Ignition coil, 2 = Spark plug. The coils mount directly over the spark plugs, under the plug hole plate."
+    },
+    "hash": "3f6d2e638d45b99e"
+   }
+  }
+ },
+ {
+  "slug": "ignition-coil-removal-installation",
+  "title": "Ignition Coil Removal/Installation [LF]",
+  "group": "ignition-system",
+  "system": "electrical",
+  "order": 1,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/ignition_system",
+    "sourceYears": "2006-2007",
+    "title": "Ignition Coil Removal/Installation [LF]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Removal Order Of Ignition Coil (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Removal Order Of Ignition Coil (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Ignition coil mounting bolt",
+      "nm": "6.0-9.5",
+      "kgf": "62-96 kgf·cm",
+      "inlbf": "54-83 in·lbf",
+      "nmMin": 6,
+      "nmMax": 9.5,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the four coil-on-plug ignition coils on the LF 2.0L engine. Needed to replace a faulty coil or to get access to the spark plugs.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Plug hole plate (see PLUG HOLE PLATE REMOVAL/INSTALLATION [LF])",
+      "Front suspension tower bar (joint) (see FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the plug hole plate.",
+      "Remove the front suspension tower bar (joint).",
+      "Disconnect the ignition coil connector (1).",
+      "Remove the coil bolt and pull the ignition coil (2) straight out of the plug hole. Repeat for each cylinder as needed.",
+      "Install in the reverse order of removal. Torque the ignition coil bolts to 6.0-9.5 N·m {62-96 kgf·cm, 54-83 in·lbf}.",
+      "Reconnect the connectors, reinstall the tower bar, plug hole plate and battery cover, then reconnect the negative battery cable."
+     ],
+     "cautions": [],
+     "notes": "The coil bolts are small and the torque is low (54-83 in·lbf), so use an in·lbf torque wrench. If you are diagnosing a misfire, swap the suspect coil with one from a known-good cylinder and repeat the spark test before replacing it (see IGNITION COIL INSPECTION)."
+    },
+    "hash": "e74401e6f611043e"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/ignition_system",
+    "sourceYears": "2008-2009",
+    "title": "Ignition Coil Removal/Installation [LF]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Removal Order Of Ignition Coil (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Removal Order Of Ignition Coil (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Ignition coil mounting bolt",
+      "nm": "6.0-9.5",
+      "kgf": "62-96 kgf·cm",
+      "inlbf": "54-83 in·lbf",
+      "nmMin": 6,
+      "nmMax": 9.5,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the four coil-on-plug ignition coils on the LF 2.0L engine. Needed to replace a faulty coil or to get access to the spark plugs.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Plug hole plate (see PLUG HOLE PLATE REMOVAL/INSTALLATION [LF])",
+      "Front suspension tower bar (joint) (see FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the plug hole plate.",
+      "Remove the front suspension tower bar (joint).",
+      "Disconnect the ignition coil connector (1).",
+      "Remove the coil bolt and pull the ignition coil (2) straight out of the plug hole. Repeat for each cylinder as needed.",
+      "Install in the reverse order of removal. Torque the ignition coil bolts to 6.0-9.5 N·m {62-96 kgf·cm, 54-83 in·lbf}.",
+      "Reconnect the connectors, reinstall the tower bar, plug hole plate and battery cover, then reconnect the negative battery cable."
+     ],
+     "cautions": [],
+     "notes": "The coil bolts are small and the torque is low (54-83 in·lbf), so use an in·lbf torque wrench. If you are diagnosing a misfire, swap the suspect coil with one from a known-good cylinder and repeat the spark test before replacing it (see IGNITION COIL INSPECTION)."
+    },
+    "hash": "e74401e6f611043e"
+   }
+  }
+ },
+ {
+  "slug": "ignition-coil-inspection",
+  "title": "Ignition Coil Inspection [LF]",
+  "group": "ignition-system",
+  "system": "electrical",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/ignition_system",
+    "sourceYears": "2006-2007",
+    "title": "Ignition Coil Inspection [LF]",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "IGNITION COIL INSPECTION",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform the spark test and identify the malfunctioning cylinder.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Replace the ignition coil of the malfunctioning cylinder with that of a normal cylinder, and re-perform the spark test.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• If the spark is not normal due to a malfunctioning ignition coil, replace that ignition coil.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• It is unlikely that all four ignition coils fail to operate properly. To prevent replacing a normal component, perform the above procedure, identify the malfunctioning ignition coil, and replace it.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "IGNITION COIL WITH BUILT-IN IGNITER INSPECTION",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the ignition coil connector.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the resistance between each terminal on the ignition coil connector using an analog circuit tester.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If the measurement corresponds to the table, replace the ignition coil.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "TESTER CONNECTION POSITION",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Tester Connection Position Condition ItemPositive Negative",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "C A",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "A C0 ohm is not normal C B(Infinity ohm is normal) TerminalB C",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "A B Infinity or 0 ohm is not normal (several kilohm is B A normal)",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Ignition Coil Connector Terminals",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Ignition Coil Connector Terminals",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic check of the LF engine's coil-on-plug ignition coils (built-in igniter). A spark test with coils swapped between cylinders isolates a bad coil, then a resistance check across the coil connector terminals confirms it before replacement.",
+     "removeFirst": [],
+     "specialTools": [
+      "Analog circuit tester (ohmmeter)",
+      "Spark tester (for the spark test)"
+     ],
+     "steps": [
+      "Perform the spark test and identify the misfiring cylinder.",
+      "Swap the ignition coil from the malfunctioning cylinder with one from a normal cylinder and repeat the spark test. If the bad spark follows the coil, that ignition coil is faulty and must be replaced.",
+      "Built-in igniter check: disconnect the ignition coil connector.",
+      "Use an analog circuit tester to measure resistance between the coil connector terminals A, B and C (Fig. 3: viewed facing the connector, A left, B center, C right). Check each pair in both polarities.",
+      "C(+)/A(-), A(+)/C(-), C(+)/B(-) and B(+)/C(-) should all read infinity. A reading of 0 ohm is a fault.",
+      "A(+)/B(-) and B(+)/A(-) should read several kilohms. Infinity or 0 ohm is a fault.",
+      "If any reading matches a fault condition, replace the ignition coil."
+     ],
+     "cautions": [
+      "Do not replace coils on suspicion alone. It is unlikely that all four coils fail at once, so isolate the faulty coil by swapping and re-testing before replacing anything."
+     ],
+     "notes": "Use an analog tester for the resistance check, as the manual specifies. The igniter is built into the coil, so readings are polarity-dependent and every terminal pair must be checked both ways. Fig. 2 (coil removal order and coil bolt torque) on the same page belongs to the preceding removal/installation procedure, not to this inspection."
+    },
+    "hash": "7dcdde39bfbfdd7d"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/ignition_system",
+    "sourceYears": "2008-2009",
+    "title": "Ignition Coil Inspection [LF]",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "IGNITION COIL INSPECTION",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform the spark test and identify the malfunctioning cylinder.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Replace the ignition coil of the malfunctioning cylinder with that of a normal cylinder, and re-perform the spark test.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• If the spark is not normal due to a malfunctioning ignition coil, replace that ignition coil.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• It is unlikely that all four ignition coils fail to operate properly. To prevent replacing a normal component, perform the above procedure, identify the malfunctioning ignition coil, and replace it.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "IGNITION COIL WITH BUILT-IN IGNITER INSPECTION",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the ignition coil connector.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the resistance between each terminal on the ignition coil connector using an analog circuit tester.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If the measurement corresponds to the table, replace the ignition coil.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "TESTER CONNECTION POSITION",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Tester Connection Position Condition ItemPositive Negative",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "C A",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "A C0 ohm is not normal C B(Infinity ohm is normal) TerminalB C",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "A B Infinity or 0 ohm is not normal (several kilohm is B A normal)",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Ignition Coil Connector Terminals",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Ignition Coil Connector Terminals",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic check of the LF engine's coil-on-plug ignition coils (built-in igniter). A spark test with coils swapped between cylinders isolates a bad coil, then a resistance check across the coil connector terminals confirms it before replacement.",
+     "removeFirst": [],
+     "specialTools": [
+      "Analog circuit tester (ohmmeter)",
+      "Spark tester (for the spark test)"
+     ],
+     "steps": [
+      "Perform the spark test and identify the misfiring cylinder.",
+      "Swap the ignition coil from the malfunctioning cylinder with one from a normal cylinder and repeat the spark test. If the bad spark follows the coil, that ignition coil is faulty and must be replaced.",
+      "Built-in igniter check: disconnect the ignition coil connector.",
+      "Use an analog circuit tester to measure resistance between the coil connector terminals A, B and C (Fig. 3: viewed facing the connector, A left, B center, C right). Check each pair in both polarities.",
+      "C(+)/A(-), A(+)/C(-), C(+)/B(-) and B(+)/C(-) should all read infinity. A reading of 0 ohm is a fault.",
+      "A(+)/B(-) and B(+)/A(-) should read several kilohms. Infinity or 0 ohm is a fault.",
+      "If any reading matches a fault condition, replace the ignition coil."
+     ],
+     "cautions": [
+      "Do not replace coils on suspicion alone. It is unlikely that all four coils fail at once, so isolate the faulty coil by swapping and re-testing before replacing anything."
+     ],
+     "notes": "Use an analog tester for the resistance check, as the manual specifies. The igniter is built into the coil, so readings are polarity-dependent and every terminal pair must be checked both ways. Fig. 2 (coil removal order and coil bolt torque) on the same page belongs to the preceding removal/installation procedure, not to this inspection."
+    },
+    "hash": "7dcdde39bfbfdd7d"
+   }
+  }
+ },
+ {
+  "slug": "spark-plug-removal-installation",
+  "title": "Spark Plug Removal/Installation [LF]",
+  "group": "ignition-system",
+  "system": "electrical",
+  "order": 3,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/ignition_system",
+    "sourceYears": "2006-2007",
+    "title": "Spark Plug Removal/Installation [LF]",
+    "pageStart": 4,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• If a spark plug that is not as specified is installed, engine performance will be deteriorated. Install only the specified spark plug when replacing.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the spark plugs using a plug-wrench.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "10-14 N.m {1.1-1.4 kgf.m. 8-10 ft.lbf}",
+      "page": 5
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Spark plug",
+      "nm": "10-14",
+      "kgf": "1.1-1.4 kgf.m",
+      "ftlbf": "8-10 ft.lbf",
+      "nmMin": 10,
+      "nmMax": 14,
+      "source": "text",
+      "page": 5
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the spark plugs on the LF (2.0L) engine, done for plug replacement or inspection. Access requires removing the plug hole plate, front suspension tower bar joint and ignition coils.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Plug hole plate",
+      "Front suspension tower bar (joint)",
+      "Ignition coils"
+     ],
+     "specialTools": [
+      "Spark plug wrench"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the plug hole plate.",
+      "Remove the front suspension tower bar (joint).",
+      "Remove the ignition coils.",
+      "Remove the spark plugs using a plug wrench.",
+      "Install in the reverse order of removal; tighten spark plugs to 10-14 N·m {1.1-1.4 kgf·m, 8-10 ft·lbf}."
+     ],
+     "cautions": [
+      "Install only the specified spark plug (L3G2 18 110 or L3Y1 18 110); a non-specified plug will deteriorate engine performance."
+     ],
+     "notes": "Specified plugs: L3G2 18 110, L3Y1 18 110. Gap spec 1.25-1.35 mm {0.050-0.053 in}; check only with a wire-type gauge and do not adjust the gap. Replace the plug if the gap is out of spec (see SPARK PLUG INSPECTION [LF])."
+    },
+    "hash": "8e6df09e000f4487"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/ignition_system",
+    "sourceYears": "2008-2009",
+    "title": "Spark Plug Removal/Installation [LF]",
+    "pageStart": 4,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• If a spark plug that is not as specified is installed, engine performance will be deteriorated. Install only the specified spark plug when replacing.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the front suspension tower bar (joint). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the spark plugs using a plug-wrench.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "10-14 N.m {1.1-1.4 kgf.m. 8-10 ft.lbf}",
+      "page": 5
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Spark plug",
+      "nm": "10-14",
+      "kgf": "1.1-1.4 kgf.m",
+      "ftlbf": "8-10 ft.lbf",
+      "nmMin": 10,
+      "nmMax": 14,
+      "source": "text",
+      "page": 5
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the spark plugs on the LF (2.0L) engine, done for plug replacement or inspection. Access requires removing the plug hole plate, front suspension tower bar joint and ignition coils.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Plug hole plate",
+      "Front suspension tower bar (joint)",
+      "Ignition coils"
+     ],
+     "specialTools": [
+      "Spark plug wrench"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the plug hole plate.",
+      "Remove the front suspension tower bar (joint).",
+      "Remove the ignition coils.",
+      "Remove the spark plugs using a plug wrench.",
+      "Install in the reverse order of removal; tighten spark plugs to 10-14 N·m {1.1-1.4 kgf·m, 8-10 ft·lbf}."
+     ],
+     "cautions": [
+      "Install only the specified spark plug (L3G2 18 110 or L3Y1 18 110); a non-specified plug will deteriorate engine performance."
+     ],
+     "notes": "Specified plugs: L3G2 18 110, L3Y1 18 110. Gap spec 1.25-1.35 mm {0.050-0.053 in}; check only with a wire-type gauge and do not adjust the gap. Replace the plug if the gap is out of spec (see SPARK PLUG INSPECTION [LF])."
+    },
+    "hash": "8e6df09e000f4487"
+   }
+  }
+ },
+ {
+  "slug": "spark-plug-inspection",
+  "title": "Spark Plug Inspection [LF]",
+  "group": "ignition-system",
+  "system": "electrical",
+  "order": 4,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/ignition_system",
+    "sourceYears": "2006-2007",
+    "title": "Spark Plug Inspection [LF]",
+    "pageStart": 5,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "SPECIFICATION",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Spark plug type",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "L3G2 18 110, L3Y1 18 110",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "PLUG GAP INSPECTION",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• To avoid possible damage to the tip, do not adjust the plug gap.\n• To prevent damaging the tip, use a wire type plug gap gauge when inspecting the plug gap.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the spark plug gap using a wire type plug gap gauge.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the specification, replace the spark plug.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Spark plug gap",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "25-1.35 mm {0.050-0.053 in}",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "CLEANING",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• Carbon may adhere to the tip of the spark plug during vehicle delivery or repeated short distance driving during the winter time. If there is any malfunction such as rough idling or start difficulty due to carbon adhesion causing plug fouling, burn off the carbon by performing no-load racing of the engine.\n• When performing the no-load racing, apply the side brake and foot brake, move the shift lever to neutral (MT), or the selector lever to P position (AT) to prevent an accident and serious injury.\n• To avoid possible damage to the spark plug tip, do not use a wire brush for cleaning.",
+      "page": 5
+     },
+     {
+      "kind": "note",
+      "text": "• To avoid possible damage to the tip, use gasoline to clean the spark plugs after removing dirt.\n• If the accelerator pedal is depressed continuously for a specified time, the engine speed may decrease to the idle speed. This is due to the fuel cut control operation, which prevents overheating, and it does not indicate a malfunction.\n• Do not perform no-load racing at high engine speed continuously for 10s or more.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "If there is carbon adhering to the spark plug, perform no-load racing at 4,000 rpm for 2 min, 2 times .",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "VISUAL INSPECTION",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following items:",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If any of the following malfunction are indicated, replace the spark plug.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Insulator breakage",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Worn electrode",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Damaged gasket",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Badly burned insulator (sparking side)",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Inspecting Spark Plug",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "RESISTANCE INSPECTION",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the resistance of the spark plug using a tester as shown in Fig. 5 .",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the spark plug.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Spark plug resistance [25°C {77°F}]",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "0-7.5 kilohms",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Measuring Resistance Of Spark Plug",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Inspecting Spark Plug",
+      "page": 7
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Measuring Resistance Of Spark Plug",
+      "page": 8
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the LF engine spark plugs: confirm correct plug type, check gap with a wire gauge, burn off carbon fouling by no-load racing, visually inspect, and check plug resistance. Replace the plug if any check fails.",
+     "removeFirst": [
+      "Spark plugs (see SPARK PLUG REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Wire type plug gap gauge",
+      "Tester (ohmmeter)"
+     ],
+     "steps": [
+      "Confirm the plug type is L3G2 18 110 or L3Y1 18 110.",
+      "Measure the plug gap with a wire type plug gap gauge. Spec 1.25-1.35 mm {0.050-0.053 in}. If it exceeds spec, replace the plug. Do not adjust the gap.",
+      "Cleaning: if carbon is on the plug tip (rough idle or hard starting from fouling), burn it off with no-load racing at 4,000 rpm for 2 min, 2 times. Use gasoline to clean plugs after removing dirt. Do not use a wire brush.",
+      "Visual inspection: replace the plug if it shows insulator breakage, a worn electrode, a damaged gasket, or a badly burned insulator on the sparking side (Fig. 4).",
+      "Resistance: measure across the plug (terminal to center electrode) with a tester (Fig. 5). Spec 3.0-7.5 kilohms at 25°C {77°F}. Replace the plug if out of spec."
+     ],
+     "cautions": [
+      "Install only the specified spark plug. A non-specified plug will degrade engine performance.",
+      "Do not adjust the plug gap, and use only a wire type gap gauge, to avoid damaging the tip.",
+      "During no-load racing, apply the parking brake and foot brake and put the shift lever in neutral (MT) or the selector lever in P (AT) to prevent an accident or injury.",
+      "Do not clean plugs with a wire brush, as it can damage the tip."
+     ],
+     "notes": "Do not run no-load racing at high engine speed continuously for 10 s or more. If engine speed drops to idle while the accelerator is held, that is fuel-cut overheating protection, not a malfunction. This section has no torques; the plug torque (10-14 N·m) belongs to the removal/installation procedure."
+    },
+    "hash": "20b732de523ce043"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/ignition_system",
+    "sourceYears": "2008-2009",
+    "title": "Spark Plug Inspection [LF]",
+    "pageStart": 5,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "SPECIFICATION",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Spark plug type",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "L3G2 18 110, L3Y1 18 110",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "PLUG GAP INSPECTION",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• To avoid possible damage to the tip, do not adjust the plug gap.\n• To prevent damaging the tip, use a wire type plug gap gauge when inspecting the plug gap.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the spark plug gap using a wire type plug gap gauge.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the specification, replace the spark plug.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Spark plug gap",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "25-1.35 mm {0.050-0.053 in}",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "CLEANING",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• Carbon may adhere to the tip of the spark plug during vehicle delivery or repeated short distance driving during the winter time. If there is any malfunction such as rough idling or start difficulty due to carbon adhesion causing plug fouling, burn off the carbon by performing no-load racing of the engine.\n• When performing the no-load racing, apply the side brake and foot brake, move the shift lever to neutral (MT), or the selector lever to P position (AT) to prevent an accident and serious injury.\n• To avoid possible damage to the spark plug tip, do not use a wire brush for cleaning.",
+      "page": 5
+     },
+     {
+      "kind": "note",
+      "text": "• To avoid possible damage to the tip, use gasoline to clean the spark plugs after removing dirt.\n• If the accelerator pedal is depressed continuously for a specified time, the engine speed may decrease to the idle speed. This is due to the fuel cut control operation, which prevents overheating, and it does not indicate a malfunction.\n• Do not perform no-load racing at high engine speed continuously for 10s or more.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "If there is carbon adhering to the spark plug, perform no-load racing at 4,000 rpm for 2 min, 2 times .",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "VISUAL INSPECTION",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following items:",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If any of the following malfunction are indicated, replace the spark plug.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Insulator breakage",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Worn electrode",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Damaged gasket",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Badly burned insulator (sparking side)",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Inspecting Spark Plug",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "RESISTANCE INSPECTION",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the resistance of the spark plug using a tester as shown in Fig. 5 .",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the spark plug.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Spark plug resistance [25°C {77°F}]",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "0-7.5 kilohms",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Measuring Resistance Of Spark Plug",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Inspecting Spark Plug",
+      "page": 7
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Measuring Resistance Of Spark Plug",
+      "page": 8
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the LF engine spark plugs: confirm correct plug type, check gap with a wire gauge, burn off carbon fouling by no-load racing, visually inspect, and check plug resistance. Replace the plug if any check fails.",
+     "removeFirst": [
+      "Spark plugs (see SPARK PLUG REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Wire type plug gap gauge",
+      "Tester (ohmmeter)"
+     ],
+     "steps": [
+      "Confirm the plug type is L3G2 18 110 or L3Y1 18 110.",
+      "Measure the plug gap with a wire type plug gap gauge. Spec 1.25-1.35 mm {0.050-0.053 in}. If it exceeds spec, replace the plug. Do not adjust the gap.",
+      "Cleaning: if carbon is on the plug tip (rough idle or hard starting from fouling), burn it off with no-load racing at 4,000 rpm for 2 min, 2 times. Use gasoline to clean plugs after removing dirt. Do not use a wire brush.",
+      "Visual inspection: replace the plug if it shows insulator breakage, a worn electrode, a damaged gasket, or a badly burned insulator on the sparking side (Fig. 4).",
+      "Resistance: measure across the plug (terminal to center electrode) with a tester (Fig. 5). Spec 3.0-7.5 kilohms at 25°C {77°F}. Replace the plug if out of spec."
+     ],
+     "cautions": [
+      "Install only the specified spark plug. A non-specified plug will degrade engine performance.",
+      "Do not adjust the plug gap, and use only a wire type gap gauge, to avoid damaging the tip.",
+      "During no-load racing, apply the parking brake and foot brake and put the shift lever in neutral (MT) or the selector lever in P (AT) to prevent an accident or injury.",
+      "Do not clean plugs with a wire brush, as it can damage the tip."
+     ],
+     "notes": "Do not run no-load racing at high engine speed continuously for 10 s or more. If engine speed drops to idle while the accelerator is held, that is fuel-cut overheating protection, not a malfunction. This section has no torques; the plug torque (10-14 N·m) belongs to the removal/installation procedure."
+    },
+    "hash": "20b732de523ce043"
+   }
+  }
+ }
+]

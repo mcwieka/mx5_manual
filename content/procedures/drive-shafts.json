@@ -1,0 +1,2197 @@
+[
+ {
+  "slug": "rear-drive-shaft-location-index",
+  "title": "Rear Drive Shaft Location Index",
+  "group": "drive-shafts",
+  "system": "drivetrain",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/drive_shaft",
+    "sourceYears": "2006-2007",
+    "title": "Rear Drive Shaft Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Rear Drive Shaft Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Rear Drive Shaft Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only: Fig. 1 shows where the rear drive shafts (callout 1) sit on the rear suspension, running between the differential and each rear wheel hub. It has no procedure steps; use it to find the parts before inspection or removal.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 legend has a single callout: 1 = Rear drive shaft (left and right). Inspection is covered in the next section, REAR DRIVE SHAFT INSPECTION. No torque specifications are given in this section."
+    },
+    "hash": "2a3fa7ef3ed51397"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/drive_shafts",
+    "sourceYears": "2008-2009",
+    "title": "Rear Drive Shaft Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Rear Drive Shaft Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Rear Drive Shaft Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only: Fig. 1 shows where the rear drive shafts (callout 1) sit on the rear suspension, running between the differential and each rear wheel hub. It has no procedure steps; use it to find the parts before inspection or removal.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 legend has a single callout: 1 = Rear drive shaft (left and right). Inspection is covered in the next section, REAR DRIVE SHAFT INSPECTION. No torque specifications are given in this section."
+    },
+    "hash": "2a3fa7ef3ed51397"
+   }
+  }
+ },
+ {
+  "slug": "rear-drive-shaft-inspection",
+  "title": "Rear Drive Shaft Inspection",
+  "group": "drive-shafts",
+  "system": "drivetrain",
+  "order": 1,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/drive_shaft",
+    "sourceYears": "2006-2007",
+    "title": "Rear Drive Shaft Inspection",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the drive shaft is not twisted or damaged.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the dust boot for damage and cracks.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Move the spline and joint up and down, left and right by hand and verify that there is no roughness.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Visual and hand-feel inspection of the rear drive shafts (half shafts) for twist/damage, boot condition, and spline/joint roughness. Used to decide whether a drive shaft component needs replacement.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Check the drive shaft for twisting or other damage; replace the applicable part if any malfunction is found.",
+      "Inspect the dust boots for damage and cracks; replace the applicable part if any malfunction is found.",
+      "Move the spline and joint up/down and left/right by hand and verify there is no roughness; replace the applicable part if any malfunction is found."
+     ],
+     "cautions": [],
+     "notes": "No measured specifications are given; this is a pass/fail visual and hand check. Any defect found means replacing the applicable part."
+    },
+    "hash": "17d6732c396b447b"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/drive_shafts",
+    "sourceYears": "2008-2009",
+    "title": "Rear Drive Shaft Inspection",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the drive shaft is not twisted or damaged.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the dust boot for damage and cracks.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Move the spline and joint up and down, left and right by hand and verify that there is no roughness.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Visual and hand-feel inspection of the rear drive shafts (half shafts) for twist/damage, boot condition, and spline/joint roughness. Used to decide whether a drive shaft component needs replacement.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Check the drive shaft for twisting or other damage; replace the applicable part if any malfunction is found.",
+      "Inspect the dust boots for damage and cracks; replace the applicable part if any malfunction is found.",
+      "Move the spline and joint up/down and left/right by hand and verify there is no roughness; replace the applicable part if any malfunction is found."
+     ],
+     "cautions": [],
+     "notes": "No measured specifications are given; this is a pass/fail visual and hand check. Any defect found means replacing the applicable part."
+    },
+    "hash": "17d6732c396b447b"
+   }
+  }
+ },
+ {
+  "slug": "rear-drive-shaft-removal-installation",
+  "title": "Rear Drive Shaft Removal/Installation",
+  "group": "drive-shafts",
+  "system": "drivetrain",
+  "order": 2,
+  "status": "differs",
+  "diffKind": "text",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/drive_shaft",
+    "sourceYears": "2006-2007",
+    "title": "Rear Drive Shaft Removal/Installation",
+    "pageStart": 2,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled by mistake while servicing the vehicle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Drain the rear differential oil.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in the table.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Add rear differential oil. (See DIFFERENTIAL OIL REPLACEMENT .)",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Rear Drive Shaft (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lock the disc plate by applying the brakes.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Knocking Out Crimped Portion Of Locknut Using Chisel & Hammer",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the locknut.",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE CALIPER COMPONENT REMOVAL NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Suspend the brake caliper component using a cable or equivalent.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Suspending Brake Caliper Component",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Temporarily tighten the wheel nut to prevent the disc plate from falling off.",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DRIVE SHAFT REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Temporarily install a spare nut to the end of the rear drive shaft.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Knock the nut with copper hammer lightly and remove the rear drive shaft from the wheel hub.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Knocking Out Nut With Copper Hammer Lightly & Removing Rear Drive Shaft From",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Wheel Hub",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Separate the rear drive shaft from the wheel hub.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Insert a tire lever or equivalent between the rear differential and differential side outer ring, and then remove the rear drive shaft.",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• The sharp edges of the drive shaft can slice or puncture the oil seal. Be careful not to damage the oil seal when removing the drive shaft from the differential.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Pull the rear drive shaft to the outer side of the vehicle and disconnect it from the rear differential.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "To hold the rear knuckle component, install the rear lateral link (upper) to the rear knuckle temporarily after disconnecting the rear drive shaft.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Removing Rear Shaft",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "CLIP INSTALLATION NOTE",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Point the opening of the new drive shaft clip upward, install it to the clip groove at the end of the rear drive shaft with the installation width within the specification.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Standard 31.2",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "mm {1.23 in}",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After installing the clip, measure the outer diameter. If it exceeds the specification, reinstall the new clip.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Clip Groove End Of Rear Drive Shaft",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DRIVE SHAFT INSTALLATION NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply differential oil to the differential oil seal lip.",
+      "page": 8
+     },
+     {
+      "kind": "caution",
+      "text": "• The sharp edges of the rear drive shaft can slice or puncture the oil seal. Be careful not to damage the oil seal when installing the rear drive shaft from the rear differential.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert the rear drive shaft into the rear differential with the clip opening facing upward.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "After installation, verify that the rear drive shaft is securely held by the clip by pulling the outer ring on the differential side towards the axle.",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT INSTALLATION NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten a new locknut.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Tightening New Locknut (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Crimp the locknut, using a chisel and hammer.",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Rear Drive Shaft (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Knocking Out Crimped Portion Of Locknut Using Chisel & Hammer",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Suspending Brake Caliper Component",
+      "page": 5
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Knocking Out Nut With Copper Hammer Lightly & Removing Rear Drive Shaft From",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Removing Rear Shaft",
+      "page": 7
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Clip Groove End Of Rear Drive Shaft",
+      "page": 8
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Tightening New Locknut (With Torque Specifications)",
+      "page": 9
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Differential Oil Replacement",
+      "slug": "differential-oil-replacement"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Locknut (callout 2, replace)",
+      "nm": "235.0—275.0",
+      "kgf": "23.97—28.04 kgf·m",
+      "ftlbf": "173.4—202.8 ft·lbf",
+      "nmMin": 235,
+      "nmMax": 235,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Shock absorber bolt (lower) (callout 9)",
+      "nm": "88.0—119.0",
+      "kgf": "8.98—12.13 kgf·m",
+      "ftlbf": "65.0—87.76 ft·lbf",
+      "nmMin": 88,
+      "nmMax": 88,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "ABS wheel-speed sensor bolt (callout 1)",
+      "nm": "7.8—10.8",
+      "kgf": "80—110 kgf·cm",
+      "inlbf": "69.1—95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 7.8,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Bolt above ABS wheel-speed sensor at top of knuckle (likely sensor harness bracket; identity uncertain)",
+      "nm": "16.6—25.5",
+      "kgf": "1.90—2.60 kgf·m",
+      "ftlbf": "13.8—18.8 ft·lbf",
+      "nmMin": 16.6,
+      "nmMax": 16.6,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Nut at upper knuckle connection F (likely rear lateral link (upper) ball joint, callout 6)",
+      "nm": "73.5—93.5",
+      "kgf": "7.50—9.53 kgf·m",
+      "ftlbf": "54.3—68.9 ft·lbf",
+      "nmMin": 73.5,
+      "nmMax": 73.5,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Stabilizer control link (lower) nut (callout 7)",
+      "nm": "43.1—60.8",
+      "kgf": "4.40—6.19 kgf·m",
+      "ftlbf": "31.8—44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Ball joint nut near callouts 8/10 (likely rear lateral link (lower) ball joint, callout 8; identity uncertain)",
+      "nm": "75.5—102.0",
+      "kgf": "7.70—10.40 kgf·m",
+      "ftlbf": "55.69—75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 75.5,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Bolts at lower front of knuckle, connection C (appears to be brake caliper component mounting area; identity uncertain)",
+      "nm": "49.0—68.6",
+      "kgf": "5.00—6.99 kgf·m",
+      "ftlbf": "36.2—50.5 ft·lbf",
+      "nmMin": 49,
+      "nmMax": 49,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Nut at lower knuckle connection D (identity uncertain; possibly toe control link ball joint, callout 10)",
+      "nm": "31.3—42.1",
+      "kgf": "3.20—4.29 kgf·m",
+      "ftlbf": "23.1—31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 31.3,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Two nuts on outboard/rear side of knuckle, callout 14 area (likely link connections at the knuckle; identity uncertain)",
+      "nm": "109.0—135.0",
+      "kgf": "11.12—13.76 kgf·m",
+      "ftlbf": "80.40—99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs a rear drive shaft (half shaft) on the NC MX-5. The hub end is freed by disconnecting the rear suspension links from the knuckle, and the inboard end is pried out of the differential. Use it when replacing the shaft, its boots or joints, or a differential side oil seal.",
+     "removeFirst": [
+      "Drain rear differential oil",
+      "ABS wheel-speed sensor (axle side) – remove and secure it out of the way"
+     ],
+     "specialTools": [
+      "SST for separating the ball joints at callouts 6, 8 and 11 (ball joint separator; part number not given in excerpt)",
+      "Copper hammer",
+      "Chisel and hammer (locknut crimp)",
+      "Tire lever or equivalent (prying the shaft out of the differential)",
+      "Spare nut (to protect the shaft threads while knocking)"
+     ],
+     "steps": [
+      "Drain the rear differential oil.",
+      "Remove the ABS wheel-speed sensor and secure it so the harness cannot be pulled.",
+      "Locknut: apply the brakes to lock the disc plate. Knock the crimped portion of the locknut outward with a chisel and hammer, then remove the locknut.",
+      "Remove the parking brake cable (its retaining clip is marked replace).",
+      "Remove the brake caliper component and suspend it with a cable or equivalent; do not let it hang on the hose. Temporarily install a wheel nut to keep the disc plate from falling off.",
+      "Remove the disc plate.",
+      "Disconnect, in order: rear lateral link (upper) ball joint (SST), stabilizer control link (lower), rear lateral link (lower) ball joint (SST), shock absorber lower bolt, toe control link ball joint, rear trailing link (upper) ball joint (SST), and rear trailing link (lower) outer-side bolt.",
+      "Shaft from hub: thread a spare nut onto the end of the drive shaft. Tap the nut lightly with a copper hammer to push the shaft out of the wheel hub, then separate the shaft from the hub.",
+      "Shaft from differential: insert a tire lever between the differential and the differential-side outer ring and pry the shaft out. Pull it outward from the vehicle to disconnect it, taking care not to cut the oil seal.",
+      "Temporarily reinstall the rear lateral link (upper) to the knuckle to hold the knuckle. Remove the rear knuckle component if required.",
+      "Remove the clip from the shaft end and discard it.",
+      "Clip installation: fit a NEW clip in the groove at the shaft end with its opening pointing upward. Installed outer diameter must be 31.2 mm {1.23 in} standard; if it exceeds spec, refit a new clip.",
+      "Shaft installation: apply differential oil to the differential oil seal lip. Insert the shaft into the differential with the clip opening facing up, without damaging the seal. Pull the differential-side outer ring toward the axle to confirm the clip holds the shaft.",
+      "Install everything else in the reverse order of removal, tightening to the torques listed.",
+      "Locknut installation: tighten a NEW locknut to 235.0–275.0 N·m. Crimp it into the shaft groove with a chisel and hammer to a depth of 0.5 mm {0.02 in} or more.",
+      "Refill the rear differential oil (see DIFFERENTIAL OIL REPLACEMENT)."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it before starting; a pulled harness can open-circuit the wiring.",
+      "The drive shaft's sharp edges can slice or puncture the differential oil seal. Take care during both removal and installation."
+     ],
+     "notes": "Replace these every time (one-time use): hub locknut, drive shaft clip, and parking brake cable clip. Measure the clip outer diameter after fitting (31.2 mm standard). The locknut crimp must be 0.5 mm or more deep. Refill and check the differential oil level after installation. Suspension link and wheel alignment checks are not specified in this excerpt; check alignment if suspension links were disturbed. Several figure torques could not be tied to a fastener with certainty and are described by position in the torque list."
+    },
+    "hash": "aba28886246df12b"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/drive_shafts",
+    "sourceYears": "2008-2009",
+    "title": "Rear Drive Shaft Removal/Installation",
+    "pageStart": 2,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled by mistake while servicing the vehicle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Drain the rear differential oil.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in the table.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Add rear differential oil. (See DIFFERENTIAL OIL REPLACEMENT .)",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Rear Drive Shaft (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lock the disc plate by applying the brakes.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Knocking Out Crimped Portion Of Locknut Using Chisel & Hammer",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the locknut.",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE CALIPER COMPONENT REMOVAL NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Suspend the brake caliper component using a cable or equivalent.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Suspending Brake Caliper Component",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Temporarily tighten the wheel nut to prevent the disc plate from falling off.",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DRIVE SHAFT REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Temporarily install a spare nut to the end of the rear drive shaft.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Knock the nut with copper hammer lightly and remove the rear drive shaft from the wheel hub.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Using Hammer To Remove Rear Drive Shaft From Wheel Hub",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Separate the rear drive shaft from the wheel hub.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Insert a tire lever or equivalent between the rear differential and differential side outer ring, and then remove the rear drive shaft.",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• The sharp edges of the drive shaft can slice or puncture the oil seal. Be careful not to damage the oil seal when removing the drive shaft from the differential.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Pull the rear drive shaft to the outer side of the vehicle and disconnect it from the rear differential.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "To hold the rear knuckle component, install the rear lateral link (upper) to the rear knuckle temporarily after disconnecting the rear drive shaft.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Removing Rear Shaft",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "CLIP INSTALLATION NOTE",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Point the opening of the new drive shaft clip upward, install it to the clip groove at the end of the rear drive shaft with the installation width within the specification.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Standard 31.2",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "mm {1.23 in}",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After installing the clip, measure the outer diameter. If it exceeds the specification, reinstall the new clip.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Clip Groove End Of Rear Drive Shaft",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DRIVE SHAFT INSTALLATION NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply differential oil to the differential oil seal lip.",
+      "page": 8
+     },
+     {
+      "kind": "caution",
+      "text": "• The sharp edges of the rear drive shaft can slice or puncture the oil seal. Be careful not to damage the oil seal when installing the rear drive shaft from the rear differential.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert the rear drive shaft into the rear differential with the clip opening facing upward.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "After installation, verify that the rear drive shaft is securely held by the clip by pulling the outer ring on the differential side towards the axle.",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT INSTALLATION NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten a new locknut.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Tightening New Locknut (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Crimp the locknut, using a chisel and hammer.",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Rear Drive Shaft (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Knocking Out Crimped Portion Of Locknut Using Chisel & Hammer",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Suspending Brake Caliper Component",
+      "page": 5
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Using Hammer To Remove Rear Drive Shaft From Wheel Hub",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Removing Rear Shaft",
+      "page": 7
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Clip Groove End Of Rear Drive Shaft",
+      "page": 8
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Tightening New Locknut (With Torque Specifications)",
+      "page": 9
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Differential Oil Replacement",
+      "slug": "differential-oil-replacement"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Locknut, drive shaft/hub (callout 2, new part)",
+      "nm": "235.0—275.0",
+      "kgf": "23.97—28.04 kgf·m",
+      "ftlbf": "173.4—202.8 ft·lbf",
+      "nmMin": 235,
+      "nmMax": 235,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Shock absorber bolt (lower) (callout 9)",
+      "nm": "88.0—119.0",
+      "kgf": "8.98—12.13 kgf·m",
+      "ftlbf": "65.0—87.76 ft·lbf",
+      "nmMin": 88,
+      "nmMax": 88,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Brake caliper component mounting bolts (two, at knuckle)",
+      "nm": "109.0—135.0",
+      "kgf": "11.12—13.76 kgf·m",
+      "ftlbf": "80.40—99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "ABS wheel-speed sensor bolt (callout 1)",
+      "nm": "7.8—10.8",
+      "kgf": "80—110 kgf·cm",
+      "inlbf": "69.1—95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 7.8,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Bolt above ABS sensor at knuckle top (harness/bracket bolt; exact identity not labeled)",
+      "nm": "18.6—25.5",
+      "kgf": "1.90—2.60 kgf·m",
+      "ftlbf": "13.8—18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Upper knuckle ball joint nut at position F (likely rear lateral link (upper) ball joint, callout 6)",
+      "nm": "73.5—93.5",
+      "kgf": "7.50—9.53 kgf·m",
+      "ftlbf": "54.3—68.9 ft·lbf",
+      "nmMin": 73.5,
+      "nmMax": 73.5,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Stabilizer control link (lower) nut (callout 7)",
+      "nm": "43.1—60.8",
+      "kgf": "4.40—6.19 kgf·m",
+      "ftlbf": "31.8—44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Ball joint nut near callouts 8/10 (lower link ball joint; exact link uncertain)",
+      "nm": "75.5—102.0",
+      "kgf": "7.70—10.40 kgf·m",
+      "ftlbf": "55.69—75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 75.5,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Knuckle bolt at position C (link connection; exact link uncertain)",
+      "nm": "49.0—68.6",
+      "kgf": "5.00—6.99 kgf·m",
+      "ftlbf": "36.2—50.5 ft·lbf",
+      "nmMin": 49,
+      "nmMax": 49,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Knuckle lower nut at position D (link ball joint nut; exact link uncertain)",
+      "nm": "31.3—42.1",
+      "kgf": "3.20—4.29 kgf·m",
+      "ftlbf": "23.1—31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 31.3,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear drive shaft (half shaft) between the rear differential and the rear wheel hub. It is needed for drive shaft replacement, boot or joint work, or differential side oil seal service. The rear knuckle has to be freed from the suspension links so the shaft can come out of the hub.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove it and secure it out of the way",
+      "Drain the rear differential oil"
+     ],
+     "specialTools": [
+      "SST(s) used at the rear lateral link (upper) ball joint, rear lateral link (lower) ball joint and rear trailing link (upper) ball joint. Part numbers are not given in this excerpt.",
+      "Chisel and hammer (locknut crimp)",
+      "Copper hammer and a spare nut (to drive the shaft out of the hub)",
+      "Tire lever or equivalent (to pop the shaft out of the differential)",
+      "Cable or wire to suspend the caliper"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and fix it where it cannot be pulled. Drain the rear differential oil.",
+      "Locknut: apply the brakes to lock the disc plate. Knock the crimped portion of the locknut outward with a chisel and hammer, then remove the locknut.",
+      "Disconnect the parking brake cable.",
+      "Remove the brake caliper component and hang it with cable; do not let it hang on the hose. Temporarily thread on a wheel nut so the disc plate cannot fall off.",
+      "Remove the disc plate.",
+      "Disconnect the following, in order: rear lateral link (upper) ball joint (SST), stabilizer control link (lower), rear lateral link (lower) ball joint (SST), shock absorber lower bolt, toe control link ball joint, rear trailing link (upper) ball joint (SST), and rear trailing link (lower) bolt (outer side).",
+      "Free the shaft from the hub: temporarily install a spare nut on the shaft end and tap it lightly with a copper hammer until the shaft separates from the wheel hub.",
+      "Free the shaft from the differential: insert a tire lever between the differential and the differential-side outer ring and pry the shaft free. Pull the shaft outward and out of the differential without touching the oil seal.",
+      "Temporarily reinstall the rear lateral link (upper) to the knuckle to support the rear knuckle component. Remove the knuckle component if required (callout 14). Remove the clip (callout 15) from the shaft end.",
+      "Clip installation: fit a NEW clip in the groove at the differential end of the shaft with its opening pointing upward. Installed outer diameter is standard 31.2 mm {1.23 in}; if it is exceeded, fit another new clip.",
+      "Apply differential oil to the differential oil seal lip. Insert the shaft into the differential with the clip opening facing up.",
+      "Pull the differential-side outer ring toward the axle to confirm the clip is holding the shaft.",
+      "Reinstall all remaining parts in the reverse order of removal, tightening every fastener to the figure torques.",
+      "Tighten a NEW hub locknut to 235.0–275.0 N·m, then crimp it into the shaft groove with a chisel and hammer. The crimp must be 0.5 mm {0.02 in} or more deep.",
+      "Refill the rear differential oil (see DIFFERENTIAL OIL REPLACEMENT)."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it before starting. A pulled harness can break the circuit.",
+      "The sharp edges of the drive shaft can cut or puncture the differential oil seal. Take care during both removal and installation."
+     ],
+     "notes": "Use new parts for the hub locknut, the drive shaft clip and the parts marked R in Fig. 2 (including the parking brake cable clip). Clip opening faces upward both when fitting the clip and when inserting the shaft. Refill the differential oil after installation. Several suspension fastener torques in Fig. 2 could not be matched to a specific callout with certainty; check against the figure. The suspension links are disturbed during this job, so checking wheel alignment afterward is advisable."
+    },
+    "hash": "8159e75f2265822e"
+   }
+  }
+ },
+ {
+  "slug": "rear-drive-shaft-disassembly-assembly",
+  "title": "Rear Drive Shaft Disassembly/Assembly",
+  "group": "drive-shafts",
+  "system": "drivetrain",
+  "order": 3,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/drive_shaft",
+    "sourceYears": "2006-2007",
+    "title": "Rear Drive Shaft Disassembly/Assembly",
+    "pageStart": 9,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 9 .",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Disassembling/Assembling Rear Drive Shaft",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT BAND (AXLE SIDE) DISASSEMBLY NOTE",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the boot band only if there is an abnormality.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the boot band using end clamp pliers.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing Boot Band Using End Clamp Pliers",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT BAND (DIFFERENTIAL SIDE) DISASSEMBLY NOTE",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the crimp of the clip using a flathead screwdriver.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Removing Crimp Of Clip Using Flathead Screwdriver",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "TRIPOD JOINT SOCKET DISASSEMBLY NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place an alignment mark on the drive shaft and the outer ring.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Placing Alignment Mark On Drive Shaft & Outer Ring",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the outer ring.",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "SNAP RING, TRIPOD JOINT DISASSEMBLY NOTE",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place an alignment mark on the shaft and tripod joint.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the snap ring using a snap ring plier.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing Snap Ring Using Snap Ring Plier",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the tripod joint from the shaft.",
+      "page": 14
+     },
+     {
+      "kind": "caution",
+      "text": "• To prevent damage to the component, do not use a hammer when removing it.",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT DISASSEMBLY NOTE",
+      "page": 14
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the axle side boot only if there is an abnormality.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wrap the shaft spline with vinyl tape.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Wrapping Shaft Spline With Vinyl Tape",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the boot.",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT ASSEMBLY NOTE",
+      "page": 15
+     },
+     {
+      "kind": "note",
+      "text": "• The boot shapes on the axle side and the differential side are different so do not miss install them.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Fill the inside of the new dust boot (wheel side) with grease.",
+      "page": 15
+     },
+     {
+      "kind": "note",
+      "text": "• Do not touch the grease with your hand. Apply it from the tube to prevent foreign matter from entering the boot.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Grease amount",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "90-110 g {3.18-3.88 oz.}",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the boot with the drive shaft spline still wrapped with vinyl tape.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the vinyl tape.",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "TRIPOD JOINT, SNAP RING ASSEMBLY NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the tripod joint with the shaft mark and insert it using a brass bar.",
+      "page": 16
+     },
+     {
+      "kind": "caution",
+      "text": "• To prevent damage to the component, do not tap the roller part when installing.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Aligning Tripod Joint With Shaft Mark",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the new snap ring to the shaft installation slot securely using a snap ring pliers.",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "TRIPOD JOINT SOCKET ASSEMBLY NOTE",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Fill the outer ring and boot (differential side) with the repair kit grease.",
+      "page": 16
+     },
+     {
+      "kind": "note",
+      "text": "• Do not touch the grease with your hand. Apply it from the tube to prevent foreign matter from entering the boot.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Grease amount",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "135-155 g {4.77-5.46 oz.}",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble the outer ring.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Release any trapped air from the boots by carefully lifting up the small end of each boot with a cloth wrapped screwdriver.",
+      "page": 16
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not let the grease leak.\n• Do not damage the boot.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Releasing Trapped Air From Boot",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Set the drive shaft length to the specification when the inside of the boots is at ambient pressure.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Drive shaft length",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Left side: 778.5-788.5 mm {30.65-31.04 in}",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Right side: 818.5-828.5 mm {32.22-32.62 in}",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After installation, verify that there is no boot damage or grease leakage.",
+      "page": 17
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT BAND (DIFFERENTIAL SIDE) ASSEMBLY NOTE",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using pliers, pull the boot band around the boot slot in opposite direction of drive shaft forward rotation direction and tighten.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert the end of the boot band between the boot band clip and fold back the clip tabs using a flathead screwdriver to secure the boot band.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Inserting End Of Boot Band Between Boot Band Clip & Fold Back Clip Tabs Using",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Flathead Screwdriver",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that the boot band is installed to the boot slot securely.",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT BAND (AXLE SIDE) ASSEMBLY NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the adjusting bolt of the SST and adjust the opening size to the specification A.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Specification A",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "9 mm {0.11 in}",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Adjusting Bolt Of SST",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Crimp the boot band (small-size) using the SST.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that the crimp value B is within the specification.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If the crimp value B exceeds the specification, reduce opening length A of the SST and recrimp the boot band.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If the crimp value B is less than the specification, increase opening length A of the SST and crimp the new boot band.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Specification B",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "4-2.8 mm {0.095-0.110 in}",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that the boot band does not protrude from the boot band installation area.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If the boot band protrudes from the installation area, replace it with a new band and repeat Step 2 thru 4.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Crimping Boot Band",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Fill the boot with the repair kit grease.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Adjust opening length A of the SST to the specification.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Specification A",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "2 mm {0.13 in}",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Crimp the boot band (large-size) using the SST.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Verify that the boot band crimp value B is within the specification.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If crimp value B exceeds the specification, reduce opening length A of the SST and recrimp the boot band.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If the crimp value B is less than the specification, replace the boot band, increase opening length A of the SST , and then recrimp the new boot band.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Specification B",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "4-2.8 mm {0.095-0.110 in}",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Verify that the boot band does not protrude from the boot band installation area.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• If the boot band protrudes from the installation area, replace it with a new band and repeat Step 7 thru 9.",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Disassembling/Assembling Rear Drive Shaft",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Removing Boot Band Using End Clamp Pliers",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Removing Crimp Of Clip Using Flathead Screwdriver",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Placing Alignment Mark On Drive Shaft & Outer Ring",
+      "page": 13
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Removing Snap Ring Using Snap Ring Plier",
+      "page": 14
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Wrapping Shaft Spline With Vinyl Tape",
+      "page": 15
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Aligning Tripod Joint With Shaft Mark",
+      "page": 16
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Releasing Trapped Air From Boot",
+      "page": 17
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Inserting End Of Boot Band Between Boot Band Clip & Fold Back Clip Tabs Using",
+      "page": 18
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Adjusting Bolt Of SST",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Crimping Boot Band",
+      "page": 20
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Strips the rear drive shaft so the boots, boot bands, and differential-side tripod joint can be replaced or serviced, then reassembles it with fresh grease, sets the shaft length, and crimps the boot bands. The wheel-side ball joint stays on the shaft (shaft and ball joint component).",
+     "removeFirst": [
+      "Rear drive shaft (removed from vehicle)"
+     ],
+     "specialTools": [
+      "SST 49 T025 001 (boot band crimping pliers, axle-side bands)",
+      "End clamp pliers (axle-side boot band removal)",
+      "Snap ring pliers",
+      "Brass bar",
+      "Flathead screwdriver",
+      "Vinyl tape",
+      "Calipers or tape measure (drive shaft length)"
+     ],
+     "steps": [
+      "Disassembly order (Fig. 9): 1) boot band (axle side), 2) boot band (differential side), 3) tripod joint socket (outer ring), 4) snap ring, 5) tripod joint, 6) boot, 7) shaft and ball joint component. Assemble in the reverse order.",
+      "Axle-side boot band: remove only if there is an abnormality. Remove it with end clamp pliers.",
+      "Differential-side boot band: pry open the clip crimp with a flathead screwdriver and remove the band.",
+      "Tripod joint socket: put alignment marks on the drive shaft and the outer ring, then remove the outer ring.",
+      "Snap ring and tripod joint: put alignment marks on the shaft and the tripod joint. Remove the snap ring with snap ring pliers, then pull the tripod joint off the shaft. Do not use a hammer.",
+      "Boot: remove the axle-side boot only if there is an abnormality. Wrap the shaft spline with vinyl tape and slide the boot off.",
+      "Boot assembly: the axle-side and differential-side boots are shaped differently, so do not swap them. Fill the new wheel-side boot with 90-110 g {3.18-3.88 oz} of grease straight from the tube. Install the boot(s) with the spline still taped, then remove the tape.",
+      "Tripod joint: align it with the shaft mark and drive it on with a brass bar. Do not tap the rollers. Fit a NEW snap ring securely in the groove with snap ring pliers.",
+      "Tripod joint socket: fill the outer ring and the differential-side boot with 135-155 g {4.77-5.46 oz} of repair-kit grease from the tube. Fit the outer ring, aligning the marks.",
+      "Burp the boots: lift the small end of each boot with a cloth-wrapped screwdriver to release trapped air. Do not damage the boot or let grease escape.",
+      "With the boots at ambient pressure, set the drive shaft length: left 778.5-788.5 mm {30.65-31.04 in}, right 818.5-828.5 mm {32.22-32.62 in}. Check for boot damage and grease leakage.",
+      "Differential-side boot band: with pliers, pull the band around the boot groove opposite to the shaft's forward rotation direction and tighten. Tuck the band end under the clip and fold the clip tabs back with a flathead screwdriver. Verify the band is seated in the groove.",
+      "Axle-side small boot band: set SST opening A to 2.9 mm {0.11 in} with the adjusting bolt and crimp. Crimp value B must be 2.4-2.8 mm {0.095-0.110 in}. If B is too large, reduce A and recrimp. If B is too small, increase A and crimp a new band. The band must not protrude from the installation area; if it does, fit a new band and repeat.",
+      "Fill the boot with repair-kit grease.",
+      "Axle-side large boot band: set SST opening A to 3.2 mm {0.13 in} and crimp. B must be 2.4-2.8 mm {0.095-0.110 in}. If B is too large, reduce A and recrimp. If B is too small, replace the band, increase A and recrimp. The band must not protrude from the installation area; if it does, fit a new band and repeat."
+     ],
+     "cautions": [
+      "Do not use a hammer to remove the tripod joint.",
+      "Do not tap the tripod joint rollers when installing it.",
+      "When releasing air from the boots, do not let grease leak and do not damage the boot."
+     ],
+     "notes": "Replace the boot bands and the snap ring with new parts (marked R in Fig. 9). Apply grease only from the tube, never by hand, to keep contamination out of the boot. Boot shapes differ between the axle and differential sides. Drive shaft length differs left and right and must be set with the boots at ambient pressure. No tightening torques apply to this procedure."
+    },
+    "hash": "6b93a85f1fde7310"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/drive_shafts",
+    "sourceYears": "2008-2009",
+    "title": "Rear Drive Shaft Disassembly/Assembly",
+    "pageStart": 9,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 9 .",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: View Of Rear Drive Shaft Components",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT BAND (AXLE SIDE) DISASSEMBLY NOTE",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the boot band only if there is an abnormality.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the boot band using end clamp pliers.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing Boot Band Using End Clamp Pliers",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT BAND (DIFFERENTIAL SIDE) DISASSEMBLY NOTE",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the crimp of the clip using a flathead screwdriver.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Removing Crimp Of Clip Using Flathead Screwdriver",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "TRIPOD JOINT SOCKET DISASSEMBLY NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place an alignment mark on the drive shaft and the outer ring.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: View Of Alignment Mark On Drive Shaft & Outer Ring",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the outer ring.",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "SNAP RING, TRIPOD JOINT DISASSEMBLY NOTE",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place an alignment mark on the shaft and tripod joint.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the snap ring using a snap ring plier.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing Snap Ring",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the tripod joint from the shaft.",
+      "page": 14
+     },
+     {
+      "kind": "caution",
+      "text": "• To prevent damage to the component, do not use a hammer when removing it.",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT DISASSEMBLY NOTE",
+      "page": 14
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the axle side boot only if there is an abnormality.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wrap the shaft spline with vinyl tape.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: View Of Shaft Spline With Vinyl Tape",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the boot.",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT ASSEMBLY NOTE",
+      "page": 15
+     },
+     {
+      "kind": "note",
+      "text": "• The boot shapes on the axle side and the differential side are different so do not miss install them.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Fill the inside of the new dust boot (wheel side) with grease.",
+      "page": 15
+     },
+     {
+      "kind": "note",
+      "text": "• Do not touch the grease with your hand. Apply it from the tube to prevent foreign matter from entering the boot.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Grease amount",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "90-110 g {3.18-3.88 oz.}",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the boot with the drive shaft spline still wrapped with vinyl tape.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the vinyl tape.",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "TRIPOD JOINT, SNAP RING ASSEMBLY NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the tripod joint with the shaft mark and insert it using a brass bar.",
+      "page": 16
+     },
+     {
+      "kind": "caution",
+      "text": "• To prevent damage to the component, do not tap the roller part when installing.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Aligning Tripod Joint With Shaft Mark",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the new snap ring to the shaft installation slot securely using a snap ring pliers.",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "TRIPOD JOINT SOCKET ASSEMBLY NOTE",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Fill the outer ring and boot (differential side) with the repair kit grease.",
+      "page": 16
+     },
+     {
+      "kind": "note",
+      "text": "• Do not touch the grease with your hand. Apply it from the tube to prevent foreign matter from entering the boot.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Grease amount",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "135-155 g {4.77-5.46 oz.}",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble the outer ring.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Release any trapped air from the boots by carefully lifting up the small end of each boot with a cloth wrapped screwdriver.",
+      "page": 16
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not let the grease leak.\n• Do not damage the boot.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Releasing Trapped Air From Boot",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Set the drive shaft length to the specification when the inside of the boots is at ambient pressure.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Drive shaft length",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Left side: 778.5-788.5 mm {30.65-31.04 in}",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Right side: 818.5-828.5 mm {32.22-32.62 in}",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After installation, verify that there is no boot damage or grease leakage.",
+      "page": 17
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT BAND (DIFFERENTIAL SIDE) ASSEMBLY NOTE",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using pliers, pull the boot band around the boot slot in opposite direction of drive shaft forward rotation direction and tighten.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert the end of the boot band between the boot band clip and fold back the clip tabs using a flathead screwdriver to secure the boot band.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Inserting End Of Boot Band Between Boot Band Clip & Fold Back Clip Tabs Using",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Flathead Screwdriver",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that the boot band is installed to the boot slot securely.",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "BOOT BAND (AXLE SIDE) ASSEMBLY NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the adjusting bolt of the SST and adjust the opening size to the specification A.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Specification A",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "9 mm {0.11 in}",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Adjusting Bolt Of SST",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Crimp the boot band (small-size) using the SST.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that the crimp value B is within the specification.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If the crimp value B exceeds the specification, reduce opening length A of the SST and recrimp the boot band.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If the crimp value B is less than the specification, increase opening length A of the SST and crimp the new boot band.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Specification B",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "4-2.8 mm {0.095-0.110 in}",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that the boot band does not protrude from the boot band installation area.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If the boot band protrudes from the installation area, replace it with a new band and repeat Step 2 thru 4.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Crimping Boot Band",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Fill the boot with the repair kit grease.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Adjust opening length A of the SST to the specification.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Specification A",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "2 mm {0.13 in}",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Crimp the boot band (large-size) using the SST.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Verify that the boot band crimp value B is within the specification.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If crimp value B exceeds the specification, reduce opening length A of the SST and recrimp the boot band.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If the crimp value B is less than the specification, replace the boot band, increase opening length A of the SST , and then recrimp the new boot band.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Specification B",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "4-2.8 mm {0.095-0.110 in}",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Verify that the boot band does not protrude from the boot band installation area.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• If the boot band protrudes from the installation area, replace it with a new band and repeat Step 7 thru 9.",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "View Of Rear Drive Shaft Components",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Removing Boot Band Using End Clamp Pliers",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Removing Crimp Of Clip Using Flathead Screwdriver",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "View Of Alignment Mark On Drive Shaft & Outer Ring",
+      "page": 13
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Removing Snap Ring",
+      "page": 14
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "View Of Shaft Spline With Vinyl Tape",
+      "page": 15
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Aligning Tripod Joint With Shaft Mark",
+      "page": 16
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Releasing Trapped Air From Boot",
+      "page": 17
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Inserting End Of Boot Band Between Boot Band Clip & Fold Back Clip Tabs Using",
+      "page": 18
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Adjusting Bolt Of SST",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Crimping Boot Band",
+      "page": 20
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench disassembly and reassembly of the rear drive shaft: replacing the differential-side tripod joint boot and, if damaged, the axle-side (wheel-side) boot. Covers boot band removal and crimping, tripod joint service, grease fill amounts and setting drive shaft length.",
+     "removeFirst": [
+      "Rear drive shaft (removed from the vehicle and held in a soft-jaw vise)"
+     ],
+     "specialTools": [
+      "SST 49 T025 001 (boot band crimping pliers, axle-side bands)",
+      "End clamp pliers",
+      "Snap ring pliers",
+      "Brass bar",
+      "Flathead screwdriver",
+      "Vinyl tape"
+     ],
+     "steps": [
+      "Disassemble in this order (Fig. 9): boot band (axle side), boot band (differential side), tripod joint socket, snap ring, tripod joint, boot, shaft and ball joint component.",
+      "Boot band (axle side): remove with end clamp pliers, only if there is an abnormality.",
+      "Boot band (differential side): release the clip crimp with a flathead screwdriver and remove the band.",
+      "Tripod joint socket: put alignment marks on the drive shaft and the outer ring, then remove the outer ring.",
+      "Tripod joint: mark the shaft and the tripod joint, remove the snap ring with snap ring pliers, then remove the tripod joint from the shaft. Do not use a hammer.",
+      "Boot: wrap the shaft spline with vinyl tape and slide the boot off. Remove the axle-side boot only if there is an abnormality.",
+      "Assemble in the reverse order of disassembly.",
+      "Boot assembly: the axle-side and differential-side boots are different shapes, so do not swap them. Fill the new wheel-side boot with 90-110 g {3.18-3.88 oz} of grease straight from the tube. Install the boot with the spline still taped, then remove the tape.",
+      "Tripod joint: line up the tripod joint with the shaft mark and drive it on with a brass bar. Do not tap the rollers. Fit a new snap ring securely into its groove with snap ring pliers.",
+      "Tripod joint socket: fill the outer ring and differential-side boot with 135-155 g {4.77-5.46 oz} of repair-kit grease from the tube. Install the outer ring, aligning the marks.",
+      "Bleed trapped air by carefully lifting the small end of each boot with a cloth-wrapped screwdriver.",
+      "With the boots at ambient pressure, set drive shaft length: left side 778.5-788.5 mm {30.65-31.04 in}, right side 818.5-828.5 mm {32.22-32.62 in}.",
+      "Check for boot damage and grease leakage.",
+      "Boot band (differential side): with pliers, pull the band around the boot groove opposite to the shaft's forward rotation direction and tighten. Insert the band end under the clip, fold the clip tabs back with a flathead screwdriver, and confirm the band sits securely in the groove.",
+      "Boot band (axle side, small): set the SST 49 T025 001 opening A to 2.9 mm {0.11 in} with the adjusting bolt and crimp the band. Crimp value B must be 2.4-2.8 mm {0.095-0.110 in}.",
+      "If B is too large, reduce opening A and recrimp. If B is too small, increase opening A and crimp a new band.",
+      "If the small band protrudes from its installation area, replace it with a new band and recrimp.",
+      "Boot band (axle side, large): fill the boot with repair-kit grease. Set SST opening A to 3.2 mm {0.13 in} and crimp the band. B must be 2.4-2.8 mm {0.095-0.110 in}.",
+      "If B is too large, reduce A and recrimp. If B is too small, replace the band, increase A and crimp the new band.",
+      "If the large band protrudes from its installation area, replace it with a new band and recrimp."
+     ],
+     "cautions": [
+      "Do not use a hammer when removing the tripod joint; it can damage the component.",
+      "Do not tap the tripod joint rollers when installing.",
+      "When bleeding air from the boots, do not let grease leak and do not damage the boot.",
+      "Do not touch the grease with your hands; apply it from the tube to keep foreign matter out of the boot."
+     ],
+     "notes": "Fig. 9 marks the boot bands, snap ring, boots and tripod joint socket with R (replace with new); the snap ring and boot bands must be new. Use repair-kit grease: 90-110 g in the wheel-side boot, 135-155 g in the tripod outer ring and differential-side boot. Keep the alignment marks lined up on reassembly. Drive shaft length differs left vs right. No tightening torques are specified in this procedure."
+    },
+    "hash": "fd466d01501afbc0"
+   }
+  }
+ }
+]

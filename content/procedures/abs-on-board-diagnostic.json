@@ -1,0 +1,3708 @@
+[
+ {
+  "slug": "abs-system-wiring-diagram",
+  "title": "ABS System Wiring Diagram",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "ABS System Wiring Diagram",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: ABS System Wiring Diagram",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "ABS System Wiring Diagram",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference wiring diagram for the ABS system (2006-2007 MX-5 NC). It is used during ABS diagnosis to trace circuits. It shows the ABS HU/CM terminals and what each connects to: power feeds, ground, IG signal, brake switch input, CAN bus links, and the four wheel-speed sensors. There are no work steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "ABS HU/CM terminal assignments as drawn in Fig. 1:\n- C: battery via ABS 30A fuse (solenoid valve power).\n- B: battery via ABS 40A fuse (pump motor power).\n- A: motor ground.\n- J: IG SW via ENGINE 15A fuse.\n- N: brake switch / brake light circuit.\n- Z: CAN_H.\n- Y: CAN_L.\n- D: control module ground.\n\nWheel-speed sensor terminals:\n- RF: M/O.\n- LF: F/E.\n- RR: I/L.\n- LR: G/H.\n\nThe CAN bus links the ABS HU/CM with the instrument cluster, PCM, TCM (ATX only) and DLC-2. The cluster carries the ABS warning light and the brake system warning light. A separate fused IG feed also runs to the instrument cluster."
+    },
+    "hash": "5a46842bad0ff7ec"
+   }
+  }
+ },
+ {
+  "slug": "on-board-diagnosis-abs",
+  "title": "On-Board Diagnosis [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "On-Board Diagnosis [ABS]",
+    "pageStart": 1,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ON-BOARD DIAGNOSTIC (OBD) TEST DESCRIPTION",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• The OBD test inspects the integrity and function of the ABS and outputs the results when requested by the specific tests.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• On-board diagnostic test also:",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Provides a quick inspection of the ABS usually performed at the start of each diagnostic procedure.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Provides verification after repairs to ensure that no other faults occurred during service.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• The OBD test is divided into 3 tests:",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Read/clear diagnostic results, PID monitor and record and active command modes.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "READ/CLEAR DIAGNOSTIC RESULTS",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• This function allows you to read or clear DTCs in the ABS HU/CM memory.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "PID/DATA MONITOR AND RECORD",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• This function allows you to access certain data values, input signals, calculated values, and system status information.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "ACTIVE COMMAND MODES",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• This function allows you to control devices through the M-MDS.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "READING DTCS PROCEDURE",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Select the \"Toolbox\" tab.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Self Test\".",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Modules\".",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"ABS\".",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Modules Tests\".",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"ABS\".",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Self Test\".",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify the DTC according to the directions on the screen.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• If any DTCs are displayed, perform troubleshooting according to the corresponding DTC inspection.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "After completion of repairs, clear all DTCs stored in the ABS.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Locating DLC-2 Connector",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "CLEARING DTCS PROCEDURES",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Select the \"Toolbox\" tab.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Self Test\".",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Modules\".",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"ABS\".",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Modules Tests\".",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"ABS\".",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Self Test\".",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify the DTC according to the directions on the screen.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Press the clear button on the DTC screen to clear the DTC.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that no DTC are displayed.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Locating DLC-2 Connector",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "PID/DATA MONITOR AND RECORD PROCEDURE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Select the \"Toolbox\" tab.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"DataLogger\".",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Modules\".",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"ABS\".",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Modules Tests\".",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Optional\" tab.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"ABS\".",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"DataLogger\".",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select the applicable PID from the PID table.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify the PID data according to the directions on the screen.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Locating DLC-2 Connector",
+      "page": 5
+     },
+     {
+      "kind": "note",
+      "text": "The PID data screen function is used for monitoring the calculated value. Therefore, if the monitored value of the output parts is not within specification, inspection of the monitored value of input parts corresponding to applicable output part control is necessary. In addition, because the system does not display output part malfunction as abnormality in the monitored value, it is necessary to inspect the output part individually using a active command modes function.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "ACTIVE COMMAND MODES PROCEDURE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Select the \"Toolbox\" tab.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"DataLogger\".",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Modules\".",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"ABS\".",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Modules Tests\".",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"ABS\".",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"DataLogger\".",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select the active command modes from the PID table.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Perform the active command modes, inspect the operations for each parts.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no operation sound from the relay, motor, and solenoid after the active command mode inspection is performed, it is possible that there is an open or short circuit in the wiring harness, relay, motor or solenoid, or sticking and operation malfunction.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Locating DLC-2 Connector",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Locating DLC-2 Connector",
+      "page": 3
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Locating DLC-2 Connector",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Locating DLC-2 Connector",
+      "page": 5
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Locating DLC-2 Connector",
+      "page": 6
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Describes the ABS on-board diagnostic (OBD) functions available through the M-MDS (IDS laptop or PDS pocket PC) at the DLC-2: reading and clearing DTCs in the ABS HU/CM, PID/data monitoring and recording, and active command modes for operating ABS relays, motor and solenoids. Use it at the start of ABS diagnosis and again after repairs to confirm no other faults were introduced. The excerpt ends at the start of the DTC table (B1317/B1318 power supply, B1342 ABS HU/CM, B1484 brake switch, B2477 ABS HU/CM configuration).",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System): IDS laptop PC or PDS pocket PC"
+     ],
+     "steps": [
+      "Connect the M-MDS to the DLC-2, located under the dash on the driver's side, left of the steering column. Let the tool identify the vehicle.",
+      "Read DTCs: on the IDS select Toolbox > Self Test > Modules > ABS; on the PDS select Modules Tests > ABS > Self Test. Verify DTCs per the on-screen directions. If any DTCs are displayed, troubleshoot them using the matching DTC inspection.",
+      "Clear DTCs after repairs: use the same menu path as for reading, verify the DTCs, then press the clear button on the DTC screen. Confirm that no DTCs remain.",
+      "PID/data monitor and record: on the IDS select Toolbox > DataLogger > Modules > ABS; on the PDS select Modules Tests > Optional tab > ABS > DataLogger. Select the required PID from the PID table and check its data per the on-screen directions.",
+      "Active command modes: use the same DataLogger path, select the active command mode from the PID table and run it. Listen and check that each relay, motor and solenoid operates.",
+      "If there is no operating sound during an active command test, suspect an open or short in the wiring harness, a faulty relay, motor or solenoid, or a sticking or malfunctioning part."
+     ],
+     "cautions": [],
+     "notes": "PID values are calculated values. If an output part's monitored value is out of specification, also inspect the monitored values of the input parts that control it. The system does not show an output part malfunction as an abnormal monitored value, so test each output part individually with active command modes. Always clear all ABS DTCs after repairs and recheck."
+    },
+    "hash": "487ca701509db39b"
+   }
+  }
+ },
+ {
+  "slug": "dtc-table",
+  "title": "DTC Table",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC Table",
+    "pageStart": 6,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC TABLE",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "DTC System malfunction location M-MDS",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "B1317 Power supply system",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "B1318 Power supply system",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "B1342 ABS HU/CM system",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "B1484 Brake switch system",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "B2477 ABS HU/CM configuration",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "C1095 Pump motor, motor relay system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1096 Pump motor, motor relay system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1141 LF ABS sensor rotor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1142 RF ABS sensor rotor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1143 LR ABS sensor rotor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1144 RR ABS sensor rotor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1145 RF ABS wheel-speed sensor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1148 RF ABS wheel-speed sensor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1155 LF ABS wheel-speed sensor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1158 LF ABS wheel-speed sensor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1165 RR ABS wheel-speed sensor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1168 RR ABS wheel-speed sensor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1175 LR ABS wheel-speed sensor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1178 LR ABS wheel-speed sensor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1186 Fail-safe relay system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1194 LF outlet solenoid valve system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1198 LF inlet solenoid valve system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1210 RF outlet solenoid valve system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1214 RF inlet solenoid valve system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1233 LF ABS wheel-speed sensor/ABS sensor rotor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1234 RF ABS wheel-speed sensor/ABS sensor rotor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1235 RR ABS wheel-speed sensor/ABS sensor rotor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1236 LR ABS wheel-speed sensor/ABS sensor rotor system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1242 LR outlet solenoid valve system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1246 RR outlet solenoid valve system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1250 LR inlet solenoid valve system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1254 RR inlet solenoid valve system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1266 Fail-safe relay system",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "C1805 Incorrect ABS HU/CM installed",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "DTC U0073, U2516[MULTIPLEXCAN system communication error COMMUNICATION SYSTEM]",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "DTC TABLE[MULTIPLEXCommunication error to other module COMMUNICATION SYSTEM]",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "DTC TABLE[MULTIPLEXAbnormal message from PCM COMMUNICATION SYSTEM]",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "PID/DATA MONITOR TABLE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "PID/DATA MONITOR TABLE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "PID nameOperation conditionABS HU/CM (definition) Unit/Condition(reference) Actionterminal",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "ABS_VOLT• Ignition switch atInspect the power (System batteryON:supply circuit. voltage value) (See ABS SYSTEM V• Approx. 12.2 VJ INSPECTION .)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Idling: Approx.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "1 V",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "ABSLF_I• Solenoid valveInspect the ABS (Left front inletactivated: OnHU/CM. solenoid valveOn/Off(See ABS HU/CM-",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Solenoid valve output state) INSPECTION .) not activated: Off",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "ABSLF_O• Solenoid valveInspect the ABS (Left front outletactivated: OnHU/CM. solenoid valveOn/Off(See ABS HU/CM-",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Solenoid valve output state) INSPECTION .) not activated: Off",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "ABSLR_I• Solenoid valveInspect the ABS (Left rear inletactivated: OnHU/CM. solenoid valveOn/Off(See ABS HU/CM-",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Solenoid valve output state) INSPECTION .) not activated: Off",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "ABSLR_O• Solenoid valveInspect the ABS (Left rear outletactivated: OnHU/CM. solenoid valveOn/Off(See ABS HU/CM-",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Solenoid valve output state) INSPECTION .) not activated: Off",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "ABSPMPRLY• Relay activated:Inspect the ABS (Motor relay outputOnHU/CM. state) On/Off(See ABS HU/CM-",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Relay not INSPECTION .) activated: Off",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "ABSRF_I• Solenoid valveInspect the ABS (Right front inletactivated: OnHU/CM. solenoid valveOn/Off(See ABS HU/CM-",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Solenoid valve output state) INSPECTION .) not activated: Off",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "ABSRF_O• Solenoid valveInspect the ABS (Right front outletactivated: OnHU/CM. solenoid valveOn/Off(See ABS HU/CM-",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Solenoid valve output state) INSPECTION .) not activated: Off",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "ABSRR_I• Solenoid valveInspect the ABS (Right rear inlet activated: OnHU/CM. solenoid valve• Solenoid valve(See ABS HU/CM output state) On/Off not activated:INSPECTION .) -",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Off",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ABSRR_O• Solenoid valveInspect the ABS (Right rear outletactivated: OnHU/CM. solenoid valveOn/Off(See ABS HU/CM-",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Solenoid valve output state) INSPECTION .) not activated: Off",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ABSVLVRLY• Fail-safe relay isInspect ABS HU/CM. (Fail-safe relayactivated: On(See ABS HU/CM output state) On/OffINSPECTION ) -",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Fail-safe relay is deactivated: Off",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "BOO_ABS• Brake pedalInspect the brake",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "(Brake pedaldepressed: Onswitch. switch input) On/OffN",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Brake pedal released: Off",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "CCNTABS• DTCs detected:Perform the DTC (Number of1-255inspection. continuous codes) --",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• No DTCs detected: 0",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "LF_WSPD• Vehicle stopped:Inspect the ABS (Left front ABS0 KPH, 0 MPHwheel-speed sensor. wheel-speed sensorKPH, MPHE, F",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Vehicle running: input) Vehicle speed",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "LR_WSPD• Vehicle stopped:Inspect the ABS (Left rear ABS0 KPH, 0 MPHwheel-speed sensor. wheel-speed sensorKPH, MPHG, H",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Vehicle running: input) Vehicle speed",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "PMP_MOTOR• Pump motorInspect the ABS",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "(Pump motoractivated: OnHU/CM. output state) On/Off(See ABS HU/CM-",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Pump motor not INSPECTION .) activated: Off",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "RF_WSPD• Vehicle stopped:Inspect the ABS (Right front ABS0 KPH, 0 MPHwheel-speed sensor. wheel-speed sensorKPH, MPHM, O",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Vehicle running: input) Vehicle speed",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "RR_WSPD• Vehicle stopped:Inspect the ABS (Right rear ABS0 KPH, 0 MPHwheel-speed sensor. wheel-speed sensorKPH, MPHI, L",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Vehicle running: input) Vehicle speed",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ACTIVE COMMAND MODES TABLE",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Command name Output part Operation Operating condition",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "LF_INLET LF inlet solenoid valve",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "LF_OUTLET LF outlet solenoid valve",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "LR_INLET LR inlet solenoid valve",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "LR_OUTLET LR outlet solenoid valve",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "PMP_MOTOR Pump motorOn/Off Ignition switch at ON",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "RF_INLET RF inlet solenoid valve",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "RF_OUTLET RF outlet solenoid valve",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "RR_INLET RR inlet solenoid valve",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "RR_OUTLET RR outlet solenoid valve",
+      "page": 10
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "ABS SYSTEM V• Approx. 12.2 VJ INSPECTION"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Reference table listing the ABS DTCs readable with M-MDS on the NC MX-5 and the system/malfunction location each one points to. No procedure steps; use it to direct diagnosis to the correct DTC inspection.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2 to read ABS DTCs"
+     ],
+     "steps": [],
+     "cautions": [],
+     "notes": "DTC to system: B1317, B1318 Power supply system; B1342 ABS HU/CM system; B1484 Brake switch system; B2477 ABS HU/CM configuration; C1095, C1096 Pump motor, motor relay system; C1141 LF / C1142 RF / C1143 LR / C1144 RR ABS sensor rotor system; C1145, C1148 RF ABS wheel-speed sensor system; C1155, C1158 LF ABS wheel-speed sensor system; C1165, C1168 RR ABS wheel-speed sensor system; C1175, C1178 LR ABS wheel-speed sensor system; C1186, C1266 Fail-safe relay system; C1194 LF outlet / C1198 LF inlet solenoid valve system; C1210 RF outlet / C1214 RF inlet solenoid valve system; C1233 LF, C1234 RF, C1235 RR, C1236 LR ABS wheel-speed sensor/ABS sensor rotor system; C1242 LR outlet / C1246 RR outlet / C1250 LR inlet / C1254 RR inlet solenoid valve system; C1805 Incorrect ABS HU/CM installed. U-codes (diagnose under MULTIPLEX COMMUNICATION SYSTEM): U0073, U2516 CAN system communication error; communication error to other module and abnormal message from PCM codes are listed there."
+    },
+    "hash": "fbfb5919f6012417"
+   }
+  }
+ },
+ {
+  "slug": "dtc-b1317-b1318-abs",
+  "title": "DTC B1317, B1318 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC B1317, B1318 [ABS]",
+    "pageStart": 10,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC B1317, B1318 POSSIBLE CAUSE TABLE",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "DTC B1317, B1318 Power supply system",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• B1317",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• The voltage at ABS HU/CM terminal J is 16.8 V or more. DETECTION CONDITION• B1318",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• The vehicle speed exceeds 6 km/h and the voltage at ABS HU/CM terminal J is less than 9.6 V",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• ENGINE 15 A fuse malfunction",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit or short to ground in the wiring harness between the ABS HU/CM terminal J and the battery",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit or faulty ground in the wiring POSSIBLE CAUSEharness between the ABS HU/CM terminal D and the body ground",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Battery deterioration",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Generator malfunction",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Poor connection at connectors (female terminal)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "DTC B1317, B1318 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "1 INSPECT BATTERYYes Make sure that battery terminal VOLTAGEconnection is normal. Go to the next step.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Is the battery terminalNo Charge or replace the battery, then go voltage normal?to Step 6.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "(See BATTERY RECHARGING [LF] .) (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "2 INSPECT BATTERYYes Go to the next step.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "GRAVITYNo Replace the battery, then go to Step 6. (See BATTERY",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Is battery specificREMOVAL/INSTALLATION gravity as specified?[LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "3 INSPECT CHARGINGYes Go to the next step.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "SYSTEMNo Replace generator and/or drive belt as necessary, then go to Step 6.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Are the generator and(See DRIVE BELT drive belt tensionsREPLACEMENT [LF] .) normal?(See GENERATOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "4 INSPECT ABS HU/CMYes Go to the next step. POWER SUPPLY FOR OPEN CIRCUITNo Repair or replace the wiring harness for open circuit between the ABS HU/CM",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine.and ground, then go to Step 6.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the voltage between ABS HU/CM terminal J and ground.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage approx. 10 V?",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "5 INSPECT ABS HU/CMYes Go to the next step.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "GROUND FOR POORNo If there is no continuity. GROUND OR OPEN",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "CIRCUIT• Repair or replace the wiring harness for open circuit between",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignitionthe ABS HU/CM and ground, switch off.then go to the next step.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between ground and ABS HU/CM terminalIf the resistance is not within 0-1 ohm: D.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance within• Repair or replace harness for 0-1 ohm?poor ground, then go to the next step.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "6 VERIFYYes Replace the ABS HU/CM, then go to TROUBLESHOOTINGthe next step. COMPLETED(See ABS HU/CM REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Make sure to reconnect all disconnected connectors.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTC from the memory.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS PROCEDURES .)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine and drive the vehicle at 10 km/h {6.2 mph} orNo Go to the next step. more.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Is the same DTC present?",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "7 VERIFY AFTER REPAIRYes Go to the applicable DTC inspection. PROCEDURE(See DTC Table .)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCsNo DTC troubleshooting completed.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "present?",
+      "page": 13
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Battery Recharging [LF]",
+      "slug": "battery-recharging"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "DRIVE BELT drive belt tensionsREPLACEMENT [LF]"
+     },
+     {
+      "text": "Generator Removal/Installation [LF]",
+      "slug": "generator-removal-installation"
+     },
+     {
+      "text": "ABS Hu/Cm Removal/Installation",
+      "slug": "abs-hu-cm-removal-installation"
+     },
+     {
+      "text": "Clearing Dtcs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnoses ABS HU/CM power supply DTCs. B1317 sets when voltage at ABS HU/CM terminal J is 16.8 V or more. B1318 sets when vehicle speed exceeds 6 km/h and terminal J voltage is below 9.6 V. Possible causes: ENGINE 15 A fuse, open or short to ground in the terminal J–battery circuit, open or poor ground at terminal D, a deteriorated battery, a generator fault, or poor connector (female terminal) contact.",
+     "removeFirst": [],
+     "specialTools": [
+      "Voltmeter/ohmmeter",
+      "Scan tool (to clear DTCs)"
+     ],
+     "steps": [
+      "1. Check battery terminal voltage. If normal, confirm the terminal connections are good and continue. If not, charge or replace the battery and go to step 6.",
+      "2. Check battery specific gravity. If out of spec, replace the battery and go to step 6.",
+      "3. Check the generator and drive belt tension. If faulty, replace the generator and/or drive belt as needed and go to step 6.",
+      "4. Start the engine and measure voltage between ABS HU/CM terminal J and ground; expect approx. 10 V. If not, repair the open circuit in the harness and go to step 6. The circuit runs battery – IG SW – ENGINE 15 A fuse – terminal J.",
+      "5. Ignition OFF. Measure resistance between ABS HU/CM terminal D and ground; spec is 0-1 ohm. If there is no continuity, repair the open circuit in the harness. If continuity exists but is above 1 ohm, repair the poor ground. Then continue.",
+      "6. Reconnect all connectors, clear DTCs, start the engine and drive at 10 km/h {6.2 mph} or more. If the same DTC returns, replace the ABS HU/CM (see ABS HU/CM REMOVAL/INSTALLATION).",
+      "7. Check for any other DTCs. If present, go to the applicable DTC inspection; if none, troubleshooting is complete."
+     ],
+     "cautions": [],
+     "notes": "Terminal J is the IG-switched power feed through the ENGINE 15 A fuse; terminal D is the body ground. In step 4 the manual's 'No' action says to repair the harness 'between the ABS HU/CM and ground', but the circuit being tested there is the power feed from terminal J back to the battery. Always check the ENGINE 15 A fuse and the connector female terminals for poor contact."
+    },
+    "hash": "6b57dc07847dfbd6"
+   }
+  }
+ },
+ {
+  "slug": "dtc-b1342-abs",
+  "title": "DTC B1342 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC B1342 [ABS]",
+    "pageStart": 13,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC B1342 POSSIBLE CAUSE TABLE",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "DTC B1342 ABS HU/CM system",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "DETECTION CONDITION • The ABS HU/CM on-board diagnostic function detects control module malfunction.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE • ABS HU/CM internal malfunction",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "DTC B1342 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "1 VERIFY CURRENTYes Replace the ABS HU/CM, then go to STATUS OFthe next step. MALFUNCTION(See ABS HU/CM REMOVAL/INSTALLATION .)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTC from the memory.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS PROCEDURES .)No Go to the next step.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Is same DTC present?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "2 VERIFY AFTER REPAIRYes Go to the applicable DTC inspection. PROCEDURE(See DTC Table .)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCs No DTC troubleshooting completed. present?",
+      "page": 13
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "ABS Hu/Cm Removal/Installation",
+      "slug": "abs-hu-cm-removal-installation"
+     },
+     {
+      "text": "Clearing Dtcs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic procedure for DTC B1342 (ABS HU/CM system), set when the ABS HU/CM on-board diagnostic function detects an internal control module malfunction. The only possible cause listed is an ABS HU/CM internal malfunction.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Step 1 – Verify current status: clear the DTC from memory (see CLEARING DTCS PROCEDURES), then check whether the same DTC is present.",
+      "If B1342 returns: replace the ABS HU/CM (see ABS HU/CM REMOVAL/INSTALLATION), then go to Step 2. If it does not return: go to Step 2.",
+      "Step 2 – Verify after repair: check for any other DTCs. If any are present, go to the applicable DTC inspection (see DTC Table). If none, DTC troubleshooting is complete."
+     ],
+     "cautions": [],
+     "notes": "No harness or sensor checks are listed for this code. If B1342 resets after clearing, the fix is to replace the ABS HU/CM."
+    },
+    "hash": "aa285b180a339122"
+   }
+  }
+ },
+ {
+  "slug": "dtc-b1484-abs",
+  "title": "DTC B1484 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC B1484 [ABS]",
+    "pageStart": 13,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC B1484 POSSIBLE CAUSE TABLE",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "DTC B1484 Brake switch system",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "DETECTION CONDITION • Open circuit in the wiring harness between the ABS HU/CM terminal and the brake switch terminal",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE • Brake switch malfunction",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit in the wiring harness between the ABS HU/CM terminal N and the brake switch terminal D",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "DTC B1484 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "1 INSPECT ABS HU/CMYes Go to the next step. TO BRAKE SWITCH FOR OPEN CIRCUIT",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignitionNo Repair or replace the wiring harness for switch off.open circuit between ABS HU/CM and",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the ABSbrake switch, then go to the next step.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "HU/CM and brake switch connector.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for continuity ABS HU/CM terminal N and brake switch terminal D.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "2 INSPECT BRAKEYes Go to the next step. SWITCH",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "No Replace the brake switch, then go to",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the brakethe next step.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "switch.(See BRAKE PEDAL",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• (See BRAKEREMOVAL/INSTALLATION .) SWITCH INSPECTION .)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is the brake switch normal?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "3 VERIFYYes Replace the ABS HU/CM, then go to TROUBLESHOOTINGthe next step. COMPLETED(See ABS HU/CM REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Make sure toNo Go to the next step.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "reconnect all disconnected connectors.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTC from the memory.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS PROCEDURES .)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Are the same DTCs present?",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "4 VERIFY AFTER REPAIRYes Go to the applicable DTC inspection. PROCEDURE(See DTC Table .)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTC No DTC troubleshooting completed. present?",
+      "page": 15
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Brakeremoval/Installation"
+     },
+     {
+      "text": "ABS Hu/Cm Removal/Installation",
+      "slug": "abs-hu-cm-removal-installation"
+     },
+     {
+      "text": "Clearing Dtcs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for DTC B1484 (brake switch system) on the ABS HU/CM. The code sets when the ABS HU/CM detects an open circuit between its terminal N and brake switch terminal D. Possible causes are a faulty brake switch or an open in that harness. The chart runs four checks: (1) with the ignition off and the ABS HU/CM and brake switch connectors disconnected, check continuity between ABS HU/CM terminal N and brake switch terminal D; if there is none, repair or replace the harness. (2) Inspect the brake switch per BRAKE SWITCH INSPECTION; if it is faulty, replace it (see BRAKE PEDAL REMOVAL/INSTALLATION). (3) Reconnect all connectors, clear the DTC and recheck; if the same DTC is still present, replace the ABS HU/CM (see ABS HU/CM REMOVAL/INSTALLATION). (4) If any other DTCs are present, go to the applicable DTC inspection; otherwise troubleshooting is complete.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Terminal N on the ABS HU/CM side of the circuit also feeds the brake light (connector E). Make sure all disconnected connectors are reconnected before clearing the DTC (see CLEARING DTCS PROCEDURES)."
+    },
+    "hash": "60ae355a154570c2"
+   }
+  }
+ },
+ {
+  "slug": "dtc-b2477-abs",
+  "title": "DTC B2477 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC B2477 [ABS]",
+    "pageStart": 15,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC B2477 POSSIBLE CAUSE TABLE",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "DTC B2477 ABS HU/CM configuration",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "DETECTION CONDITION • Configuration setting failure is detected.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE • Module configuration procedure was not completed properly.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "DTC B2477 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "1 VERIFYYes Go to the next step. CONFIGURATION No Perform configuration using the M- MDS.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Has the ABS HU/CM (See ABS CONFIGURATION .) configuration been performed?",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "2 VERIFY DTCYes Repeat the inspection from Step 1. TROUBLESHOOTINGIf the malfunction recurs, replace the COMPLETEDABS HU/CM. (See ABS HU/CM",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTC fromREMOVAL/INSTALLATION .) the memory.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "PROCEDURES .)No Go to the next step.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Is the same DTC present?",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "3 VERIFY AFTER REPAIRYes Go to the applicable DTC inspection. PROCEDURE(See DTC Table .)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCs No DTC troubleshooting completed. present?",
+      "page": 16
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "ABS Configuration",
+      "slug": "abs-configuration"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for DTC B2477 (ABS HU/CM configuration): set when a configuration setting failure is detected, typically because the module configuration procedure was not completed properly. The section gives the possible-cause table and a three-step diagnostic table; it has no repair steps of its own.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) for ABS HU/CM configuration and DTC clearing"
+     ],
+     "steps": [],
+     "cautions": [],
+     "notes": "Diagnostic flow: (1) Check whether the ABS HU/CM configuration has been performed. If not, perform it with the M-MDS (see ABS CONFIGURATION). (2) Clear the DTC from memory (see CLEARING DTCS PROCEDURES) and recheck. If B2477 returns, repeat from Step 1. If it recurs again, replace the ABS HU/CM (see ABS HU/CM REMOVAL/INSTALLATION). (3) If any other DTCs are present, go to the applicable DTC inspection (see DTC Table). Otherwise troubleshooting is complete."
+    },
+    "hash": "0424be2700f7e3ad"
+   }
+  }
+ },
+ {
+  "slug": "dtc-c1095-c1096-abs",
+  "title": "DTC C1095, C1096 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC C1095, C1096 [ABS]",
+    "pageStart": 16,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC C1095, C1096 POSSIBLE CAUSE TABLE",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1095, C1096 Pump motor, motor relay system",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• C1095",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• When the pump motor monitor voltage remains at 2.0 V or more for 1 s",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• ABS motor monitor OFF signal is input within specified time limit when the motor signal is switched from ON to DETECTION CONDITIONOFF by ABS HU/CM.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• C1096",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• When the difference between the battery power supply voltage and pump motor power supply voltage remains at",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "0 V or more for 0.1 s or more while the pump motor is operating",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• ABS 40 A fuse malfunction",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short to ground circuit in the wiring harness between the battery and the ABS HU/CM terminal B",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit in the wiring harness between the ABS HU/CM terminal A and the body ground POSSIBLE CAUSE",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the ABS HU/CM internal motor relay, or stuck motor relay",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the ABS HU/CM internal motor, or frozen motor",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Fail-safe relay malfunction",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Poor connection at connectors (female terminal)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1095, C1096 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "1 INSPECT ABS FUSEYes Go to the next step. CONDITION",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "No Replace the fuse, then go to Step 5.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Is the ABS 40A fuse normal?",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "2 INSPECT MOTORYes Go to the next step. RELAY POWER SUPPLY FOR OPEN CIRCUIT",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignitionNo Repair or replace the wiring harness for switch off.open circuit between battery positive terminal and ABS HU/CM terminal B,",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect ABS then go to Step 5. HU/CM connector.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position (engine off).",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Measure voltage between ABS HU/CM terminal B (harness- side) and ground.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage B+ ?",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "3 INSPECT PUMP MOTOR Yes Go to the next step.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "GROUND FOR OPENNo Repair or replace the wiring harness for CIRCUITopen circuit between ABS HU/CM terminal A and ground, then go to Step",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition5. switch off.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for continuity between ABS HU/CM terminal A (harness- side) and ground.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "4 VERIFY PUMP MOTORYes Go to the next step. OPERATION",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition No Replace the ABS HU/CM, then go to switch off. the next step.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS(See ABS HU/CM",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "to the DLC-2.REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position (engine off).",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Access PMP_MOTOR active command modes using M-MDS.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Does the pump motor operate?",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "5 VERIFYYes Replace the ABS HU/CM, then go to TROUBLESHOOTINGthe next step. COMPLETED(See ABS HU/CM REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Make sure to reconnect all disconnected connectors.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTC from the memory.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS PROCEDURES .)",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine and drive the vehicle at 10 km/h {6.2 mph} or more. No Go to the next step.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Gradually slow down and stop the vehicle.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Is the same DTC present?",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "6 VERIFY AFTER REPAIRYes Go to the applicable DTC inspection. PROCEDURE(See DTC Table .)",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCs No DTC troubleshooting completed. present?",
+      "page": 19
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "ABS Hu/Cm Removal/Installation",
+      "slug": "abs-hu-cm-removal-installation"
+     },
+     {
+      "text": "Clearing Dtcs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for ABS DTC C1095/C1096 (pump motor and motor relay system). C1095 sets when the pump motor monitor voltage stays at 2.0 V or more for 1 s, or the motor monitor OFF signal arrives within the specified time when the ABS HU/CM switches the motor from ON to OFF. C1096 sets when battery voltage and pump motor supply voltage differ by 4.0 V or more for 0.1 s or more while the pump motor runs. The section is a possible-cause table and a 6-step yes/no diagnostic table, not a repair procedure.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (connected at DLC-2)",
+      "Voltmeter/ohmmeter"
+     ],
+     "steps": [],
+     "cautions": [],
+     "notes": "Possible causes: ABS 40 A fuse; open or short to ground between battery and ABS HU/CM terminal B; open between ABS HU/CM terminal A and body ground; ABS HU/CM internal motor relay open/short or stuck; internal motor open/short or frozen; fail-safe relay malfunction; poor connection at female connector terminals. Diagnostic flow: (1) Check ABS 40A fuse. If blown, replace it and go to Step 5. (2) Ignition off, disconnect ABS HU/CM connector, ignition ON (engine off). Measure HU/CM terminal B (harness side) to ground; it should be B+. If not, repair the harness between battery + and terminal B, then go to Step 5. (3) Ignition off, check continuity from terminal A (harness side) to ground. If open, repair the harness and go to Step 5. (4) Connect M-MDS to DLC-2, ignition ON (engine off), and run the PMP_MOTOR active command. If the pump motor does not run, replace the ABS HU/CM (see ABS HU/CM REMOVAL/INSTALLATION). (5) Reconnect all connectors, clear DTCs, drive at 10 km/h {6.2 mph} or more, then gradually slow down and stop. If the same DTC is present, replace the ABS HU/CM. (6) If any other DTCs are present, go to the applicable DTC inspection (see DTC Table); otherwise troubleshooting is complete."
+    },
+    "hash": "a523ced5dccea171"
+   }
+  }
+ },
+ {
+  "slug": "dtc-c1141-c1142-c1143-c1144-abs",
+  "title": "DTC C1141, C1142, C1143, C1144 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC C1141, C1142, C1143, C1144 [ABS]",
+    "pageStart": 19,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC C1141, C1142, C1143, C1144 POSSIBLE CAUSE TABLE",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "C1141 LF ABS sensor rotor system",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "C1142 RF ABS sensor rotor system DTC C1143 LR ABS sensor rotor system",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "C1144 RR ABS sensor rotor system",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Periodic abnormality is detected in the signal wave DETECTION CONDITION pattern from the ABS wheel-speed sensors.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• ABS wheel-speed sensor malfunction",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• ABS sensor rotor malfunction (foreign material adhering)",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE• Improper installation of ABS wheel-speed sensor and/or sensor rotor",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Excessive clearance between the ABS wheel- speed sensor and sensor rotor",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1141, C1142, C1143, C1144 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "1 INSPECT PID FOR ABSYes Go to Step 4. WHEEL-SPEED SENSOR OUTPUT ERROR USING M-MDS",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDSNo Go to the next step.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "to the DLC-2.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Select the following PIDs using the M- MDS:",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "LF_WSPD",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "LR_WSPD",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "RF_WSPD",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "RR_WSPD",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Drive the vehicle.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that the vehicle speeds detected by the four ABS wheel-speed sensors are approximately the same.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Are the vehicle speeds approximately the same?",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "2 INSPECT IFYes Go to the next step. MALFUNCTION OCCURRED DUE TO IMPROPER SENSOR CLEARANCE.No Replace the ABS wheel-speed sensor, then go to Step 4.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the clearance(See FRONT ABS WHEEL-SPEED between the ABSSENSOR wheel-speed sensorREMOVAL/INSTALLATION .) and the ABS sensor(See REAR ABS WHEEL-SPEED",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "rotor.SENSOR REMOVAL/INSTALLATION .)",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• (See FRONT ABS WHEEL-SPEED SENSOR INSPECTION .)",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• (See REAR ABS WHEEL-SPEED SENSOR INSPECTION .)",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Is the clearance normal?",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Clearance Front:",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "3-1.0 mm {0.012-",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "057 in}",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Rear: 0.8-1.6 mm {0.032-0.062 in}",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "3 VISUALLY INSPECTYes Go to the next step.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "ABS SENSOR ROTORNo Replace the front wheel hub component FOR FOREIGNor rear drive shaft, then go to the next MATERIAL ADHERINGstep.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "OR IMPROPER(See WHEEL HUB, STEERING INSTALLATIONKNUCKLE",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "REMOVAL/INSTALLATION .)",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Is the result normal?(See REAR DRIVE SHAFT REMOVAL/INSTALLATION .)",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "4 VERIFY THAT THEYes Repeat the inspection from Step 1. SAME DTC IS NOTIf the malfunction recurs, replace the PRESENTABS HU/CM, then go to the next step. (See ABS HU/CM",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTCs fromREMOVAL/INSTALLATION .) the memory.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS PROCEDURES .)",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine and drive the vehicle at 10 km/h {6.2 mph} or more. No Go to the next step.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Are the same DTCs present?",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "5 VERIFY THAT NOYes Go to the applicable DTC inspection. OTHER DTCS ARE(See DTC Table .) PRESENT",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCsNo DTC troubleshooting completed. output?",
+      "page": 21
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "FRONT ABS WHEEL-SPEED between the ABSSENSOR wheel-speed sensorREMOVAL/INSTALLATION"
+     },
+     {
+      "text": "Front ABS Wheel-Speed Sensor Inspection",
+      "slug": "front-abs-wheel-speed-sensor-inspection"
+     },
+     {
+      "text": "Rear ABS Wheel-Speed Sensor Inspection",
+      "slug": "rear-abs-wheel-speed-sensor-inspection"
+     },
+     {
+      "text": "Rear Drive Shaft Removal/Installation",
+      "slug": "rear-drive-shaft-removal-installation"
+     },
+     {
+      "text": "Clearing Dtcs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for DTCs C1141 (LF), C1142 (RF), C1143 (LR) and C1144 (RR) ABS sensor rotor system. The DTC sets when the ABS HU/CM sees a periodic abnormality in a wheel-speed sensor's signal wave pattern. Possible causes are a faulty wheel-speed sensor, a sensor rotor with foreign material on it, an improperly installed sensor or rotor, or excessive sensor-to-rotor clearance. The section is a 5-step inspection table; the flow is summarized in notes.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System), connected to DLC-2"
+     ],
+     "steps": [],
+     "cautions": [],
+     "notes": "Diagnostic flow:\n1) With the ignition off, connect the M-MDS to the DLC-2. Monitor PIDs LF_WSPD, LR_WSPD, RF_WSPD and RR_WSPD while driving. If all four speeds are about the same, go to step 4; if not, continue.\n2) Measure the clearance between the wheel-speed sensor and the sensor rotor (see Front/Rear ABS Wheel-Speed Sensor Inspection). Spec as printed: front 0.3-1.0 mm {0.012-0.057 in}, rear 0.8-1.6 mm {0.032-0.062 in}. If out of spec, replace the wheel-speed sensor and go to step 4.\n3) Visually inspect the sensor rotor for adhering foreign material or improper installation. If abnormal, replace the front wheel hub component or the rear drive shaft, then continue.\n4) Clear the DTCs, start the engine and drive at 10 km/h {6.2 mph} or more. If the same DTC returns, repeat from step 1; if it recurs again, replace the ABS HU/CM.\n5) Check for other DTCs and go to the applicable DTC inspection if any are present; otherwise troubleshooting is complete."
+    },
+    "hash": "a7f586c2156c3b94"
+   }
+  }
+ },
+ {
+  "slug": "dtc-c1145-c1155-c1165-c1175-abs",
+  "title": "DTC C1145, C1155, C1165, C1175 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC C1145, C1155, C1165, C1175 [ABS]",
+    "pageStart": 21,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC C1145, C1155, C1165, C1175 POSSIBLE CAUSE TABLE",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "RF ABS wheel-speed sensor C1145(open circuit) system",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "LF ABS wheel-speed sensor",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "C1155 (open circuit) system",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "RR ABS wheel-speed sensor DTCC1165(open circuit) system",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "LR ABS wheel-speed sensor C1175(open circuit) system",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "DETECTION CONDITION • Open circuit or short to ground has been detected in the ABS wheel-speed sensor wiring harness on any of the four vehicle wheels.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE • Open circuit or short to ground in the wiring harness between the following ABS HU/CM terminal and the ABS wheel-speed sensor terminal:",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal M-RF ABS wheel- speed sensor terminal A",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal O-RF ABS wheel- speed sensor terminal B",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal F-LF ABS wheel- speed sensor terminal A",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal E-LF ABS wheel- speed sensor terminal B",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal I-RR ABS wheel- speed sensor terminal A",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal L-RR ABS wheel- speed sensor terminal B",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal G-LR ABS wheel- speed sensor terminal A",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal H-LR ABS wheel- speed sensor terminal B",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• ABS wheel-speed sensor malfunction",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Poor connection at connectors (female terminal)",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1145, C1155, C1165, C1175 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "1 INSPECT PID TOYes Go to Step 3. VERIFY THAT WHEEL SPEED-SIGNALS ARE TRANSMITTED FROM ABS WHEEL - SPEED SENSOR USING M-MDS",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to the DLC-2.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Select the following PIDs using the M- MDS:",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "LF_WSPD No Go to the next step.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "LR_WSPD",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "RF_WSPD",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "RR_WSPD",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Drive the vehicle.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that the wheel speed-signals are transmitted from each ABS wheel-speed sensor.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• Are the wheel-speed signals transmitted?",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "2 INSPECT FOR OPENYes Replace the ABS wheel-speed sensor, CIRCUIT IN WIRINGthen go to the next step. HARNESS BETWEEN(See FRONT ABS WHEEL-SPEED ABS HU/CM AND ABSSENSOR WHEEL-SPEED SENSORREMOVAL/INSTALLATION .) (See REAR ABS WHEEL-SPEED",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignitionSENSOR switch off.REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the ABS HU/CM connector and ABS wheel-speed sensor.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for continuity in the wiring harness between the following ABS wheel-speed sensor connectors on the vehicle wiring harness-side and ABS HU/CM connectors.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• RF ABS wheel- speed sensor (+): M-A",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• RF ABS wheel- speed sensor (-): O-B",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• LF ABS wheel- speed sensor (+): F-A",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• LF ABS wheel- speed sensor (-): E-B",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• RR ABS wheel- speed sensor (+): I-A",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• RR ABS wheel- speed sensor (-):No Repair or replace the wiring harness,",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "L-Bthen go to the next step.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• LR ABS wheel- speed sensor (+): G-A",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• LR ABS wheel- speed sensor (-): H-B",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "3 VERIFY THAT THEYes Repeat the inspection from Step 1. SAME DTC IS NOTIf the malfunction recurs, replace the PRESENTABS HU/CM, then go to the next step. (See ABS HU/CM",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTCs fromREMOVAL/INSTALLATION .) the memory.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS PROCEDURES .)",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine and drive the vehicle at 10 km/h {6.2 mph} or more. No Go to the next step.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Are the same DTCs present?",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "4 VERIFY THAT NOYes Go to the applicable DTC inspection. OTHER DTCS ARE(See DTC Table .) PRESENT",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCsNo DTC troubleshooting completed. output?",
+      "page": 25
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Front ABS Wheel-Speed ABS Hu/Cm and Abssensor Wheel-Speed Sensorremoval/Installation"
+     },
+     {
+      "text": "Clearing Dtcs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for ABS wheel-speed sensor open-circuit DTCs: C1145 (RF), C1155 (LF), C1165 (RR), C1175 (LR). Set when an open circuit or short to ground is detected in the wheel-speed sensor wiring at any wheel. Possible causes are a harness open/short between the ABS HU/CM and the sensor, a failed wheel-speed sensor, or a poor connection (female terminals).",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2",
+      "Ohmmeter/DMM for continuity checks"
+     ],
+     "steps": [
+      "Step 1: Ignition off, connect M-MDS to DLC-2. Monitor PIDs LF_WSPD, LR_WSPD, RF_WSPD, RR_WSPD while driving. If all four wheel-speed signals are present, go to Step 3. If not, go to Step 2.",
+      "Step 2: Ignition off. Disconnect the ABS HU/CM connector and the affected ABS wheel-speed sensor connector. Check continuity between the harness-side connectors (HU/CM terminal to sensor terminal): RF (+) M-A, RF (-) O-B; LF (+) F-A, LF (-) E-B; RR (+) I-A, RR (-) L-B; LR (+) G-A, LR (-) H-B.",
+      "Step 2 result: if there is continuity, replace the ABS wheel-speed sensor (see FRONT/REAR ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION), then go to Step 3. If there is no continuity, repair or replace the wiring harness, then go to Step 3.",
+      "Step 3: Clear the DTCs (see CLEARING DTCS PROCEDURES). Start the engine and drive at 10 km/h {6.2 mph} or more. If the same DTC returns, repeat from Step 1. If it still recurs, replace the ABS HU/CM, then go to Step 4. If the DTC does not return, go to Step 4.",
+      "Step 4: Check for any other DTCs. If present, go to the applicable DTC inspection (see DTC Table). If none, troubleshooting is complete."
+     ],
+     "cautions": [],
+     "notes": "Inspect the connectors for poor connection (female terminals) before replacing parts. The continuity check confirms an open circuit only; the DTC can also be set by a short to ground in the same circuits, so also check for a short to ground if continuity is good."
+    },
+    "hash": "d5b12a830b7e6dfa"
+   }
+  }
+ },
+ {
+  "slug": "dtc-c1148-c1158-c1168-c1178-abs",
+  "title": "DTC C1148, C1158, C1168, C1178 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC C1148, C1158, C1168, C1178 [ABS]",
+    "pageStart": 25,
+    "pageEnd": 28,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC C1148, C1158, C1168, C1178 POSSIBLE CAUSE TABLE",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "RF ABS wheel-speed C1148sensor/ABS sensor rotor system",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "LF ABS wheel-speed C1158sensor/ABS sensor rotor system DTC RR ABS wheel-speed C1168sensor/ABS sensor rotor system",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "LR ABS wheel-speed C1178sensor/ABS sensor rotor system",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "DETECTION CONDITION • Vehicle wheel speed signals of any of the four vehicle wheels indicate abnormal acceleration that exceeds specification.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Vehicle wheel speed signals of any of the four vehicle wheels indicate speed that exceeds specification.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE • ABS wheel-speed sensor malfunction (low output, metal shavings on sensor)",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• ABS sensor rotor malfunction (chipping of sensor rotor teeth)",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• Poor installation of ABS wheel-speed sensor and/or sensor rotor (If the sensor rotor is installed at an angle, it may cause output of abnormal wave pattern at high speeds.)",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• Excessive clearance between the ABS wheel- speed sensor and sensor rotor",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1148, C1158, C1168, C1178 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "1 INSPECT PID FORYes Go to Step 4. ABNORMAL OUTPUT FROM ABS WHEEL- SPEED SENSOR USING M-MDS",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to the DLC-2.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• Select the following PIDs using the M-No If there is a difference in speeds of the MDS:four wheels, go to the next step.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "LF_WSPD",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "LR_WSPD",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "RF_WSPD",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "RR_WSPD",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine and drive the vehicle.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that the PIDs of the four ABS wheel- speed sensors correspond approximately.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Do the vehicle speeds correspond?",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "2 INSPECT IFYes Go to the next step. MALFUNCTION OCCURRED DUE TO No Replace the rear ABS wheel-speed IMPROPER SENSOR sensor, then go to Step 4. CLEARANCE (See FRONT ABS WHEEL-SPEED SENSOR",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the clearance REMOVAL/INSTALLATION .) between the ABS (See REAR ABS WHEEL-SPEED wheel-speed sensor SENSOR and the ABS sensor REMOVAL/INSTALLATION .) rotor.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Clearance",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Front: 0.3-1.0 mm {0.012-0.057 in}",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Rear: 0.8-1.6 mm {0.032-0.062 in}",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "3 VISUALLY INSPECTYes Go to the next step.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "ABS SENSOR ROTORNo Replace the front wheel hub FOR FOREIGNcomponent or rear drive shaft, then go MATERIAL ADHERINGto the next step.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "OR IMPROPER(See WHEEL HUB, STEERING INSTALLATIONKNUCKLE",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "REMOVAL/INSTALLATION .)",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Is the result normal?(See REAR DRIVE SHAFT REMOVAL/INSTALLATION .)",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "4 VERIFY DTCYes Repeat the inspection from Step 1. TROUBLESHOOTINGIf the malfunction recurs, replace the COMPLETEDDSC HU/CM.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Make sure to(See DSC HU/CM reconnect allREMOVAL/INSTALLATION .)",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "disconnected connectors.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTC from the memory.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• (See Clearing DTCs Procedures .)",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine and drive the vehicle at 10 km/h {6.2 mph} or more. No Go to the next step.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Are the same DTCs present?",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "5 VERIFY AFTER REPAIRYes Go to the applicable DTC inspection. PROCEDURE(See DTC Table .)",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCs No DTC troubleshooting completed. present?",
+      "page": 28
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "REAR ABS WHEEL-SPEED wheel-speed sensor SENSOR and the ABS sensor REMOVAL/INSTALLATION"
+     },
+     {
+      "text": "Rear Drive Shaft Removal/Installation",
+      "slug": "rear-drive-shaft-removal-installation"
+     },
+     {
+      "text": "DSC HU/CM reconnect allREMOVAL/INSTALLATION"
+     },
+     {
+      "text": "Clearing DTCs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for ABS wheel-speed sensor / sensor rotor system DTCs: C1148 (RF), C1158 (LF), C1168 (RR) and C1178 (LR). The DTC sets when any wheel's speed signal shows abnormal acceleration or a speed above specification. Possible causes are a faulty wheel-speed sensor (low output or metal shavings), a chipped sensor rotor, a poorly installed sensor or rotor (an angled rotor gives an abnormal waveform at high speed), or excessive sensor-to-rotor clearance. The chart has four steps: (1) compare the wheel-speed PIDs with the M-MDS; (2) check the sensor air gap; (3) inspect the sensor rotor; (4) verify the repair.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System), connected at DLC-2"
+     ],
+     "steps": [],
+     "cautions": [],
+     "notes": "Step 1: Ignition off, connect the M-MDS to DLC-2 and monitor PIDs LF_WSPD, LR_WSPD, RF_WSPD and RR_WSPD while driving. If all four roughly match, go to Step 4. If they differ, continue to Step 2.\n\nStep 2: Check the clearance between the sensor and the rotor. Spec as printed: front 0.3-1.0 mm {0.012-0.057 in}; rear 0.8-1.6 mm {0.032-0.062 in}. The front inch value does not match the mm value (1.0 mm is about 0.039 in), so work to the mm figure. If out of spec, replace the wheel-speed sensor and go to Step 4. The manual's text says \"rear\" sensor but refers to both the front and rear sensor removal procedures.\n\nStep 3: Inspect the sensor rotor for adhering foreign material or improper installation. If abnormal, replace the front wheel hub component or the rear drive shaft.\n\nStep 4: Reconnect all connectors, clear the DTCs and drive at 10 km/h {6.2 mph} or more. If the same DTC returns, repeat from Step 1; if it recurs again, replace the HU/CM (the text says DSC HU/CM). Finally, check for any other DTCs."
+    },
+    "hash": "4d83fdd367dc2d72"
+   }
+  }
+ },
+ {
+  "slug": "dtc-c1186-c1266-abs",
+  "title": "DTC C1186, C1266 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC C1186, C1266 [ABS]",
+    "pageStart": 28,
+    "pageEnd": 30,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC C1186, C1266 POSSIBLE CAUSE TABLE",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1186, C1266 Fail-safe relay system",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "DETECTION CONDITION • C1186",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM internal valve relay remains OFF when valve relay ON is commanded.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• C1266",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM internal valve relay remains ON (stuck) when valve relay OFF is commanded.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE • ABS 30 A fuse malfunction",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit or short to ground in the wiring harness between the battery and the ABS HU/CM terminal C",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the ABS HU/CM internal valve relay, or stuck valve relay",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Poor connection at connectors (female terminal)",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1186, C1266 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "1 INSPECT ABS FUSEYes Go to the next step. CONDITION",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "No Replace the fuse, then go to Step 3.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Is the ABS 30 A fuse normal?",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "2 INSPECT VALVEYes Go to the' next step. RELAY POWER SUPPLY FOR OPEN CIRCUIT",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignitionNo Repair or replace the wiring harness for switch off.open circuit between battery positive terminal and DSC HU/CM terminal C,",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect ABS then go to the next step. HU/CM connector.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position (engine off).",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Measure voltage between ABS HU/CM terminal C (harness- side) and ground.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Is voltage B+?",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "3 VERIFYYes Replace the ABS HU/CM, then go to TROUBLESHOOTINGnext step. COMPLETED(See ABS HU/CM REMOVAL/INSTALLATION .)",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTC from the memory.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS PROCEDURES .)No Go to the next step.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• Is the same DTC present?",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "4 VERIFY AFTER REPAIRYes Go to the applicable DTC inspection. PROCEDURE(See DTC Table .)",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCs No DTC troubleshooting completed. present?",
+      "page": 30
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "ABS Hu/Cm Removal/Installation",
+      "slug": "abs-hu-cm-removal-installation"
+     },
+     {
+      "text": "Clearing Dtcs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for ABS DTCs C1186 and C1266 (fail-safe/valve relay system). C1186 sets when the ABS HU/CM internal valve relay stays OFF when ON is commanded; C1266 sets when it stays ON (stuck) when OFF is commanded. Possible causes: a faulty ABS 30 A fuse, an open or short to ground in the harness between the battery and ABS HU/CM terminal C, an open/short or stuck internal valve relay, or poor connector (female terminal) contact.",
+     "removeFirst": [],
+     "specialTools": [
+      "Digital multimeter (voltage check at ABS HU/CM terminal C)",
+      "Scan tool (to clear and read DTCs)"
+     ],
+     "steps": [],
+     "cautions": [],
+     "notes": "Diagnostic flow: (1) Check the ABS 30 A fuse. If it is bad, replace it and go to Step 3. (2) Ignition OFF, disconnect the ABS HU/CM connector, then turn the ignition ON (engine off). Measure voltage between ABS HU/CM harness-side terminal C and ground; it should be B+. If not, repair the open circuit between battery positive and terminal C. (The manual's text calls it 'DSC HU/CM' here, but it is the same ABS HU/CM terminal C.) (3) Clear the DTC and recheck. If the same DTC returns, replace the ABS HU/CM (see ABS HU/CM REMOVAL/INSTALLATION). (4) Check for any other DTCs and go to the applicable DTC inspection; if there are none, troubleshooting is complete. Reconnect all disconnected connectors before clearing codes."
+    },
+    "hash": "f4c02a8615fa7b85"
+   }
+  }
+ },
+ {
+  "slug": "dtc-c1194-c1198-c1210-c1214-c1242-c1246-c1250-c1254-abs",
+  "title": "DTC C1194, C1198, C1210, C1214, C1242, C1246, C1250, C1254 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC C1194, C1198, C1210, C1214, C1242, C1246, C1250, C1254 [ABS]",
+    "pageStart": 30,
+    "pageEnd": 31,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC C1194, C1198, C1210, C1214, C1242, C1246, C1250, C1254 POSSIBLE CAUSE TABLE",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "LF outlet solenoid C1194valve system",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "LF inlet solenoid C1198valve system",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "RF outlet solenoid C1210valve system",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "RF inlet solenoid C1214valve system DTC LR outlet solenoid C1242valve system",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "RR outlet solenoid C1246valve system",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "LR inlet solenoid C1250valve system",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "RR inlet solenoid C1254valve system",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "DETECTION CONDITION • Solenoid valve operation does not correspond to solenoid ON/OFF commands from the ABS HU/CM.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE • Open or short circuit in the ABS HU/CM internal solenoid valves",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• Solenoid valve malfunction",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• Poor connection at connectors (female terminal)",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1194, C1198, C1210, C1214, C1242, C1246, C1250, C1254 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "1 VERIFY SOLENOIDYes Go to the next step. VALVE OPERATION",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.No Replace the ABS HU/CM, then go to the next step.",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS (See ABS HU/CM to the DLC-2. REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position (engine off).",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Access the active command mode for the solenoid valve using the M-MDS.",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Does the solenoid valve operate?",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "2 VERIFY DTCYes Repeat the inspection from Step 1. TROUBLESHOOTINGIf the malfunction recurs, replace the COMPLETEDABS HU/CM, then go to the next step. (See ABS HU/CM",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTC fromREMOVAL/INSTALLATION .) the memory.",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS PROCEDURES .)",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine and drive the vehicle at 10 km/h {6.2 mph} or more.",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Gradually slow down and stop vehicle.No Go to the next step.",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Are the same DTCs present?",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "3 VERIFY AFTER REPAIRYes Go to the applicable DTC inspection. PROCEDURE(See DTC Table .)",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCs No DTC troubleshooting completed. present?",
+      "page": 31
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "ABS HU/CM to the DLC-2. REMOVAL/INSTALLATION"
+     },
+     {
+      "text": "Clearing Dtcs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic procedure for ABS solenoid valve system DTCs: C1194 LF outlet, C1198 LF inlet, C1210 RF outlet, C1214 RF inlet, C1242 LR outlet, C1246 RR outlet, C1250 LR inlet, C1254 RR inlet. Each code sets when solenoid valve operation does not match the ON/OFF commands from the ABS HU/CM. Possible causes are an open or short in the HU/CM internal solenoid valves, a solenoid valve malfunction, or poor connector contact.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2"
+     ],
+     "steps": [
+      "Turn the ignition switch off. Connect the M-MDS to the DLC-2. Turn the ignition switch ON (engine off).",
+      "Use the M-MDS active command mode to operate the solenoid valve for the DTC concerned. If the valve does not operate, replace the ABS HU/CM (see ABS HU/CM REMOVAL/INSTALLATION). If it operates, go to the next step.",
+      "Clear the DTC from memory (see CLEARING DTCS PROCEDURES).",
+      "Start the engine and drive at 10 km/h {6.2 mph} or more, then gradually slow down and stop.",
+      "If the same DTC returns, repeat the inspection from the first step. If the malfunction recurs, replace the ABS HU/CM.",
+      "Check for any other DTCs. If present, go to the applicable DTC inspection (see DTC Table). If none, troubleshooting is complete."
+     ],
+     "cautions": [],
+     "notes": "These codes point to faults internal to the ABS HU/CM. The listed fix is ABS HU/CM replacement; there are no separate harness checks for the solenoid valves. Possible causes still include poor connector contact, so check the HU/CM connector before condemning the unit. The page 1 rows above this procedure's heading (steps 3-4) belong to the previous DTC procedure."
+    },
+    "hash": "efbd26705f773e5e"
+   }
+  }
+ },
+ {
+  "slug": "dtc-c1233-c1234-c1235-c1236-abs",
+  "title": "DTC C1233, C1234, C1235, C1236 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC C1233, C1234, C1235, C1236 [ABS]",
+    "pageStart": 32,
+    "pageEnd": 36,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC C1233, C1234, C1235, C1236 POSSIBLE CAUSE TABLE",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "LF ABS wheel-speed sensor C1233(short to ground) system",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "RF ABS wheel-speed sensor C1234(short to ground) system DTC RR ABS wheel-speed sensor C1235(short to ground) system",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "LR ABS wheel-speed sensor C1236(short to ground) system",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "DETECTION CONDITION • The vehicle wheel speed of any of the four vehicle wheels is 2.75 km/h {1.71 mph} or less when driving at the specified vehicle speed or more.",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE • Short to ground in the wiring harness between the following ABS HU/CM terminal and the ABS wheel-speed sensor terminal:",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal M-RF ABS wheel-speed sensor terminal A",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal O-RF ABS wheel-speed sensor terminal B",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal F-LF ABS wheel-speed sensor terminal A",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal E-LF ABS wheel-speed sensor terminal B",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal I-RR ABS wheel-speed sensor terminal A",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal L-RR ABS wheel-speed sensor terminal B",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal G-LR ABS wheel-speed sensor terminal A",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "• ABS HU/CM terminal H-LR ABS wheel-speed sensor terminal B",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "• ABS wheel-speed sensor malfunction",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "• Poor connection at connectors (female terminal)",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1233, C1234, C1235, C1236 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "1 INSPECT PID TOYes Go to Step 3. VERIFY THAT WHEEL SPEED-SIGNALS ARE TRANSMITTED FROM ABS WHEEL - SPEED SENSOR USING M-MDS",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch off.",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDSNo Go to the next step.",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "to the DLC-2.",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• Select the following PIDs using the M- MDS:",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "LF_WSPD",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "LR_WSPD",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "RF_WSPD",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "RR_WSPD",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• Drive the vehicle.",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that the wheel speed-signals are transmitted from each ABS wheel-speed sensor.",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• Are the wheel-speed signals transmitted?",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "2 INSPECT A SHORT TOYes Replace the ABS wheel-speed sensor, GROUND IN THEthen go to the next step. WIRING HARNESS(See FRONT ABS WHEEL-SPEED BETWEEN THE ABSSENSOR HU/CM AND THE ABSREMOVAL/INSTALLATION .) WHEEL-SPEED SENSOR(See REAR ABS WHEEL-SPEED SENSOR",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignitionREMOVAL/INSTALLATION .) switch off.",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the ABS HU/CM connector and the ABS wheel-speed sensor connector.",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for a short to ground in the wiring harness between the following ABS wheel- speed sensor connectors on the vehicle wiring harness-side and ABS HU/CM connectors.",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• RF ABS wheel- speed sensorNo Repair or replace the wiring harness, (+): M-Athen go to the next step.",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• RF ABS wheel- speed sensor (-): O-B",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• LF ABS wheel- speed sensor (+): F-A",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• LF ABS wheel- speed sensor (-): E-B",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• RR ABS wheel- speed sensor (+): I-A",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• RR ABS wheel- speed sensor (-): L-B",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• LR ABS wheel- speed sensor (+): G-A",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• LR ABS wheel- speed sensor (-): H-B",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "3 VERIFY THAT THEYes Repeat the inspection from Step 1. SAME DTC IS NOTIf the malfunction recurs, replace the PRESENTABS HU/CM, then go to the next step. (See ABS HU/CM",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTCs fromREMOVAL/INSTALLATION .) the memory.",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS PROCEDURES .)",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• Start the engine and drive the vehicle at 10 km/h {6.2 mph} or more. No Go to the next step.",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• Are the same DTCs present?",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "4 VERIFY THAT NOYes Go to the applicable DTC inspection. OTHER DTCS ARE(See DTC Table .) PRESENT",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCs output?",
+      "page": 35
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Front ABS Wheel-Speed Between the Abssensor Hu/Cm and the Absremoval/Installation"
+     },
+     {
+      "text": "Clearing Dtcs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for ABS DTCs C1233 (LF), C1234 (RF), C1235 (RR) and C1236 (LR): ABS wheel-speed sensor circuit short to ground. The DTC sets when any wheel reads 2.75 km/h {1.71 mph} or less while the vehicle is driven at or above the specified speed. The section gives the possible-cause table, the circuit and connector diagram, and a 4-step diagnostic table. Possible causes are a harness short to ground between the ABS HU/CM and a sensor, a faulty ABS wheel-speed sensor, or a poor connection (female terminal).",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (connect to DLC-2) for PID monitoring and DTC clearing"
+     ],
+     "steps": [],
+     "cautions": [],
+     "notes": "Harness pin pairs (ABS HU/CM terminal to sensor terminal):\n- RF: M-A (+), O-B (-)\n- LF: F-A (+), E-B (-)\n- RR: I-A (+), L-B (-)\n- LR: G-A (+), H-B (-)\n\nDiagnostic flow:\n1. Ignition off, connect M-MDS to DLC-2 and monitor PIDs LF_WSPD, LR_WSPD, RF_WSPD and RR_WSPD while driving. If all wheel-speed signals are present, go to Step 3; if not, go to Step 2.\n2. Ignition off and disconnect the ABS HU/CM connector and the sensor connector. Check each harness circuit for a short to ground.\n   - As printed, 'continuity: Yes' says replace the ABS wheel-speed sensor (see front/rear sensor removal/installation), and 'No' says repair or replace the harness. This logic appears inverted for a short-to-ground check, so use judgment.\n3. Clear DTCs, start the engine and drive at 10 km/h {6.2 mph} or more. If the same DTC returns, repeat from Step 1; if it recurs again, replace the ABS HU/CM.\n4. If other DTCs are present, go to the applicable DTC inspection. The 'No' action for Step 4 is cut off in this excerpt.\n\nNo torque values are given in this section."
+    },
+    "hash": "a6272e92badb4fbc"
+   }
+  }
+ },
+ {
+  "slug": "dtc-c1805-abs",
+  "title": "DTC C1805 [ABS]",
+  "group": "abs-on-board-diagnostic",
+  "system": "brakes",
+  "order": 14,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/abs_on_board_diagnostic",
+    "sourceYears": "2006-2007",
+    "title": "DTC C1805 [ABS]",
+    "pageStart": 36,
+    "pageEnd": 37,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DTC C1805 POSSIBLE CAUSE TABLE",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1805 Incorrect ABS HU/CM installed",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "DETECTION CONDITION • The programmed vehicle information and the data received from the CAN do not correspond.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE • The correct ABS HU/CM is not installed.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "DTC C1805 DIAGNOSTIC PROCEDURE TABLE",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "1 VERIFY THAT THEYes Go to the next step. CORRECT ABS HU/CM",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "IS INSTALLEDNo After replacing the ABS, go to Step 3. (See ABS HU/CM",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the part numberREMOVAL/INSTALLATION .) of the ABS HU/CM.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "• Is the part number correct?",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "2 PERFORMYes Go to the next step.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "CONFIGURATIONNo Replace the ABS HU/CM, then go to the next step.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "• Was configuration(See ABS HU/CM",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "performed normally?REMOVAL/INSTALLATION .)",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "3 VERIFY DTCYes Repeat the inspection from Step 1. TROUBLESHOOTINGIf the malfunction recurs, replace the COMPLETEDABS HU/CM, then go to the next step. (See ABS HU/CM",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "• Make sure toREMOVAL/INSTALLATION .) reconnect all disconnected connectors.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "• Clear the DTC from the memory.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "• (See CLEARING DTCS PROCEDURES .) No Go to the next step.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "• Is the same DTC present?",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "4 VERIFY AFTER REPAIRYes Go to the applicable DTC inspection. PROCEDURE(See DTC Table .)",
+      "page": 37
+     },
+     {
+      "kind": "text",
+      "text": "No DTC troubleshooting completed.",
+      "page": 37
+     },
+     {
+      "kind": "text",
+      "text": "• Are any other DTCs present?",
+      "page": 37
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Clearing Dtcs Procedures"
+     },
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic procedure for ABS DTC C1805 (Incorrect ABS HU/CM installed). Sets when the vehicle information programmed into the ABS HU/CM does not match the data received over the CAN bus; the likely cause is that the wrong ABS HU/CM is installed.",
+     "removeFirst": [],
+     "specialTools": [
+      "Scan tool capable of ABS HU/CM configuration and DTC clearing (e.g. Mazda M-MDS/WDS)"
+     ],
+     "steps": [
+      "Step 1 – Verify the part number of the installed ABS HU/CM. If it is correct, go to Step 2. If it is incorrect, replace the ABS HU/CM with the correct part (see ABS HU/CM REMOVAL/INSTALLATION), then go to Step 3.",
+      "Step 2 – Perform configuration of the ABS HU/CM. If configuration completes normally, go to Step 3. If it does not, replace the ABS HU/CM (see ABS HU/CM REMOVAL/INSTALLATION), then go to Step 3.",
+      "Step 3 – Reconnect all disconnected connectors. Clear the DTC from memory (see CLEARING DTCS PROCEDURES). If C1805 is still present, repeat the inspection from Step 1. If it recurs, replace the ABS HU/CM, then go to Step 4. If C1805 does not return, go to Step 4.",
+      "Step 4 – Check for other DTCs. If any are present, go to the applicable DTC inspection (see DTC Table). If none are present, DTC troubleshooting is complete."
+     ],
+     "cautions": [],
+     "notes": "This is a diagnostic chart only. It contains no mechanical torque specifications. Configuration must complete normally after an ABS HU/CM is installed or replaced."
+    },
+    "hash": "73a469cbed72888a"
+   }
+  }
+ }
+]

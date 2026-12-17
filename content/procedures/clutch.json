@@ -1,0 +1,2066 @@
+[
+ {
+  "slug": "clutch-location-index",
+  "title": "Clutch Location Index",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Location Index",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Clutch Components",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Clutch Components",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only, no procedure steps. Fig. 1 shows where the clutch system components sit on the NC MX-5: clutch pipe (1), brake fluid reservoir tank (2), clutch pedal (3), clutch master cylinder (4), clutch release cylinder (5), clutch unit (6), clutch cover (7), clutch disc (8), clutch release collar (9), pilot bearing (10) and flywheel (11).",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "The clutch hydraulic system shares the brake fluid reservoir tank with the brake system. No torque values are given in this index; see the individual component procedures for specifications."
+    },
+    "hash": "aeb5815ff7efd94b"
+   }
+  }
+ },
+ {
+  "slug": "general-procedures-clutch",
+  "title": "General Procedures (Clutch)",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "General Procedures (Clutch)",
+    "pageStart": 2,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Fluid will damage painted surfaces. Be careful not to spill any fluid on painted surfaces. If fluid does get on painted surfaces, wipe it off immediately.",
+      "page": 3
+     },
+     {
+      "kind": "note",
+      "text": "• If any hydraulic related parts of the clutch system are removed during the procedure, add brake fluid, bleed the system and inspect for leakage after the procedure has been completed.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the clutch pipe using the SST (49 0259 770B).",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the clutch pipe using a torque wrench and the SST (49 0259 770B).",
+      "page": 3
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "General notes that apply to all clutch hydraulic work on the NC MX-5: protecting paint from brake fluid, bleeding and leak-checking after any hydraulic part is removed, and removing/installing the clutch pipe flare nuts with the SST.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 0259 770B (flare nut wrench, for clutch pipe)",
+      "Torque wrench (used with the SST on clutch pipe flare nuts)"
+     ],
+     "steps": [
+      "Remove the clutch pipe using SST 49 0259 770B.",
+      "Install the clutch pipe using a torque wrench and SST 49 0259 770B.",
+      "If any clutch hydraulic part was removed, add brake fluid, bleed the system and inspect for leakage once the job is complete."
+     ],
+     "cautions": [
+      "Brake/clutch fluid damages paint. Do not spill it on painted surfaces, and wipe off any spills immediately."
+     ],
+     "notes": "The clutch system shares the brake fluid reservoir tank. No clutch pipe torque value is given in this section; get it from the clutch pipe/master cylinder procedure."
+    },
+    "hash": "dde39c41ed5fb3a5"
+   }
+  }
+ },
+ {
+  "slug": "clutch-fluid-inspection",
+  "title": "Clutch Fluid Inspection",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Fluid Inspection",
+    "pageStart": 3,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect whether the fluid level in the brake fluid reservoir tank is between MIN and MAX.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Inspecting Clutch Fluid Level",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Inspecting Clutch Fluid Level",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Quick check of the clutch hydraulic fluid level. The clutch shares the brake fluid reservoir, so the level is checked at that reservoir against its MIN/MAX marks.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Check that the fluid level in the brake fluid reservoir tank is between the MIN and MAX marks (Fig. 2)."
+     ],
+     "cautions": [],
+     "notes": "The clutch and brake systems share the brake fluid reservoir. If the level is low, top up with brake fluid and look for leaks in the clutch and brake hydraulics."
+    },
+    "hash": "8b6d92777bff24bf"
+   }
+  }
+ },
+ {
+  "slug": "clutch-fluid-replacement",
+  "title": "Clutch Fluid Replacement",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Fluid Replacement",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Fluid will damage painted surfaces. Be careful not to spill any fluid on painted surfaces. If fluid does get on painted surfaces, wipe it off immediately.\n• Keep the fluid level in the reserve tank at 3/4 full or more during air bleeding.",
+      "page": 4
+     },
+     {
+      "kind": "note",
+      "text": "• When replacing the fluid, drain the old fluid, fill the reserve tank with new fluid and then perform Steps 1 thru 6 below.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Clutch fluid",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "SAE J1703, FMVSS 116 DOT-3",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the bleeder cap from the clutch release cylinder, and connect a vinyl hose to the bleeder plug.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Place the other end of the vinyl tube in a clear container, and fill fluid in the container during air bleeding.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Working with two people, one should depress the clutch pedal a few times and then depress and hold the pedal down.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "While the clutch pedal is being held down, the other person should loosen the bleeder screw, and bleed any fluid containing air bubbles. Once completed, tighten the bleeder screw.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Continue to perform Steps 3 and 4 until no air comes from the vinyl hose.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Tighten the bleeder screw.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "9-8.8 N.m",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "{61-89 kgf.cm, 53-77 in.lbf}",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Fill the reserve tank to MAX with the recommended fluid.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Perform the following inspections:",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Brake operation",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Fluid leakage",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Fluid level",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Clutch Bleeding",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Clutch Bleeding",
+      "page": 5
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "CLUTCH FLUID REPLACEMENT",
+      "nm": "9-8.8",
+      "nmMin": 8.8,
+      "nmMax": 9,
+      "source": "text",
+      "page": 4
+     },
+     {
+      "fastener": "Clutch release cylinder bleeder screw",
+      "nm": "5.9-8.8",
+      "kgf": "61-89 kgf·cm",
+      "inlbf": "53-77 in·lbf",
+      "nmMin": 5.9,
+      "nmMax": 8.8,
+      "source": "text",
+      "page": 4
+     }
+    ],
+    "summary": {
+     "overview": "Replaces the clutch hydraulic fluid and bleeds air from the clutch system at the clutch release cylinder bleeder, using a two-person pedal-and-bleeder method. Needed for fluid replacement or after any clutch hydraulic part has been opened.",
+     "removeFirst": [],
+     "specialTools": [
+      "Vinyl hose and clear container for bleeding"
+     ],
+     "steps": [
+      "For a fluid replacement, drain the old fluid and fill the reserve tank (shared brake fluid reservoir) with new SAE J1703 / FMVSS 116 DOT-3 fluid. Then do the bleed steps below.",
+      "Remove the bleeder cap from the clutch release cylinder. Connect a vinyl hose to the bleeder plug and put the other end in a clear container with fluid in it.",
+      "Person 1 pumps the clutch pedal a few times, then pushes it down and holds it.",
+      "With the pedal held down, person 2 loosens the bleeder screw to let out the fluid with air bubbles, then tightens the bleeder screw.",
+      "Repeat the pump/hold and loosen/tighten cycle until no air comes out of the vinyl hose. Keep the reserve tank at 3/4 full or more the whole time.",
+      "Tighten the bleeder screw to 5.9-8.8 N·m {61-89 kgf·cm, 53-77 in·lbf}. Refit the bleeder cap.",
+      "Fill the reserve tank to MAX with the specified fluid.",
+      "Check brake operation, look for fluid leaks, and check the fluid level."
+     ],
+     "cautions": [
+      "Brake/clutch fluid damages paint. Do not spill it on painted surfaces, and wipe off any spill immediately.",
+      "Keep the reserve tank at 3/4 full or more during bleeding so air is not drawn into the system."
+     ],
+     "notes": "Fluid: SAE J1703, FMVSS 116 DOT-3. The clutch draws from the brake fluid reservoir, so check brake operation after the work. If any clutch hydraulic part has been removed, add fluid, bleed the system and check for leaks afterward."
+    },
+    "hash": "35d35725af283c92"
+   }
+  }
+ },
+ {
+  "slug": "clutch-pedal-adjustment",
+  "title": "Clutch Pedal Adjustment",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Pedal Adjustment",
+    "pageStart": 5,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "CLUTCH PEDAL STROKE INSPECTION/ADJUSTMENT",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the clutch pedal stroke.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, loosen locknut A and adjust the pedal stroke by adjusting bolt B. Tighten locknut A after adjustment.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Clutch pedal stroke",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "130 mm {5.12 in}",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Adjusting Clutch Pedal (With Torque Specifications)",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "CLUTCH PEDAL PLAY INSPECTION/ADJUSTMENT",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lightly depress the clutch pedal by hand until clutch resistance is felt and then measure the pedal play.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Clutch pedal play",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "5-15 mm {0.20-0.59 in}",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Clutch pedal push rod play",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "At push rod setting line: 0.1-0.5 mm {0.004-0.020 in} (Reference value)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "At pedal pad: 0.5-2.7 mm {0.020-0.106 in}",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "If it is not within the specification, loosen locknut C and turn push rod D to adjust the pedal play.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remeasure the pedal play and, if it is within the specification, tighten locknut C.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Inspecting Clutch Pedal Play (With Torque Specifications)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "CLUTCH DISENGAGEMENT POINT INSPECTION",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Start the engine.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Without depressing the clutch pedal, move the shift lever slowly to the reverse position until gear noise is heard and hold the lever in that position.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Slowly depress the clutch pedal and hold at the point where the gear noise stops (clutch disengagement point).",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure distance A (from pedal not depressed to clutch disengagement point) and verify that it is within the specification.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Clutch disengagement stroke (Reference value)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "A: 80-110 mm {3.15-4.33 in}",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Inspecting Clutch Disengagement Point",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "CLUTCH SWITCH INSPECTION",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the engine cover.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery cover.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the clutch switch connector.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify continuity as indicated in Fig. 7 .",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Clutch Switch Continuity Table",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Clutch Switch Connector",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the clutch switch.",
+      "page": 11
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Adjusting Clutch Pedal (With Torque Specifications)",
+      "page": 6
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Inspecting Clutch Pedal Play (With Torque Specifications)",
+      "page": 8
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Inspecting Clutch Disengagement Point",
+      "page": 9
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Clutch Switch Continuity Table",
+      "page": 10
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Clutch Switch Connector",
+      "page": 11
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Clutch pedal stroke adjusting locknut A",
+      "nm": "9.9-14.7",
+      "kgf": "101-149 kgf·cm",
+      "inlbf": "87.6-130 in·lbf",
+      "nmMin": 9.9,
+      "nmMax": 14.7,
+      "source": "figure",
+      "page": 6,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Clutch pedal push rod locknut C",
+      "nm": "11.8-16.7",
+      "kgf": "121-170 kgf·cm",
+      "inlbf": "105-147 in·lbf",
+      "nmMin": 11.8,
+      "nmMax": 16.7,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 5"
+     }
+    ],
+    "summary": {
+     "overview": "Inspects and adjusts the clutch pedal stroke and free play (with push rod play), checks the clutch disengagement point, and checks the clutch switch for continuity. Do this after pedal or master cylinder work, or when clutch engagement or the clutch switch misbehaves.",
+     "removeFirst": [
+      "For clutch switch inspection only: engine cover, battery cover, then disconnect the negative battery cable"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Pedal stroke: measure the clutch pedal stroke. Spec 130 mm {5.12 in}. If out of spec, loosen locknut A and turn adjusting bolt B to set the stroke. Tighten locknut A to 9.9–14.7 N·m {101–149 kgf·cm, 87.6–130 in·lbf}.",
+      "Pedal play: lightly depress the pedal by hand until resistance is felt and measure the play. Spec 5–15 mm {0.20–0.59 in}.",
+      "Push rod play spec: 0.1–0.5 mm {0.004–0.020 in} at the push rod setting line (reference value), or 0.5–2.7 mm {0.020–0.106 in} at the pedal pad.",
+      "If pedal play is out of spec, loosen locknut C and turn push rod D to adjust. Remeasure, and when in spec tighten locknut C to 11.8–16.7 N·m {121–170 kgf·cm, 105–147 in·lbf}.",
+      "Disengagement point: start the engine. Without depressing the clutch, slowly move the shift lever toward reverse until gear noise is heard, and hold it there.",
+      "Slowly depress the clutch pedal and hold it where the gear noise stops; this is the disengagement point.",
+      "Measure distance A, from the undepressed pedal to the disengagement point. Reference value 80–110 mm {3.15–4.33 in}.",
+      "Clutch switch: remove the engine cover and battery cover, disconnect the negative battery cable, and disconnect the clutch switch connector.",
+      "Check continuity between terminals A and B (top row of the connector): continuity with the pedal depressed, no continuity with the pedal released. Replace the clutch switch if it fails."
+     ],
+     "cautions": [
+      "The disengagement point check is done with the engine running and the shift lever held at the reverse gate. Keep the area clear and do not fully engage reverse while the clutch is engaged."
+     ],
+     "notes": "Set the pedal stroke (bolt B and locknut A) before checking pedal play (push rod D and locknut C). The disengagement stroke and the push rod play at the setting line are reference values only."
+    },
+    "hash": "b32bb50efbe3f4a3"
+   }
+  }
+ },
+ {
+  "slug": "clutch-pedal-removal-installation",
+  "title": "Clutch Pedal Removal/Installation",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Pedal Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 9 .",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect and adjust the clutch pedal. (See CLUTCH PEDAL ADJUSTMENT .)",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Clutch Pedal Components (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "STARTER INTERLOCK SWITCH INSTALLATION NOTE",
+      "page": 12
+     },
+     {
+      "kind": "caution",
+      "text": "• If the rod Is pushed in, it may not operate properly. Be careful not to push the rod in when installing the starter interlock switch.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Insert a new starter interlock switch into the pedal bracket hole in direction A.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "While pushing the starter interlock switch in direction A, slide it in direction B until it locks securely.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Move the clutch to a fully open stroke in direction C and securely fit the terminal of the starter interlock switch.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Identifying Starter Interlock Switch And Pedal Bracket",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Clutch Pedal Components (With Torque Specifications)",
+      "page": 12
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Identifying Starter Interlock Switch And Pedal Bracket",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Clutch Pedal Adjustment",
+      "slug": "clutch-pedal-adjustment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Pedal bracket nut (callout 6, both locations)",
+      "nm": "18.6—25.5",
+      "kgf": "1.90—2.60 kgf·m",
+      "ftlbf": "13.7—18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Push rod nut (callout 10)",
+      "nm": "11.8—16.6",
+      "kgf": "121—169 kgf·cm",
+      "inlbf": "105—146 in·lbf",
+      "nmMin": 11.8,
+      "nmMax": 11.8,
+      "source": "figure",
+      "page": 12,
+      "figure": "Fig. 9"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the clutch pedal assembly together with the clutch switch, starter interlock switch, and push rod/fork linkage. Use it for pedal, bush, switch or push rod replacement. Afterward the clutch pedal must be inspected and adjusted.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the clutch switch connector (1).",
+      "Remove the clutch switch (2) by rotating it to UNLOCK, as shown in the Fig. 9 inset.",
+      "Disconnect the starter interlock switch connector (3), then remove the starter interlock switch (4).",
+      "Remove the nut caps (5) and the pedal bracket nuts (6).",
+      "Remove the retaining ring (7), the joint pin (8) and the bush (9).",
+      "Loosen the push rod locknut (10), then remove the push rod (11) and the fork (12).",
+      "Remove the pedal pad (13), then remove the clutch pedal component (14).",
+      "Install in the reverse order of removal. Torque the pedal bracket nuts (6) to 18.6–25.5 N·m and the push rod nut (10) to 11.8–16.6 N·m. Lubricate the bush (9) with grease, as indicated in Fig. 9.",
+      "Install the clutch switch by rotating it to LOCK. The clutch switch is marked 'R' (replace) in Fig. 9.",
+      "Starter interlock switch installation: insert a NEW switch into the pedal bracket hole in direction A. While pushing it in direction A, slide it in direction B until it locks securely. Move the clutch pedal to the fully open stroke (direction C) and securely fit the switch terminal.",
+      "Inspect and adjust the clutch pedal (see CLUTCH PEDAL ADJUSTMENT)."
+     ],
+     "cautions": [
+      "Do not push in the starter interlock switch rod during installation. If the rod is pushed in, the switch may not operate properly."
+     ],
+     "notes": "The clutch switch (2) and starter interlock switch (4) are marked 'R' in Fig. 9: replace them with new parts. The text explicitly requires a new starter interlock switch. Pedal adjustment is mandatory after installation."
+    },
+    "hash": "ef1d45ce2dcfaf0e"
+   }
+  }
+ },
+ {
+  "slug": "clutch-master-cylinder-removal-installation",
+  "title": "Clutch Master Cylinder Removal/Installation",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Master Cylinder Removal/Installation",
+    "pageStart": 13,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Fluid will damage painted surfaces. Be careful not to spill any fluid on painted surfaces. If it is spilled, wipe it off immediately.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 11 .",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Bleed the air from the system.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "(See CLUTCH FLUID REPLACEMENT .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Inspect and adjust the clutch pedal. (See CLUTCH PEDAL ADJUSTMENT .)",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying Clutch Master Cylinder Components (With Torque Specifications)",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying Clutch Master Cylinder Components (With Torque Specifications)",
+      "page": 14
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Clutch Fluid Replacement",
+      "slug": "clutch-fluid-replacement"
+     },
+     {
+      "text": "Clutch Pedal Adjustment",
+      "slug": "clutch-pedal-adjustment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Clutch master cylinder mounting nut",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Clutch pipe flare nut (at master cylinder, tightened with SST 49 0259 770B)",
+      "nm": "12.8-21.6",
+      "kgf": "1.30-2.20 kgf·m",
+      "ftlbf": "9.37-15.9 ft·lbf",
+      "nmMin": 12.8,
+      "nmMax": 21.6,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the clutch master cylinder, mounted on the firewall next to the brake master cylinder and fed by a hose from the brake fluid reservoir. Use it when replacing or overhauling the master cylinder. The clutch hydraulic system must be bled and the pedal checked afterward.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 0259 770B (used on the clutch pipe flare nut)"
+     ],
+     "steps": [
+      "Disconnect the reservoir supply hose from the master cylinder by removing the hose clip (1). Plug the hose or catch the fluid. The hose clip is replace-every-time.",
+      "Loosen and disconnect the clutch pipe (2) flare nut from the master cylinder using SST 49 0259 770B.",
+      "Remove the two master cylinder mounting nuts (3).",
+      "Remove the clutch master cylinder (4) from the firewall studs.",
+      "Remove the packing (5). The packing is replace-every-time.",
+      "Install in the reverse order of removal using a new packing and a new hose clip.",
+      "Tighten the mounting nuts to 18.6-25.5 N·m {1.90-2.60 kgf·m, 13.7-18.8 ft·lbf}.",
+      "Tighten the clutch pipe flare nut with the SST to 12.8-21.6 N·m {1.30-2.20 kgf·m, 9.37-15.9 ft·lbf}.",
+      "Bleed the air from the system (see CLUTCH FLUID REPLACEMENT).",
+      "Inspect and adjust the clutch pedal (see CLUTCH PEDAL ADJUSTMENT)."
+     ],
+     "cautions": [
+      "Fluid damages painted surfaces. Do not spill fluid on paint; if it is spilled, wipe it off immediately."
+     ],
+     "notes": "Parts marked R in Fig. 11 are replace-every-time: the hose clip and the packing. The clutch system shares its reservoir with the brake master cylinder, so top up and bleed with the specified brake/clutch fluid."
+    },
+    "hash": "e76ad44fffc07fd3"
+   }
+  }
+ },
+ {
+  "slug": "clutch-master-cylinder-disassembly-assembly",
+  "title": "Clutch Master Cylinder Disassembly/Assembly",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Master Cylinder Disassembly/Assembly",
+    "pageStart": 14,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 12 .",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Exploded View Of Clutch Master Cylinder Components (With Torque Specifications)",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "SNAP RING DISASSEMBLY/ASSEMBLY NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "While pressing the piston in with a cloth-wrapped pin punch to protect the push rod contacting surface, remove/install the snap ring.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing Snap Ring",
+      "page": 16
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Exploded View Of Clutch Master Cylinder Components (With Torque Specifications)",
+      "page": 15
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Removing Snap Ring",
+      "page": 16
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench disassembly and reassembly of the clutch master cylinder (reserve tank hose, joint, bushing, piston and cup assembly, return spring). Done after the master cylinder is off the car, for example to replace the cups or seals.",
+     "removeFirst": [
+      "Clutch master cylinder (see Clutch Master Cylinder Removal/Installation)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disassemble in the order shown in Fig. 12: (1) hose clip, (2) reserve tank hose, (3) joint, (4) bushing.",
+      "(5) Snap ring: push the piston in with a cloth-wrapped pin punch so the push rod contact surface is not damaged, then remove the snap ring.",
+      "Continue removing (6) piston/secondary cup component, (7) spacer, (8) primary cup, (9) return spring, leaving (10) the clutch master cylinder body.",
+      "Assemble in the reverse order of disassembly. Fit new hose clip, bushing, snap ring and primary cup.",
+      "Coat the piston/secondary cup component, spacer, primary cup, return spring and the bushing/joint bore with brake fluid. Apply grease where Fig. 12 shows it on the piston (push rod end).",
+      "Install the snap ring the same way: hold the piston in with the cloth-wrapped pin punch while seating it."
+     ],
+     "cautions": [
+      "Protect the piston's push rod contact surface. Wrap the pin punch in cloth when pressing the piston in.",
+      "Clutch/brake fluid damages paint. Wipe up any spill immediately."
+     ],
+     "notes": "Parts marked R in Fig. 12 must be replaced: hose clip, bushing, snap ring and primary cup. Lubricate the internal parts with brake fluid only. After the cylinder is reinstalled, bleed the system and adjust the clutch pedal per the removal/installation procedure. Fig. 12 is titled 'With Torque Specifications' but shows no torque values. The Fig. 11 torques belong to the removal/installation procedure."
+    },
+    "hash": "fe8a87ab42bf1d81"
+   }
+  }
+ },
+ {
+  "slug": "clutch-release-cylinder-removal-installation",
+  "title": "Clutch Release Cylinder Removal/Installation",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Release Cylinder Removal/Installation",
+    "pageStart": 16,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Fluid will damage painted surfaces. Be careful not to spill any fluid on painted surfaces. If fluid does get on painted surfaces, wipe it off immediately.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 14 .",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Bleed the air from the system.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "(See CLUTCH FLUID REPLACEMENT .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Inspect and adjust the clutch pedal. (See CLUTCH PEDAL ADJUSTMENT .)",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Identifying Clutch Release Cylinder Components (With Torque Specifications)",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Identifying Clutch Release Cylinder Components (With Torque Specifications)",
+      "page": 17
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Clutch Fluid Replacement",
+      "slug": "clutch-fluid-replacement"
+     },
+     {
+      "text": "Clutch Pedal Adjustment",
+      "slug": "clutch-pedal-adjustment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Clutch release cylinder mounting bolt",
+      "nm": "18.6—25.5",
+      "kgf": "1.90—2.60 kgf·m",
+      "ftlbf": "13.7—18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 17,
+      "figure": "Fig. 14"
+     },
+     {
+      "fastener": "Clutch pipe flare nut at release cylinder (tightened with SST 49 0259 770B)",
+      "nm": "12.7—21.6",
+      "kgf": "1.30—2.20 kgf·m",
+      "ftlbf": "9.37—15.9 ft·lbf",
+      "nmMin": 12.7,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 17,
+      "figure": "Fig. 14"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the clutch release cylinder (slave cylinder) on the transmission, such as for replacement or overhaul. The system must be bled and the clutch pedal checked and adjusted afterward.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 0259 770B (flare nut wrench for the clutch pipe fitting)"
+     ],
+     "steps": [
+      "Disconnect the clutch pipe from the release cylinder using SST 49 0259 770B. Catch the fluid and keep it off paint.",
+      "Remove the release cylinder mounting bolts and remove the clutch release cylinder.",
+      "Install in the reverse order of removal. Apply grease where indicated in Fig. 14 (push rod tip area).",
+      "Tighten the release cylinder mounting bolts to 18.6–25.5 N·m {1.90–2.60 kgf·m, 13.7–18.8 ft·lbf}.",
+      "Tighten the clutch pipe flare nut with SST 49 0259 770B to 12.7–21.6 N·m {1.30–2.20 kgf·m, 9.37–15.9 ft·lbf}.",
+      "Bleed the air from the system (see CLUTCH FLUID REPLACEMENT).",
+      "Inspect and adjust the clutch pedal (see CLUTCH PEDAL ADJUSTMENT)."
+     ],
+     "cautions": [
+      "Fluid damages painted surfaces. Do not spill it on paint, and wipe off any spill immediately."
+     ],
+     "notes": "The grease location is read from the lubricant symbol in Fig. 14; confirm it against the figure. The pipe torque is specified using the SST, so apply the torque value with the SST in place as indicated."
+    },
+    "hash": "0fc122e881d20343"
+   }
+  }
+ },
+ {
+  "slug": "clutch-release-cylinder-disassembly-assembly",
+  "title": "Clutch Release Cylinder Disassembly/Assembly",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Release Cylinder Disassembly/Assembly",
+    "pageStart": 17,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 15 .",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 17
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Bleeder screw",
+      "nm": "5.9-8.8",
+      "kgf": "61-89 kgf·cm",
+      "inlbf": "53-77 in·lbf",
+      "nmMin": 5.9,
+      "nmMax": 8.8,
+      "source": "figure",
+      "page": 17,
+      "figure": "Fig. 15"
+     }
+    ],
+    "summary": {
+     "overview": "Bench disassembly and reassembly of the clutch release (slave) cylinder, used to inspect or replace its internal parts (piston and cup, return spring, boot) after the cylinder is off the transmission.",
+     "removeFirst": [
+      "Clutch release cylinder (per Clutch Release Cylinder Removal/Installation)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disassemble in the order shown in Fig. 15: (1) boot, (2) push rod, (3) piston/piston cup component, (4) return spring, (5) bleeder cap, (6) bleeder screw, (7) clutch release cylinder body.",
+      "Inspect parts and replace as needed.",
+      "Assemble in the reverse order of disassembly.",
+      "Coat the piston cup and the cylinder bore with brake fluid before inserting the piston (as indicated in Fig. 15).",
+      "Install the return spring, then the piston/cup assembly, push rod and boot.",
+      "Install the bleeder screw and tighten to 5.9-8.8 N·m {61-89 kgf·cm, 53-77 in·lbf}; fit the bleeder cap.",
+      "Reinstall the cylinder on the vehicle and bleed the clutch hydraulic system."
+     ],
+     "cautions": [
+      "Lubricate internal parts only with brake fluid, not oil or grease, or the seals may be damaged."
+     ],
+     "notes": "Fig. 15 shows the piston cup orientation in an inset. Install the piston the same way it came out. The figure also marks brake fluid application on the cylinder bore."
+    },
+    "hash": "1fe7d13bfcbf9cf3"
+   }
+  }
+ },
+ {
+  "slug": "clutch-unit-removal-installation",
+  "title": "Clutch Unit Removal/Installation",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Unit Removal/Installation",
+    "pageStart": 18,
+    "pageEnd": 26,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 16 .",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Identifying Clutch Unit Components (With Torque Specifications)",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "CLUTCH COVER AND DISC REMOVAL NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the SSTs.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Loosen each bolt one turn at a time in a crisscross pattern until spring tension is released.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the clutch cover and disc.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Identifying SSTs",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "PILOT BEARING REMOVAL NOTE",
+      "page": 19
+     },
+     {
+      "kind": "note",
+      "text": "• The pilot bearing does not need to be removed unless you are replacing it.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Use the SST to remove the pilot bearing.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Removing Pilot Bearing Using SST",
+      "page": 20
+     },
+     {
+      "kind": "heading",
+      "text": "PILOT BEARING INSTALLATION NOTE",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the pilot bearing using the corresponding 20mm {0.79} side of a Snap-on brand millimeter size bushing driver set A160M adapter A160M7 (20-22 mm {0.79-0.86 in}) or substitution tool.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Substitution tool",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Outer diameter: 21 mm {0.83 in}",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Inner diameter: 19 mm {0.75 in}",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Installing Pilot Bearing Using SSTs",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Identifying Pilot Bearing Installation Dimension",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "FLYWHEEL REMOVAL NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Hold the flywheel using the SST.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the bolts evenly and gradually in a crisscross pattern.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Identifying Flywheel Bolts Removing Sequence",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the flywheel.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Inspect for oil leakage from the crankshaft rear oil seal.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the crankshaft rear oil seal. (See REAR OIL SEAL REPLACEMENT [LF] .)",
+      "page": 23
+     },
+     {
+      "kind": "heading",
+      "text": "FLYWHEEL INSTALLATION NOTE",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Clean the crankshaft thread holes.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the flywheel to the crankshaft.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Hand-tighten the flywheel lock bolts.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the SST to the flywheel.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Gradually tighten the flywheel lock bolts in a crisscross pattern.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "108-116 N.m",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "{11.1-11.8 kgf.m, 79.7-85.5 ft.lbf}",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Identifying Flywheel Bolts Tightening Sequence",
+      "page": 24
+     },
+     {
+      "kind": "heading",
+      "text": "CLUTCH DISC INSTALLATION NOTE",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Hold the clutch disc position using the SST.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Holding Clutch Disc Position Using SST",
+      "page": 25
+     },
+     {
+      "kind": "heading",
+      "text": "CLUTCH COVER INSTALLATION NOTE",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the SSTs.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the bolts evenly and gradually in a crisscross pattern.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 25,
+      "text": "0-33.0 N.m",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "{2.6-3.4 kgf.m, 18.5-24.4 ft.lbf}",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Identifying Clutch Cover Bolts Tightening Sequence",
+      "page": 26
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 16",
+      "caption": "Identifying Clutch Unit Components (With Torque Specifications)",
+      "page": 19
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Identifying SSTs",
+      "page": 19
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Removing Pilot Bearing Using SST",
+      "page": 20
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Installing Pilot Bearing Using SSTs",
+      "page": 21
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Identifying Pilot Bearing Installation Dimension",
+      "page": 22
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Identifying Flywheel Bolts Removing Sequence",
+      "page": 23
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Identifying Flywheel Bolts Tightening Sequence",
+      "page": 24
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Holding Clutch Disc Position Using SST",
+      "page": 25
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Identifying Clutch Cover Bolts Tightening Sequence",
+      "page": 26
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Oil Seal Replacement [LF]",
+      "slug": "rear-oil-seal-replacement"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Flywheel lock bolts",
+      "nm": "108-116",
+      "nmMin": 108,
+      "nmMax": 116,
+      "source": "text",
+      "page": 24
+     },
+     {
+      "fastener": "Flywheel lock bolts (replace)",
+      "nm": "108-116",
+      "kgf": "11.1-11.8 kgf·m",
+      "ftlbf": "79.7-85.5 ft·lbf",
+      "nmMin": 108,
+      "nmMax": 116,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 16"
+     },
+     {
+      "fastener": "Clutch cover bolts",
+      "nm": "25-33",
+      "kgf": "2.6-3.4 kgf·m",
+      "ftlbf": "18.5-24.4 ft·lbf",
+      "nmMin": 25,
+      "nmMax": 33,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 16"
+     },
+     {
+      "fastener": "Clutch release cylinder mounting bolts",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 16"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the clutch unit (release cylinder, transmission, release collar and fork, clutch cover, clutch disc, pilot bearing and flywheel). Use it for clutch replacement, pilot bearing replacement, flywheel service, or access to the crankshaft rear oil seal.",
+     "removeFirst": [
+      "Clutch release cylinder",
+      "Manual transmission"
+     ],
+     "specialTools": [
+      "SST 49 E011 1A0 (flywheel/ring gear holder)",
+      "SST 49 SE01 310A (clutch disc centering tool)",
+      "SST 49 1285 071 (pilot bearing puller)",
+      "SST 308-157 (49 UN30 8157) and SST 205-153 (49 UN20 5153) (pilot bearing installer and handle)",
+      "Alternative pilot bearing driver: Snap-on bushing driver set A160M, adapter A160M7 (20-22 mm), 20 mm side; or a substitute tool with 21 mm {0.83 in} OD and 19 mm {0.75 in} ID"
+     ],
+     "steps": [
+      "Remove in this order (Fig. 16): 1 clutch release cylinder, 2 manual transmission, 3 boot, 4 clutch release collar, 5 clutch release fork, 6 clutch cover, 7 clutch disc, 8 pilot bearing, 9 flywheel.",
+      "Clutch cover/disc removal: install SST 49 E011 1A0 (flywheel holder) and SST 49 SE01 310A (disc centering tool). Loosen each cover bolt one turn at a time in a crisscross pattern until spring tension is released, then remove the cover and disc.",
+      "Pilot bearing removal (only if replacing it): pull it with SST 49 1285 071.",
+      "Flywheel removal: hold the flywheel with SST 49 E011 1A0. Remove the 6 bolts evenly and gradually in crisscross order 1-6 (Fig. 21), then remove the flywheel.",
+      "Inspect the crankshaft rear oil seal for leakage. Replace it if leaking (see REAR OIL SEAL REPLACEMENT [LF]).",
+      "Install in the reverse order of removal, following the notes below.",
+      "Flywheel installation: clean the crankshaft bolt holes. Fit the flywheel and hand-tighten new lock bolts. Install SST 49 E011 1A0 and tighten gradually in crisscross sequence 1-6 (Fig. 22) to 108-116 N·m {11.1-11.8 kgf·m, 79.7-85.5 ft·lbf}.",
+      "Pilot bearing installation: drive in a new bearing with SST 308-157 (49 UN30 8157) and SST 205-153 (49 UN20 5153), or the Snap-on A160M7 (20 mm side) or equivalent substitute tool. Recess it 4.0-5.0 mm {0.16-0.19 in} below the flywheel/crank face (Fig. 20).",
+      "Clutch disc installation: center the disc with SST 49 SE01 310A. Orient it with the correct face toward the engine side vs. the transmission side, as marked in Fig. 16.",
+      "Clutch cover installation: with both SSTs installed, tighten the cover bolts evenly and gradually in sequence 1-6 (Fig. 24) to 25.0-33.0 N·m {2.6-3.4 kgf·m, 18.5-24.4 ft·lbf}.",
+      "Apply grease at the points shown in Fig. 16: input shaft/disc spline, release collar bore, release fork pivot and contact points, and the release cylinder pushrod tip.",
+      "Install the release fork, release collar, boot and transmission. Install the clutch release cylinder and tighten to 18.6-25.5 N·m {1.90-2.60 kgf·m, 13.7-18.8 ft·lbf}."
+     ],
+     "cautions": [
+      "The clutch cover is under diaphragm spring tension. Loosen its bolts one turn at a time in a crisscross pattern so the cover does not distort or spring off.",
+      "Hold the flywheel with the SST whenever you loosen or tighten flywheel or clutch cover bolts. Work bolts evenly in the specified crisscross sequence."
+     ],
+     "notes": "Flywheel bolts and the pilot bearing are marked 'R' (replace) in Fig. 16: use new flywheel bolts, and use a new pilot bearing whenever it is removed. Do not remove the pilot bearing unless you are replacing it. Clean the crankshaft threads before installing the flywheel. Grease points are shown in Fig. 16; grease type is not specified in this excerpt."
+    },
+    "hash": "02c18c64dc90e0dd"
+   }
+  }
+ },
+ {
+  "slug": "clutch-cover-inspection",
+  "title": "Clutch Cover Inspection",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Cover Inspection",
+    "pageStart": 26,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the wear of the diaphragm spring fingers.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the clutch cover.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "Clutch disc maximum depth",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "6 mm {0.024 in}",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Measuring Wear Of Diaphragm Spring Fingers",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the flatness of the pressure plate with a straight edge and a feeler gauge.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the clutch cover.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Clutch cover maximum clearance",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "5 mm {0.020 in}",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Measuring Flatness Of Pressure Plate With Straight Edge & Feeler Gauge",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "When checking the diaphragm spring fingers, mount a dial indicator on the cylinder block.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the flywheel and check for misaligned diaphragm spring fingers.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the clutch cover.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Clutch cover maximum height difference",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 mm {0.039 in}",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Measuring Clutch Cover Height Difference",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Measuring Wear Of Diaphragm Spring Fingers",
+      "page": 27
+     },
+     {
+      "label": "Fig. 26",
+      "caption": "Measuring Flatness Of Pressure Plate With Straight Edge & Feeler Gauge",
+      "page": 28
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Measuring Clutch Cover Height Difference",
+      "page": 29
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the clutch cover (pressure plate assembly) for diaphragm spring finger wear, pressure plate flatness, and diaphragm spring finger height alignment. Replace the clutch cover if any measurement exceeds its limit.",
+     "removeFirst": [],
+     "specialTools": [
+      "Vernier caliper",
+      "Straight edge and feeler gauge",
+      "Dial indicator with base (mounted on the cylinder block)"
+     ],
+     "steps": [
+      "Measure the wear depth on the diaphragm spring fingers with a vernier caliper. The maximum is 0.6 mm {0.024 in}; replace the clutch cover if it is exceeded.",
+      "Lay a straight edge across the pressure plate friction face and measure flatness with a feeler gauge. The maximum clearance is 0.5 mm {0.020 in}; replace the clutch cover if it is exceeded.",
+      "Mount a dial indicator on the cylinder block with the plunger on the diaphragm spring fingers.",
+      "Rotate the flywheel and check for misaligned fingers. The maximum height difference is 1.0 mm {0.039 in}; replace the clutch cover if it is exceeded."
+     ],
+     "cautions": [],
+     "notes": "The manual labels the finger-wear limit 'Clutch disc maximum depth', but the 0.6 mm value applies to clutch cover diaphragm spring finger wear. The finger height check (steps 3-4) is done with the clutch cover still installed on the flywheel on the engine."
+    },
+    "hash": "1d4e020797a76db7"
+   }
+  }
+ },
+ {
+  "slug": "clutch-disc-inspection",
+  "title": "Clutch Disc Inspection",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Disc Inspection",
+    "pageStart": 29,
+    "pageEnd": 31,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the clutch disc.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the lining surface for discoloration and grease/oil contamination.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the torsion spring for weakness and the rivet for looseness.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Using a vernier caliper, measure the depth between the lining surface and the rivet head.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Clutch disc minimum depth",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "3 mm {0.012 in}",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• If it is less than the minimum specification, replace the clutch disc.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Measuring Clutch Disc Minimum Depth Using Vernier Caliper",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the clutch disc runout using a dial gauge.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "Clutch disc maximum runout",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "7 mm {0.028 in}",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the clutch disc.",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Measuring Clutch Disc Maximum Runout Using Dial Gauge",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install the clutch disc.",
+      "page": 31
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 28",
+      "caption": "Measuring Clutch Disc Minimum Depth Using Vernier Caliper",
+      "page": 30
+     },
+     {
+      "label": "Fig. 29",
+      "caption": "Measuring Clutch Disc Maximum Runout Using Dial Gauge",
+      "page": 31
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the clutch disc for lining condition, torsion spring/rivet condition, lining wear depth to the rivet heads, and runout, to decide whether the disc must be replaced. Done whenever the clutch is disassembled or clutch slip/judder is suspected.",
+     "removeFirst": [
+      "Clutch disc (removed from the flywheel/clutch cover assembly)"
+     ],
+     "specialTools": [
+      "Vernier caliper",
+      "Dial gauge with centers/stand for runout measurement"
+     ],
+     "steps": [
+      "Remove the clutch disc.",
+      "Inspect the lining surface for discoloration and grease/oil contamination.",
+      "Inspect the torsion springs for weakness and the rivets for looseness.",
+      "With a vernier caliper, measure the depth from the lining surface to the rivet head. Minimum 0.3 mm {0.012 in}; replace the disc if less.",
+      "Mount the disc between centers and measure runout with a dial gauge. Maximum 0.7 mm {0.028 in}; replace the disc if exceeded.",
+      "Install the clutch disc."
+     ],
+     "cautions": [],
+     "notes": "Limits: lining-to-rivet depth min 0.3 mm {0.012 in}, disc runout max 0.7 mm {0.028 in}. Replace the disc if it is contaminated with oil or grease, if the torsion springs are weak, or if the rivets are loose. If you find oil, track down the leak (rear main seal or input shaft seal) before fitting a new disc."
+    },
+    "hash": "1be341a930782380"
+   }
+  }
+ },
+ {
+  "slug": "clutch-release-collar-inspection",
+  "title": "Clutch Release Collar Inspection",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Clutch Release Collar Inspection",
+    "pageStart": 31,
+    "pageEnd": 32,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Do not clean the clutch release collar with cleaning fluids or a steam cleaner because it is filled with grease.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the clutch release collar.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the collar while applying force in the axial direction, and inspect for sticking, excessive resistance, and an abnormal noise.",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the clutch release collar.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Inspecting Clutch Release Collar",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the clutch release collar.",
+      "page": 32
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 30",
+      "caption": "Inspecting Clutch Release Collar",
+      "page": 32
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the clutch release collar (throw-out bearing) for sticking, excessive resistance or noise, done with the transmission removed during clutch service. Replace the collar if any fault is found.",
+     "removeFirst": [
+      "Clutch release collar (transmission removed for clutch service)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the clutch release collar.",
+      "Hold the collar and turn it while pushing in the axial direction. Check for sticking, excessive resistance and abnormal noise.",
+      "If there is any malfunction, replace the clutch release collar.",
+      "Install the clutch release collar."
+     ],
+     "cautions": [
+      "Do not clean the release collar with cleaning fluids or a steam cleaner. It is grease-filled and solvent will wash out the lubricant."
+     ],
+     "notes": "This is an inspection only. The procedure gives no measured specification and no torque values; judge the collar by feel and sound."
+    },
+    "hash": "d57adcae5589318d"
+   }
+  }
+ },
+ {
+  "slug": "pilot-bearing-inspection",
+  "title": "Pilot Bearing Inspection",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 14,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Pilot Bearing Inspection",
+    "pageStart": 32,
+    "pageEnd": 33,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Without removing the pilot bearing, turn the bearing while applying force in the axial direction.",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the pilot bearing.",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Inspecting Pilot Bearing",
+      "page": 33
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 31",
+      "caption": "Inspecting Pilot Bearing",
+      "page": 33
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Quick check of the crankshaft pilot bearing for roughness or malfunction, done in place with the transmission and clutch off. Replace the bearing if any malfunction is found.",
+     "removeFirst": [
+      "Transmission (manual transmission removal)",
+      "Clutch cover and clutch disc"
+     ],
+     "specialTools": [],
+     "steps": [
+      "With the pilot bearing still installed in the crankshaft, turn the bearing by finger while pushing on it in the axial direction (Fig. 31).",
+      "If there is any malfunction (roughness, binding, noise, or looseness), replace the pilot bearing."
+     ],
+     "cautions": [],
+     "notes": "Inspect the bearing in place. Do not remove it just to inspect it."
+    },
+    "hash": "0ac75a3ea822868c"
+   }
+  }
+ },
+ {
+  "slug": "flywheel-inspection",
+  "title": "Flywheel Inspection",
+  "group": "clutch",
+  "system": "drivetrain",
+  "order": 15,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/clutch",
+    "sourceYears": "2006-2007",
+    "title": "Flywheel Inspection",
+    "pageStart": 33,
+    "pageEnd": 35,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the flywheel.",
+      "page": 33
+     },
+     {
+      "kind": "note",
+      "text": "• Correct slight scratches and discoloration using sandpaper.\n• Inspect the runout of the surface that contacts the clutch disc with the flywheel installed to the crankshaft.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Correcting Slight Scratches Using Sandpaper",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the surface that contacts the clutch disc for scratches, nicks, and discoloration.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ring gear teeth for damage and wear.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the flywheel.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the runout of the surface that contacts the clutch disc using a dial gauge.",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "Flywheel maximum runout",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "1 mm {0.004 in}",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the flywheel.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Measuring Flywheel Maximum Runout Using Dial Gauge",
+      "page": 35
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 32",
+      "caption": "Correcting Slight Scratches Using Sandpaper",
+      "page": 34
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Measuring Flywheel Maximum Runout Using Dial Gauge",
+      "page": 35
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the flywheel clutch-disc contact surface and ring gear, and measurement of friction-surface runout with the flywheel installed on the crankshaft. Done when the clutch is apart (e.g., clutch replacement, judder/slip diagnosis) to decide whether the flywheel can be reused.",
+     "removeFirst": [
+      "Transmission",
+      "Clutch cover and clutch disc",
+      "Flywheel"
+     ],
+     "specialTools": [
+      "Dial gauge with magnetic base"
+     ],
+     "steps": [
+      "Remove the flywheel.",
+      "Inspect the clutch-disc contact surface for scratches, nicks and discoloration. Slight scratches and discoloration can be corrected with sandpaper.",
+      "Inspect the ring gear teeth for damage and wear.",
+      "Reinstall the flywheel to the crankshaft. Runout must be checked with the flywheel installed.",
+      "Set a dial gauge on the clutch-disc contact surface and rotate the crankshaft to measure runout. Maximum is 0.1 mm {0.004 in}. Replace the flywheel if runout exceeds this."
+     ],
+     "cautions": [],
+     "notes": "Only slight scratches and discoloration may be corrected with sandpaper. Replace the flywheel if runout is out of spec or the ring gear is damaged. This section gives no flywheel bolt torque; use the flywheel installation procedure when reinstalling. The pilot bearing inspection (Fig. 31) on the first page belongs to the previous procedure."
+    },
+    "hash": "a9c6b252daffc94d"
+   }
+  }
+ }
+]

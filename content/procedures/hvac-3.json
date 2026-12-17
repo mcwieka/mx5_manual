@@ -1,0 +1,2470 @@
+[
+ {
+  "slug": "hvac-control-system",
+  "title": "HVAC Control System",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "HVAC Control System",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of HVAC Control System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of HVAC Control System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the HVAC control system components (Fig. 1). It shows where each component sits; there are no removal or installation steps. Components shown: air intake actuator (1), air mix actuator (2), airflow mode actuator (3), blower motor (4), power MOS FET (5), magnetic clutch (6), evaporator temperature sensor (7), refrigerant pressure switch (8), climate control unit (9), A/C relay (10, relay box lower block) and blower relay (11, relay box upper block).",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "The air intake, air mix and airflow mode actuators, blower motor, power MOS FET and evaporator temperature sensor are on the A/C unit and blower unit behind the dash. The magnetic clutch is on the A/C compressor in the engine compartment. The refrigerant pressure switch is in the A/C line. The climate control unit is in the center panel below the audio unit. The A/C and blower relays are in the engine-compartment relay box (lower and upper blocks respectively)."
+    },
+    "hash": "9bf68b521cb927e1"
+   }
+  }
+ },
+ {
+  "slug": "air-intake-actuator-removal-installation",
+  "title": "Air Intake Actuator Removal/Installation",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Air Intake Actuator Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Glove compartment (See GLOVE COMPARTMENT REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Side wall (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Console panel (See CONSOLE PANEL REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Center panel unit (See CENTER PANEL UNIT REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Lower panel (See LOWER PANEL REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Knee bolster",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Column cover (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Driver-side air bag module (See DRIVER-SIDE AIR BAG MODULE REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Steering wheel (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Combination switch (See COMBINATION SWITCH REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Steering shaft (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Meter hood (See METER HOOD REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Instrument cluster (See INSTRUMENT CLUSTER REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Side panel (See SIDE PANEL REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Hood release lever (See HOOD LATCH AND RELEASE LEVER REMOVAL/INSTALLATION[ADVANCED KEYLESS SYSTEM] .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Female bracket (See CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "A-pillar trim (See A-PILLAR TRIM REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Front side trim (See FRONT SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Fuse box No. 1",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 22,
+      "text": "Dashboard (See DASHBOARD REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Removing Air Intake Actuator",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Removing Air Intake Actuator",
+      "page": 3
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Glove Compartment Removal/Installation",
+      "slug": "glove-compartment-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Console Panel Removal/Installation",
+      "slug": "console-panel-removal-installation"
+     },
+     {
+      "text": "Center Panel Unit Removal/Installation",
+      "slug": "center-panel-unit-removal-installation"
+     },
+     {
+      "text": "Lower Panel Removal/Installation",
+      "slug": "lower-panel-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     },
+     {
+      "text": "Driver-Side Air Bag Module Removal/Installation",
+      "slug": "driver-side-air-bag-module-removal-installation"
+     },
+     {
+      "text": "Steering Wheel and Column Removal/Installation",
+      "slug": "steering-wheel-and-column-removal-installation"
+     },
+     {
+      "text": "Combination Switch Removal/Installation",
+      "slug": "combination-switch-removal-installation"
+     },
+     {
+      "text": "Meter Hood Removal/Installation",
+      "slug": "meter-hood-removal-installation"
+     },
+     {
+      "text": "Instrument Cluster Removal/Installation",
+      "slug": "instrument-cluster-removal-installation"
+     },
+     {
+      "text": "Side Panel Removal/Installation",
+      "slug": "side-panel-removal-installation"
+     },
+     {
+      "text": "Hood Latch and Release Lever Removal/Installation [Advanced Keyless System]",
+      "slug": "hood-latch-and-release-lever-removal-installation-advanced-keyless-system"
+     },
+     {
+      "text": "Convertible Top Disassembly/Assembly",
+      "slug": "convertible-top-disassembly-assembly"
+     },
+     {
+      "text": "A-Pillar Trim Removal/Installation",
+      "slug": "a-pillar-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Front Side Trim Removal/Installation",
+      "slug": "front-side-trim-removal-installation"
+     },
+     {
+      "text": "Dashboard Removal/Installation",
+      "slug": "dashboard-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the air intake (fresh/recirculate) actuator mounted on the A/C unit/blower intake housing. The dashboard must come out to reach it. Use this procedure when the actuator is being replaced.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Console",
+      "Glove compartment",
+      "Side wall",
+      "Console panel",
+      "Center panel unit",
+      "Lower panel",
+      "Knee bolster",
+      "Column cover",
+      "Driver-side air bag module",
+      "Steering wheel",
+      "Combination switch",
+      "Steering shaft",
+      "Meter hood",
+      "Instrument cluster",
+      "Side panel",
+      "Hood release lever",
+      "Female bracket",
+      "A-pillar trim",
+      "Scuff plate",
+      "Front side trim",
+      "Fuse box No. 1",
+      "Dashboard"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the interior parts in this order: console, glove compartment, side wall, console panel, center panel unit, lower panel, knee bolster, column cover, driver-side air bag module, steering wheel, combination switch, steering shaft, meter hood, instrument cluster, side panel, hood release lever, female bracket, A-pillar trim, scuff plate, front side trim, fuse box No. 1, dashboard.",
+      "Disconnect the air intake actuator connector.",
+      "Remove the actuator's mounting screws (2 shown in Fig. 2) and remove the air intake actuator from the intake housing.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before starting. The driver-side air bag module is removed during this job, so follow the air bag module removal/installation procedure and its handling precautions."
+     ],
+     "notes": "The manual gives no torque values for the actuator screws. After installing, check that the actuator switches between fresh-air and recirculate modes and operates correctly before refitting the dashboard."
+    },
+    "hash": "24f68cd40ffb003b"
+   }
+  }
+ },
+ {
+  "slug": "air-mix-actuator-removal-installation",
+  "title": "Air Mix Actuator Removal/Installation",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Air Mix Actuator Removal/Installation",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Glove compartment (See GLOVE COMPARTMENT REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Side wall (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Console panel (See CONSOLE PANEL REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Center panel unit (See CENTER PANEL UNIT REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Lower panel (See LOWER PANEL REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Knee bolster",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Column cover (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Driver-side air bag module (See DRIVER-SIDE AIR BAG MODULE",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Steering wheel (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Combination switch (See COMBINATION SWITCH REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Steering shaft (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Meter hood (See METER HOOD REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Instrument cluster (See INSTRUMENT CLUSTER REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Side panel (See SIDE PANEL REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Hood release lever (See HOOD LATCH AND RELEASE LEVER REMOVAL/INSTALLATION[ADVANCED KEYLESS SYSTEM] .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Female bracket (See CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "A-pillar trim (See A-PILLAR TRIM REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Front side trim (See FRONT SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Fuse box No. 1",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 22,
+      "text": "Dashboard (See DASHBOARD REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 3 .",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Removing Air Mix Actuator & Connector",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Removing Air Mix Actuator & Connector",
+      "page": 4
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Glove Compartment Removal/Installation",
+      "slug": "glove-compartment-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Console Panel Removal/Installation",
+      "slug": "console-panel-removal-installation"
+     },
+     {
+      "text": "Center Panel Unit Removal/Installation",
+      "slug": "center-panel-unit-removal-installation"
+     },
+     {
+      "text": "Lower Panel Removal/Installation",
+      "slug": "lower-panel-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     },
+     {
+      "text": "Steering Wheel and Column Removal/Installation",
+      "slug": "steering-wheel-and-column-removal-installation"
+     },
+     {
+      "text": "Combination Switch Removal/Installation",
+      "slug": "combination-switch-removal-installation"
+     },
+     {
+      "text": "Meter Hood Removal/Installation",
+      "slug": "meter-hood-removal-installation"
+     },
+     {
+      "text": "Instrument Cluster Removal/Installation",
+      "slug": "instrument-cluster-removal-installation"
+     },
+     {
+      "text": "Side Panel Removal/Installation",
+      "slug": "side-panel-removal-installation"
+     },
+     {
+      "text": "Hood Latch and Release Lever Removal/Installation [Advanced Keyless System]",
+      "slug": "hood-latch-and-release-lever-removal-installation-advanced-keyless-system"
+     },
+     {
+      "text": "Convertible Top Disassembly/Assembly",
+      "slug": "convertible-top-disassembly-assembly"
+     },
+     {
+      "text": "A-Pillar Trim Removal/Installation",
+      "slug": "a-pillar-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Front Side Trim Removal/Installation",
+      "slug": "front-side-trim-removal-installation"
+     },
+     {
+      "text": "Dashboard Removal/Installation",
+      "slug": "dashboard-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the air mix actuator (the motor that drives the heater/A-C temperature blend door) on the heater/A-C unit. Because the actuator is mounted behind the dashboard, nearly the whole dash has to come out first.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Console",
+      "Glove compartment",
+      "Side wall",
+      "Console panel",
+      "Center panel unit",
+      "Lower panel",
+      "Knee bolster",
+      "Column cover",
+      "Driver-side air bag module",
+      "Steering wheel",
+      "Combination switch",
+      "Steering shaft",
+      "Meter hood",
+      "Instrument cluster",
+      "Side panel",
+      "Hood release lever",
+      "Female bracket",
+      "A-pillar trim",
+      "Scuff plate",
+      "Front side trim",
+      "Fuse box No. 1",
+      "Dashboard"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the console, glove compartment, side wall, console panel, center panel unit, lower panel, knee bolster and column cover.",
+      "Remove the driver-side air bag module, steering wheel, combination switch and steering shaft.",
+      "Remove the meter hood, instrument cluster, side panel, hood release lever and female bracket (see convertible top disassembly).",
+      "Remove the A-pillar trim, scuff plate, front side trim, fuse box No. 1 and the dashboard.",
+      "Remove the actuator per Fig. 3: the screws holding the air mix actuator (1) to the heater unit, the actuator itself, and the air mix actuator connector (2).",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before removing the driver-side air bag module, and follow the air bag module removal/installation procedure for handling."
+     ],
+     "notes": "Fig. 3 lists the order as (1) air mix actuator, then (2) air mix actuator connector. In practice, unplug the connector once the actuator screws are out or as access allows. No torque specifications are given for this procedure."
+    },
+    "hash": "db13dd5024838f6a"
+   }
+  }
+ },
+ {
+  "slug": "airflow-mode-actuator-removal-installation",
+  "title": "Airflow Mode Actuator Removal/Installation",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Airflow Mode Actuator Removal/Installation",
+    "pageStart": 5,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lower panel (See LOWER PANEL REMOVAL/INSTALLATION .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Knee bolster",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 4 .",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Removing Airflow Mode Actuator",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Removing Airflow Mode Actuator",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Lower Panel Removal/Installation",
+      "slug": "lower-panel-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the airflow mode actuator, the motor on the side of the heater unit that drives the airflow mode (vent/floor/defrost) doors. Needed when the actuator is faulty or must come off for access.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Lower panel (see LOWER PANEL REMOVAL/INSTALLATION)",
+      "Knee bolster"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the lower panel and the knee bolster.",
+      "Disconnect the airflow mode actuator connector (Fig. 4, item 1).",
+      "Remove the three screws and take the airflow mode actuator (Fig. 4, item 2) off the heater unit.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque values are specified for the actuator screws. On reinstall, make sure the actuator output engages the door link on the heater unit before fitting the screws."
+    },
+    "hash": "f22968935cda056d"
+   }
+  }
+ },
+ {
+  "slug": "blower-motor-removal-installation",
+  "title": "Blower Motor Removal/Installation",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Blower Motor Removal/Installation",
+    "pageStart": 5,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in Fig. 5 .",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Removing Blower Motor Connector & Motor",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Removing Blower Motor Connector & Motor",
+      "page": 6
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the blower motor from the underside of the blower unit (passenger-side under-dash), e.g. for replacement of a noisy or inoperative motor.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover.",
+      "Disconnect the negative battery cable.",
+      "Disconnect the blower motor connector (Fig. 5, callout 1).",
+      "Remove the blower motor mounting screws and lower the blower motor (callout 2) out of the blower unit.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No tightening torques are specified in the manual for this procedure. Fig. 5 shows the motor retained by screws from below. If the motor is suspect, check it with BLOWER MOTOR INSPECTION: battery positive to terminal A and ground to terminal B; it should run smoothly."
+    },
+    "hash": "52318d3dca21918a"
+   }
+  }
+ },
+ {
+  "slug": "blower-motor-inspection",
+  "title": "Blower Motor Inspection",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Blower Motor Inspection",
+    "pageStart": 6,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect battery positive voltage to blower motor terminal A, ground to terminal B, and then verify that the blower motor operates smoothly.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If the operation condition is not normal, replace the blower motor.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Blower Motor Terminals",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Blower Motor Terminals",
+      "page": 7
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the blower motor: apply battery voltage directly across its terminals to confirm it runs smoothly. Used when diagnosing no/abnormal blower operation, with the motor removed from the blower unit.",
+     "removeFirst": [
+      "Blower motor (see BLOWER MOTOR REMOVAL/INSTALLATION: disconnect blower motor connector, then remove blower motor)"
+     ],
+     "specialTools": [
+      "Fused jumper leads and a 12 V battery source"
+     ],
+     "steps": [
+      "Connect battery positive voltage to blower motor terminal A and ground to terminal B (terminal identification per Fig. 6, viewed at the motor connector).",
+      "Verify that the blower motor operates smoothly.",
+      "If operation is not normal, replace the blower motor."
+     ],
+     "cautions": [],
+     "notes": "In Fig. 6 terminal A is the upper cavity and terminal B the lower cavity of the 2-pin motor connector. The manual gives no current-draw or speed specification; judge by smooth, quiet rotation."
+    },
+    "hash": "c30a341ae5343bc9"
+   }
+  }
+ },
+ {
+  "slug": "power-metal-oxide-semiconductor-field-effect-transistor-power-mos-fet-removal-installation",
+  "title": "Power Metal Oxide Semiconductor Field Effect Transistor (Power Mos Fet) Removal/Installation",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Power Metal Oxide Semiconductor Field Effect Transistor (Power Mos Fet) Removal/Installation",
+    "pageStart": 7,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the power MOS FET connector.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the power MOS FET as shown in Fig. 7 .",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Perform the refrigerant system performance test. (See REFRIGERANT SYSTEM PERFORMANCE TEST .)",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Removing Power MOS FET",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 7",
+      "caption": "Removing Power MOS FET",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Refrigerant System Performance Test",
+      "slug": "refrigerant-system-performance-test"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the power MOS FET (blower motor speed control unit) mounted on the A/C unit/blower housing, needed when the unit fails inspection or blower speed control is faulty.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the power MOS FET connector.",
+      "Remove the two screws and pull the power MOS FET out of the blower/A/C unit housing (Fig. 7).",
+      "Install in the reverse order of removal.",
+      "Perform the refrigerant system performance test."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given for the power MOS FET screws. To check the removed unit, see POWER MOS FET INSPECTION (terminal resistance table)."
+    },
+    "hash": "ad453aa40cbe413e"
+   }
+  }
+ },
+ {
+  "slug": "power-metal-oxide-semiconductor-field-effect-transistor-power-mos-fet-inspection",
+  "title": "Power Metal Oxide Semiconductor Field Effect Transistor (Power Mos Fet) Inspection",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Power Metal Oxide Semiconductor Field Effect Transistor (Power Mos Fet) Inspection",
+    "pageStart": 8,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the resistance between the terminals of the power MOS FET is as shown in TERMINALS RESISTANCE TABLE .",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the power MOS FET.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Terminals Of Power MOS FET",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "POWER MOS FET RESISTANCE TABLE",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Tester lead Resistance (kilohm) (approx. quantity) + -",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "A B 1,300",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "A C 1,300",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "A D 2.2",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "B A infinity",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "B C 0.12",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "B D infinity",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "C A infinity",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "C B 0.12",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "C D infinity",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "D A 2.2",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "D B 190",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "D C 1,300",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Terminals Of Power MOS FET",
+      "page": 9
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench resistance check of the blower power MOS FET (blower speed control transistor mounted on the A/C unit near the blower motor). Measure resistance between each pair of terminals with both meter polarities and compare with the table. Replace the power MOS FET if any reading is out of spec.",
+     "removeFirst": [
+      "Power MOS FET (removed from the A/C unit per the Power MOS FET removal procedure, two screws)"
+     ],
+     "specialTools": [
+      "Ohmmeter capable of reading to megohm (kilohm × 1,000) range"
+     ],
+     "steps": [
+      "Identify terminals A, B, C and D on the power MOS FET connector per Fig. 8 (viewed into the connector: top row C and A, bottom row D and B).",
+      "Measure resistance between terminals with the tester leads in the polarity shown (+ lead / − lead), approx. values in kilohms: A+/B− 1,300; A+/C− 1,300; A+/D− 2.2; B+/A− infinity; B+/C− 0.12; B+/D− infinity; C+/A− infinity; C+/B− 0.12; C+/D− infinity; D+/A− 2.2; D+/B− 190; D+/C− 1,300.",
+      "If any reading does not match the table, replace the power MOS FET."
+     ],
+     "cautions": [],
+     "notes": "Values are approximate and polarity-dependent because of the internal semiconductor. Reversing the leads gives different readings, so observe + and − exactly as the table shows. Resistance B–C (0.12 kilohm both directions) is the internal resistor."
+    },
+    "hash": "7fac030c0692cfb3"
+   }
+  }
+ },
+ {
+  "slug": "magnetic-clutch-disassembly-assembly",
+  "title": "Magnetic Clutch Disassembly/Assembly",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Magnetic Clutch Disassembly/Assembly",
+    "pageStart": 9,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 9 .",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Magnetic Clutch Components (With Torque Specifications)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Adjust the magnetic clutch clearance. (See MAGNETIC CLUTCH ADJUSTMENT .)",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "BOLT REMOVAL/INSTALLATION NOTE",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When removing or installing the bolt, hold the pressure plate as shown in Fig. 10 .",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing/Installing Bolt",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "SNAP RING REMOVAL/INSTALLATION NOTE",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the snap ring using a snap ring pliers.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Removing Snap Ring Using Snap Pliers",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "A/C COMPRESSOR PULLEY REMOVAL NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the A/C compressor pulley using the SST (49 0839 425C) .",
+      "page": 12
+     },
+     {
+      "kind": "caution",
+      "text": "• Be careful that the SST (49 0839 425C) tabs do not hang over the stator.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Removing A/C Compressor Pulley (1 Of 2)",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing A/C Compressor Pulley (2 Of 2)",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "STATOR INSTALLATION NOTE",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the positioning pin with the hole of A/C compressor body and insert.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Aligning Positioning Pin With Hole Of A/C Compressor Body",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "A/C COMPRESSOR PULLEY INSTALLATION NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the inner wheel of the pulley using a plastic hammer and SST (49 B018 003) to the compressor.",
+      "page": 15
+     },
+     {
+      "kind": "caution",
+      "text": "• If the SST is not properly positioned when the A/C compressor pulley is press-fit, the A/C compressor axle will interfere with the SST, possibly damaging component parts. Verify that the SST and axle are properly positioned and perform the procedure very carefully.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Installing Inner Wheel Of Pulley Using Plastic Hammer & SST To Compressor",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "SHIM INSTALLATION NOTE",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "First, insert the 1 mm (0.039 in) thick shim into the shaft.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Inserting 1 MM Thick Shim Into Shaft",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Magnetic Clutch Components (With Torque Specifications)",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Removing/Installing Bolt",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Removing Snap Ring Using Snap Pliers",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Removing A/C Compressor Pulley (1 Of 2)",
+      "page": 13
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Removing A/C Compressor Pulley (2 Of 2)",
+      "page": 14
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Aligning Positioning Pin With Hole Of A/C Compressor Body",
+      "page": 15
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Installing Inner Wheel Of Pulley Using Plastic Hammer & SST To Compressor",
+      "page": 16
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Inserting 1 MM Thick Shim Into Shaft",
+      "page": 17
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Magnetic Clutch Adjustment",
+      "slug": "magnetic-clutch-adjustment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Pressure plate bolt (callout 1)",
+      "nm": "11.8-14.7",
+      "kgf": "1.21-1.49 kgf·m",
+      "ftlbf": "8.7-10.8 ft·lbf",
+      "nmMin": 11.8,
+      "nmMax": 14.7,
+      "source": "figure",
+      "page": 10,
+      "figure": "Fig. 9"
+     }
+    ],
+    "summary": {
+     "overview": "Disassembly and reassembly of the A/C compressor magnetic clutch (pressure plate, shims, pulley, stator) on the compressor body, e.g. to replace the clutch, pulley or stator coil. Ends with setting the clutch air gap.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 N061 003 (pressure plate holder)",
+      "SST 49 0839 425C (pulley puller)",
+      "SST 49 B018 003 (pulley installer)",
+      "Snap ring pliers",
+      "Plastic hammer",
+      "Thickness gauge"
+     ],
+     "steps": [
+      "Disassemble in the Fig. 9 order: 1 bolt, 2 pressure plate, 3 shims, 4 snap ring, 5 A/C compressor pulley, 6 snap ring, 7 stator, 8 clamp, 9 A/C compressor body.",
+      "Bolt: hold the pressure plate with SST 49 N061 003 while loosening or tightening the bolt.",
+      "Snap rings: remove and install with snap ring pliers.",
+      "Pulley removal: pull the pulley off with SST 49 0839 425C. Keep the puller tabs from hanging over the stator.",
+      "Assemble in the reverse order of disassembly.",
+      "Stator: align the positioning pin with the hole in the compressor body and insert.",
+      "Pulley installation: drive the pulley's inner wheel onto the compressor with SST 49 B018 003 and a plastic hammer. The SST must seat on the inner race without bearing on the axle end (see Fig. 15, GOOD/NO GOOD).",
+      "Shims: install the 1 mm (0.039 in) thick shim on the shaft first.",
+      "Install the pressure plate and tighten the bolt to 11.8-14.7 N·m {1.21-1.49 kgf·m, 8.7-10.8 ft·lbf} while holding the plate with the SST.",
+      "Adjust the clutch: measure the pressure plate-to-pulley clearance around the entire circumference with a thickness gauge. Spec is 0.3-0.6 mm {0.012-0.023 in}. If it is out of spec, change the shim or the number of shims."
+     ],
+     "cautions": [
+      "Do not let the SST 49 0839 425C tabs hang over the stator when pulling the pulley.",
+      "When press-fitting the pulley, a misaligned SST 49 B018 003 will hit the compressor axle and can damage parts. Verify the SST and axle positions and work carefully."
+     ],
+     "notes": "After assembly, always set the magnetic clutch clearance (0.3-0.6 mm {0.012-0.023 in}) with shims; start with the 1 mm shim on the shaft."
+    },
+    "hash": "929b98fc32141387"
+   }
+  }
+ },
+ {
+  "slug": "magnetic-clutch-adjustment",
+  "title": "Magnetic Clutch Adjustment",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Magnetic Clutch Adjustment",
+    "pageStart": 17,
+    "pageEnd": 18,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the clearance around the entire circumference between the pressure plate and A/C compressor pulley using a thickness gauge,",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the clearance.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, adjust the clearance by changing the shim or the number of shims.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Magnetic clutch clearance",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "3-0.6 mm {0.012-0.023 in}",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Measuring Clearance Around Entire Circumference Between Pressure Plate & A/C",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Compressor Pulley Using Thickness Gauge",
+      "page": 18
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Measuring Clearance Around Entire Circumference Between Pressure Plate & A/C",
+      "page": 18
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks and sets the air gap between the A/C compressor magnetic clutch pressure plate and the pulley. Needed after clutch reassembly or when the clutch engages poorly or slips; the gap is corrected with shims on the compressor shaft.",
+     "removeFirst": [],
+     "specialTools": [
+      "Thickness gauge (feeler gauge)"
+     ],
+     "steps": [
+      "Using a thickness gauge, measure the clearance between the pressure plate and the A/C compressor pulley at several points around the entire circumference (Fig. 17).",
+      "Compare the readings with the specification: magnetic clutch clearance 0.3-0.6 mm {0.012-0.023 in}.",
+      "If the clearance is out of specification, remove the pressure plate. Change the shim, or the number of shims, on the compressor shaft, then reinstall the pressure plate.",
+      "Re-measure around the full circumference until the clearance is within 0.3-0.6 mm."
+     ],
+     "cautions": [],
+     "notes": "The excerpt gives no tightening torques for this procedure. It does not show pressure plate removal or installation; refer to the magnetic clutch removal/installation procedure."
+    },
+    "hash": "3d557bdb1b2f1901"
+   }
+  }
+ },
+ {
+  "slug": "magnetic-clutch-inspection",
+  "title": "Magnetic Clutch Inspection",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Magnetic Clutch Inspection",
+    "pageStart": 18,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect battery positive voltage to magnetic clutch terminal A and ground.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Connecting Battery Positive Voltage To Magnetic Clutch Terminal A & Ground",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the magnetic clutch turns on.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If the magnetic clutch does not turn on, replace the A/C compressor.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Identifying Magnetic Clutch Connector",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 18",
+      "caption": "Connecting Battery Positive Voltage To Magnetic Clutch Terminal A & Ground",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Identifying Magnetic Clutch Connector",
+      "page": 20
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench/on-car check of the A/C compressor magnetic clutch coil: apply battery voltage directly to the clutch connector to confirm the clutch engages. If it does not, the A/C compressor is replaced (clutch is not serviced separately in this procedure).",
+     "removeFirst": [],
+     "specialTools": [
+      "12 V battery and jumper leads"
+     ],
+     "steps": [
+      "Disconnect the magnetic clutch connector (single-terminal connector A, see Fig. 19).",
+      "Connect battery positive to magnetic clutch terminal A and battery negative to ground (compressor body) (Fig. 18).",
+      "Verify the magnetic clutch engages (pressure plate pulls in to the pulley with an audible click).",
+      "If the magnetic clutch does not turn on, replace the A/C compressor."
+     ],
+     "cautions": [],
+     "notes": "Connector A is a single-pin connector; the clutch coil grounds through the compressor body. Clutch air gap (pressure plate to pulley clearance) is checked separately with a thickness gauge around the entire circumference (preceding procedure, Fig. 17)."
+    },
+    "hash": "59a022b740d4c89b"
+   }
+  }
+ },
+ {
+  "slug": "evaporator-temperature-sensor-removal-installation",
+  "title": "Evaporator Temperature Sensor Removal/Installation",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Evaporator Temperature Sensor Removal/Installation",
+    "pageStart": 20,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the evaporator temperature sensor from the A/C unit. (See A/C UNIT DISASSEMBLY/ASSEMBLY .)",
+      "page": 20
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "A/C Unit Disassembly/Assembly",
+      "slug": "a-c-unit-disassembly-assembly"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the evaporator temperature sensor. The sensor is mounted in the A/C unit, so the manual gives no stand-alone steps here. It refers you to the A/C unit disassembly/assembly procedure.",
+     "removeFirst": [
+      "A/C unit (per A/C UNIT REMOVAL/INSTALLATION), then disassembled per A/C UNIT DISASSEMBLY/ASSEMBLY"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the evaporator temperature sensor from the A/C unit following A/C UNIT DISASSEMBLY/ASSEMBLY.",
+      "Install by following the assembly portion of that same procedure."
+     ],
+     "cautions": [],
+     "notes": "This excerpt contains no torque values or separate steps; all details are in A/C UNIT DISASSEMBLY/ASSEMBLY. Inspect the sensor (resistance vs. intake air temperature) while it is installed in the A/C unit, per EVAPORATOR TEMPERATURE SENSOR INSPECTION."
+    },
+    "hash": "914c535ae1fad1f0"
+   }
+  }
+ },
+ {
+  "slug": "evaporator-temperature-sensor-inspection",
+  "title": "Evaporator Temperature Sensor Inspection",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Evaporator Temperature Sensor Inspection",
+    "pageStart": 20,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• Inspect the evaporator temperature sensor when it is installed to the A/C unit.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the fan speed MAX-HI.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Set the temperature control to MAX COLD.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Set the air intake mode to RECIRCULATE.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Turn the A/C switch off.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Close all of the doors and roll up all the windows.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Wait for 5 min .",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disconnect the evaporator temperature sensor connector.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Measure the temperature at the air intake.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Measure the resistance between evaporator temperature sensor terminals.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If the characteristics of the evaporator temperature sensor are not as shown in Fig. 20 , replace the evaporator temperature sensor.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Evaporator Temperature Sensor Graph",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Evaporator Temperature Sensor Graph",
+      "page": 21
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the evaporator temperature sensor (thermistor) by stabilizing the A/C unit in recirculation with the A/C compressor off, then comparing the sensor's resistance against the air-intake temperature using the manufacturer's resistance/temperature curve (Fig. 20). The sensor is inspected while still installed in the A/C unit.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter/DVOM",
+      "Thermometer (for air intake temperature)"
+     ],
+     "steps": [
+      "Leave the evaporator temperature sensor installed in the A/C unit.",
+      "Set fan speed to MAX-HI, temperature control to MAX COLD, air intake mode to RECIRCULATE, and turn the A/C switch OFF.",
+      "Close all doors and roll up all windows; wait 5 min for the temperature to stabilize.",
+      "Disconnect the evaporator temperature sensor connector.",
+      "Measure the temperature at the air intake.",
+      "Measure the resistance between the evaporator temperature sensor terminals.",
+      "Compare with Fig. 20 (approx.: about 8 kilohm at 0°C/32°F, about 5 kilohm at 10°C/50°F, about 3.5 kilohm at 20°C/68°F, about 2.3 kilohm at 30°C/86°F, about 1.5 kilohm at 40°C/104°F). If the reading is outside the curve, replace the sensor (removal is part of A/C UNIT DISASSEMBLY/ASSEMBLY)."
+     ],
+     "cautions": [],
+     "notes": "The sensor is an NTC thermistor, so resistance falls as temperature rises. Fig. 20 shows a narrow band (two curves) from roughly 14 kilohm at -10°C/14°F down to about 1 kilohm at 50°C/122°F. The values listed in the steps are read off the graph and are approximate. To replace the sensor, see A/C UNIT DISASSEMBLY/ASSEMBLY."
+    },
+    "hash": "334bd2dd7a17a46d"
+   }
+  }
+ },
+ {
+  "slug": "refrigerant-pressure-switch-removal-installation",
+  "title": "Refrigerant Pressure Switch Removal/Installation",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Refrigerant Pressure Switch Removal/Installation",
+    "pageStart": 21,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Discharge the refrigerant from the system. (See REFRIGERANT CHARGING .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 21 .",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Removing Refrigerant Pressure Switch (With Torque Specifications)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "REFRIGERANT PRESSURE SWITCH INSTALLATION NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply compressor oil to the O-ring joints.",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 21",
+      "caption": "Removing Refrigerant Pressure Switch (With Torque Specifications)",
+      "page": 22
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Refrigerant Charging",
+      "slug": "refrigerant-charging"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Refrigerant pressure switch",
+      "nm": "6.86-9.80",
+      "kgf": "70.0-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 21"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the refrigerant pressure switch on the A/C high-pressure line, done when the switch is faulty or must be replaced. The system must be discharged first.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Discharge refrigerant from the system (see REFRIGERANT CHARGING)"
+     ],
+     "specialTools": [
+      "Refrigerant recovery/charging equipment (for discharge and recharge)"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Discharge the refrigerant from the system using recovery equipment.",
+      "Disconnect the refrigerant pressure switch connector.",
+      "Unscrew and remove the refrigerant pressure switch from the line. Discard the O-ring; it is one-time use (marked R).",
+      "Install in the reverse order of removal. Fit a new O-ring and apply compressor oil to the O-ring joints.",
+      "Tighten the refrigerant pressure switch to 6.86-9.80 N·m {70.0-99.9 kgf·cm, 60.8-86.7 in·lbf}.",
+      "Reconnect the switch connector, then recharge the system (see REFRIGERANT CHARGING).",
+      "Reconnect the negative battery cable and install the battery cover."
+     ],
+     "cautions": [
+      "Discharge all refrigerant with proper recovery equipment before removing the switch. Never open a pressurized A/C system."
+     ],
+     "notes": "Replace the O-ring with a new one and lubricate it with compressor oil. Recharge the system after installation."
+    },
+    "hash": "6110108eda93488b"
+   }
+  }
+ },
+ {
+  "slug": "refrigerant-pressure-switch-inspection",
+  "title": "Refrigerant Pressure Switch Inspection",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 14,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Refrigerant Pressure Switch Inspection",
+    "pageStart": 22,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the manifold gauge.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify the high-pressure side reading.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the refrigerant pressure switch connector.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify continuity between the terminals of the refrigerant pressure switch.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• If the continuity is not normal, replace the refrigerant pressure switch.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Refrigerant Pressure Switch Specification",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Refrigerant Pressure Switch Terminals",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 22",
+      "caption": "Refrigerant Pressure Switch Specification",
+      "page": 23
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Refrigerant Pressure Switch Terminals",
+      "page": 24
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench-free on-car check of the A/C refrigerant pressure switch (high/low-pressure cut-out plus medium-pressure stage). Use a manifold gauge to read high-side pressure and check continuity across the switch terminals against the specified ON/OFF pressures; replace the switch if it is out of spec.",
+     "removeFirst": [],
+     "specialTools": [
+      "Manifold gauge set",
+      "Ohmmeter/multimeter (continuity check)"
+     ],
+     "steps": [
+      "Connect the manifold gauge to the A/C system.",
+      "Read and note the high-pressure side pressure.",
+      "Disconnect the refrigerant pressure switch connector.",
+      "High and low pressure section (switch terminals D–A): rising pressure gives continuity (ON) at 0.257–0.327 MPa {2.62–3.33 kgf/cm², 37.3–47.4 psi}; falling pressure opens it (OFF) at 0.253–0.303 MPa {2.58–3.08 kgf/cm², 36.7–43.9 psi}.",
+      "High-pressure cut-out (D–A): rising pressure opens it (OFF) at 2.94–3.34 MPa {30.0–34.0 kgf/cm², 426–484 psi}. As pressure falls it closes again (ON) 0.39–0.79 MPa {3.98–8.05 kgf/cm², 56.6–114.5 psi} below the OFF point.",
+      "Medium pressure section (switch terminals B–C): rising pressure gives continuity (ON) at 1.52–1.72 MPa {15.5–17.5 kgf/cm², 221–249 psi}. As pressure falls it opens again (OFF) 0.2–0.4 MPa {2.04–4.07 kgf/cm², 29.0–58.0 psi} below the ON point.",
+      "If continuity does not match the specification for the measured high-side pressure, replace the refrigerant pressure switch."
+     ],
+     "cautions": [],
+     "notes": "Terminal layout per Fig. 23 (switch side, connector cavities C/A over D/B): D–A = high and low pressure contacts, B–C = medium pressure contacts. Spec values are in MPa {kgf/cm², psi}. When replacing the switch, use the removal/installation procedure: discharge the refrigerant first and apply compressor oil to the O-ring."
+    },
+    "hash": "6d2e04cf1661fa4d"
+   }
+  }
+ },
+ {
+  "slug": "climate-control-unit-removal-installation",
+  "title": "Climate Control Unit Removal/Installation",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 15,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Climate Control Unit Removal/Installation",
+    "pageStart": 24,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the side wall. (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the center panel unit. (See CENTER PANEL UNIT REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the climate control unit from the center panel unit.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Removing Climate Control Unit From Center Panel Unit",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 24",
+      "caption": "Removing Climate Control Unit From Center Panel Unit",
+      "page": 25
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Center Panel Unit Removal/Installation",
+      "slug": "center-panel-unit-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes the climate control unit (HVAC control panel) by taking out the center panel unit and then separating the climate control unit from it. Used when the climate control unit must be replaced or serviced.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Side wall (see SIDE WALL REMOVAL/INSTALLATION)",
+      "Center panel unit (see CENTER PANEL UNIT REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the side wall.",
+      "Remove the center panel unit.",
+      "Remove the screws (one each side, per Fig. 24) and separate the climate control unit from the underside of the center panel unit.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications are given for this procedure. Fig. 24 shows the climate control unit mounted beneath the audio/center panel unit with one screw on each side."
+    },
+    "hash": "22c1261cfd410378"
+   }
+  }
+ },
+ {
+  "slug": "climate-control-unit-disassembly-assembly",
+  "title": "Climate Control Unit Disassembly/Assembly",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 16,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Climate Control Unit Disassembly/Assembly",
+    "pageStart": 25,
+    "pageEnd": 26,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 25 .",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Identifying Climate Control Unit Components",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 26
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Identifying Climate Control Unit Components",
+      "page": 26
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Breaks the climate control unit (already removed from the center panel unit) down into its case halves and control panel, and reassembles it. Used when replacing a case or the panel/knob assembly.",
+     "removeFirst": [
+      "Climate control unit (removed from vehicle and separated from the center panel unit, Fig. 24)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disassemble in the order shown in Fig. 25: 1) Case (1) (front bezel with knob openings), 2) Panel (control panel with the three knobs), 3) Case (2) (rear case, secured with screws).",
+      "Assemble in the reverse order of disassembly: Case (2), Panel, then Case (1)."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given for this procedure. Fig. 25 shows four screws at the rear case (2)."
+    },
+    "hash": "dabbe8cdf36a73b5"
+   }
+  }
+ },
+ {
+  "slug": "climate-control-unit-inspection",
+  "title": "Climate Control Unit Inspection",
+  "group": "hvac-3",
+  "system": "hvac",
+  "order": 17,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_3",
+    "sourceYears": "2006-2007",
+    "title": "Climate Control Unit Inspection",
+    "pageStart": 26,
+    "pageEnd": 30,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch to the ON position.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the negative (-) lead of the tester to body ground.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "By inserting the positive (+) lead of the tester into each climate control unit terminal, measure the voltage according to TERMINAL VOLTAGE REFERENCE TABLE .",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, inspect the parts under \"Inspection item (s)\".",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• If the parts under \"Inspection item (s)\" are found to be normal, replace the climate control unit.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "TERMINAL VOLTAGE TABLE (REFERENCE)",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Identifying Climate Control Unit Connector Terminals",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "TERMINAL VOLTAGE REFERENCE TABLE",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "MeasurementVoltage Terminal Signal name Connected to Inspection item (s) condition(V)",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: continuity, short circuit IG SW ON B+(Climate control unit- fuse: A-A/C 7.5 A)",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "A IG2 A/C 7.5 A fuse• A/C 7.5 A fuse",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness:",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 orcontinuity, short circuit IG SW LOCK less(Climate control unit- fuse: A-A/C 7.5 A)",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: continuity, short circuit ROOM 15 A B B+ Under any condition B+(Climate control unit- fuse fuse: B-ROOM 15 A)",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• ROOM 15 A fuse",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or• Wiring harness: Fan stopped lesscontinuity, short circuit Blower fanPower MOS C (Climate control unit- speed controlFETFan: manual LO 2.8 power MOS FET: C-C)",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Fan: manual HI 9.9• Power MOS FET",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: short circuit (Climate control Headlight switch1.0 or unit-TNS relay: D-D) OFFless",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• TNS relay D TNS signal TNS relay",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Headlight switch",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: continuity, short circuit (Climate control unit-",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Headlight switchTNS relay: D-D) B+ ON • TNS relay",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Headlight switch",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wiring harness: Fan stopped B+continuity, short circuit (Climate control unit- power MOS FET: E-B)",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Blower motorPower MOS2. Power MOS FET E Fan: manual LO 8.17 feedbackFET3. Blower motor",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Blower relay",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "HEATER 40 A fuse Fan: manual HI 0.6",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Power MOS FET replacement",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: continuity (Climate control unit-instrument Headlight switch 0cluster: F-1F) OFF",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster Panel controlInstrument F • Climate control unit: signalcluster terminal voltage (D)",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: short Headlight switchcircuit (Climate control",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "7 ON unit-instrument cluster: F- 1F)",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness:",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• AirIG SW ON B+ continuity, short circuit intake (Climate control unit-air actuator intake actuator, air mix Actuator• Air mix G actuator, air flow mode poweractuatoractuator: G-A, A, A)",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• AirflowIG SW LOCK • Air intake actuator less mode",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Air mix actuator actuator",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Airflow mode actuator",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness:",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 orcontinuity (Climate H GND Body ground Under any condition lesscontrol unit-GND: H- GND)",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "I Plus Signal - - - -",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "J - - - - -",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: short circuit (Climate control",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "A/C switch ON, fan1.0 or unit-refrigerant pressure switch at 1stless switch: K-A)",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: continuity, short circuit (Climate control unit- Refrigerantrefrigerant pressure K A/C pressure switchswitch: K-A) (Refrigerant A/C switch OFF B+pressure switch-PCM: C- 1J )",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Refrigerant pressure switch",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• PCM: terminal voltage (1J)",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "L - - - - -",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: continuity (Climate control unit-evaporator temperature sensor: M-B, Compared with EvaporatorEvaporatorS-A) temperature detectedRefer to Mtemperaturetemperature• Wiring harness: short by evaporatorFig. 27 sensor inputsensorcircuit (Climate control temperature sensor unit-evaporator temperature sensor: M-B)",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Evaporator temperature sensor",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: Rear window continuity, short circuit defroster switchB+ Rear window(Climate control unit-rear Rear windowOFF Ndefrosterwindow defroster relay: defroster relay operationN-E) Rear window1.0 or",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Rear window defroster defroster switch ONless relay",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "O - - - - -",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "P - - - - -",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Q - - - - -",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "R - - - - -",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness: Evaporator",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 orcontinuity (Climate S Sensor GNDtemperatureUnder any condition lesscontrol unit-GND: S- sensor GND)",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "T - - - - -",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Evaporator Temperature Sensor Voltage Vs. Temperature (Graph 1)",
+      "page": 30
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 26",
+      "caption": "Identifying Climate Control Unit Connector Terminals",
+      "page": 27
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Evaporator Temperature Sensor Voltage Vs. Temperature (Graph 1)",
+      "page": 30
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Back-probe voltage check of the manual climate control unit connector (terminals A-T) with ignition ON, compared against the terminal voltage reference table to isolate faults in fuses, wiring, power MOS FET, blower, actuators, refrigerant pressure switch, evaporator temperature sensor, and rear defroster relay before condemning the control unit.",
+     "removeFirst": [],
+     "specialTools": [
+      "Digital voltmeter/tester"
+     ],
+     "steps": [
+      "Turn ignition switch ON.",
+      "Connect tester negative (-) lead to body ground.",
+      "Back-probe each climate control unit connector terminal with the positive (+) lead and compare to the reference table (connector layout Fig. 26: top row S Q O M K I G E C A, bottom row T R P N L J H F D B).",
+      "A (IG2, A/C 7.5 A fuse): IG ON = B+; IG LOCK = 1.0 V or less. If wrong, check wiring and the A/C 7.5 A fuse.",
+      "B (B+, ROOM 15 A fuse): B+ under any condition. If wrong, check wiring and the ROOM 15 A fuse.",
+      "C (blower fan speed control to power MOS FET C): fan stopped = 1.0 V or less; manual LO = 2.8 V; manual HI = 9.9 V. If wrong, check wiring and the power MOS FET.",
+      "D (TNS signal from TNS relay): headlight switch OFF = 1.0 V or less; ON = B+. If wrong, check wiring, TNS relay and headlight switch.",
+      "E (blower motor feedback from power MOS FET B): fan stopped = B+; manual LO = 8.17 V; manual HI = 0.6 V. Check in this order: wiring, power MOS FET, blower motor, blower relay, HEATER 40 A fuse. Replace the power MOS FET only if all of these are OK.",
+      "F (panel control signal from instrument cluster 1F): headlight switch OFF = 0 V; ON = 2.7 V. If wrong, check wiring, instrument cluster and climate control unit terminal D voltage.",
+      "G (actuator power to terminal A of the air intake, air mix and airflow mode actuators): IG ON = B+; IG LOCK = 1.0 V or less. If wrong, check wiring and each actuator.",
+      "H (GND to body ground): 1.0 V or less under any condition. If wrong, check ground wiring continuity.",
+      "K (A/C to refrigerant pressure switch A): A/C ON with fan at 1st = 1.0 V or less; A/C OFF = B+. If wrong, check wiring (including pressure switch C to PCM 1J), the refrigerant pressure switch and PCM terminal 1J voltage.",
+      "M (evaporator temperature sensor input): voltage must match the evaporator temperature per Fig. 27, e.g. about 9.2 V at -30°C, 6.7 V at 0°C, 4.4 V at 20°C, 2.0 V at 50°C. If wrong, check wiring (M-B, S-A, and M-B for shorts) and the sensor.",
+      "N (rear window defroster relay E): defroster switch OFF = B+; ON = 1.0 V or less. If wrong, check wiring and the rear window defroster relay.",
+      "S (sensor GND to evaporator temperature sensor): 1.0 V or less under any condition. If wrong, check wiring continuity.",
+      "Terminal I is the plus signal and has no spec. J, L, O, P, Q, R and T are unused.",
+      "If any value is out of spec, inspect the listed inspection items. If those items are all normal, replace the climate control unit."
+     ],
+     "cautions": [],
+     "notes": "Fig. 27 voltage values are approximate readings from the graph. The table is a reference; B+ means battery voltage."
+    },
+    "hash": "0e672aff7cdd9333"
+   }
+  }
+ }
+]

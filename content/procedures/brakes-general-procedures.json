@@ -1,0 +1,184 @@
+[
+ {
+  "slug": "general-procedures-brake",
+  "title": "General Procedures (Brake)",
+  "group": "brakes-general-procedures",
+  "system": "brakes",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/brakes_general_procedures",
+    "sourceYears": "2006-2007",
+    "title": "General Procedures (Brake)",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "WHEEL AND TIRE INSTALLATION",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When installing the wheels and tires, tighten the wheel nuts in a criss-cross pattern to the following tightening torque.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "88-118 N.m {9.0-12.0 Kgf.m, 65.0-87.0 ft.lbf}",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Wheel Lug Nut Tightening Sequence",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "BRAKE LINES DISCONNECTION",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "If any brake line has been disconnected anytime during the procedures, add brake fluid, bleed the brakes, and inspect for leakage after the procedure has been completed.",
+      "page": 2
+     },
+     {
+      "kind": "caution",
+      "text": "• Brake fluid will damage painted surfaces. Be careful not to spill any on painted surfaces. If it is spilled, wipe it off immediately.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "BRAKE PIPE FLARE NUT TIGHTENING",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten the brake pipe flare nut using the SST (49 0259 770B) or any commercially available flare nut wrench.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "CONNECTOR DISCONNECTION",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable before performing any work that requires handling of connectors. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "ABS/DSC RELATED PARTS",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Make sure that there are no DTCs in the ABS/DSC memory after working on ABS/DSC related parts. If there are any codes in the memory, clear them.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "DSC RELATED PART SENSOR INITIALIZATION PROCEDURE",
+      "page": 2
+     },
+     {
+      "kind": "warning",
+      "text": "• If the initialization procedure is not completed, the DSC will not operate properly and it might cause an unexpected accident. Therefore, when replacing or removing the following parts, make sure to perform the initialization procedure to insure proper DSC operation.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When replacing or removing the following parts, perform the initialization procedure. (See COMBINED SENSOR INITIALIZATION PROCEDURE .) (See STEERING ANGLE SENSOR INITIALIZATION PROCEDURE .) (See STEERING ANGLE SIGNAL INITIALIZATION PROCEDURE .)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• DSC HU/CM",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Combined sensor",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Steering angle sensor",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Wheel Lug Nut Tightening Sequence",
+      "page": 1
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Combined Sensor Initialization Procedure",
+      "slug": "combined-sensor-initialization-procedure"
+     },
+     {
+      "text": "Steering Angle Sensor Initialization Procedure",
+      "slug": "steering-angle-sensor-initialization-procedure"
+     },
+     {
+      "text": "Steering Angle Signal Initialization Procedure",
+      "slug": "steering-angle-signal-initialization-procedure"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Wheel nuts (criss-cross pattern)",
+      "nm": "88-118",
+      "ftlbf": "65.0-87.0 ft.lbf",
+      "nmMin": 88,
+      "nmMax": 118,
+      "source": "text",
+      "page": 1
+     }
+    ],
+    "summary": {
+     "overview": "General rules that apply to all brake system service on the NC MX-5: wheel nut tightening, brake line disconnection follow-up, flare nut tightening, connector handling, ABS/DSC DTC clearing, and when DSC sensor initialization is required.",
+     "removeFirst": [],
+     "specialTools": [
+      "SST 49 0259 770B (flare nut wrench) or commercially available flare nut wrench"
+     ],
+     "steps": [
+      "Wheel and tire installation: tighten wheel nuts in a criss-cross pattern (sequence 1-5 per Fig. 1) to 88-118 N·m {9.0-12.0 kgf·m, 65.0-87.0 ft·lbf}.",
+      "Brake lines disconnection: if any brake line was disconnected during the job, add brake fluid, bleed the brakes and inspect for leaks after completing the work.",
+      "Brake pipe flare nuts: tighten using SST 49 0259 770B or a commercially available flare nut wrench.",
+      "Connector disconnection: disconnect the negative battery cable before handling any connectors (see BATTERY REMOVAL/INSTALLATION [LF]).",
+      "ABS/DSC related parts: after working on ABS/DSC parts, check ABS/DSC memory for DTCs and clear any stored codes.",
+      "DSC sensor initialization: when replacing or removing the DSC HU/CM, combined sensor, or steering angle sensor, perform the COMBINED SENSOR INITIALIZATION, STEERING ANGLE SENSOR INITIALIZATION and STEERING ANGLE SIGNAL INITIALIZATION procedures as applicable."
+     ],
+     "cautions": [
+      "Brake fluid damages painted surfaces; avoid spills and wipe off immediately if spilled.",
+      "If DSC initialization is not completed after replacing/removing the DSC HU/CM, combined sensor or steering angle sensor, the DSC will not operate properly and may cause an accident."
+     ],
+     "notes": "Wheel nut sequence per Fig. 1: star pattern 1 (top), 2 (lower left), 3 (right), 4 (left), 5 (lower right)."
+    },
+    "hash": "8acd0f94218c0588"
+   }
+  }
+ }
+]

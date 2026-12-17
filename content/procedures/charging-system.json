@@ -1,0 +1,3422 @@
+[
+ {
+  "slug": "charging-system-location-index",
+  "title": "Charging System Location Index [LF]",
+  "group": "charging-system",
+  "system": "electrical",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/charging_system",
+    "sourceYears": "2006-2007",
+    "title": "Charging System Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Charging System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Charging System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only (no procedure steps): Fig. 1 shows where the charging system components sit in the LF engine bay. Callout 1 is the battery, in the rear corner of the engine compartment. Callout 2 is the generator (alternator), mounted on the engine near the battery side.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Use this index to find the battery and generator. For removal, see BATTERY REMOVAL/INSTALLATION [LF] and the generator procedures. On DSC-equipped cars, disconnecting the negative battery cable clears the steering angle sensor initial position, so perform the steering angle sensor initialization procedure afterward."
+    },
+    "hash": "2bc3624db20a0e98"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/charging_system",
+    "sourceYears": "2008-2009",
+    "title": "Charging System Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Charging System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Charging System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only (no procedure steps): Fig. 1 shows where the charging system components sit in the LF engine bay. Callout 1 is the battery, in the rear corner of the engine compartment. Callout 2 is the generator (alternator), mounted on the engine near the battery side.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Use this index to find the battery and generator. For removal, see BATTERY REMOVAL/INSTALLATION [LF] and the generator procedures. On DSC-equipped cars, disconnecting the negative battery cable clears the steering angle sensor initial position, so perform the steering angle sensor initialization procedure afterward."
+    },
+    "hash": "2bc3624db20a0e98"
+   }
+  }
+ },
+ {
+  "slug": "battery-removal-installation",
+  "title": "Battery Removal/Installation [LF]",
+  "group": "charging-system",
+  "system": "electrical",
+  "order": 1,
+  "status": "differs",
+  "diffKind": "text",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/charging_system",
+    "sourceYears": "2006-2007",
+    "title": "Battery Removal/Installation [LF]",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• For vehicles with DSC, if the negative battery cable is disconnected, the stored initial position of the steering angle sensor will be cleared and the DSC will not operate properly, making the vehicle unsafe to drive. Perform the steering angle sensor initialization procedure after connecting the negative battery cable.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Perform the steering angle sensor initialization procedure. (See STEERING ANGLE SENSOR INITIALIZATION PROCEDURE .)",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Removal Order Of Battery (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "BATTERY DUCT REMOVAL NOTE",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the under cover.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery duct.",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "NEGATIVE BATTERY CABLE INSTALLATION NOTE",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When connecting the negative battery cable to the battery, connect the negative battery cable and the ground cable as shown in Fig. 3 .",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Connecting Negative Battery Cable",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Removal Order Of Battery (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Connecting Negative Battery Cable",
+      "page": 3
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Steering Angle Sensor Initialization Procedure",
+      "slug": "steering-angle-sensor-initialization-procedure"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Battery clamp nuts (callout 4)",
+      "nm": "3.9-6.9",
+      "kgf": "40-70 kgf·cm",
+      "inlbf": "35-61 in·lbf",
+      "nmMin": 3.9,
+      "nmMax": 6.9,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Battery box / battery tray mounting bolt (callouts 6/7)",
+      "nm": "8.8-12.7",
+      "kgf": "90-129 kgf·cm",
+      "inlbf": "79-111 in·lbf",
+      "nmMin": 8.8,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the battery, battery box, battery tray and battery duct on the 2.0L (LF) MX-5. Use it for battery replacement or when the battery box, tray or duct needs to come out. On DSC-equipped cars, the steering angle sensor must be re-initialized after the negative cable is reconnected.",
+     "removeFirst": [
+      "Under cover (only needed to remove the battery duct)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover.",
+      "Disconnect the negative battery cable. DSC cars: this clears the stored steering angle sensor position.",
+      "Disconnect the positive battery cable.",
+      "Remove the battery clamp nuts and the clamp, then lift out the battery.",
+      "Remove the battery box and then the battery tray if needed.",
+      "Battery duct: remove the under cover, then remove the battery duct.",
+      "Install in the reverse order of removal.",
+      "Battery box/tray bolt: 8.8-12.7 N·m {90-129 kgf·cm, 79-111 in·lbf}.",
+      "Battery clamp nuts: 3.9-6.9 N·m {40-70 kgf·cm, 35-61 in·lbf}.",
+      "When connecting the negative battery cable, route and connect the ground cable together with it at the negative terminal as shown in Fig. 3. The negative terminal is at the rear (away from the front arrow) and the ground cable runs off toward the top of the box.",
+      "After connecting the negative cable, perform the STEERING ANGLE SENSOR INITIALIZATION PROCEDURE."
+     ],
+     "cautions": [
+      "DSC vehicles: disconnecting the negative battery cable clears the stored initial position of the steering angle sensor. DSC will not operate properly and the vehicle is unsafe to drive until the steering angle sensor initialization procedure is performed after reconnecting the negative cable."
+     ],
+     "notes": "Fig. 2 torques are printed in N·m {kgf·cm, in·lbf}. Battery clamp torque is low (35-61 in·lbf), so do not overtighten and crack the case. Make sure the ground cable is connected with the negative cable per Fig. 3."
+    },
+    "hash": "45984235e7bb4758"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/charging_system",
+    "sourceYears": "2008-2009",
+    "title": "Battery Removal/Installation [LF]",
+    "pageStart": 1,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• For vehicles with DSC, if the negative battery cable is disconnected, the stored initial position of the steering angle sensor will be cleared and the DSC will not operate properly, making the vehicle unsafe to drive. Perform the steering angle sensor initialization procedure after connecting the negative battery cable.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Perform the steering angle sensor initialization procedure. (See STEERING ANGLE SENSOR INITIALIZATION PROCEDURE .)",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Removal Order Of Battery & Components (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "BATTERY COVER REMOVAL NOTE",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rubber hose from the battery cover.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: View Of Rubber Hose",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery cover from its right side.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: View Of Right Side Battery Cover",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "BATTERY DUCT REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the under cover.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery duct.",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "NEGATIVE BATTERY CABLE INSTALLATION NOTE",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When connecting the negative battery cable to the battery, connect the negative battery cable and the ground cable as shown in Fig. 5 .",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Connecting Negative Battery Cable",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Removal Order Of Battery & Components (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "View Of Rubber Hose",
+      "page": 2
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "View Of Right Side Battery Cover",
+      "page": 3
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Connecting Negative Battery Cable",
+      "page": 4
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Steering Angle Sensor Initialization Procedure",
+      "slug": "steering-angle-sensor-initialization-procedure"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Battery clamp nuts (callout 4)",
+      "nm": "3.9-6.9",
+      "kgf": "40-70 kgf·cm",
+      "inlbf": "35-61 in·lbf",
+      "nmMin": 3.9,
+      "nmMax": 6.9,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Battery box/battery tray mounting bolt (shown between callouts 6 and 7)",
+      "nm": "8.8-12.7",
+      "kgf": "90-129 kgf·cm",
+      "inlbf": "79-111 in·lbf",
+      "nmMin": 8.8,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the battery and its housing parts (cover, cables, clamp, battery box, tray and duct) on the LF 2.0L MX-5. On vehicles with DSC, the steering angle sensor must be initialized afterward.",
+     "removeFirst": [
+      "Under cover (only needed to remove the battery duct)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Removal order per Fig. 2: (1) battery cover, (2) negative battery cable, (3) positive battery cable, (4) battery clamp, (5) battery, (6) battery box, (7) battery tray, (8) battery duct.",
+      "Battery cover: first pull the rubber hose off the battery cover. Then release the tabs marked OPEN and lift the cover off from its right side.",
+      "Battery duct (if required): remove the under cover, then remove the battery duct.",
+      "Install in the reverse order of removal.",
+      "Battery box/tray bolt: 8.8-12.7 N·m {90-129 kgf·cm, 79-111 in·lbf}.",
+      "Battery clamp nuts: 3.9-6.9 N·m {40-70 kgf·cm, 35-61 in·lbf}.",
+      "Connect the positive cable before the negative cable (reverse of removal order).",
+      "Negative cable: route and connect the negative battery cable and the ground cable together on the negative terminal as shown in Fig. 5.",
+      "After the negative cable is connected, perform the steering angle sensor initialization procedure."
+     ],
+     "cautions": [
+      "On DSC-equipped vehicles, disconnecting the negative battery cable clears the stored steering angle sensor initial position. DSC will not work properly and the vehicle is unsafe to drive until the steering angle sensor initialization procedure is performed."
+     ],
+     "notes": "Remove the negative cable before the positive cable. The ground cable shares the negative terminal and must be connected as shown in Fig. 5. The Fig. 2 torque units are N·m {kgf·cm, in·lbf}."
+    },
+    "hash": "553e99ab88746550"
+   }
+  }
+ },
+ {
+  "slug": "battery-inspection",
+  "title": "Battery Inspection [LF]",
+  "group": "charging-system",
+  "system": "electrical",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/charging_system",
+    "sourceYears": "2006-2007",
+    "title": "Battery Inspection [LF]",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Since battery acid is toxic, be careful when handling the battery.\n• Since battery acid is highly corrosive, be careful not to allow it to contact clothing or the vehicle.\n• In case battery acid contacts skin, eyes, or clothing, flush it immediately with running water. Especially if the acid gets in the eyes, flush with water for more than 15 min. and get prompt medical attention.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "ELECTROLYTE SPECIFIC GRAVITY",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the electrolyte specific gravity using a hydrometer.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If it is less than the specification, recharge the battery. (See BATTERY RECHARGING [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Battery electrolyte specific gravity [20°C {68°F}] 1.22-1.29",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "BATTERY VOLTAGE",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the battery as follows:",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "BATTERY INSPECTION TABLE",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Step Inspection Action",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "4 V or Go to Step 3. more 1 Measure the battery positive voltage. Less thanGo to the",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "4 Vnext step.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "4 V orGo to the morenext step. 2 Quick charge for 30 min. and recheck voltage. Less thanReplace the",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "4 Vbattery.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Using the battery load tester, apply load current (see Battery load testYes Normal 3current) and record battery voltage after 15 s. Is voltage more thanReplace the No specification?battery.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Battery load test current",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "46B24L (36): 135 A",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "STANDARD SPECIFICATION",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "BATTERY STANDARD SPECIFICATION",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Battery temp. (°C {°F}) Minimum voltage (V)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "4 {39} 9.3",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "10 (50} 9.4",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "16 (61} 9.5",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "21 {70} 9.6",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "BACK-UP CURRENT",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the ignition switch is off (key has been removed) and that all doors are closed.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery cover.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the tester between the negative battery terminal and negative battery cable, leave the battery undisturbed for 30 min. , and then measure the back-up current.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, measure the back-up current while removing the fuses one by one from the inside of the main fuse block and the inside of the fuse block.",
+      "page": 4
+     },
+     {
+      "kind": "note",
+      "text": "• If the battery is not left undisturbed for 30 min., the tester will indicate a high value (approx. 300 mA).\n• If the key or any electrical accessory is operated within approx. 30 min. after the tester is connected, the battery must be left undisturbed for approx. 30 min. from that point.",
+      "page": 4
+     },
+     {
+      "kind": "caution",
+      "text": "• Operating electrical loads while the back-up current is being measured can damage the tester.",
+      "page": 5
+     },
+     {
+      "kind": "note",
+      "text": "• For vehicles with the immobilizer system, the system periodically shifts synchronization of the security light flashing. Therefore, 45 mA (0.1s) current is supplied when the security light is illuminated, and 25 mA (2s) current is supplied when the security light is not illuminated. In addition, the measuring instrument, which shows the average value, indicates around 30 mA.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Battery back-up current",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Vehicles with immobilizer system: 25-45 Ma",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Vehicles without immobilizer system: 30 mA or less",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Inspect and repair wiring harnesses and connectors of the fuse where the current has decreased.",
+      "page": 5
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Battery Recharging [LF]",
+      "slug": "battery-recharging"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the condition of the 12 V battery (LF engine): electrolyte specific gravity, open-circuit voltage and load test, and key-off back-up (parasitic) current draw, to decide whether to recharge or replace the battery or chase a parasitic drain.",
+     "removeFirst": [
+      "Battery cover (for back-up current check)",
+      "Negative battery cable (for back-up current check; see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Hydrometer",
+      "Battery load tester",
+      "Ammeter/tester capable of measuring mA (back-up current)",
+      "Battery charger (quick charge capable)"
+     ],
+     "steps": [
+      "Electrolyte specific gravity: measure with a hydrometer. Spec 1.22-1.29 at 20°C {68°F}. If below spec, recharge the battery (see BATTERY RECHARGING [LF]).",
+      "Voltage check: measure battery positive voltage. If 12.4 V or more, go to the load test. If less than 12.4 V, quick charge for 30 min and recheck. If still less than 12.4 V, replace the battery.",
+      "Load test: with the load tester, apply load current (46B24L (36): 135 A) and record voltage after 15 s. Minimum voltage by battery temperature: 4°C {39°F} = 9.3 V; 10°C {50°F} = 9.4 V; 16°C {61°F} = 9.5 V; 21°C {70°F} = 9.6 V. If above minimum, the battery is normal; if not, replace the battery.",
+      "Back-up current: confirm the ignition is off with the key removed and all doors are closed. Remove the battery cover and disconnect the negative battery cable.",
+      "Connect the tester in series between the negative battery terminal and the negative cable. Leave the vehicle undisturbed for 30 min, then read the current. Spec with immobilizer: 25-45 mA. Spec without immobilizer: 30 mA or less.",
+      "If out of spec, pull fuses one at a time from the main fuse block and the fuse block while watching the reading. Inspect and repair the wiring harnesses and connectors of the circuit whose fuse drops the current."
+     ],
+     "cautions": [
+      "Battery acid is toxic and highly corrosive. Keep it off skin, clothing and the vehicle. Flush any contact immediately with running water. For eye contact, flush for more than 15 min and get prompt medical attention.",
+      "Operating electrical loads while measuring back-up current can damage the tester."
+     ],
+     "notes": "If the battery is not left undisturbed for 30 min, the tester reads high (approx. 300 mA). If the key or any accessory is operated after the tester is connected, restart the 30 min wait. With immobilizer, the security light flashing draws 45 mA (0.1 s) when lit and 25 mA (2 s) when not lit, so an averaging meter shows around 30 mA. The battery is type 46B24L (36)."
+    },
+    "hash": "094fd6d21f565779"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/charging_system",
+    "sourceYears": "2008-2009",
+    "title": "Battery Inspection [LF]",
+    "pageStart": 4,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Since battery acid is toxic, be careful when handling the battery.\n• Since battery acid is highly corrosive, be careful not to allow it to contact clothing or the vehicle.\n• In case battery acid contacts skin, eyes, or clothing, flush it immediately with running water. Especially if the acid gets in the eyes, flush with water for more than 15 min. and get prompt medical attention.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "ELECTROLYTE SPECIFIC GRAVITY",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the electrolyte specific gravity using a hydrometer.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• If it is less than the specification, recharge the battery. (See BATTERY RECHARGING [LF] .)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Battery electrolyte specific gravity [20°C {68°F}] 1.22-1.29",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "BATTERY VOLTAGE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the battery as follows:",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "BATTERY INSPECTION TABLE",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Step Inspection Action",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "4 V or Go to Step 3. more 1 Measure the battery positive voltage. Less thanGo to the",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "4 Vnext step.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "4 V orGo to the morenext step. 2 Quick charge for 30 min. and recheck voltage. Less thanReplace the",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "4 Vbattery.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Using the battery load tester, apply load current (see Battery load testYes Normal 3current) and record battery voltage after 15 s. Is voltage more thanReplace the No specification?battery.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Battery load test current",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "46B24L (36): 135 A",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "STANDARD SPECIFICATION",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "BATTERY STANDARD SPECIFICATION",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Battery temp. (°C {°F}) Minimum voltage (V)",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "4 {39} 9.3",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "10 (50} 9.4",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "16 (61} 9.5",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "21 {70} 9.6",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "BACK-UP CURRENT",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the ignition switch is off (key has been removed) and that all doors are closed.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery cover.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the tester between the negative battery terminal and negative battery cable, leave the battery undisturbed for 30 min. , and then measure the back-up current.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, measure the back-up current while removing the fuses one by one from the inside of the main fuse block and the inside of the fuse block.",
+      "page": 5
+     },
+     {
+      "kind": "note",
+      "text": "• If the battery is not left undisturbed for 30 min., the tester will indicate a high value (approx. 300 mA).\n• If the key or any electrical accessory is operated within approx. 30 min. after the tester is connected, the battery must be left undisturbed for approx. 30 min. from that point.",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• Operating electrical loads while the back-up current is being measured can damage the tester.",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "• For vehicles with the immobilizer system, the system periodically shifts synchronization of the security light flashing. Therefore, 45 mA (0.1s) current is supplied when the security light is illuminated, and 25 mA (2s) current is supplied when the security light is not illuminated. In addition, the measuring instrument, which shows the average value, indicates around 30 mA.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Battery back-up current",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Vehicles with immobilizer system: 25-45 Ma",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Vehicles without immobilizer system: 30 mA or less",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Inspect and repair wiring harnesses and connectors of the fuse where the current has decreased.",
+      "page": 6
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Battery Recharging [LF]",
+      "slug": "battery-recharging"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the condition of the 12 V battery (LF engine): electrolyte specific gravity, open-circuit voltage and load test, and key-off back-up (parasitic) current draw, to decide whether to recharge or replace the battery or chase a parasitic drain.",
+     "removeFirst": [
+      "Battery cover (for back-up current check)",
+      "Negative battery cable (for back-up current check; see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Hydrometer",
+      "Battery load tester",
+      "Ammeter/tester capable of measuring mA (back-up current)",
+      "Battery charger (quick charge capable)"
+     ],
+     "steps": [
+      "Electrolyte specific gravity: measure with a hydrometer. Spec 1.22-1.29 at 20°C {68°F}. If below spec, recharge the battery (see BATTERY RECHARGING [LF]).",
+      "Voltage check: measure battery positive voltage. If 12.4 V or more, go to the load test. If less than 12.4 V, quick charge for 30 min and recheck. If still less than 12.4 V, replace the battery.",
+      "Load test: with the load tester, apply load current (46B24L (36): 135 A) and record voltage after 15 s. Minimum voltage by battery temperature: 4°C {39°F} = 9.3 V; 10°C {50°F} = 9.4 V; 16°C {61°F} = 9.5 V; 21°C {70°F} = 9.6 V. If above minimum, the battery is normal; if not, replace the battery.",
+      "Back-up current: confirm the ignition is off with the key removed and all doors are closed. Remove the battery cover and disconnect the negative battery cable.",
+      "Connect the tester in series between the negative battery terminal and the negative cable. Leave the vehicle undisturbed for 30 min, then read the current. Spec with immobilizer: 25-45 mA. Spec without immobilizer: 30 mA or less.",
+      "If out of spec, pull fuses one at a time from the main fuse block and the fuse block while watching the reading. Inspect and repair the wiring harnesses and connectors of the circuit whose fuse drops the current."
+     ],
+     "cautions": [
+      "Battery acid is toxic and highly corrosive. Keep it off skin, clothing and the vehicle. Flush any contact immediately with running water. For eye contact, flush for more than 15 min and get prompt medical attention.",
+      "Operating electrical loads while measuring back-up current can damage the tester."
+     ],
+     "notes": "If the battery is not left undisturbed for 30 min, the tester reads high (approx. 300 mA). If the key or any accessory is operated after the tester is connected, restart the 30 min wait. With immobilizer, the security light flashing draws 45 mA (0.1 s) when lit and 25 mA (2 s) when not lit, so an averaging meter shows around 30 mA. The battery is type 46B24L (36)."
+    },
+    "hash": "094fd6d21f565779"
+   }
+  }
+ },
+ {
+  "slug": "battery-recharging",
+  "title": "Battery Recharging [LF]",
+  "group": "charging-system",
+  "system": "electrical",
+  "order": 3,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/charging_system",
+    "sourceYears": "2006-2007",
+    "title": "Battery Recharging [LF]",
+    "pageStart": 5,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Keep all flames away from the battery, otherwise evaporated gas from the battery fluid may catch fire, and cause serious injury.\n• Remove the battery filler caps when recharging to prevent battery deformation or damage.",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not quick charge for more than 30 min. It will damage the battery.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and then place it in a pan of water.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect a battery charger to the battery and adjust the charging current as follows.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Battery slow charge current",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "46B24L (36): 3.5-4.5 A",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Battery quick charge current [30 min.]",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "46B24L (36): 25 A",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Connecting Battery Charger To Battery",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "After the battery is recharged, verify that the voltage is within the specification and remains at the same value for 1 h or more after the recharging was completed.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the battery.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Standard voltage",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "4 V or more",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Connecting Battery Charger To Battery",
+      "page": 6
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Recharging a removed battery with a charger (slow or quick charge) and verifying it holds the standard open-circuit voltage afterward; replace the battery if it will not.",
+     "removeFirst": [
+      "Battery"
+     ],
+     "specialTools": [
+      "Battery charger",
+      "Pan of water (to set battery in during charging)"
+     ],
+     "steps": [
+      "Remove the battery and place it in a pan of water.",
+      "Remove the battery filler caps.",
+      "Connect the battery charger and set the charging current: slow charge 46B24L (36): 3.5-4.5 A; quick charge 46B24L (36): 25 A for no more than 30 min.",
+      "After recharging, verify battery voltage is 12.4 V or more and remains at the same value for 1 h or more after charging is complete.",
+      "If voltage is not within specification, replace the battery."
+     ],
+     "cautions": [
+      "Keep all flames away from the battery; evaporated gas from the battery fluid can ignite and cause serious injury.",
+      "Remove the battery filler caps when recharging to prevent battery deformation or damage.",
+      "Do not quick charge for more than 30 min; it will damage the battery."
+     ],
+     "notes": "Charging currents are specified for battery type 46B24L (36). Standard voltage after charge: 12.4 V or more, stable for at least 1 h."
+    },
+    "hash": "0893ce08632c5297"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/charging_system",
+    "sourceYears": "2008-2009",
+    "title": "Battery Recharging [LF]",
+    "pageStart": 6,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Keep all flames away from the battery, otherwise evaporated gas from the battery fluid may catch fire, and cause serious injury.\n• Remove the battery filler caps when recharging to prevent battery deformation or damage.",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not quick charge for more than 30 min. It will damage the battery.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and then place it in a pan of water.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect a battery charger to the battery and adjust the charging current as follows.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Battery slow charge current",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "46B24L (36): 3.5-4.5 A",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Battery quick charge current [30 min.]",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "46B24L (36): 25 A",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Connecting Battery Charger To Battery",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "After the battery is recharged, verify that the voltage is within the specification and remains at the same value for 1 h or more after the recharging was completed.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the battery.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Standard voltage",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "4 V or more",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Connecting Battery Charger To Battery",
+      "page": 7
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench recharging of the removed battery (46B24L (36)) with a slow or quick charge, then verifying it holds the standard voltage after charging. Used when the battery is discharged.",
+     "removeFirst": [
+      "Battery"
+     ],
+     "specialTools": [
+      "Battery charger",
+      "Pan of water"
+     ],
+     "steps": [
+      "Remove the battery and place it in a pan of water. Remove the battery filler caps.",
+      "Connect the battery charger to the battery (Fig. 6) and set the charging current. Slow charge for 46B24L (36): 3.5-4.5 A. Quick charge for 46B24L (36): 25 A, for no more than 30 min.",
+      "After recharging, verify the voltage is 12.4 V or more and stays at the same value for 1 h or more after charging is completed.",
+      "If the battery is not within specification, replace it."
+     ],
+     "cautions": [
+      "Keep all flames away from the battery. Gas evaporated from the battery fluid can ignite and cause serious injury.",
+      "Remove the battery filler caps while recharging to prevent battery deformation or damage.",
+      "Do not quick charge for more than 30 min, or the battery will be damaged."
+     ],
+     "notes": "Standard voltage after recharge is 12.4 V or more, held for at least 1 h. This procedure has no torque specifications."
+    },
+    "hash": "ccd62d7ea8ff9dc7"
+   }
+  }
+ },
+ {
+  "slug": "generator-removal-installation",
+  "title": "Generator Removal/Installation [LF]",
+  "group": "charging-system",
+  "system": "electrical",
+  "order": 4,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/charging_system",
+    "sourceYears": "2006-2007",
+    "title": "Generator Removal/Installation [LF]",
+    "pageStart": 6,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Remove and install all parts when the engine is cold, otherwise they can cause severe burns or serious injury.\n• When the battery cables are connected, touching the vehicle body with generator terminal B will generate sparks. This can cause personal injury, fire, and damage to the electrical components. Always disconnect the battery negative cable before performing the following operation.",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• The generator can be damaged by the heat from the exhaust manifold. Make sure the generator duct is installed securely.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in the table.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Removal Order Of Generator (With Torque Specifications)",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "GENERATOR INSTALLATION NOTE",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten bolt A temporarily.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten bolt B, C to the specified tightening torque.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten bolt A to the specified tightening torque.",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Removal Order Of Generator (With Torque Specifications)",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "P/S pressure hose bracket bolt (callout 1)",
+      "nm": "37.3–52.0",
+      "kgf": "3.8–5.3 kgf·m",
+      "ftlbf": "27.5–38.3 ft·lbf",
+      "nmMin": 37.3,
+      "nmMax": 37.3,
+      "source": "figure",
+      "page": 7,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Generator mounting bolt A",
+      "nm": "38–51",
+      "kgf": "3.9–5.2 kgf·m",
+      "ftlbf": "29–37 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 38,
+      "source": "figure",
+      "page": 7,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Generator mounting bolts B and C",
+      "nm": "38–51",
+      "kgf": "3.9–5.2 kgf·m",
+      "ftlbf": "29–37 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 38,
+      "source": "figure",
+      "page": 7,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "B terminal cable nut (callout 4)",
+      "nm": "9.8–14.7",
+      "kgf": "100–149 kgf·cm",
+      "inlbf": "87–130 in·lbf",
+      "nmMin": 9.8,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 7,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Generator bracket bolts (callout 2)",
+      "nm": "7.8–10.8",
+      "kgf": "79.6–110.1 kgf·cm",
+      "inlbf": "69.1–95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 7.8,
+      "source": "figure",
+      "page": 7,
+      "figure": "Fig. 5"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the generator (alternator) on the LF 2.0L engine. Use it when replacing or bench-servicing the generator.",
+     "removeFirst": [
+      "Battery and battery tray (see BATTERY REMOVAL/INSTALLATION [LF]); this also disconnects the negative cable",
+      "Drive belt (see DRIVE BELT REPLACEMENT [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Work only with the engine cold. Disconnect the battery negative cable, then remove the battery and battery tray.",
+      "Remove the drive belt.",
+      "Remove the P/S pressure hose bracket.",
+      "Remove the generator bracket.",
+      "Remove the generator duct.",
+      "Remove the B terminal cable nut and cable.",
+      "Disconnect the generator connector.",
+      "Remove generator mounting bolts A, B and C, then remove the generator.",
+      "Install in the reverse order of removal.",
+      "When installing the generator, first tighten bolt A only temporarily.",
+      "Tighten bolts B and C to 38–51 N·m {3.9–5.2 kgf·m, 29–37 ft·lbf}.",
+      "Then tighten bolt A to 38–51 N·m {3.9–5.2 kgf·m, 29–37 ft·lbf}.",
+      "Tighten the B terminal nut to 9.8–14.7 N·m.",
+      "Tighten the generator bracket bolts to 7.8–10.8 N·m.",
+      "Tighten the P/S pressure hose bracket bolt to 37.3–52.0 N·m.",
+      "Install the generator duct securely.",
+      "Reinstall the drive belt, then the battery tray and battery."
+     ],
+     "cautions": [
+      "Remove and install parts only with the engine cold to avoid severe burns.",
+      "With the battery connected, the generator B terminal will spark if it touches the body, which can cause injury, fire or electrical damage. Always disconnect the battery negative cable first.",
+      "Exhaust manifold heat can damage the generator. Make sure the generator duct is installed securely."
+     ],
+     "notes": "Follow the bolt tightening sequence (A temporary, then B and C, then A to final torque) so the generator seats correctly in its mount."
+    },
+    "hash": "8e66c5235711b242"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/charging_system",
+    "sourceYears": "2008-2009",
+    "title": "Generator Removal/Installation [LF]",
+    "pageStart": 7,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Remove and install all parts when the engine is cold, otherwise they can cause severe burns or serious injury.\n• When the battery cables are connected, touching the vehicle body with generator terminal B will generate sparks. This can cause personal injury, fire, and damage to the electrical components. Always disconnect the battery negative cable before performing the following operation.",
+      "page": 7
+     },
+     {
+      "kind": "caution",
+      "text": "• The generator can be damaged by the heat from the exhaust manifold. Make sure the generator duct is installed securely.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in the table.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Removal Order Of Generator (With Torque Specifications)",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "GENERATOR INSTALLATION NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten bolt A temporarily.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten bolt B, C to the specified tightening torque.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten bolt A to the specified tightening torque.",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Removal Order Of Generator (With Torque Specifications)",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "P/S pressure hose bracket bolt",
+      "nm": "37.3-52.0",
+      "kgf": "3.8-5.3 kgf·m",
+      "ftlbf": "27.5-38.3 ft·lbf",
+      "nmMin": 37.3,
+      "nmMax": 52,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 7"
+     },
+     {
+      "fastener": "Generator mounting bolt A",
+      "nm": "38-51",
+      "kgf": "3.9-5.2 kgf·m",
+      "ftlbf": "29-37 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 51,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 7"
+     },
+     {
+      "fastener": "Generator mounting bolts B and C",
+      "nm": "38-51",
+      "kgf": "3.9-5.2 kgf·m",
+      "ftlbf": "29-37 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 51,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 7"
+     },
+     {
+      "fastener": "B terminal cable nut",
+      "nm": "9.8-14.7",
+      "kgf": "100-149 kgf·cm",
+      "inlbf": "87-130 in·lbf",
+      "nmMin": 9.8,
+      "nmMax": 14.7,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 7"
+     },
+     {
+      "fastener": "Generator bracket bolts",
+      "nm": "7.8-10.8",
+      "kgf": "79.6-110.1 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 7"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the generator (alternator) on the LF 2.0L engine, for generator replacement or when it is in the way of other work. Includes the bolt tightening sequence for the generator mounting bolts.",
+     "removeFirst": [
+      "Battery negative cable (disconnect before any work)",
+      "Battery and battery tray (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Drive belt (see DRIVE BELT REPLACEMENT [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "With the engine cold, disconnect the battery negative cable, then remove the battery and battery tray.",
+      "Remove the drive belt.",
+      "Remove the P/S pressure hose bracket (bolt).",
+      "Remove the generator bracket (2 bolts).",
+      "Remove the generator duct.",
+      "Remove the B terminal nut and disconnect the B terminal cable.",
+      "Disconnect the generator connector.",
+      "Remove generator bolts A, B and C and remove the generator.",
+      "Install in the reverse order of removal.",
+      "Generator mounting sequence: snug bolt A temporarily, torque bolts B and C to 38-51 N·m {3.9-5.2 kgf·m, 29-37 ft·lbf}, then torque bolt A to 38-51 N·m {3.9-5.2 kgf·m, 29-37 ft·lbf}.",
+      "Torque the B terminal nut to 9.8-14.7 N·m {100-149 kgf·cm, 87-130 in·lbf} and the generator bracket bolts to 7.8-10.8 N·m {79.6-110.1 kgf·cm, 69.1-95.5 in·lbf}.",
+      "Reinstall the generator duct securely.",
+      "Torque the P/S pressure hose bracket bolt to 37.3-52.0 N·m {3.8-5.3 kgf·m, 27.5-38.3 ft·lbf}.",
+      "Reinstall the drive belt, then the battery tray and battery. Reconnect the negative cable last."
+     ],
+     "cautions": [
+      "Work only on a cold engine; hot parts can cause severe burns.",
+      "Disconnect the battery negative cable first. If generator terminal B touches the body with the battery connected, it will spark and can cause injury, fire and electrical damage.",
+      "Exhaust manifold heat can damage the generator. Make sure the generator duct is installed securely."
+     ],
+     "notes": "Bolt A must only be snugged until B and C are torqued. Then torque A."
+    },
+    "hash": "9ea1e246ffac952c"
+   }
+  }
+ },
+ {
+  "slug": "generator-inspection",
+  "title": "Generator Inspection [LF]",
+  "group": "charging-system",
+  "system": "electrical",
+  "order": 5,
+  "status": "differs",
+  "diffKind": "text",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/charging_system",
+    "sourceYears": "2006-2007",
+    "title": "Generator Inspection [LF]",
+    "pageStart": 7,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Do not apply direct battery positive voltage to the generator terminal D, otherwise it could cause damage to the internal parts (power transistor) of the generator.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "GENERATOR WARNING LIGHT",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the drive belt deflection/tension is correct. (See DRIVE BELT INSPECTION [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "With the ignition switch turned to the ON position, verify that the generator warning light illuminates.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If it does not illuminate, inspect the generator warning light and the wiring harness.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If the generator warning light and the wiring harness are normal, inspect the PCM.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that the generator warning light goes out after the engine is started.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If it does not go out, inspect if any one of the following DTCs in the on-board diagnostic system are displayed: P0112, P0113, P2502, P2503, P2504. (See DTC TABLE [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "GENERATOR",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Voltage",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the drive belt deflection/tension is correct. (See DRIVE BELT INSPECTION [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn off all electrical loads.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Start the engine.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the generator rotates smoothly without any noise while the engine is running.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any noise, find the cause and repair or replace the generator.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Measure the voltage at each terminal using a tester.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Generator standard voltage [IG-ON]",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Terminal B: B+",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Terminal P: Approx. 1 V or less",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Terminal D: Approx. 0 V",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Generator standard voltage [Idle, 20°C {68°F}]",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Terminal B: 13-15 V",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Terminal P: Approx. 3-8 V",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Terminal D: Turn the electrical loads (headlights, blower motor, rear window defroster) on and verify that the voltage reading increases.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Ignition Switch Connector Terminals",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Current",
+      "page": 9
+     },
+     {
+      "kind": "note",
+      "text": "• Since the charging current decreases rapidly after starting the engine, carry out the following procedure quickly, and read the maximum current value.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the drive belt deflection/tension is correct. (See DRIVE BELT INSPECTION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect a tester, which can read 120 A or more , between generator terminal B and the wiring harness.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Connect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Turn off all electrical loads.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Start the engine.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Increase engine speed to 2,500 rpm.",
+      "page": 9
+     },
+     {
+      "kind": "note",
+      "text": "• When the electrical load of the vehicle is low, the specified current will not be verified although the generator is normal. In this case, increase the electrical load (by turning on the headlight and leave it for a while, then discharge the battery or by similar methods) and recheck.\n• When the generator itself or the ambient temperature are too high, the specified current cannot be verified. In this case, cool down the generator and recheck.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Turn the following electrical loads on and verify that the current reading increases more than the minimum value indicated below.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If it is not as specified, go to the PCM AND GENERATOR SHEARING INSPECTION.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Headlights (high-beam)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Blower motor (HI)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Rear window defroster",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Brake light",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Generator generated current minimum value",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "70% of the nominal output current (nominal output current: 100 A)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "[ambient temp. 20°C {68°F}, voltage 13.0-15.0 V, both engine and generator are hot]",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "PCM AND GENERATOR SHEARING INSPECTION",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS or equivalent to the DLC-2.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Locating DLC-2 Connector",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect as follows:",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "PCM AND GENERATOR SHEARING INSPECTION TABLE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Step Inspection Action",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "15 V orGo to Step 2. more (1) Measure the generator terminal B voltage when the electrical loads are 1 13-15(2) on and off.Normal V",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "13 V Go to Step 3. or less",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Monitor the ALTT V PID using the M-MDS or equivalent, or measureYes Go to Step 4. 2the voltage of PCM terminal 2AJ using a tester. Is the voltage between 13 and 15 V?No PCM input error.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Monitor the ALTT V PID using the M-MDS or equivalent, or measureYes Go to Step 5. 3the voltage of PCM terminal 2AJ using a tester. Is the voltage between 13 and 15 V?No PCM input error.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Yes PCM input error. Monitor the ALTF PID using the M-MDS or equivalent, or calculate the duty value of the PCM terminal 2AI using an oscilloscope. Is the duty",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "PCM, generator, 4Noor both are not normal.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "value 100%?",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Monitor the ALTF PID using the M-MDS or equivalent, or calculate the Yes PCM input error. duty value of the PCM terminal 2AI using an oscilloscope. Is the duty",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "5PCM, generator, Noor both are not normal.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "value 0%?",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "(1) Headlights, blower motor, rear window defroster, and brake light.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "(2) If the generator field coil duty value does not change when electrical loads (such as headlights,",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "blower motor, rear window defroster, brake light) are on or off, inspection with discharged battery is needed.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "GENERATOR INNER PARTS",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Rotor",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the resistance between the slip rings using a tester.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the rotor.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Generator rotor resistance (between slip rings) [20°C {68°F}]",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "0-2.3 ohm",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Measuring Resistance Between Slip Rings Using Tester",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that there is no continuity between the slip ring and core using a tester.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the rotor.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Verifying There Is No Continuity Between Slip Ring & Core",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the slip ring surface condition.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If the slip ring surface is rough, use a lathe or fine sandpaper to repair it.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Stator Coil",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity is as indicated in Fig. 10 .",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Stator Coil Terminal Continuity Check Table",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying Stator Coil Terminals",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the stator.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that there is no continuity between the stator coil leads and core using a tester.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the stator coil.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Inspecting Continuity Between Stator Coil Leads And Core",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Brush",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect brushes for wear.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If any brush is worn almost to or beyond the limit, replace all of the brushes.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Generator brush length",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 22.5 mm {0.89 in}",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 5.0 mm {0.20 in}",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Inspecting Brushes For Wear",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Brush Spring",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the force of the brush spring using a spring pressure gauge.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Measuring Force Of Brush Spring Using Spring Pressure Gauge",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Read the spring pressure gauge at the brush tip projection of 2 mm {0.079 in}.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Replace the brush spring if necessary.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Generator brush spring force",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 4.1-5.3 N {0.42-0.54 kgf, 0.92-1.19 lbf}",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 1.7 N {0.17 kgf, 0.38 lbf}",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Rectifier (Using an analog circuit tester)",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for continuity of the diodes using an analog circuit tester.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the rectifier.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Specification",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "RECTIFIER SPECIFICATION USING AN ANALOG CIRCUIT TESTER",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Negative Positive Continuity",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "E P1, P2, P3, P4, P5, P6 Yes",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "B - No",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "P1, P2, P3, P4, P5, P6 E No",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "- B Yes",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Identifying Diodes",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Rectifier (Using a digital circuit tester)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for continuity of the diodes using a digital circuit tester.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the rectifier.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Specification",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "RECTIFIER SPECIFICATION USING AN DIGITAL CIRCUIT TESTER",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Negative Positive Continuity",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "E P1, P2, P3, P4, P5, P6 No",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "B - Yes",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "P1, P2, P3, P4, P5, P6 E Yes",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "- B No",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Identifying Diodes",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Bearing",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for abnormal noise, looseness, and sticking.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Replace the bearing if necessary.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Inspecting Bearing",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Ignition Switch Connector Terminals",
+      "page": 9
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Locating DLC-2 Connector",
+      "page": 11
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Measuring Resistance Between Slip Rings Using Tester",
+      "page": 13
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Verifying There Is No Continuity Between Slip Ring & Core",
+      "page": 14
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Stator Coil Terminal Continuity Check Table",
+      "page": 15
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying Stator Coil Terminals",
+      "page": 16
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Inspecting Continuity Between Stator Coil Leads And Core",
+      "page": 17
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Inspecting Brushes For Wear",
+      "page": 18
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Measuring Force Of Brush Spring Using Spring Pressure Gauge",
+      "page": 19
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Identifying Diodes",
+      "page": 20
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Identifying Diodes",
+      "page": 21
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Inspecting Bearing",
+      "page": 22
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Drive Belt Inspection [LF]",
+      "slug": "drive-belt-inspection"
+     },
+     {
+      "text": "DTC Table [LF]",
+      "slug": "dtc-table"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "On-car and bench inspection of the LF engine generator (alternator). It covers the warning light check, terminal voltage and output current tests, PCM/generator fault isolation, and bench checks of the rotor, stator, brushes, brush springs, rectifier and bearing. Use it when diagnosing charging-system faults.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS or equivalent (connect to DLC-2)",
+      "Ammeter / tester capable of reading 120 A or more",
+      "Oscilloscope (to calculate duty at PCM terminal 2AI)",
+      "Circuit tester (analog or digital) / ohmmeter",
+      "Spring pressure gauge"
+     ],
+     "steps": [
+      "Preconditions for all on-car checks: battery fully charged and drive belt deflection/tension correct (see DRIVE BELT INSPECTION [LF]).",
+      "Warning light, ignition ON: the generator warning light must illuminate. If it does not, inspect the bulb and wiring harness. If those are OK, inspect the PCM.",
+      "Warning light, engine started: the light must go out. If it stays on, check for DTCs P0112, P0113, P2502, P2503 or P2504.",
+      "Voltage: turn off all electrical loads and start the engine. The generator must turn smoothly with no noise; if noisy, repair or replace it.",
+      "Voltage at IG-ON: terminal B = B+, terminal P = approx. 1 V or less, terminal D = approx. 0 V.",
+      "Voltage at idle, 20°C {68°F}: terminal B = 13-15 V, terminal P = approx. 3-8 V. For terminal D, switch on headlights, blower and rear defroster and confirm the voltage rises.",
+      "Current: disconnect the negative battery cable and connect a tester rated 120 A or more between generator terminal B and the harness. Reconnect the negative cable.",
+      "With all loads off, start the engine and raise speed to 2,500 rpm. Work quickly and read the maximum current, because charging current drops rapidly after start.",
+      "Switch on high-beam headlights, blower (HI), rear window defroster and brake lights. Current must rise above 70% of the 100 A nominal output (ambient 20°C {68°F}, 13.0-15.0 V, engine and generator hot). If not, go to the PCM and generator shearing inspection.",
+      "Shearing inspection, step 1: connect the M-MDS to DLC-2. Measure terminal B voltage with loads (headlights, blower, rear defroster, brake light) on and off. 15 V or more → step 2. 13-15 V → normal. 13 V or less → step 3.",
+      "Shearing step 2: is ALTT V PID (or PCM terminal 2AJ voltage) between 13 and 15 V? Yes → step 4. No → PCM input error.",
+      "Shearing step 3: same ALTT V / 2AJ check. Yes → step 5. No → PCM input error.",
+      "Shearing step 4: is ALTF PID (or duty at PCM terminal 2AI by oscilloscope) 100%? Yes → PCM input error. No → PCM, generator, or both not normal.",
+      "Shearing step 5: is ALTF / 2AI duty 0%? Yes → PCM input error. No → PCM, generator, or both not normal.",
+      "If the field coil duty does not change when loads are switched on/off, repeat the inspection with a discharged battery.",
+      "Rotor: resistance between slip rings must be 2.0-2.3 ohm at 20°C {68°F}, otherwise replace the rotor.",
+      "Rotor: there must be no continuity between slip ring and core, otherwise replace the rotor.",
+      "Rotor: if the slip ring surface is rough, dress it with a lathe or fine sandpaper.",
+      "Stator: continuity required between terminals 1-2, 1-3, 2-3, 4-5, 4-6 and 5-6 (Fig. 10/11); replace the stator if not as specified.",
+      "Stator: there must be no continuity between the stator coil leads and core, otherwise replace the stator coil.",
+      "Brushes: standard length 22.5 mm {0.89 in}, minimum 5.0 mm {0.20 in}. If any brush is worn almost to or beyond the limit, replace all brushes.",
+      "Brush spring: read the spring gauge at 2 mm {0.079 in} brush tip projection. Standard 4.1-5.3 N {0.42-0.54 kgf, 0.92-1.19 lbf}, minimum 1.7 N {0.17 kgf, 0.38 lbf}; replace the spring if necessary.",
+      "Rectifier, analog tester: E(−)/P1-P6(+) = continuity. B(−)/'-'(+) = no continuity. P1-P6(−)/E(+) = no continuity. '-'(−)/B(+) = continuity. Replace the rectifier if not as specified.",
+      "Rectifier, digital tester (results reversed): E(−)/P1-P6(+) = no continuity. B(−)/'-'(+) = continuity. P1-P6(−)/E(+) = continuity. '-'(−)/B(+) = no continuity. Replace the rectifier if not as specified.",
+      "Bearing: check for abnormal noise, looseness and sticking; replace if necessary."
+     ],
+     "cautions": [
+      "Never apply direct battery positive voltage to generator terminal D; it will damage the internal power transistor.",
+      "Disconnect the negative battery cable before connecting the ammeter in series with terminal B."
+     ],
+     "notes": "Analog and digital testers give opposite rectifier continuity results, so use the table that matches your meter. The '-' entries in the rectifier tables are reproduced as printed. If vehicle electrical load is low, the specified current may not be reached even with a good generator: increase load (e.g. leave headlights on to discharge the battery) and recheck. If the generator or ambient temperature is too high, the specified current cannot be verified; let the generator cool and recheck. The DLC-2 is under the left side of the dash."
+    },
+    "hash": "1a11be0ad55da928"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/charging_system",
+    "sourceYears": "2008-2009",
+    "title": "Generator Inspection [LF]",
+    "pageStart": 8,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Do not apply direct battery positive voltage to the generator terminal D, otherwise it could cause damage to the internal parts (power transistor) of the generator.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "GENERATOR WARNING LIGHT",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the drive belt deflection/tension is correct. (See DRIVE BELT INSPECTION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "With the ignition switch turned to the ON position, verify that the generator warning light illuminates.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If it does not illuminate, inspect the generator warning light and the wiring harness.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If the generator warning light and the wiring harness are normal, inspect the PCM.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that the generator warning light goes out after the engine is started.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If it does not go out, inspect if any one of the following DTCs in the on-board diagnostic system are displayed: P0112, P0113, P2502, P2503, P2504. (See DTC TABLE [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "GENERATOR",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Voltage",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the drive belt deflection/tension is correct. (See DRIVE BELT INSPECTION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn off all electrical loads.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Start the engine.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the generator rotates smoothly without any noise while the engine is running.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any noise, find the cause and repair or replace the generator.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Measure the voltage at each terminal using a tester.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Generator standard voltage [IG-ON]",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Terminal B: B+",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Terminal P: Approx. 1 V or less",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Terminal D: Approx. 0 V",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Generator standard voltage [Idle, 20°C {68°F}]",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Terminal B: 13-15 V",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Terminal P: Approx. 3-8 V",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Terminal D: Turn the electrical loads (headlights, blower motor, rear window defroster) on and verify that the voltage reading increases.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Ignition Switch Connector Terminals",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Current",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• Since the charging current decreases rapidly after starting the engine, carry out the following procedure quickly, and read the maximum current value.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the drive belt deflection/tension is correct. (See DRIVE BELT INSPECTION [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect a tester, which can read 120 A or more , between generator terminal B and the wiring harness.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Connect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Turn off all electrical loads.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Start the engine.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Increase engine speed to 2,500 rpm.",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• When the electrical load of the vehicle is low, the specified current will not be verified although the generator is normal. In this case, increase the electrical load (by turning on the headlight and leave it for a while, then discharge the battery or by similar methods) and recheck.\n• When the generator itself or the ambient temperature are too high, the specified current cannot be verified. In this case, cool down the generator and recheck.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Turn the following electrical loads on and verify that the current reading increases more than the minimum value indicated below.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• If it is not as specified, go to the PCM AND GENERATOR SHEARING INSPECTION.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Headlights (high-beam)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Blower motor (HI)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Rear window defroster",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Brake light",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Generator generated current minimum value",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "70% of the nominal output current (nominal output current: 100 A)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "[ambient temp. 20°C {68°F}, voltage 13.0-15.0 V, both engine and generator are hot]",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "PCM AND GENERATOR SHEARING INSPECTION",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS or equivalent to the DLC-2.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Locating DLC-2 Connector",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect as follows:",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "PCM AND GENERATOR SHEARING INSPECTION TABLE",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Step Inspection Action",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "15 V orGo to Step 2. more (1) Measure the generator terminal B voltage when the electrical loads are 1 13-15(2) on and off.Normal V",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "13 V Go to Step 3. or less",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Monitor the ALTT V PID using the M-MDS or equivalent, or measureYes Go to Step 4. 2the voltage of PCM terminal 2AJ using a tester. Is the voltage between 13 and 15 V?No PCM input error.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Monitor the ALTT V PID using the M-MDS or equivalent, or measureYes Go to Step 5. 3the voltage of PCM terminal 2AJ using a tester. Is the voltage between 13 and 15 V?No PCM input error.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Yes PCM input error. Monitor the ALTF PID using the M-MDS or equivalent, or calculate the duty value of the PCM terminal 2AI using an oscilloscope. Is the duty",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "PCM, generator, 4Noor both are not normal.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "value 100%?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Monitor the ALTF PID using the M-MDS or equivalent, or calculate the Yes PCM input error. duty value of the PCM terminal 2AI using an oscilloscope. Is the duty",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "5PCM, generator, Noor both are not normal.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "value 0%?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "(1) Headlights, blower motor, rear window defroster, and brake light.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "(2) If the generator field coil duty value does not change when electrical loads (such as headlights,",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "blower motor, rear window defroster, brake light) are on or off, inspection with discharged battery is needed.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "GENERATOR INNER PARTS",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Rotor",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the resistance between the slip rings using a tester.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the rotor.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Generator rotor resistance (between slip rings) [20°C {68°F}]",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "0-2.3 ohm",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Measuring Resistance Between Slip Rings Using Tester",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that there is no continuity between the slip ring and core using a tester.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the rotor.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Verifying There Is No Continuity Between Slip Ring & Core",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the slip ring surface condition.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If the slip ring surface is rough, use a lathe or fine sandpaper to repair it.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Stator Coil",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity is as indicated in Fig. 12 .",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Stator Coil Terminal Continuity Check Table",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Identifying Stator Coil Terminals",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the stator.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that there is no continuity between the stator coil leads and core using a tester.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the stator coil.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Inspecting Continuity Between Stator Coil Leads And Core",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Brush",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect brushes for wear.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If any brush is worn almost to or beyond the limit, replace all of the brushes.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Generator brush length",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 22.5 mm {0.89 in}",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 5.0 mm {0.20 in}",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Inspecting Brushes For Wear",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Brush Spring",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the force of the brush spring using a spring pressure gauge.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Measuring Force Of Brush Spring Using Spring Pressure Gauge",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Read the spring pressure gauge at the brush tip projection of 2 mm {0.079 in}.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Replace the brush spring if necessary.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Generator brush spring force",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 4.1-5.3 N {0.42-0.54 kgf, 0.92-1.19 lbf}",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 1.7 N {0.17 kgf, 0.38 lbf}",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Rectifier (Using an analog circuit tester)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for continuity of the diodes using an analog circuit tester.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the rectifier.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Specification",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "RECTIFIER SPECIFICATION USING AN ANALOG CIRCUIT TESTER",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Negative Positive Continuity",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "E P1, P2, P3, P4, P5, P6 Yes",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "B - No",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "P1, P2, P3, P4, P5, P6 E No",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "- B Yes",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Identifying Diodes",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Rectifier (Using a digital circuit tester)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for continuity of the diodes using a digital circuit tester.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the rectifier.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Specification",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "RECTIFIER SPECIFICATION USING AN DIGITAL CIRCUIT TESTER",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Negative Positive Continuity",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "E P1, P2, P3, P4, P5, P6 No",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "B - Yes",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "P1, P2, P3, P4, P5, P6 E Yes",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "- B No",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Diodes",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Bearing",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for abnormal noise, looseness, and sticking.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Replace the bearing if necessary.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Inspecting Bearing",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Ignition Switch Connector Terminals",
+      "page": 10
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Locating DLC-2 Connector",
+      "page": 12
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Measuring Resistance Between Slip Rings Using Tester",
+      "page": 14
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Verifying There Is No Continuity Between Slip Ring & Core",
+      "page": 15
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Stator Coil Terminal Continuity Check Table",
+      "page": 16
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Identifying Stator Coil Terminals",
+      "page": 17
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Inspecting Continuity Between Stator Coil Leads And Core",
+      "page": 18
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Inspecting Brushes For Wear",
+      "page": 19
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Measuring Force Of Brush Spring Using Spring Pressure Gauge",
+      "page": 20
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Identifying Diodes",
+      "page": 21
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Diodes",
+      "page": 22
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Inspecting Bearing",
+      "page": 23
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Drive Belt Inspection [LF]",
+      "slug": "drive-belt-inspection"
+     },
+     {
+      "text": "DTC Table [LF]",
+      "slug": "dtc-table"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "On-vehicle and bench checks of the LF engine charging system. Covers the generator warning light, generator terminal voltage and output current, the PCM/generator fault-isolation table, and bench tests of the rotor, stator, brushes, brush springs, rectifier and bearing.",
+     "removeFirst": [
+      "No removal is needed for the on-vehicle warning light, voltage, current and PCM checks.",
+      "For the inner-part checks, remove the generator (see GENERATOR REMOVAL/INSTALLATION [LF]).",
+      "Then disassemble it (see GENERATOR DISASSEMBLY/ASSEMBLY [LF])."
+     ],
+     "specialTools": [
+      "M-MDS or equivalent scan tool (connects at DLC-2)",
+      "Ammeter able to read 120 A or more",
+      "Circuit tester / multimeter (analog or digital)",
+      "Oscilloscope (optional, for PCM terminal 2AI duty)",
+      "Spring pressure gauge",
+      "Lathe or fine sandpaper (slip ring repair)"
+     ],
+     "steps": [
+      "Warning light: confirm the battery is fully charged and the drive belt deflection/tension is correct (DRIVE BELT INSPECTION [LF]).",
+      "Warning light: with the ignition ON, the generator warning light must illuminate. If it does not, inspect the bulb and wiring; if those are OK, inspect the PCM.",
+      "Warning light: after the engine starts, the light must go out. If it stays on, check for DTCs P0112, P0113, P2502, P2503 or P2504.",
+      "Voltage: confirm a fully charged battery and correct belt tension. Turn off all electrical loads and start the engine.",
+      "Voltage: confirm the generator turns smoothly without noise. If it is noisy, find the cause and repair or replace the generator.",
+      "Voltage at IG-ON: terminal B = B+, terminal P = approx. 1 V or less, terminal D = approx. 0 V.",
+      "Voltage at idle, 20°C {68°F}: terminal B = 13-15 V, terminal P = approx. 3-8 V. Terminal D voltage must rise when the headlights, blower motor and rear window defroster are switched on.",
+      "Current: confirm a fully charged battery and correct belt tension. Disconnect the negative battery cable.",
+      "Current: connect an ammeter rated 120 A or more between generator terminal B and the harness, then reconnect the negative battery cable.",
+      "Current: turn off all loads, start the engine and raise speed to 2,500 rpm. Work quickly and read the maximum current, because charging current drops rapidly after start-up.",
+      "Current: switch on the high-beam headlights, blower (HI), rear window defroster and brake lights. Current must rise above 70% of the nominal 100 A output (ambient 20°C {68°F}, 13.0-15.0 V, engine and generator hot). If it does not, go to the PCM and generator shearing inspection.",
+      "PCM/generator shearing step 1: connect the M-MDS to DLC-2. Measure terminal B voltage with the loads (headlights, blower, rear defroster, brake light) on and off.",
+      "Shearing step 1 results: 15 V or more, go to step 2. 13-15 V is normal; if the field coil duty does not change with loads, recheck with a discharged battery. 13 V or less, go to step 3.",
+      "Shearing steps 2 and 3: monitor the ALTT V PID or measure PCM terminal 2AJ. If it is not 13-15 V, it is a PCM input error. If it is 13-15 V, go to step 4 (from step 2) or step 5 (from step 3).",
+      "Shearing steps 4 and 5: monitor the ALTF PID or measure PCM terminal 2AI duty with an oscilloscope (duty = A/B x 100%). Step 4: duty 100% means PCM input error; otherwise the PCM, generator or both are faulty. Step 5: duty 0% means PCM input error; otherwise the PCM, generator or both are faulty.",
+      "Rotor: resistance between the slip rings must be 2.0-2.3 ohm at 20°C {68°F}. There must be no continuity between slip ring and core; replace the rotor if either check fails.",
+      "Rotor: if the slip ring surface is rough, repair it with a lathe or fine sandpaper.",
+      "Stator: terminals 1-2, 1-3 and 2-3 must have continuity, and terminals 4-5, 4-6 and 5-6 must have continuity (Fig. 12/13). Otherwise replace the stator.",
+      "Stator: there must be no continuity between the coil leads and the core; if there is, replace the stator coil.",
+      "Brushes: standard length 22.5 mm {0.89 in}, minimum 5.0 mm {0.20 in}. If any brush is near or beyond the limit, replace all brushes.",
+      "Brush spring: read the spring gauge with the brush tip projecting 2 mm {0.079 in}. Standard is 4.1-5.3 N {0.42-0.54 kgf, 0.92-1.19 lbf}, minimum 1.7 N {0.17 kgf, 0.38 lbf}. Replace the spring if necessary.",
+      "Rectifier, analog tester: negative lead E / positive P1-P6 = continuity. Negative B / positive P terminals = no continuity. Negative P terminals / positive E = no continuity. Negative P terminals / positive B = continuity. Replace the rectifier if not as specified.",
+      "Rectifier, digital tester: negative E / positive P1-P6 = no continuity. Negative B / positive P terminals = continuity. Negative P1-P6 / positive E = continuity. Negative P terminals / positive B = no continuity. Replace the rectifier if not as specified.",
+      "Bearing: check for abnormal noise, looseness and sticking; replace if necessary."
+     ],
+     "cautions": [
+      "Never apply direct battery positive voltage to generator terminal D; it will damage the internal power transistor."
+     ],
+     "notes": "If vehicle electrical load is low, the specified current may not be reached even with a good generator. Increase the load (e.g. run the headlights to partly discharge the battery) and recheck. If the generator or ambient temperature is too high, let the generator cool and recheck. In the rectifier tables some cells are printed as '-'; by diode logic these correspond to the P1-P6 terminals (rectifier terminals per Fig. 17/18). This section contains no tightening torques."
+    },
+    "hash": "249891d43cd60230"
+   }
+  }
+ },
+ {
+  "slug": "generator-disassembly-assembly",
+  "title": "Generator Disassembly/Assembly [LF]",
+  "group": "charging-system",
+  "system": "electrical",
+  "order": 6,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/charging_system",
+    "sourceYears": "2006-2007",
+    "title": "Generator Disassembly/Assembly [LF]",
+    "pageStart": 22,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Melt the solder quickly, otherwise the diodes (rectifier) and regulator will be damaged by excessive heat.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in the table.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Disassemble Order Of Generator (With Torque Specifications)",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Disassemble Order Of Generator (With Torque Specifications)",
+      "page": 23
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Pulley nut",
+      "nm": "98-137",
+      "kgf": "10.0-13.9 kgf·m",
+      "ftlbf": "72-101 ft·lbf",
+      "nmMin": 98,
+      "nmMax": 137,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 18"
+     },
+     {
+      "fastener": "Front cover through bolt (long bolt, front cover to rear bracket)",
+      "nm": "3.4-5.4",
+      "kgf": "35-55 kgf·cm",
+      "inlbf": "31-47 in·lbf",
+      "nmMin": 3.4,
+      "nmMax": 5.4,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 18"
+     },
+     {
+      "fastener": "Front cover screw (bearing retainer side, near callouts 1/4)",
+      "nm": "2.9-4.9",
+      "kgf": "30-50 kgf·cm",
+      "inlbf": "26-43 in·lbf",
+      "nmMin": 2.9,
+      "nmMax": 4.9,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 18"
+     },
+     {
+      "fastener": "Rear terminal (B terminal) nut near generator heat insulator",
+      "nm": "6.9-10.8",
+      "kgf": "70-110 kgf·cm",
+      "inlbf": "61-96 in·lbf",
+      "nmMin": 6.9,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 18"
+     },
+     {
+      "fastener": "Generator heat insulator screw",
+      "nm": "2.9-4.9",
+      "kgf": "30-50 kgf·cm",
+      "inlbf": "26-43 in·lbf",
+      "nmMin": 2.9,
+      "nmMax": 4.9,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 18"
+     },
+     {
+      "fastener": "Rectifier screws",
+      "nm": "2.9-4.9",
+      "kgf": "30-50 kgf·cm",
+      "inlbf": "26-43 in·lbf",
+      "nmMin": 2.9,
+      "nmMax": 4.9,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 18"
+     },
+     {
+      "fastener": "Brush holder screws",
+      "nm": "2.9-4.9",
+      "kgf": "30-50 kgf·cm",
+      "inlbf": "26-43 in·lbf",
+      "nmMin": 2.9,
+      "nmMax": 4.9,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 18"
+     },
+     {
+      "fastener": "Small screw below brush holder (near callouts 8/6)",
+      "nm": "1.5-2.5",
+      "kgf": "15-25 kgf·cm",
+      "inlbf": "13-22 in·lbf",
+      "nmMin": 1.5,
+      "nmMax": 2.5,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 18"
+     },
+     {
+      "fastener": "Small screws near stator coil (callout 6)",
+      "nm": "1.5-2.5",
+      "kgf": "15-25 kgf·cm",
+      "inlbf": "13-22 in·lbf",
+      "nmMin": 1.5,
+      "nmMax": 2.5,
+      "source": "figure",
+      "page": 23,
+      "figure": "Fig. 18"
+     }
+    ],
+    "summary": {
+     "overview": "Teardown and reassembly of the LF engine generator (alternator) into its main components. Use it to replace the pulley, rotor, bearing, stator, rectifier, brush holder (regulator) or rear bracket.",
+     "removeFirst": [
+      "Generator (removed from the vehicle)"
+     ],
+     "specialTools": [
+      "Soldering iron (for the stator coil leads at the rectifier)"
+     ],
+     "steps": [
+      "Disassemble in the order shown in Fig. 18: 1 Front cover, 2 Pulley, 3 Rotor, 4 Bearing, 5 Generator heat insulator, 6 Stator coil, 7 Rectifier, 8 Brush holder, 9 Rear bracket.",
+      "When separating the stator coil leads from the rectifier, unsolder quickly to avoid heat damage.",
+      "Assemble in the reverse order of disassembly. Tighten all fasteners to the Fig. 18 values; the pulley nut is 98-137 N·m."
+     ],
+     "cautions": [
+      "Melt the solder quickly. Excessive heat will damage the diodes (rectifier) and the regulator."
+     ],
+     "notes": "The Fig. 18 legend unit is N·m {kgf·cm, in·lbf}. The pulley nut is the exception and is printed as N·m {kgf·m, ft·lbf}. Small-fastener assignments for the 2.9-4.9 and 1.5-2.5 N·m values were read from callout leaders in the figure."
+    },
+    "hash": "ee833aeba81b622d"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/charging_system",
+    "sourceYears": "2008-2009",
+    "title": "Generator Disassembly/Assembly [LF]",
+    "pageStart": 23,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Melt the solder quickly, otherwise the diodes (rectifier) and regulator will be damaged by excessive heat.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in the table.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Identifying Disassemble Order Of Generator (With Torque Specifications)",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Identifying Disassemble Order Of Generator (With Torque Specifications)",
+      "page": 24
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Pulley nut (callout 2)",
+      "nm": "98-137",
+      "kgf": "10.0-13.9 kgf·m",
+      "ftlbf": "72-101 ft·lbf",
+      "nmMin": 98,
+      "nmMax": 137,
+      "source": "figure",
+      "page": 24,
+      "figure": "Fig. 20"
+     },
+     {
+      "fastener": "Front cover through bolt (long bolt, callout 1)",
+      "nm": "3.4-5.4",
+      "kgf": "35-55 kgf·cm",
+      "inlbf": "31-47 in·lbf",
+      "nmMin": 3.4,
+      "nmMax": 5.4,
+      "source": "figure",
+      "page": 24,
+      "figure": "Fig. 20"
+     },
+     {
+      "fastener": "Front cover small screw (callout 1, below through bolt)",
+      "nm": "2.9-4.9",
+      "kgf": "30-50 kgf·cm",
+      "inlbf": "26-43 in·lbf",
+      "nmMin": 2.9,
+      "nmMax": 4.9,
+      "source": "figure",
+      "page": 24,
+      "figure": "Fig. 20"
+     },
+     {
+      "fastener": "B-terminal nut at rear (near generator heat insulator, callout 5)",
+      "nm": "6.9-10.8",
+      "kgf": "70-110 kgf·cm",
+      "inlbf": "61-96 in·lbf",
+      "nmMin": 6.9,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 24,
+      "figure": "Fig. 20"
+     },
+     {
+      "fastener": "Generator heat insulator fastener (callout 5)",
+      "nm": "2.9-4.9",
+      "kgf": "30-50 kgf·cm",
+      "inlbf": "26-43 in·lbf",
+      "nmMin": 2.9,
+      "nmMax": 4.9,
+      "source": "figure",
+      "page": 24,
+      "figure": "Fig. 20"
+     },
+     {
+      "fastener": "Rectifier screws (callout 7)",
+      "nm": "2.9-4.9",
+      "kgf": "30-50 kgf·cm",
+      "inlbf": "26-43 in·lbf",
+      "nmMin": 2.9,
+      "nmMax": 4.9,
+      "source": "figure",
+      "page": 24,
+      "figure": "Fig. 20"
+     },
+     {
+      "fastener": "Brush holder screws (callout 8)",
+      "nm": "2.9-4.9",
+      "kgf": "30-50 kgf·cm",
+      "inlbf": "26-43 in·lbf",
+      "nmMin": 2.9,
+      "nmMax": 4.9,
+      "source": "figure",
+      "page": 24,
+      "figure": "Fig. 20"
+     },
+     {
+      "fastener": "Small screw near brush holder (callout 8 area)",
+      "nm": "1.5-2.5",
+      "kgf": "15-25 kgf·cm",
+      "inlbf": "13-22 in·lbf",
+      "nmMin": 1.5,
+      "nmMax": 2.5,
+      "source": "figure",
+      "page": 24,
+      "figure": "Fig. 20"
+     },
+     {
+      "fastener": "Stator coil small screws (callout 6)",
+      "nm": "1.5-2.5",
+      "kgf": "15-25 kgf·cm",
+      "inlbf": "13-22 in·lbf",
+      "nmMin": 1.5,
+      "nmMax": 2.5,
+      "source": "figure",
+      "page": 24,
+      "figure": "Fig. 20"
+     }
+    ],
+    "summary": {
+     "overview": "Teardown and reassembly of the LF engine generator (alternator) into its main components, e.g. for internal inspection or replacement of the bearing, brushes, rectifier or stator.",
+     "removeFirst": [
+      "Generator (removed from the vehicle)"
+     ],
+     "specialTools": [
+      "Soldering iron (to unsolder/resolder the stator coil leads)"
+     ],
+     "steps": [
+      "Disassemble in the order shown in Fig. 20: 1) front cover (through bolts and cover screws), 2) pulley (nut 98-137 N·m), 3) rotor, 4) bearing, 5) generator heat insulator (including B-terminal nut), 6) stator coil (unsolder leads quickly), 7) rectifier, 8) brush holder, 9) rear bracket.",
+      "Inspect components as needed (e.g., bearing for play and rough rotation per Fig. 19).",
+      "Assemble in the reverse order of disassembly. Resolder the stator leads quickly and tighten fasteners to the Fig. 20 values: brush holder, rectifier and heat insulator fasteners 2.9-4.9 N·m; small stator/brush-holder screws 1.5-2.5 N·m; B-terminal nut 6.9-10.8 N·m; front cover through bolts 3.4-5.4 N·m; front cover screw 2.9-4.9 N·m; pulley nut 98-137 N·m."
+     ],
+     "cautions": [
+      "Melt the solder quickly when unsoldering or soldering the stator leads, otherwise excessive heat will damage the rectifier diodes and the regulator."
+     ],
+     "notes": "Most Fig. 20 values are in N·m {kgf·cm, in·lbf}. The pulley nut is the exception: it is printed in N·m {kgf·m, ft·lbf}. Small fastener assignments are taken from the callout positions in the exploded view."
+    },
+    "hash": "7a301cbc5c9bf547"
+   }
+  }
+ }
+]

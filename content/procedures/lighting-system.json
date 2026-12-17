@@ -1,0 +1,4359 @@
+[
+ {
+  "slug": "lighting-systems-location-index",
+  "title": "Lighting Systems Location Index",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Lighting Systems Location Index",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Lighting Systems Components",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Lighting Systems Components",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only (no procedure steps): Fig. 1 shows where the lighting system components are on the 2006-2007 MX-5 Miata (NC). Listed: 1 front combination light, 2 discharge headlight control module, 3 front fog light, 4 front side marker light, 5 rear combination light, 6 high-mount brake light, 7 license plate light, 8 back-up light switch (on transmission; M15M-D and P66M-D views shown), 9 combination switch, 10 light switch, 11 hazard warning switch, 12 flasher control module, 13 DRL control module, 14 map light, 15 trunk compartment light, 16 door switch, 17 ignition key illumination.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "The back-up light switch (8) is on the transmission and is shown separately for the M15M-D and P66M-D transmissions. There are no torque specifications or service steps in this section."
+    },
+    "hash": "295690f8af466bc7"
+   }
+  }
+ },
+ {
+  "slug": "discharge-headlight-service-warnings",
+  "title": "Discharge Headlight Service Warnings",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Discharge Headlight Service Warnings",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DISCHARGE HEADLIGHT BULB SERVICE WARNINGS",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• To prevent electrical shock when replacing the discharge headlight bulb, dry hands thoroughly, and perform the work in an area out of rain.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• When the light switch is on, approx. 25,000 V of high voltage passes through the discharge headlight bulb socket. Because of the danger of electrical shock, do not insert fingers or a tester.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• When the headlights are on, high voltage flows around the socket and bulb. When turning on the discharge headlights while working, always leave the headlights in the vehicle-installed condition to prevent electrical shock.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Precaution For Discharge Headlight Bulb",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "DISCHARGE HEADLIGHT CONTROL MODULE SERVICE WARNINGS",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Because of the danger of electrical shock, when inspecting with a tester, do not inspect the discharge headlight control module as a single unit or disassemble it.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Precaution For Discharge Headlight Control Module",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "DISCHARGE HEADLIGHT CONTROL MODULE REUSE",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• If the discharge headlight control module is dented or damaged in any way, replace the module with a new one to prevent electrical shock and improper operation.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Although the control module may temporarily operate normally even though it has received an impact, it is possible that the interior may have been damaged. When reusing the control module, inspect the following items regarding discharge headlight illumination to verify that there are no malfunctions.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that the discharge headlights illuminate normally by testing them several times under cold illumination (headlights off for approx. 10 min or more and then turned on) and hot illumination (headlights on for approx. 15 min or more, turned off for approx. 1 min, and then turned on again) conditions.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the headlight illumination in the period from directly after cold illumination until they are uniformly illuminated (approx. 5 min) and verify that there is no flickering or inconsistent brightness.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Turn on the headlights for approx. 30 min with normal condition bulbs and verify that there is no brightness difference between the right and left, and that illumination is consistent.",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Precaution For Discharge Headlight Bulb",
+      "page": 3
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Precaution For Discharge Headlight Control Module",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Safety warnings and reuse checks that must be followed whenever discharge (HID) headlight bulbs or the discharge headlight control module are serviced, inspected, or reused. The section is warnings only and contains no removal/installation steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [
+      "Approx. 25,000 V passes through the discharge bulb socket when the light switch is on. Never insert fingers or tester probes into the socket.",
+      "To prevent electrical shock when replacing the bulb, dry hands thoroughly and work in an area out of the rain.",
+      "High voltage flows around the socket and bulb whenever the headlights are on. If the HID lights must be switched on during work, the headlight must be installed in the vehicle.",
+      "Do not test the discharge headlight control module on its own with a tester, and do not disassemble it. There is a danger of electrical shock.",
+      "Replace the control module with a new one if it is dented or damaged in any way. A damaged module can cause electrical shock or faulty operation.",
+      "A module that has taken an impact may work normally for a while even though its interior is damaged."
+     ],
+     "notes": "Before reusing a discharge headlight control module, verify the following. (1) The lights illuminate normally over several trials in two conditions. Cold start: lights off approx. 10 min or more, then on. Hot restart: lights on approx. 15 min or more, off approx. 1 min, then on again. (2) From cold illumination until the lights are uniformly lit (approx. 5 min), there is no flickering or inconsistent brightness. (3) With normal-condition bulbs on for approx. 30 min, brightness is the same left and right and stays consistent."
+    },
+    "hash": "f9c60feb18fd7ec7"
+   }
+  }
+ },
+ {
+  "slug": "front-combination-light-removal-installation",
+  "title": "Front Combination Light Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Front Combination Light Removal/Installation",
+    "pageStart": 5,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Incorrect servicing of the discharge headlights could result in electrical shock. Before servicing the discharge headlights, always refer to the discharge headlight service warnings. (See DISCHARGE HEADLIGHT SERVICE WARNINGS .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the front bumper. (See FRONT BUMPER REMOVAL/INSTALLATION .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 4 .",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Front Combination Light (With Torque Specifications)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Adjust the headlight aiming. (See HEADLIGHT AIMING )",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Front Combination Light (With Torque Specifications)",
+      "page": 6
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Discharge Headlight Service Warnings",
+      "slug": "discharge-headlight-service-warnings"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Front Bumper Removal/Installation",
+      "slug": "front-bumper-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Front combination light mounting bolts (Bolt A / Bolt B)",
+      "nm": "6.9-9.8",
+      "kgf": "71-99 kgf·cm",
+      "inlbf": "61-86 in·lbf",
+      "nmMin": 6.9,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 6,
+      "figure": "Fig. 4"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the front combination light (headlight assembly) on the NC MX-5, e.g. for replacement or access. The front bumper must come off first, and headlight aiming must be adjusted afterward.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Front bumper (see FRONT BUMPER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the front bumper.",
+      "Remove in Fig. 4 order: 1) Bolt A (top), 2) fastener (top clip), 3) Bolts B (front/lower mounting bolts), 4) front combination light; 5) disconnect the connector(s) at the rear of the light as it comes out.",
+      "Install in the reverse order of removal. Tighten bolts to 6.9-9.8 N·m {71-99 kgf·cm, 61-86 in·lbf}.",
+      "Reconnect the negative battery cable and adjust headlight aiming (see HEADLIGHT AIMING)."
+     ],
+     "cautions": [
+      "Discharge (HID) headlights carry high voltage, and incorrect servicing can cause electrical shock. Read the DISCHARGE HEADLIGHT SERVICE WARNINGS before working on them, and disconnect the negative battery cable first."
+     ],
+     "notes": "Always re-aim the headlights after installing. Fig. 4 prints a single bolt torque; it applies to the light mounting bolts (Bolt A / Bolt B)."
+    },
+    "hash": "7fe8a40a8b161b3f"
+   }
+  }
+ },
+ {
+  "slug": "headlight-aiming",
+  "title": "Headlight Aiming",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Headlight Aiming",
+    "pageStart": 6,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Point the headlight beams to a wall and verify that the headlight beams are as shown in Fig. 5 .",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Headlight Aiming Adjustment",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Make a headlight adjustment screen as shown in Fig. 6 using double-weight, white paper.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Adjust the tire pressure to the specification.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Position the unloaded vehicle on a flat, level surface.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Seat one person in the driver's seat.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Position the vehicle straight ahead and perpendicular to the white screen.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Headlight Adjustment Screen",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Set the headlights 3 m {9.8 ft} from the white screen.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Place an object in front of the headlight not being adjusted to block its light beam.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Start the engine so that the battery remains charged.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Turn on the low-beam headlight.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Distance Between Headlight Adjustment Screen & Vehicle",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Adjust by turning the aiming adjustment screw so that elbow point is in the position shown in Fig. 8 .",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Aiming Adjustment Screw",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Headlight Aiming Adjustment",
+      "page": 7
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Headlight Adjustment Screen",
+      "page": 8
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Distance Between Headlight Adjustment Screen & Vehicle",
+      "page": 9
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Aiming Adjustment Screw",
+      "page": 9
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks and adjusts the low-beam headlight aim against a wall screen so the cutoff line and elbow point sit in the specified position. Perform after front combination light (headlight) replacement or whenever beam aim is suspect.",
+     "removeFirst": [],
+     "specialTools": [
+      "Headlight adjustment screen made from double-weight white paper: 400 mm {15.7 in} wide x 200 mm {7.9 in} high with centered crosshair (Fig. 6)",
+      "Object or cover to block the beam of the headlight not being adjusted"
+     ],
+     "steps": [
+      "Shine the headlights on a wall and check that the LH and RH low-beam brightness borderlines match the pattern in Fig. 5 (flat cutoff stepping up to the right).",
+      "Make a headlight adjustment screen from double-weight white paper, 400 mm {15.7 in} x 200 mm {7.9 in}, with a centered crosshair.",
+      "Set tire pressures to specification.",
+      "Park the unloaded vehicle on a flat, level surface with one person in the driver's seat.",
+      "Position the vehicle straight ahead and perpendicular to the screen, with the headlights 3 m {9.8 ft} from the screen.",
+      "Block the beam of the headlight not being adjusted.",
+      "Start the engine to keep the battery charged, then turn on the low beams.",
+      "Turn the aiming adjustment screw on the back of the headlight (one direction aims upward, the other downward) until the elbow point sits on the vertical centerline of the headlight, 30 mm {1.2 in} below the headlight center (Fig. 8).",
+      "Repeat for the other headlight, blocking the one already adjusted."
+     ],
+     "cautions": [],
+     "notes": "Elbow point target: 30 mm {1.2 in} below the headlight center height, on the headlight's vertical centerline, at 3 m {9.8 ft}. The aim is adjusted on low beam only."
+    },
+    "hash": "1e443ac50b41ba2d"
+   }
+  }
+ },
+ {
+  "slug": "headlight-bulb-removal-installation",
+  "title": "Headlight Bulb Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Headlight Bulb Removal/Installation",
+    "pageStart": 9,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "LOW-BEAM",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Halogen Type",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the washer tank. (RH) (See WASHER TANK REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the fasteners. (LH)",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Fasteners",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Slightly bent back the mudguard.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Disconnect the connector.",
+      "page": 10
+     },
+     {
+      "kind": "caution",
+      "text": "• A halogen bulb generates extremely high heat when it is illuminated. If the surface of the bulb is soiled, excessive heat will build up and the life of the bulb will be shortened. When replacing the bulb, hold the metal flange, not the glass. Wipe off any finger prints before installation.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the cover.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the socket, then remove the headlight bulb.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install in the reverse order of removal.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing Halogen Headlight Bulb",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Discharge Type",
+      "page": 11
+     },
+     {
+      "kind": "warning",
+      "text": "• Incorrect servicing of the discharge headlights could result in electrical shock. Before servicing the discharge headlights, always refer to the discharge headlight service warnings. (See DISCHARGE HEADLIGHT SERVICE WARNINGS .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the washer tank. (RH) (See WASHER TANK REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the fasteners. (LH)",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying Fasteners",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Slightly bent back the mudguard.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the cover.",
+      "page": 12
+     },
+     {
+      "kind": "caution",
+      "text": "• The bulb generates extremely high heat when it is illuminated. If the surface of the bulb is soiled, excessive heat will build up and the life of the bulb will be shortened. When replacing the bulb, hold the metal flange, not the glass. Wipe off any finger prints before installation.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the connector, then remove the discharge headlight bulb.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Identifying Discharge Headlight Bulb",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "HIGH-BEAM",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the connector.",
+      "page": 13
+     },
+     {
+      "kind": "caution",
+      "text": "• A halogen bulb generates extremely high heat when it is illuminated. If the surface of the bulb is soiled, excessive heat will build up and the life of the bulb will be shortened. When replacing the bulb, hold the metal flange, not the glass. Wipe off any finger prints before installation.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the socket, then remove the headlight bulb.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Identifying Headlight Bulb",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Fasteners",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Removing Halogen Headlight Bulb",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying Fasteners",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Identifying Discharge Headlight Bulb",
+      "page": 13
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Identifying Headlight Bulb",
+      "page": 14
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Washer Tank Removal/Installation",
+      "slug": "washer-tank-removal-installation"
+     },
+     {
+      "text": "Discharge Headlight Service Warnings",
+      "slug": "discharge-headlight-service-warnings"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Replacement of the headlight bulbs on the NC MX-5: low-beam (halogen or discharge/HID type) and high-beam (halogen). Low-beam access requires removing the washer tank on the RH side or folding back the front mudguard on the LH side; the high-beam bulb is reached directly from the engine compartment.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Low-beam RH: washer tank (see WASHER TANK REMOVAL/INSTALLATION)",
+      "Low-beam LH: mudguard fasteners, then bend the mudguard back slightly"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "LOW-BEAM, halogen type: RH side, remove the washer tank. LH side, remove the mudguard fasteners (Fig. 9) and bend the mudguard back slightly for access.",
+      "Disconnect the connector, remove the rubber cover, then remove the socket and the halogen headlight bulb (bulb is held by a retaining wire, Fig. 10).",
+      "LOW-BEAM, discharge (HID) type: read DISCHARGE HEADLIGHT SERVICE WARNINGS first. Get access the same way as halogen (RH washer tank / LH mudguard fasteners and fold-back).",
+      "Remove the cover, remove the connector, then release the retaining wire and remove the discharge headlight bulb (Fig. 12).",
+      "HIGH-BEAM (halogen): with the battery cover off and the negative cable disconnected, disconnect the connector, remove the socket, then remove the headlight bulb (Fig. 13).",
+      "Install in the reverse order of removal. Handle the new bulb by its metal flange only. Re-check headlight aiming if the bulb seating or lamp was disturbed."
+     ],
+     "cautions": [
+      "Discharge (HID) headlights carry high voltage. Incorrect servicing can cause electrical shock, so always follow the DISCHARGE HEADLIGHT SERVICE WARNINGS and disconnect the negative battery cable first.",
+      "Halogen and discharge bulbs get extremely hot when lit. Soil on the glass causes excessive heat and shortens bulb life, so hold the bulb by the metal flange, not the glass, and wipe off any fingerprints before installing."
+     ],
+     "notes": "Low-beam access differs by side: on the RH side the washer tank must come out; on the LH side, remove the mudguard fasteners and bend the mudguard back. No torque specifications are given for this procedure."
+    },
+    "hash": "a14520d5e55fe3a5"
+   }
+  }
+ },
+ {
+  "slug": "discharge-headlight-control-module-removal-installation",
+  "title": "Discharge Headlight Control Module Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Discharge Headlight Control Module Removal/Installation",
+    "pageStart": 14,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Incorrect servicing of the discharge headlights could result in electrical shock. Before servicing the discharge headlights, always refer to the discharge headlight service warnings. (See DISCHARGE HEADLIGHT SERVICE WARNINGS .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the front combination light. (See FRONT COMBINATION LIGHT REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove screws.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the connector.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the discharge headlight control module.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Identifying Discharge Headlight Control Module",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Identifying Discharge Headlight Control Module",
+      "page": 15
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Discharge Headlight Service Warnings",
+      "slug": "discharge-headlight-service-warnings"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Front Combination Light Removal/Installation",
+      "slug": "front-combination-light-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the discharge (HID) headlight control module (ballast), which mounts with screws to the underside/back of the front combination light. Needed when replacing a faulty module or accessing the HID system.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Front combination light (see FRONT COMBINATION LIGHT REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the front combination light from the vehicle.",
+      "Remove the screws (3 shown in Fig. 14) securing the discharge headlight control module to the headlight housing.",
+      "Disconnect the module connector.",
+      "Remove the discharge headlight control module.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [
+      "Incorrect servicing of discharge headlights can cause electrical shock. Review the DISCHARGE HEADLIGHT SERVICE WARNINGS before working, and disconnect the negative battery cable first."
+     ],
+     "notes": "No torque values are specified for the module screws."
+    },
+    "hash": "b5cdaf5174a432b1"
+   }
+  }
+ },
+ {
+  "slug": "discharge-headlight-system-inspection",
+  "title": "Discharge Headlight System Inspection",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Discharge Headlight System Inspection",
+    "pageStart": 15,
+    "pageEnd": 18,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DISCHARGE HEADLIGHT INOPERATIVE",
+      "page": 15
+     },
+     {
+      "kind": "warning",
+      "text": "• Incorrect servicing of the discharge headlights could result in electrical shock. Before servicing the discharge headlights, always refer to the discharge headlight service warnings. (See DISCHARGE HEADLIGHT SERVICE WARNINGS .)",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Identifying Discharge Headlight System Terminal layout",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION PROCEDURE",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "INSPECT POWER SUPPLY CIRCUIT OF DISCHARGE HEADLIGHT CONTROL MODULE Yes Go to Step 6.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the discharge headlight control module connector. 1",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the headlight switch to the HEADLIGHT (LO) position.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the voltage at discharge headlight No Go to the next step. control module terminal C (wiring harness- side).",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage approx. 12 V ?",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "INSPECT FUSE",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Yes Go to the next step.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the headlight switch to the OFF position. 2",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the HEAD LOW R 15 A fuse (RH) or HEAD LOW L 15 A fuse (LH). No Replace the fuse.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the fuses.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Are the fuses normal?",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "INSPECT HEADLIGHT RELAY Yes Go to the next step.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the headlight relay. (See RELAY 3LOCATION .) Replace the headlight relay. (See RELAY",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the headlight relay. (See RELAYNo LOCATION .) INSPECTION .)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Is the headlight relay normal?",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "INSPECT LIGHT SWITCHYes Go to the next step.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "4• Inspect the light switch. (See LIGHTReplace the light switch. (See LIGHT SWITCH INSPECTION .)NoSWITCH REMOVAL/INSTALLATION .)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Is the light switch normal?",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "INSPECT WIRING HARNESS BETWEEN BATTERY AND DISCHARGE HEADLIGHT CONTROL MODULE",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the battery cover.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the negative battery cable. (See",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "BATTERYYes Go to the next step. REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for continuity between the following terminals:",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Battery (positive terminal) and headlight relay (main fuse block terminal A) 5",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Headlight relay terminal 2C and HEAD LOW R 15 A fuse (RH) terminal U",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Headlight relay terminal 2C and HEAD LOW L 15 A fuse (LH) terminal U",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• HEAD LOW R 15 A fuse (RH)No Replace the related wiring harness. terminal T and discharge headlight control module terminal C",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• HEAD LOW L 15 A fuse (LH) terminal R and discharge headlight control module terminal C",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Are the wiring harnesses normal?",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "INSPECT WIRING HARNESS BETWEEN DISCHARGE HEADLIGHT CONTROLYes Go to the next step. 6 MODULE AND GROUND",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect wiring harness between discharge headlight control module terminal F and ground for following:",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Short to power supplyNo Replace the related wiring harness.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Open circuit",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Is the wiring harness normal?",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "VERIFY WHETHER MALFUNCTION IS IN DISCHARGE HEADLIGHT BULB OR DISCHARGE HEADLIGHT CONTROLYes System inspection completed.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "MODULE",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Install the discharge headlight low bulb (previously verified as illuminating normally).",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "7 (See HEADLIGHT BULB Replace the front combination light. (See REMOVAL/INSTALLATION .) NoFRONT COMBINATION LIGHT REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the discharge headlight control module connector.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the headlight switch to the HEADLIGHT (LO) position.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Does the headlight (low-beam) illuminate?",
+      "page": 18
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "Identifying Discharge Headlight System Terminal layout",
+      "page": 16
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Discharge Headlight Service Warnings",
+      "slug": "discharge-headlight-service-warnings"
+     },
+     {
+      "text": "Relay 3LOCATION"
+     },
+     {
+      "text": "RELAYNo LOCATION"
+     },
+     {
+      "text": "LIGHTReplace the light switch. (See LIGHT SWITCH INSPECTION .)NoSWITCH REMOVAL/INSTALLATION"
+     },
+     {
+      "text": "HEADLIGHT BULB Replace the front combination light. (See REMOVAL/INSTALLATION .) NoFRONT COMBINATION LIGHT REMOVAL/INSTALLATION"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Seven-step diagnostic chart for a discharge (HID) low-beam headlight that will not light. It checks the control module power supply, fuses, headlight relay, light switch, supply and ground harnesses, then uses a known-good bulb to tell a bad bulb from a bad control module/front combination light. There are no removal/installation steps.",
+     "removeFirst": [],
+     "specialTools": [
+      "Multimeter (voltage and continuity checks)"
+     ],
+     "steps": [],
+     "cautions": [
+      "Incorrect servicing of the discharge headlights can cause electrical shock. Review the DISCHARGE HEADLIGHT SERVICE WARNINGS before servicing.",
+      "Remove the battery cover and disconnect the negative battery cable before doing the harness continuity checks."
+     ],
+     "notes": "Chart summary:\n1. Disconnect the discharge headlight control module connector and turn the headlight switch to HEADLIGHT (LO). Measure module terminal C (harness side). If about 12 V, go to Step 6; if not, go to Step 2.\n2. Turn the switch OFF and inspect the HEAD LOW R 15 A fuse (RH) or HEAD LOW L 15 A fuse (LH). Replace a bad fuse.\n3. Remove and inspect the headlight relay. Replace it if faulty.\n4. Inspect the light switch. Replace it if faulty.\n5. Remove the battery cover and disconnect the negative cable. Check continuity of these circuits; repair any open harness:\n- Battery + to headlight relay (main fuse block terminal A)\n- Relay terminal 2C to HEAD LOW R fuse terminal U and to HEAD LOW L fuse terminal U\n- HEAD LOW R fuse terminal T to module terminal C (RH)\n- HEAD LOW L fuse terminal R to module terminal C (LH)\n6. Check the harness between module terminal F and ground for short to power and for open circuit. Repair if faulty.\n7. Install a discharge low bulb known to light normally, reconnect the module connector and select HEADLIGHT (LO). If it lights, the inspection is complete (original bulb was at fault). If it does not, replace the front combination light.\nTerminal locations: Fig. 15 (main fuse block, relay terminals 2C/2D, module connector pins A-F)."
+    },
+    "hash": "7947be506189eba1"
+   }
+  }
+ },
+ {
+  "slug": "parking-light-bulb-removal-installation",
+  "title": "Parking Light Bulb Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Parking Light Bulb Removal/Installation",
+    "pageStart": 18,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the connector.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the socket, then remove the parking light bulb.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Identifying Parking Light Bulb",
+      "page": 19
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 16",
+      "caption": "Identifying Parking Light Bulb",
+      "page": 19
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Replacement of the front parking light bulb, which sits in a twist-out socket on the back of the front combination light (headlight) housing. Done from the engine compartment without removing the headlight assembly.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the connector at the parking light socket on the back of the front combination light (Fig. 16).",
+      "Remove the socket from the light housing, then pull the parking light bulb out of the socket.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Fig. 16 shows the parking light socket on the outboard side of the back of the front combination light housing. No torque values apply to this procedure."
+    },
+    "hash": "10a4f4fffc8a8e04"
+   }
+  }
+ },
+ {
+  "slug": "front-side-marker-light-removal-installation",
+  "title": "Front Side Marker Light Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Front Side Marker Light Removal/Installation",
+    "pageStart": 19,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Move the front side marker light in the direction of the arrow (1) and detach the tab.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pull area A of the front side marker light in the defection of arrow (2) and remove the front side marker light.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Detach the socket and remove the front side marker light bulb.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Removing Front Side Marker Light Bulb",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Removing Front Side Marker Light Bulb",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the front side marker light assembly (clip-in lens in the front fender/bumper area) and replacement of its bulb.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Slide the front side marker light in the direction of arrow (1) (per Fig. 17) to detach the tab.",
+      "Pull area A of the light outward in the direction of arrow (2) and remove the front side marker light.",
+      "Twist out and detach the socket from the light, then pull out the front side marker light bulb.",
+      "Install in the reverse order of removal: fit the bulb into the socket, install the socket in the light, engage the tab end and press area A in until the light seats, then reconnect the negative battery cable and install the battery cover."
+     ],
+     "cautions": [],
+     "notes": "No fasteners and no torque values in this procedure; the light is held by a tab and a clip at area A (see Fig. 17)."
+    },
+    "hash": "3066a761b5026771"
+   }
+  }
+ },
+ {
+  "slug": "front-turn-light-bulb-removal-installation",
+  "title": "Front Turn Light Bulb Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Front Turn Light Bulb Removal/Installation",
+    "pageStart": 20,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the fasteners.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Slightly bent back the mudguard.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Fasteners",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the connector.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the socket, then remove the front turn light bulb.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Identifying Front Turn Light Bulb",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Fasteners",
+      "page": 21
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Identifying Front Turn Light Bulb",
+      "page": 22
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Replacement of the front turn signal bulb, accessed from behind the front bumper by bending back the front mudguard (wheel-well liner) and removing the socket from the rear of the headlight unit.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Mudguard fasteners (mudguard bent back, not removed)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the mudguard fasteners shown in Fig. 18: along the wheel-arch edge, along the lower bumper edge, and inside the wheel well.",
+      "Slightly bend back the mudguard to reach the back of the headlight unit.",
+      "Disconnect the connector from the turn light socket.",
+      "Turn and remove the socket from the headlight unit, then pull the front turn light bulb out of the socket.",
+      "Install in the reverse order of removal. Seat the socket fully, refit all mudguard fasteners, and reconnect the negative battery cable. Then check that the turn signal works."
+     ],
+     "cautions": [],
+     "notes": "Bend the mudguard back only slightly to avoid deforming it. No torque values are specified for this procedure."
+    },
+    "hash": "ff3e168da7b7c312"
+   }
+  }
+ },
+ {
+  "slug": "front-fog-light-removal-installation",
+  "title": "Front Fog Light Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Front Fog Light Removal/Installation",
+    "pageStart": 22,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the fasteners.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Slightly bent back the mudguard.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Identifying Fasteners",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the front fog light connector.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the bolt, then remove the front fog light.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Adjust the front fog light aiming. (See FRONT FOG LIGHT AIMING .)",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Identifying Front Fog Light",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Identifying Fasteners",
+      "page": 23
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Identifying Front Fog Light",
+      "page": 24
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Front Fog Light Aiming",
+      "slug": "front-fog-light-aiming"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the front fog light, reached from the wheel well by bending back the front mudguard. Used when replacing a damaged fog light housing; aiming must be readjusted afterward.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Mudguard fasteners (mudguard bent back, not removed)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the mudguard fasteners at the wheel-arch edge and lower front area (Fig. 20).",
+      "Slightly bend back the mudguard to reach the fog light.",
+      "Disconnect the front fog light connector.",
+      "Remove the bolt(s) (Fig. 21 shows a side bolt and a bottom bolt on the bracket) and remove the front fog light.",
+      "Install in the reverse order of removal.",
+      "Adjust the front fog light aiming (see FRONT FOG LIGHT AIMING)."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before working on the fog light circuit.",
+      "Only bend the mudguard back slightly to avoid damaging or deforming it."
+     ],
+     "notes": "No tightening torques are given for the fog light bolts in this procedure. Aiming adjustment is required after installation."
+    },
+    "hash": "7d636de2e8b32538"
+   }
+  }
+ },
+ {
+  "slug": "front-fog-light-aiming",
+  "title": "Front Fog Light Aiming",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Front Fog Light Aiming",
+    "pageStart": 24,
+    "pageEnd": 27,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Point the headlight beams to a wall and verify that the headlight beams are as shown in Fig. 22 .",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Identifying Front Fog Light Aiming Adjustment",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Make a headlight adjustment screen as shown in Fig. 23 using double-weight, white paper.",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Identifying Headlight Adjustment Screen",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the bolt A and cut the front fog light hole cover at the position shown in Fig. 24 .",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Adjust the tire pressure to the specification.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Position the unloaded vehicle on a flat, level surface.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Identifying Bolt \"A\" & Cutting Location For Front Fog Light Hole Cover",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Seat one person in the driver's seat.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Line up the headlights with the white screen at a distance of 3 m {9.8 ft} apart.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Place an object in front of the fog light not being adjusted to block its light beam.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Start the engine so that the battery remains charged.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Turn the front fog lights on.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Identifying Distance Between Headlight Adjustment Screen & Vehicle",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Loosen the bolt B, move the front fog light in the direction of the arrows, and adjust the center of the front fog light to the position shown in Fig. 26 .",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Identifying Bolt B",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Install the bolt A and tighten the bolt B.",
+      "page": 27
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 22",
+      "caption": "Identifying Front Fog Light Aiming Adjustment",
+      "page": 25
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Identifying Headlight Adjustment Screen",
+      "page": 26
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Identifying Bolt \"A\" & Cutting Location For Front Fog Light Hole Cover",
+      "page": 26
+     },
+     {
+      "label": "Fig. 25",
+      "caption": "Identifying Distance Between Headlight Adjustment Screen & Vehicle",
+      "page": 27
+     },
+     {
+      "label": "Fig. 26",
+      "caption": "Identifying Bolt B",
+      "page": 27
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Aims the front fog lights vertically by projecting each beam onto a marked screen 3 m in front of the car and moving the lamp on its bracket (bolt B) until the beam's brightness borderline sits 60 mm below the fog light center mark. Use it after fog light replacement or when the beam pattern is off.",
+     "removeFirst": [
+      "Bolt A on the fog light bracket (also cut the front fog light hole cover at the marked spot for adjustment access)"
+     ],
+     "specialTools": [
+      "Headlight adjustment screen made from double-weight white paper, 400 mm {15.7 in} wide × 200 mm {7.9 in} high, with a centered crosshair"
+     ],
+     "steps": [
+      "Shine the beams onto a wall and confirm each fog light shows a flat horizontal brightness borderline (Fig. 22).",
+      "Make the adjustment screen from double-weight white paper: 400 x 200 mm {15.7 x 7.9 in} with a centered crosshair.",
+      "Remove bolt A and cut the front fog light hole cover at the marked cut location (Fig. 24).",
+      "Set the tire pressures to spec.",
+      "Park the unloaded vehicle on a flat, level surface.",
+      "Seat one person in the driver's seat.",
+      "Line up the headlights with the white screen 3 m {9.8 ft} away.",
+      "Cover the fog light you are not adjusting so its beam is blocked.",
+      "Start the engine to keep the battery charged.",
+      "Turn on the front fog lights.",
+      "Loosen bolt B and pivot the fog light up or down until the brightness borderline is 60 mm {2.4 in} below the fog light center on the screen. The spec is the same for both sides (Fig. 26).",
+      "Reinstall bolt A and tighten bolt B.",
+      "Repeat for the other side."
+     ],
+     "cautions": [],
+     "notes": "Adjustment is vertical only, made by pivoting the lamp on bolt B. Bolt A must come out to free the lamp and goes back in after aiming. The manual gives no torque for bolt A or bolt B."
+    },
+    "hash": "fd052b782d7558f0"
+   }
+  }
+ },
+ {
+  "slug": "front-fog-light-bulb-removal-installation",
+  "title": "Front Fog Light Bulb Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Front Fog Light Bulb Removal/Installation",
+    "pageStart": 27,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the fasteners.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Slightly bend back the mudguard.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Identifying Fasteners",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the front fog light bulb connector and remove the front fog light bulb by turning it in the direction of the arrow.",
+      "page": 28
+     },
+     {
+      "kind": "caution",
+      "text": "• A halogen bulb generates extremely high heat when it is illuminated. If the surface of the bulb is soiled, excessive heat will build up and the life of the bulb will be shortened. When handling the bulb, hold the flange, not the glass. Wipe off any finger prints before installation.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Disconnecting Front Fog Light Bulb Connector & Removing Front Fog Light Bulb",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 27",
+      "caption": "Identifying Fasteners",
+      "page": 28
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Disconnecting Front Fog Light Bulb Connector & Removing Front Fog Light Bulb",
+      "page": 29
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Replaces the front fog light halogen bulb, reached from behind the front bumper by peeling back the front mudguard (fender liner) instead of removing the fog light housing.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the mudguard fasteners shown in Fig. 27, along the lower bumper edge, the wheel-arch edge and the forward section of the liner.",
+      "Bend the mudguard back slightly to reach the back of the fog light.",
+      "Disconnect the front fog light bulb connector.",
+      "Turn the bulb in the direction of the arrow in Fig. 28 (counterclockwise as viewed from behind) and pull it out.",
+      "Install in the reverse order of removal. Hold the new bulb only by its flange, wipe off any fingerprints, refit the connector, then reinstall the mudguard fasteners and the negative battery cable."
+     ],
+     "cautions": [
+      "The halogen bulb runs extremely hot. A soiled glass surface causes excessive heat buildup and shortens bulb life, so handle the bulb by the flange only and wipe off any fingerprints before installing it."
+     ],
+     "notes": "Bend the mudguard back only slightly to avoid creasing or cracking it. Bulb replacement does not require fog light aiming, but check the beam if the housing or bracket was disturbed."
+    },
+    "hash": "e0b33d532788057d"
+   }
+  }
+ },
+ {
+  "slug": "rear-combination-light-removal-installation",
+  "title": "Rear Combination Light Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Rear Combination Light Removal/Installation",
+    "pageStart": 29,
+    "pageEnd": 30,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the trunk end trim. (See TRUNK END TRIM REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the trunk side trim. (See TRUNK SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 29 .",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Identifying Rear Combination Light (With Torque Specifications)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 30
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 29",
+      "caption": "Identifying Rear Combination Light (With Torque Specifications)",
+      "page": 30
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Trunk End Trim Removal/Installation",
+      "slug": "trunk-end-trim-removal-installation"
+     },
+     {
+      "text": "Trunk Side Trim Removal/Installation",
+      "slug": "trunk-side-trim-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear combination light mounting nut (callout 1)",
+      "nm": "3.9-5.9",
+      "kgf": "40-60 kgf·cm",
+      "inlbf": "35-52 in·lbf",
+      "nmMin": 3.9,
+      "nmMax": 5.9,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 29"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear combination light (brake/taillight, rear turn and back-up lights) from inside the trunk. Needed to replace the lamp assembly or to get at its sockets and bulbs.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Trunk end trim (see TRUNK END TRIM REMOVAL/INSTALLATION)",
+      "Trunk side trim (see TRUNK SIDE TRIM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the trunk end trim and the trunk side trim.",
+      "Remove the nuts (3) securing the rear combination light.",
+      "Disconnect the connectors.",
+      "Remove the rear combination light.",
+      "Remove the sockets from the light housing.",
+      "Remove the brake light/taillight bulb, the rear turn light bulb and the back-up light bulb from their sockets as needed.",
+      "Install in the reverse order of removal. Tighten the rear combination light nuts to 3.9-5.9 N·m {40-60 kgf·cm, 35-52 in·lbf}."
+     ],
+     "cautions": [],
+     "notes": "These are light-duty nuts with a small torque value (in·lbf range). Do not overtighten them, or the lamp housing studs may be damaged. Check that all lights work after you reconnect the battery."
+    },
+    "hash": "ef2d90d88af63e2f"
+   }
+  }
+ },
+ {
+  "slug": "high-mount-brake-light-removal-installation",
+  "title": "High-Mount Brake Light Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 14,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "High-Mount Brake Light Removal/Installation",
+    "pageStart": 30,
+    "pageEnd": 33,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "EXCEPT POWER RETRACTABLE TOP",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the partition board. (See PARTITION BOARD REMOVAL/INSTALLATION .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the high-mount brake light connector.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Press the tabs and remove the clips.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Disconnecting High-Mount Brake Light Connector",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE TOP",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Fully open the deck panel.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Partially peel back the seal cover.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the high-mount brake light connector.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the wiring harness and connector of the high-mount brake light from the deck panel.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Identifying High Mount Brake Light Connector And Harness",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "remove the nuts.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the high-mount brake light.",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Identifying High Mount Brake Light Assembly",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal",
+      "page": 33
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 30",
+      "caption": "Disconnecting High-Mount Brake Light Connector",
+      "page": 31
+     },
+     {
+      "label": "Fig. 31",
+      "caption": "Identifying High Mount Brake Light Connector And Harness",
+      "page": 32
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Identifying High Mount Brake Light Assembly",
+      "page": 33
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Partition Board Removal/Installation",
+      "slug": "partition-board-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the high-mount brake light. Two versions are covered: soft-top cars (except Power Retractable Top), where the lamp clips into the body behind the partition board, and Power Retractable Top (PRHT) cars, where the lamp is nutted to the deck panel.",
+     "removeFirst": [
+      "Except PRHT: battery cover",
+      "Except PRHT: negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Except PRHT: partition board (see PARTITION BOARD REMOVAL/INSTALLATION)",
+      "PRHT: fully open the deck panel",
+      "PRHT: partially peel back the seal cover"
+     ],
+     "specialTools": [],
+     "steps": [
+      "EXCEPT POWER RETRACTABLE TOP: Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the partition board.",
+      "Disconnect the high-mount brake light connector and feed the harness and its protector grommet out through the body.",
+      "Press the tabs on each clip and remove the clips, then lift off the high-mount brake light.",
+      "Install in the reverse order of removal using a new protector (marked R).",
+      "POWER RETRACTABLE TOP: Fully open the deck panel.",
+      "Partially peel back the seal cover.",
+      "Disconnect the high-mount brake light connector.",
+      "Remove the high-mount brake light wiring harness and connector from the deck panel.",
+      "Remove the nuts from under the deck panel and remove the high-mount brake light. The harness passes through a protector (marked R).",
+      "Install in the reverse order of removal using a new protector and a new seal cover (both marked R)."
+     ],
+     "cautions": [
+      "Except PRHT: disconnect the negative battery cable before starting work."
+     ],
+     "notes": "Parts marked R in the figures are replace-on-reassembly: the harness protector (both versions) and the seal cover (PRHT). No tightening torques are given for this procedure. The PRHT steps do not call for disconnecting the battery."
+    },
+    "hash": "f9e1018b95017d69"
+   }
+  }
+ },
+ {
+  "slug": "license-plate-light-removal-installation",
+  "title": "License Plate Light Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 15,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "License Plate Light Removal/Installation",
+    "pageStart": 33,
+    "pageEnd": 34,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Move the license plate light in the direction of the arrow (1) and detach the tab.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pull area A of the license plate light in the direction of the arrow (2) and remove the license plate light.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the connector.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Detach the socket and remove the license plate light bulb.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Detaching Socket & Removing License Plate Light Bulb",
+      "page": 34
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 33",
+      "caption": "Detaching Socket & Removing License Plate Light Bulb",
+      "page": 34
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the trunk-lid-mounted license plate light assembly and its bulb, for bulb replacement or lamp replacement.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Slide the license plate light in the direction of arrow (1) (Fig. 33) to release the tab from the trunk lid.",
+      "Pull area A of the light in the direction of arrow (2) to remove the license plate light from the trunk lid.",
+      "Disconnect the connector.",
+      "Detach the socket from the lamp and remove the license plate light bulb.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications. The lamp is retained by a tab and clip only (no fasteners)."
+    },
+    "hash": "18b5e5e9569b36eb"
+   }
+  }
+ },
+ {
+  "slug": "back-up-light-switch-removal-installation",
+  "title": "Back-Up Light Switch Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 16,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Back-Up Light Switch Removal/Installation",
+    "pageStart": 34,
+    "pageEnd": 35,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Loosen the starter installation bolts only enough that the starter is loose, but not removed. (P66M-D) (See STARTER REMOVAL/INSTALLATION [LF] .)",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the transmission.(P66M-D) (See TRANSMISSION REMOVAL/INSTALLATION [P66M-",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 34 .",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Identifying Back-Up Light Switch (With Torque Specifications)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 35
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 34",
+      "caption": "Identifying Back-Up Light Switch (With Torque Specifications)",
+      "page": 35
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Starter Removal/Installation [LF]",
+      "slug": "starter-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Back-up light switch (M15M-D 5-speed MT)",
+      "nm": "25-34",
+      "kgf": "2.5-3.5 kgf·m",
+      "ftlbf": "18-25 ft·lbf",
+      "nmMin": 25,
+      "nmMax": 34,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 34"
+     },
+     {
+      "fastener": "Back-up light switch (P66M-D 6-speed MT)",
+      "nm": "25-34",
+      "kgf": "2.5-3.5 kgf·m",
+      "ftlbf": "18-25 ft·lbf",
+      "nmMin": 25,
+      "nmMax": 34,
+      "source": "figure",
+      "page": 35,
+      "figure": "Fig. 34"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the back-up (reverse) light switch threaded into the manual transmission case, for both the M15M-D 5-speed and P66M-D 6-speed. On the P66M-D the transmission must come out to reach the switch.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable",
+      "Starter installation bolts loosened (P66M-D only; starter left in place)",
+      "Transmission (P66M-D only)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "P66M-D (6-speed) only: loosen the starter installation bolts just enough that the starter is loose; do not remove it. Then remove the transmission.",
+      "Disconnect the back-up light switch connector(s).",
+      "Unscrew the back-up light switch from the transmission case and discard the sealing washer.",
+      "Install in reverse order: fit a new sealing washer and tighten the switch to 25-34 N·m {2.5-3.5 kgf·m, 18-25 ft·lbf}.",
+      "Reconnect the connector(s). On the P66M-D, reinstall the transmission and retighten the starter bolts. Reconnect the negative battery cable and refit the battery cover.",
+      "Select reverse with the ignition ON and confirm the back-up lights come on."
+     ],
+     "cautions": [],
+     "notes": "The sealing washer under the switch is marked R (replace) and is one-time use; always fit a new one. The procedure only lists transmission removal for the P66M-D. On the M15M-D the switch is shown on the side of the case, but the manual gives no separate access steps for it. The final reverse-gear light check is good practice and is not a step listed in the manual."
+    },
+    "hash": "ae3f6390fdbc2f26"
+   }
+  }
+ },
+ {
+  "slug": "back-up-light-switch-inspection",
+  "title": "Back-Up Light Switch Inspection",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 17,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Back-Up Light Switch Inspection",
+    "pageStart": 36,
+    "pageEnd": 37,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the back-up light switch connector.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect for continuity between the back-up light switch terminals using an ohmmeter.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the back-up light switch.",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Back-Up Light Switch Continuity Table",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Identifying Back-Up Light Switch Connector Terminals",
+      "page": 37
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 35",
+      "caption": "Back-Up Light Switch Continuity Table",
+      "page": 36
+     },
+     {
+      "label": "Fig. 36",
+      "caption": "Identifying Back-Up Light Switch Connector Terminals",
+      "page": 37
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Ohmmeter continuity check of the back-up (reverse) light switch on the manual transmission to confirm it closes only in Reverse. Replace the switch if it fails.",
+     "removeFirst": [
+      "Back-up light switch connector (disconnect)"
+     ],
+     "specialTools": [
+      "Ohmmeter"
+     ],
+     "steps": [
+      "Disconnect the back-up light switch connector.",
+      "Check continuity between switch terminals A and B with an ohmmeter (identify terminals per Fig. 36). Shift lever in Reverse: continuity between A and B. Any other position: no continuity (Fig. 35).",
+      "If the results differ from the table, replace the back-up light switch."
+     ],
+     "cautions": [],
+     "notes": "The switch is a simple normally-open switch that closes only in Reverse. Terminals A and B are on the switch-side connector (Fig. 36)."
+    },
+    "hash": "1b8e88e56d84c05c"
+   }
+  }
+ },
+ {
+  "slug": "combination-switch-removal-installation",
+  "title": "Combination Switch Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 18,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Combination Switch Removal/Installation",
+    "pageStart": 37,
+    "pageEnd": 38,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• For vehicles with DSC, if the negative battery cable or the steering angle sensor connector or ROOM 15 A fuse is disconnected, the stored initial position of the steering angle sensor will be cleared and the DSC will not operate properly, making the vehicle unsafe to drive. Perform the steering angle sensor initialization procedure after connecting the negative battery cable.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Driver-side air bag module (See DRIVER-SIDE AIR BAG MODULE REMOVAL/INSTALLATION .)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Steering wheel (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Column cover (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Clock spring (See CLOCK SPRING REMOVAL/INSTALLATION .)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the connector.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the steering angle sensor connector. (Vehicles with DSC)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the screws and then remove the combination switch.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Perform the steering angle sensor initialization procedure. (Vehicles with DSC) (See STEERING ANGLE SENSOR INITIALIZATION PROCEDURE .)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "If the steering angle sensor (combination switch body) Is replaced, perform initialization of the DSC HU/CM steering angle signal. (See STEERING ANGLE SIGNAL INITIALIZATION PROCEDURE .)",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Identifying Combination Switch",
+      "page": 38
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 37",
+      "caption": "Identifying Combination Switch",
+      "page": 38
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Driver-Side Air Bag Module Removal/Installation",
+      "slug": "driver-side-air-bag-module-removal-installation"
+     },
+     {
+      "text": "Steering Wheel and Column Removal/Installation",
+      "slug": "steering-wheel-and-column-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     },
+     {
+      "text": "Clock Spring Removal/Installation",
+      "slug": "clock-spring-removal-installation"
+     },
+     {
+      "text": "Steering Angle Sensor Initialization Procedure",
+      "slug": "steering-angle-sensor-initialization-procedure"
+     },
+     {
+      "text": "Steering Angle Signal Initialization Procedure",
+      "slug": "steering-angle-signal-initialization-procedure"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the steering column combination switch (turn/headlight/wiper switch assembly, which also carries the steering angle sensor on DSC vehicles). Needed when replacing the combination switch or steering angle sensor, or for access behind it.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Driver-side air bag module",
+      "Steering wheel",
+      "Column cover",
+      "Clock spring"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the driver-side air bag module, steering wheel, column cover and clock spring (see their respective procedures).",
+      "Disconnect the combination switch connectors.",
+      "On vehicles with DSC, disconnect the steering angle sensor connector.",
+      "Remove the screws (two on top, one below at the connector/harness area per Fig. 37) and remove the combination switch.",
+      "Install in the reverse order of removal.",
+      "On vehicles with DSC, perform the steering angle sensor initialization procedure after reconnecting the battery.",
+      "If the steering angle sensor (combination switch body) was replaced, also perform the DSC HU/CM steering angle signal initialization procedure."
+     ],
+     "cautions": [
+      "DSC vehicles: disconnecting the negative battery cable, the steering angle sensor connector or the ROOM 15 A fuse clears the stored steering angle sensor initial position. DSC will not operate properly and the vehicle is unsafe to drive until the steering angle sensor initialization is performed after reconnecting the battery.",
+      "Air bag system work is involved (driver-side air bag module and clock spring removal). Follow the air bag module and clock spring procedures."
+     ],
+     "notes": "No torque values are specified for this procedure. Handle the switch carefully on DSC vehicles. Do not deform the steering angle sensor disc or let foreign material get on it, as this can cause abnormal sensor operation (caution from the following disassembly section)."
+    },
+    "hash": "89ec011756b285d2"
+   }
+  }
+ },
+ {
+  "slug": "combination-switch-disassembly-assembly",
+  "title": "Combination Switch Disassembly/Assembly",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 19,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Combination Switch Disassembly/Assembly",
+    "pageStart": 38,
+    "pageEnd": 39,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• For vehicles with DSC: If the disc on the combination switch is deformed or has foreign material adhering to it, performance of the steering angle sensor may be reduced, causing abnormal operation. When handling the combination switch, be careful not to deform the disc and make sure there is no foreign material on it.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 38 .",
+      "page": 38
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Identifying Combination Switch",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 39
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 38",
+      "caption": "Identifying Combination Switch",
+      "page": 39
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Breaking down the removed combination switch into its sub-assemblies (light switch, wiper and washer switch, body) so one part can be replaced, then reassembling it. The combination switch must already be off the steering column.",
+     "removeFirst": [
+      "Combination switch (removed from steering column per COMBINATION SWITCH REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disassemble in the order shown in Fig. 38: 1) screws (one each side), 2) wiper and washer switch, 3) light switch, 4) body.",
+      "Assemble in the reverse order of disassembly: fit the light switch and the wiper and washer switch to the body, then install their screws."
+     ],
+     "cautions": [
+      "Vehicles with DSC: do not deform the disc on the combination switch, and keep it free of foreign material. A deformed or dirty disc can degrade the steering angle sensor and cause abnormal operation."
+     ],
+     "notes": "No torque values are specified for the switch screws."
+    },
+    "hash": "688023daec85e59d"
+   }
+  }
+ },
+ {
+  "slug": "light-switch-removal-installation",
+  "title": "Light Switch Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 20,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Light Switch Removal/Installation",
+    "pageStart": 39,
+    "pageEnd": 40,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the column cover. (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the connector.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the screws and then remove the light switch.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 39
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Identifying Light Switch",
+      "page": 40
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 39",
+      "caption": "Identifying Light Switch",
+      "page": 40
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the light switch (left-hand lever of the combination switch on the steering column), e.g. for replacement after a failed continuity inspection.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Column cover (see COLUMN COVER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the column cover.",
+      "Disconnect the light switch connector.",
+      "Remove the screws and remove the light switch from the combination switch body (Fig. 39).",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given for the light switch screws."
+    },
+    "hash": "a0143986ed82e1b7"
+   }
+  }
+ },
+ {
+  "slug": "light-switch-inspection",
+  "title": "Light Switch Inspection",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 21,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Light Switch Inspection",
+    "pageStart": 40,
+    "pageEnd": 44,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the light switch terminals is as indicated in Fig. 40 .",
+      "page": 40
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 40 replace the light switch.",
+      "page": 40
+     },
+     {
+      "kind": "text",
+      "text": "Headlight Switch",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 40: Headlight Switch Continuity Table",
+      "page": 41
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 41: Identifying Headlight Switch Connector Terminals",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "Turn Switch",
+      "page": 42
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 42: Turn Switch Continuity Table",
+      "page": 43
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 43: Identifying Turn Switch Connector Terminals",
+      "page": 44
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 40",
+      "caption": "Headlight Switch Continuity Table",
+      "page": 41
+     },
+     {
+      "label": "Fig. 41",
+      "caption": "Identifying Headlight Switch Connector Terminals",
+      "page": 42
+     },
+     {
+      "label": "Fig. 42",
+      "caption": "Turn Switch Continuity Table",
+      "page": 43
+     },
+     {
+      "label": "Fig. 43",
+      "caption": "Identifying Turn Switch Connector Terminals",
+      "page": 44
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Continuity check of the combination light switch (headlight switch and turn switch sections) at the switch connector terminals, used to decide whether the light switch must be replaced.",
+     "removeFirst": [
+      "Light switch (remove from steering column: disconnect connector, remove screw) — per Fig. 39"
+     ],
+     "specialTools": [
+      "Ohmmeter / multimeter (continuity check)"
+     ],
+     "steps": [
+      "Headlight switch section (terminals J, L, P, O, Q per Fig. 41) — verify continuity per Fig. 40:",
+      "Light OFF, flash-to-pass OFF: no continuity. Light OFF, flash-to-pass ON: P–O–Q.",
+      "TNS, flash-to-pass OFF: L–P. TNS, flash-to-pass ON: L–P–O–Q.",
+      "Headlight LO, flash-to-pass OFF: J–L–P. Headlight LO, flash-to-pass ON: J–L–P–O–Q.",
+      "Headlight HI: J–L–P–O.",
+      "Turn switch section (terminals A, C, E per Fig. 43) — verify continuity per Fig. 42: Left = A–C; OFF = no continuity; Right = C–E.",
+      "If any continuity is not as specified, replace the light switch."
+     ],
+     "cautions": [],
+     "notes": "Terminal layout is viewed from the switch connector side shown in Figs. 41/43 (Q, O, *, *, *, E, C, A top row; *, P, *, L, J, *, *, D, * bottom row). The front fog light switch inspection that follows on the next page is a separate procedure."
+    },
+    "hash": "0844602676aa2983"
+   }
+  }
+ },
+ {
+  "slug": "front-fog-light-switch-inspection",
+  "title": "Front Fog Light Switch Inspection",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 22,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Front Fog Light Switch Inspection",
+    "pageStart": 44,
+    "pageEnd": 45,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the front fog light switch terminals is as indicated in Fig. 44 .",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 44 , replace the light switch.",
+      "page": 44
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 44: Front Fog Light Switch Continuity Table",
+      "page": 45
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 45: Identifying Front Fog Light Switch Connector Terminals",
+      "page": 45
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 44",
+      "caption": "Front Fog Light Switch Continuity Table",
+      "page": 45
+     },
+     {
+      "label": "Fig. 45",
+      "caption": "Identifying Front Fog Light Switch Connector Terminals",
+      "page": 45
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Continuity check of the front fog light switch (part of the light/combination switch) at its connector terminals D and P, to decide whether the light switch must be replaced.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter / multimeter (continuity check)"
+     ],
+     "steps": [
+      "Locate terminals D and P on the light switch connector (Fig. 45; switch-side connector viewed from the arrow direction, top row Q-O-*-*-*-E-C-A, bottom row *-P-*-L-J-*-*-D-*).",
+      "Light switch OFF + fog switch OFF: no continuity between D and P.",
+      "Light switch OFF + fog switch ON: continuity between D and P.",
+      "Light switch TNS + fog switch ON: continuity between D and P.",
+      "Light switch Head light + fog switch ON: continuity between D and P.",
+      "If any result differs from the table (Fig. 44), replace the light switch."
+     ],
+     "cautions": [],
+     "notes": "The fog switch is not serviced separately; a failed check means replacing the light switch. Fig. 43 at the top of the excerpt belongs to the preceding turn switch inspection, not this procedure."
+    },
+    "hash": "1b8279721a4641ed"
+   }
+  }
+ },
+ {
+  "slug": "hazard-warning-switch-removal-installation",
+  "title": "Hazard Warning Switch Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 23,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Hazard Warning Switch Removal/Installation",
+    "pageStart": 45,
+    "pageEnd": 46,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the side wall. (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the center panel unit. (See CENTER PANEL UNIT REMOVAL/INSTALLATION .)",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the glove compartment. (See GLOVE COMPARTMENT REMOVAL/INSTALLATION .)",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the decoration panel (passenger's side). (See DECORATION PANEL REMOVAL/INSTALLATION .)",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove in the order indicated in Fig. 46.",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 46: Identifying Hazard Warning Switch",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 46
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 46",
+      "caption": "Identifying Hazard Warning Switch",
+      "page": 46
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Center Panel Unit Removal/Installation",
+      "slug": "center-panel-unit-removal-installation"
+     },
+     {
+      "text": "Glove Compartment Removal/Installation",
+      "slug": "glove-compartment-removal-installation"
+     },
+     {
+      "text": "Decoration Panel Removal/Installation",
+      "slug": "decoration-panel-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the hazard warning switch, which is mounted behind the dash on the passenger side near the center panel area. Do this when replacing a faulty hazard switch, for example after it fails the continuity inspection.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Side wall",
+      "Center panel unit",
+      "Glove compartment",
+      "Decoration panel (passenger's side)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the side wall, the center panel unit, the glove compartment and the passenger-side decoration panel.",
+      "Remove the two screws securing the hazard warning switch bracket.",
+      "Disconnect the hazard warning switch connector.",
+      "Remove the hazard warning switch.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications are given for this procedure. To check the switch, see HAZARD WARNING SWITCH INSPECTION (continuity per Fig. 47)."
+    },
+    "hash": "a25ed9ff8b34c6c3"
+   }
+  }
+ },
+ {
+  "slug": "hazard-warning-switch-inspection",
+  "title": "Hazard Warning Switch Inspection",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 24,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Hazard Warning Switch Inspection",
+    "pageStart": 46,
+    "pageEnd": 47,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the hazard switch terminals is as indicated in Fig. 47 .",
+      "page": 46
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 47 , replace the hazard warning switch.",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 47: Hazard Warning Switch Continuity Table",
+      "page": 47
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 48: Identifying Hazard Warning Switch Connector Terminals",
+      "page": 47
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 47",
+      "caption": "Hazard Warning Switch Continuity Table",
+      "page": 47
+     },
+     {
+      "label": "Fig. 48",
+      "caption": "Identifying Hazard Warning Switch Connector Terminals",
+      "page": 47
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the hazard warning switch with an ohmmeter: terminals J and A must have continuity with the switch ON and no continuity with it OFF. Use it when the hazard flashers do not work or the switch is suspect.",
+     "removeFirst": [
+      "Hazard warning switch (see HAZARD WARNING SWITCH REMOVAL/INSTALLATION), or at least access to its connector"
+     ],
+     "specialTools": [
+      "Ohmmeter / multimeter"
+     ],
+     "steps": [
+      "Identify the hazard warning switch connector terminals using Fig. 48. Terminal A is the upper row, far right, and terminal J is the lower row, second from left, viewed from the switch connector face.",
+      "With the switch OFF, check that there is no continuity between terminals J and A.",
+      "With the switch ON, check that there is continuity between terminals J and A.",
+      "If either result does not match the Fig. 47 continuity table, replace the hazard warning switch."
+     ],
+     "cautions": [],
+     "notes": "Only terminals J and A are used for this check. All other terminals are marked '*'. Fig. 48 gives no torque or resistance values beyond continuity/no continuity."
+    },
+    "hash": "63e67d3a23d70e02"
+   }
+  }
+ },
+ {
+  "slug": "flasher-control-module-removal-installation",
+  "title": "Flasher Control Module Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 25,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Flasher Control Module Removal/Installation",
+    "pageStart": 48,
+    "pageEnd": 48,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the connector.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the screw and then remove the flasher control module.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 48
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 49: Identifying Flasher Control Module",
+      "page": 48
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 49",
+      "caption": "Identifying Flasher Control Module",
+      "page": 48
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the flasher control module (turn signal/hazard flasher unit), which is mounted on a bracket at the back of the lower-left dash switch panel near the driver's knee area. Done when replacing a faulty flasher module.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover.",
+      "Disconnect the negative battery cable.",
+      "Reach behind the lower-left dash switch panel and disconnect the connector from the flasher control module.",
+      "Remove the screw securing the module to its bracket on the switch panel, then remove the flasher control module.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Per Fig. 49, the module is held by one screw to a bracket on the back of the switch panel (driver's side, lower left of the instrument panel). No torque value is specified."
+    },
+    "hash": "28471ae54175e914"
+   }
+  }
+ },
+ {
+  "slug": "flasher-control-module-inspection",
+  "title": "Flasher Control Module Inspection",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 26,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Flasher Control Module Inspection",
+    "pageStart": 49,
+    "pageEnd": 51,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the flasher control module with the connector still connected.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the voltage at each terminal (other than terminal F).",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified in TERMINAL VOLTAGE TABLE inspect the parts under \"Inspection item(s)\".",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the flasher control module connector.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that continuity at terminal F is as indicated in TERMINAL VOLTAGE TABLE .",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, inspect the parts under \"Inspection item(s)\".",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "• If the system does not work properly even though the parts or related wiring harnesses do not have any malfunction, replace the flasher control module.",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "TERMINAL VOLTAGE TABLE (REFERENCE)",
+      "page": 49
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 50: Identifying Flasher Control Module Connector",
+      "page": 50
+     },
+     {
+      "kind": "text",
+      "text": "TERMINAL VOLTAGE TABLE (REFERENCE)",
+      "page": 50
+     },
+     {
+      "kind": "text",
+      "text": "SignalConnectedVoltage Terminal Measured condition Inspection item(s) nameto (V)/Continuity",
+      "page": 50
+     },
+     {
+      "kind": "text",
+      "text": "• HAZARD 10 A fuse PowerHAZARD A Under any condition B+• Related wiring supply10 A fuse harnesses",
+      "page": 50
+     },
+     {
+      "kind": "text",
+      "text": "Turn light switch (LH) Dis on. Turn FlasherlightAlternates control Turn lightHazard(LH)between 1.0 or • Turn light (LH) module(LH) warningflashes. less and B+ • Related wiring outputswitch isharnesses on.",
+      "page": 50
+     },
+     {
+      "kind": "text",
+      "text": "Except above 1.0 or less",
+      "page": 51
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: BodyContinuity F GND Inspect for continuity• GND grounddetected to ground.",
+      "page": 51
+     },
+     {
+      "kind": "text",
+      "text": "Turn light switch (RH) Turn Flasheris on. Alternates light• Turn light (RH) controlTurn lightHazardbetween 1.0 or G(RH)• Related wiring module(RH)warningless and B+ flashes. outputswitch isharnesses on.",
+      "page": 51
+     },
+     {
+      "kind": "text",
+      "text": "Except above 1.0 or less",
+      "page": 51
+     },
+     {
+      "kind": "text",
+      "text": "• Hazard warning switch Hazard warning Hazard1.0 or less (See HAZARD Hazardswitch is on. warningWARNING SWITCH Hwarning switchINSPECTION .) switchHazard warning inputB+• Related wiring switch is off. harnesses",
+      "page": 51
+     },
+     {
+      "kind": "text",
+      "text": "Turn the• Turn switch Turn Turnignition switch (See LIGHT SWITCH switchswitch toB+ ITurn switchthe ON(RH) isINSPECTION .) (RH)on. inputposition.",
+      "page": 51
+     },
+     {
+      "kind": "text",
+      "text": "• Related wiring Except above 1.0 or lessharnesses",
+      "page": 51
+     },
+     {
+      "kind": "text",
+      "text": "Turn the• Turn switch Turn Turnignition switch (See LIGHT SWITCH switchswitch toB+ JTurn switchthe ON(LH) isINSPECTION .) (LH) on. inputposition.",
+      "page": 51
+     },
+     {
+      "kind": "text",
+      "text": "• Related wiring Except above 1.0 or lessharnesses",
+      "page": 51
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 50",
+      "caption": "Identifying Flasher Control Module Connector",
+      "page": 50
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "HAZARD Hazardswitch is on. warningWARNING SWITCH Hwarning switchINSPECTION"
+     },
+     {
+      "text": "LIGHT SWITCH switchswitch toB+ ITurn switchthe ON(RH) isINSPECTION"
+     },
+     {
+      "text": "LIGHT SWITCH switchswitch toB+ JTurn switchthe ON(LH) isINSPECTION"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the flasher control module (turn signal/hazard flasher) by measuring terminal voltages with the module connected, then checking ground continuity at terminal F with the connector off, comparing results against the Terminal Voltage Table (reference) to isolate a faulty module, switch, fuse or harness.",
+     "removeFirst": [
+      "Flasher control module (remove from its mounting with the connector still connected)"
+     ],
+     "specialTools": [
+      "Digital multimeter (voltage/continuity)"
+     ],
+     "steps": [
+      "Remove the flasher control module from its mount, leaving the connector plugged in.",
+      "Back-probe and measure voltage at each terminal except F (connector view per Fig. 50), comparing to the table:",
+      "Terminal A (power supply, HAZARD 10 A fuse): B+ under any condition. If not, check HAZARD 10 A fuse and related harness.",
+      "Terminal D (output to LH turn light): alternates between 1.0 V or less and B+ while the LH turn light flashes (LH turn switch on or hazard switch on); otherwise 1.0 V or less. If not, check LH turn light and related harness.",
+      "Terminal G (output to RH turn light): alternates between 1.0 V or less and B+ while the RH turn light flashes (RH turn switch on or hazard switch on); otherwise 1.0 V or less. If not, check RH turn light and related harness.",
+      "Terminal H (hazard warning switch input): 1.0 V or less with hazard switch on; B+ with hazard switch off. If not, check hazard warning switch (see HAZARD WARNING SWITCH INSPECTION) and related harness.",
+      "Terminal I (RH turn switch input): ignition ON, RH turn switch on = B+; otherwise 1.0 V or less. If not, check turn switch (see LIGHT SWITCH INSPECTION) and related harness.",
+      "Terminal J (LH turn switch input): ignition ON, LH turn switch on = B+; otherwise 1.0 V or less. If not, check turn switch (see LIGHT SWITCH INSPECTION) and related harness.",
+      "Disconnect the flasher control module connector.",
+      "Check terminal F (GND) for continuity to body ground under any condition; continuity must be detected. If not, inspect the ground circuit.",
+      "If all related parts and harnesses check good but the system still does not operate properly, replace the flasher control module."
+     ],
+     "cautions": [],
+     "notes": "Terminal voltage values are reference values. Terminal F is checked for continuity only (connector disconnected), not voltage. Connector terminal layout: upper row I, G, (blank), A; lower row J, H, F, D, (unused) — viewed per Fig. 50."
+    },
+    "hash": "c5d17a02227dc7b3"
+   }
+  }
+ },
+ {
+  "slug": "drl-control-module-removal-installation",
+  "title": "DRL Control Module Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 27,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "DRL Control Module Removal/Installation",
+    "pageStart": 51,
+    "pageEnd": 52,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the connectors.",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the screw and then remove the DRL control module.",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 51
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 51: Identifying DRL Control Module",
+      "page": 52
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 51",
+      "caption": "Identifying DRL Control Module",
+      "page": 52
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the daytime running light (DRL) control module, which is mounted by one screw to a bracket on the driver's-side lower dash switch panel. Needed when replacing a faulty DRL control module.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover.",
+      "Disconnect the negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF]).",
+      "Disconnect the two connectors from the DRL control module. The module is on the switch panel at the driver's-side lower dash, left of the steering column (Fig. 51).",
+      "Remove the screw and remove the DRL control module with its bracket from the switch panel.",
+      "Install in the reverse order of removal. Seat both connectors fully, then reconnect the negative battery cable and refit the battery cover."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before unplugging the module connectors."
+     ],
+     "notes": "No torque value is specified for the module screw. Fig. 51 shows the module location on the switch panel."
+    },
+    "hash": "cd3a820fddd566fd"
+   }
+  }
+ },
+ {
+  "slug": "drl-system-wiring-diagram",
+  "title": "DRL System Wiring Diagram",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 28,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "DRL System Wiring Diagram",
+    "pageStart": 52,
+    "pageEnd": 53,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 52: DRL System Wiring Diagram",
+      "page": 53
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 52",
+      "caption": "DRL System Wiring Diagram",
+      "page": 53
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference wiring diagram (Fig. 52) for the daytime running light (DRL) system. It shows the DRL control module's internal headlight relay and DRL 1/DRL 2 relays and its terminals: 1A, 1B, 1I, 1K, 1L, 1M, 1N, 2A, 2C, 2D, 2E, 2G. It also shows the circuits to the DRL 15 A fuse, the headlight relay, the HEAD LOW L/R 15 A fuses, the LH/RH headlights (HI/LO), the high-beam indicator, the front fog 15 A fuse, fog light relay and fog lights, the light switch (TNS/headlight, HI/LO/flash-to-pass, front fog), and the parking brake switch and instrument cluster on terminal 1B. Use it when tracing circuits for DRL diagnosis. There are no repair steps in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Diagram only. In the diagram, terminal 2D is ground, 1I and the parking brake/instrument cluster circuit are fed from IG1, and 2G is fed through the DRL 15 A fuse. For terminal checks, use the DRL CONTROL MODULE INSPECTION procedure and its terminal voltage table, which follow this diagram."
+    },
+    "hash": "4603fc3350a0ec99"
+   }
+  }
+ },
+ {
+  "slug": "drl-control-module-inspection",
+  "title": "DRL Control Module Inspection",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 29,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "DRL Control Module Inspection",
+    "pageStart": 53,
+    "pageEnd": 56,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the connector to the DRL control module.",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the negative battery cable.",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Measure the voltage at the DRL control module using voltmeter.",
+      "page": 53
+     },
+     {
+      "kind": "text",
+      "text": "• When inspecting terminal 1B, 1D or 2D for continuity, disconnect the DRL control module connector.",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "If the value are not as specified in TERMINAL VOLTAGE TABLE (REFERENCE) , inspect the parts under \"Inspection item(s)\" and related wiring harnesses.",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "If the system does not work properly even though the parts or related wiring harnesses do not have any malfunction, replace the DRL control module.",
+      "page": 53
+     },
+     {
+      "kind": "text",
+      "text": "TERMINAL VOLTAGE TABLE (REFERENCE)",
+      "page": 53
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 53: Identifying DRL Control Module Connector",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "TERMINAL VOLTAGE TABLE (REFERENCE)",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "ConnectedVoltage Terminal Signal name Test condition Inspection item(s) to (V)/Continuity",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "• ROOM 30 A fuse ROOM 30 1A Power supply Under any condition B+• Related wiring A fuse harness",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "Parking brake lever• Parking brake pulled: Check forContinuityswitch (See Parking brakeParkingcontinuity to ground.PARKING 1BleverbrakeBRAKE SWITCH pulled/releasedswitchParking brake leverINSPECTION .) released: Check forNo",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "• Related wiring continuity to ground. harness",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "Turn the ignition• Ignition switch (See switch to the ONB+ IGNITION Ignitionposition.SWITCH 1I IG1 switchTurn the ignitionINSPECTION .) switch to the LOCK1.0 or less• Related wiring position.harness",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "Dimmer switch at1.0 or less Turn the• Light switch (See HI High-beam LightignitionLIGHT SWITCH on/off switch switch toDimmerINSPECTION .)",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "1Kthe ONswitch atB+• Related wiring position.LOharness",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "Front fog light",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less • Light switch (See Lightswitch is LIGHT SWITCH Front fog lightFront fogswitch aton. 1L INSPECTION .) switch ON/OFFlight switch2ndFront fog positionlight• Related wiring B+harness switch is off.",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "Flash-to- Turn the• Light switch (See pass1.0 or less ignitionLIGHT SWITCH Lightactivated. 1M Flash-to-pass switch toINSPECTION .) switchFlash-to- the ON• Related wiring pass notB+ position.harness activated.",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "LightFront fog switch atlight• FOG 15 A fuse",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less 2ndswitch is• Front fog light relay Front fog lightFront fogpositionon.(See RELAY 1N relay operationlight relayandFront fogINSPECTION .) dimmerlight B+• Related wiring switch atswitch is harness LOoff.",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "Dimmer HeadlightLightswitch at1.0 or less Headlight• Headlight (RH) (RH)switch atLO 2A(high-• Related wiring operation (high-2ndDimmer beam) beam)positionswitch at1.0 or lessharness HI",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "Dimmer HeadlightLightswitch at1.0 or less Headlight• Headlight (LH) (LH)switch atLO 2C(high-• Related wiring operation (high-2ndDimmer beam) beam)positionswitch atB+harness HI",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: 2D Ground GNDCheck for continuityContinuity GND to ground.",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "Dimmer HeadlightLightswitch at1.0 or less Headlight• Headlight (RH) (RH)switch at 2E(high-LO• Related wiring operation (high-2nd beam) beam)positionDimmerB+harness switch at",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "HI",
+      "page": 56
+     },
+     {
+      "kind": "text",
+      "text": "• Headlight 15 A fuse DRL 15A 2G Power supply Under any condition B+• Related wiring fuse harness",
+      "page": 56
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 53",
+      "caption": "Identifying DRL Control Module Connector",
+      "page": 54
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Parking brakeParkingcontinuity to ground.PARKING 1BleverbrakeBRAKE SWITCH pulled/releasedswitchParking brake leverINSPECTION"
+     },
+     {
+      "text": "switch to the ONB+ IGNITION Ignitionposition.SWITCH 1I IG1 switchTurn the ignitionINSPECTION"
+     },
+     {
+      "text": "HI High-beam LightignitionLIGHT SWITCH on/off switch switch toDimmerINSPECTION"
+     },
+     {
+      "text": "Lightswitch is LIGHT SWITCH Front fog lightFront fogswitch aton. 1L INSPECTION"
+     },
+     {
+      "text": "pass1.0 or less ignitionLIGHT SWITCH Lightactivated. 1M Flash-to-pass switch toINSPECTION"
+     },
+     {
+      "text": "RELAY 1N relay operationlight relayandFront fogINSPECTION"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the DRL control module by back-probing voltages and continuity at its two connectors and comparing them with the Terminal Voltage Table. If all inputs, outputs and harnesses check good but the DRL system still misbehaves, replace the module.",
+     "removeFirst": [],
+     "specialTools": [
+      "Voltmeter / ohmmeter (DMM)"
+     ],
+     "steps": [
+      "Connect the connector to the DRL control module.",
+      "Connect the negative battery cable.",
+      "Measure terminal voltages at the DRL control module with a voltmeter. Back-probe the connectors; see Fig. 53 for terminal layout (connector 1: 1A–1N, connector 2: 2A–2G).",
+      "For continuity checks on terminals 1B, 1D or 2D, disconnect the DRL control module connector first.",
+      "Compare readings with the Terminal Voltage Table (reference values below). 1A power supply from ROOM 30 A fuse: B+ under any condition.",
+      "1B parking brake switch: lever pulled = continuity to ground; lever released = no continuity.",
+      "1I IG1: ignition ON = B+; ignition LOCK = 1.0 V or less.",
+      "1K high-beam on/off, ignition ON: dimmer at HI = 1.0 V or less; dimmer at LO = B+.",
+      "1L front fog light switch, light switch at 2nd position: fog switch on = 1.0 V or less; off = B+.",
+      "1M flash-to-pass, ignition ON: activated = 1.0 V or less; not activated = B+.",
+      "1N front fog light relay, light switch at 2nd position and dimmer at LO: fog switch on = 1.0 V or less; off = B+.",
+      "2A headlight (RH) high-beam, light switch at 2nd position: dimmer LO = 1.0 V or less; dimmer HI = 1.0 V or less (as printed).",
+      "2C headlight (LH) high-beam, light switch at 2nd position: dimmer LO = 1.0 V or less; dimmer HI = B+.",
+      "2D ground: continuity to ground under any condition.",
+      "2E headlight (RH) high-beam, light switch at 2nd position: dimmer LO = 1.0 V or less; dimmer HI = B+.",
+      "2G power supply from DRL 15 A fuse: B+ under any condition.",
+      "If a value is out of spec, inspect the listed inspection items and related wiring. These are the fuses (ROOM 30 A, FOG 15 A, DRL/Headlight 15 A), parking brake switch, ignition switch, light switch, front fog light relay and the headlights.",
+      "If all parts and harnesses are OK but the system still does not work properly, replace the DRL control module."
+     ],
+     "cautions": [
+      "Disconnect the DRL control module connector before checking continuity at terminals 1B, 1D or 2D."
+     ],
+     "notes": "The table values are reference values. Terminal 1D is mentioned in the continuity note, but the table has no entry for it. For terminal 2A, the manual prints 1.0 V or less for both dimmer LO and HI. For 2G, the table lists 'DRL 15A fuse' as the source but 'Headlight 15 A fuse' as the inspection item. Use the Fig. 52 wiring diagram for circuit tracing."
+    },
+    "hash": "65ab48bc1b22cc24"
+   }
+  }
+ },
+ {
+  "slug": "map-light-removal-installation",
+  "title": "Map Light Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 30,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Map Light Removal/Installation",
+    "pageStart": 56,
+    "pageEnd": 57,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the lens.",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the map light bulb",
+      "page": 56
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 54: Identifying Map Light Bulb",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the map light. (See MAP LIGHT REMOVAL NOTE .)",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Disconnect the connector.",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 56
+     },
+     {
+      "kind": "heading",
+      "text": "MAP LIGHT REMOVAL NOTE",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Insert a tape-wrapped flathead screwdriver into the gap between the headliner and the map light.",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Press the tab, and remove the map light.",
+      "page": 56
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 55: Inserting Tape-Wrapped Flathead Screwdriver Into Gap Between Headliner & Map Light",
+      "page": 57
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 54",
+      "caption": "Identifying Map Light Bulb",
+      "page": 56
+     },
+     {
+      "label": "Fig. 55",
+      "caption": "Inserting Tape-Wrapped Flathead Screwdriver Into Gap Between Headliner & Map Light",
+      "page": 57
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Map Light Removal Note"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the overhead map light (and its bulb) from the headliner, e.g. for replacement of the light assembly or bulb.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Tape-wrapped flathead screwdriver"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the lens from the map light.",
+      "Remove the map light bulb.",
+      "Remove the map light: insert a tape-wrapped flathead screwdriver into the gap between the headliner and the map light, press the tab, and pull the map light out.",
+      "Disconnect the connector.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [
+      "Wrap the screwdriver tip with tape to avoid damaging the headliner and map light when prying."
+     ],
+     "notes": "Fig. 55 shows the tab location (pry point) between the headliner and the light. To check the light, use MAP LIGHT INSPECTION (continuity table, Fig. 56)."
+    },
+    "hash": "ce325aebcfe58e9e"
+   }
+  }
+ },
+ {
+  "slug": "map-light-inspection",
+  "title": "Map Light Inspection",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 31,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Map Light Inspection",
+    "pageStart": 57,
+    "pageEnd": 58,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the map light terminals is as indicated in Fig. 56 .",
+      "page": 57
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 56 , replace the map light.",
+      "page": 57
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 56: Map Light Continuity Table",
+      "page": 57
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 57: Identifying MAP Light Connector Terminals",
+      "page": 58
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 56",
+      "caption": "Map Light Continuity Table",
+      "page": 57
+     },
+     {
+      "label": "Fig. 57",
+      "caption": "Identifying MAP Light Connector Terminals",
+      "page": 58
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Continuity check of the map light assembly (switch and bulb circuit) to confirm whether the map light itself is faulty. It is done with the map light removed, by checking continuity between connector terminals A, B and C in each switch position.",
+     "removeFirst": [
+      "Map light (see Map Light Removal/Installation)"
+     ],
+     "specialTools": [
+      "Ohmmeter / multimeter (continuity check)"
+     ],
+     "steps": [
+      "Identify map light connector terminals per Fig. 57. Viewed from the terminal side, the connector reads (*), C, B, A. Terminal C is the common through the bulb, A is the ON contact and B is the DOOR contact.",
+      "Switch at ON: verify continuity between terminals A and C (through the bulb).",
+      "Switch at DOOR: verify continuity between terminals C and B (through the bulb).",
+      "Switch at OFF: verify no continuity between any terminals.",
+      "If any result is not as specified in Fig. 56, replace the map light."
+     ],
+     "cautions": [],
+     "notes": "The continuity path runs through the bulb, so a burned-out bulb will also show open circuit. Check the bulb before condemning the switch or housing. During removal, use a tape-wrapped flathead screwdriver in the gap between the headliner and the map light to release the tab (Fig. 55)."
+    },
+    "hash": "e1ceea38c3278020"
+   }
+  }
+ },
+ {
+  "slug": "trunk-compartment-light-removal-installation",
+  "title": "Trunk Compartment Light Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 32,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Trunk Compartment Light Removal/Installation",
+    "pageStart": 58,
+    "pageEnd": 59,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 59
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 59
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the trunk compartment light.",
+      "page": 59
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the trunk compartment light connector.",
+      "page": 59
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the trunk compartment light bulb.",
+      "page": 59
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 59
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 58: Removing Trunk Compartment Light Bulb",
+      "page": 59
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 58",
+      "caption": "Removing Trunk Compartment Light Bulb",
+      "page": 59
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the trunk compartment light assembly and replaces its bulb. Needed when replacing a failed bulb or the light unit.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the trunk compartment light from the trunk lid trim: push the lens in the direction of arrow (1) at one end, then pivot it out (2) per Fig. 58.",
+      "Disconnect the trunk compartment light connector.",
+      "Remove the trunk compartment light bulb (festoon-type) from the light housing.",
+      "Install in the reverse order of removal: fit the bulb, reconnect the connector, snap the light back into its opening, then reconnect the negative battery cable and install the battery cover."
+     ],
+     "cautions": [],
+     "notes": "No torque values apply; the light is clip-retained. After installation, check light operation. Use TRUNK COMPARTMENT LIGHT INSPECTION (continuity check) if the light still does not work."
+    },
+    "hash": "cf834be21d94f32d"
+   }
+  }
+ },
+ {
+  "slug": "trunk-compartment-light-inspection",
+  "title": "Trunk Compartment Light Inspection",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 33,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Trunk Compartment Light Inspection",
+    "pageStart": 59,
+    "pageEnd": 60,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the trunk compartment light terminals is as indicated in Fig. 59 .",
+      "page": 59
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 59 , replace the cargo compartment light.",
+      "page": 59
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 59: Trunk Compartment Light Continuity Table",
+      "page": 60
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 60: Identifying Trunk Compartment Light Connector Terminals",
+      "page": 60
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 59",
+      "caption": "Trunk Compartment Light Continuity Table",
+      "page": 60
+     },
+     {
+      "label": "Fig. 60",
+      "caption": "Identifying Trunk Compartment Light Connector Terminals",
+      "page": 60
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench continuity check of the trunk compartment light assembly (bulb and built-in switch) to confirm the light and its switch work. Do it when the trunk light does not come on or stays on.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Trunk compartment light (remove and disconnect connector, per TRUNK COMPARTMENT LIGHT REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Ohmmeter/continuity tester"
+     ],
+     "steps": [
+      "Identify the trunk compartment light terminals A and B on the light assembly (Fig. 60).",
+      "Switch ON: verify continuity between terminals A and B through the bulb.",
+      "Switch OFF: verify no continuity between terminals A and B.",
+      "If the results are not as specified (Fig. 59), replace the trunk compartment light."
+     ],
+     "cautions": [],
+     "notes": "The switch is wired in series with the bulb. A blown bulb also gives no continuity in the ON position, so check the bulb before replacing the light assembly. The manual calls the part the 'cargo compartment light' in the replacement note; this is the same trunk compartment light."
+    },
+    "hash": "1a4e96c1ed7a09a5"
+   }
+  }
+ },
+ {
+  "slug": "ignition-key-illumination-bulb-removal-installation",
+  "title": "Ignition Key Illumination Bulb Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 34,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Ignition Key Illumination Bulb Removal/Installation",
+    "pageStart": 60,
+    "pageEnd": 61,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 60
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 60
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the column cover. (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 61
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the ignition key illumination bulb.",
+      "page": 61
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 61
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 61: Identifying Ignition Key Illumination Bulb",
+      "page": 61
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 61",
+      "caption": "Identifying Ignition Key Illumination Bulb",
+      "page": 61
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Replaces the bulb that lights the ignition key cylinder. The bulb sits in a socket on a short harness beside the key cylinder, under the steering column cover.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Column cover (see COLUMN COVER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the column cover.",
+      "Pull the ignition key illumination bulb (wedge-base type) out of its socket next to the key cylinder (Fig. 61).",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": []
+    },
+    "hash": "378038e7e9f2b6ba"
+   }
+  }
+ },
+ {
+  "slug": "door-switch-removal-installation",
+  "title": "Door Switch Removal/Installation",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 35,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Door Switch Removal/Installation",
+    "pageStart": 61,
+    "pageEnd": 62,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 61
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 61
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disassemble in the order indicated in Fig. 62 .",
+      "page": 61
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 62: Identifying Door Switch",
+      "page": 62
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 62
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 62",
+      "caption": "Identifying Door Switch",
+      "page": 62
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the door switch (door-jamb courtesy light switch) mounted in the body door opening, e.g. for replacement when the interior lamp does not respond to door opening/closing.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the screw securing the door switch to the door opening.",
+      "Pull the door switch out of the body.",
+      "Disconnect the connector from the door switch.",
+      "Install in the reverse order of removal: connect the connector, seat the switch, install the screw, then reconnect the negative battery cable and install the battery cover."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications are given for this procedure. For switch testing, see DOOR SWITCH INSPECTION, which checks continuity between the switch terminal and body ground."
+    },
+    "hash": "6dc28bde72272c45"
+   }
+  }
+ },
+ {
+  "slug": "door-switch-inspection",
+  "title": "Door Switch Inspection",
+  "group": "lighting-system",
+  "system": "electrical",
+  "order": 36,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lighting_system",
+    "sourceYears": "2006-2007",
+    "title": "Door Switch Inspection",
+    "pageStart": 62,
+    "pageEnd": 63,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the door switch. (See DOOR SWITCH REMOVAL/INSTALLATION .)",
+      "page": 62
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the continuity between door switch terminal and the body ground is as indicated in Fig. 63 .",
+      "page": 62
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 63 , replace the door switch.",
+      "page": 62
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 63: Door Switch Continuity Table",
+      "page": 63
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 64: Identifying Door Switch Connector Terminals",
+      "page": 63
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 63",
+      "caption": "Door Switch Continuity Table",
+      "page": 63
+     },
+     {
+      "label": "Fig. 64",
+      "caption": "Identifying Door Switch Connector Terminals",
+      "page": 63
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Door Switch Removal/Installation",
+      "slug": "door-switch-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Bench continuity check of the door (courtesy light) switch to determine whether it opens and closes correctly between its terminal and body ground; used when interior/courtesy lighting does not respond to door opening/closing.",
+     "removeFirst": [
+      "Door switch (see DOOR SWITCH REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Ohmmeter / multimeter (continuity check)"
+     ],
+     "steps": [
+      "Remove the door switch (single screw, disconnect connector) per DOOR SWITCH REMOVAL/INSTALLATION.",
+      "Check continuity between switch terminal A (connector pin) and body ground (the switch mounting bracket/screw hole).",
+      "Door switch pressed (plunger in): NO continuity between terminal A and body ground.",
+      "Door switch released (plunger out): continuity between terminal A and body ground.",
+      "If results are not as specified, replace the door switch.",
+      "Reinstall the switch (reverse of removal) and confirm interior light operation."
+     ],
+     "cautions": [],
+     "notes": "The switch grounds through its metal mounting bracket, so a clean ground contact at the mounting screw is required for proper operation. Switch is normally closed (closed when the door is open/plunger released)."
+    },
+    "hash": "a0a61b6c22bd4042"
+   }
+  }
+ }
+]

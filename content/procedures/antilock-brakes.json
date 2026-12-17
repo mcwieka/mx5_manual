@@ -1,0 +1,3123 @@
+[
+ {
+  "slug": "abs-location-index",
+  "title": "ABS Location Index",
+  "group": "antilock-brakes",
+  "system": "brakes",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/antilock_brakes",
+    "sourceYears": "2006-2007",
+    "title": "ABS Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of ABS Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of ABS Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index showing where the ABS components sit on the vehicle (Fig. 1): the ABS HU/CM (hydraulic unit/control module) in the engine compartment, the front ABS wheel-speed sensors at the front knuckles, and the rear ABS wheel-speed sensors at the rear knuckles. Reference only; there are no service steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 = ABS HU/CM, 2 = Front ABS wheel-speed sensor, 3 = Rear ABS wheel-speed sensor. The excerpt ends at the start of the ABS System Wiring Diagram section, which is a separate topic."
+    },
+    "hash": "cb1e6369fd2554c2"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/antilock_brakes",
+    "sourceYears": "2008-2009",
+    "title": "ABS Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of ABS Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of ABS Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index showing where the ABS components sit on the vehicle (Fig. 1): the ABS HU/CM (hydraulic unit/control module) in the engine compartment, the front ABS wheel-speed sensors at the front knuckles, and the rear ABS wheel-speed sensors at the rear knuckles. Reference only; there are no service steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 = ABS HU/CM, 2 = Front ABS wheel-speed sensor, 3 = Rear ABS wheel-speed sensor. The excerpt ends at the start of the ABS System Wiring Diagram section, which is a separate topic."
+    },
+    "hash": "cb1e6369fd2554c2"
+   }
+  }
+ },
+ {
+  "slug": "abs-system-wiring-diagram-antilock-brakes",
+  "title": "ABS System Wiring Diagram",
+  "group": "antilock-brakes",
+  "system": "brakes",
+  "order": 1,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/antilock_brakes",
+    "sourceYears": "2006-2007",
+    "title": "ABS System Wiring Diagram",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 2: ABS System Wiring Diagram",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "ABS System Wiring Diagram",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference wiring diagram (Fig. 2) for the ABS HU/CM circuit; no procedure steps. It shows: ABS 30A fuse to terminal C (solenoid valve relay), ABS 40A fuse to terminal B (pump motor relay/motor), ground at terminals A and D, IG SW via ENGINE 15A fuse to terminal J, brake switch/brake light signal to terminal N, CAN_H (Z) and CAN_L (Y) linking the instrument cluster (ABS and brake system warning lights), PCM, TCM (ATX) and DLC-2, and the four ABS wheel-speed sensors: RF (M/O), LF (F/E), RR (I/L), LR (G/H).",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Use with the ABS location index (Fig. 1: ABS HU/CM, front and rear ABS wheel-speed sensors) for circuit diagnosis. Terminal letters refer to the ABS HU/CM connector."
+    },
+    "hash": "3421f75af8c1c707"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/antilock_brakes",
+    "sourceYears": "2008-2009",
+    "title": "ABS System Wiring Diagram",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 2: ABS System Wiring Diagram",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "ABS System Wiring Diagram",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference wiring diagram (Fig. 2) for the ABS HU/CM circuit; no procedure steps. It shows: ABS 30A fuse to terminal C (solenoid valve relay), ABS 40A fuse to terminal B (pump motor relay/motor), ground at terminals A and D, IG SW via ENGINE 15A fuse to terminal J, brake switch/brake light signal to terminal N, CAN_H (Z) and CAN_L (Y) linking the instrument cluster (ABS and brake system warning lights), PCM, TCM (ATX) and DLC-2, and the four ABS wheel-speed sensors: RF (M/O), LF (F/E), RR (I/L), LR (G/H).",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Use with the ABS location index (Fig. 1: ABS HU/CM, front and rear ABS wheel-speed sensors) for circuit diagnosis. Terminal letters refer to the ABS HU/CM connector."
+    },
+    "hash": "3421f75af8c1c707"
+   }
+  }
+ },
+ {
+  "slug": "abs-system-inspection",
+  "title": "ABS System Inspection",
+  "group": "antilock-brakes",
+  "system": "brakes",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/antilock_brakes",
+    "sourceYears": "2006-2007",
+    "title": "ABS System Inspection",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ABS HYDRAULIC UNIT ON-VEHICLE INSPECTION",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Preparation",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that battery is fully charged.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the ignition switch to the ON position and verify that the ABS warning light goes out after approx.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "3s .",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch off.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Jack up the vehicle and support it evenly on safety stands.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Shift to neutral.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Release the parking brake.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Verify that all four wheels rotate.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Rotate the wheels by hand, and verify there is no brake drag.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any brake drag, perform regular brake inspection.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no brake drag, perform ABS HU/CM operation inspection.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Operation Inspection",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform \"Preparation\".",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS or equivalent to the DLC-2.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Set up an active command mode inspection according to the combination of commands below.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Locating DLC-2 Connector",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "ACTIVE COMMAND MODE INSPECTION REFERENCE TABLE",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Command name Operation Command condition PMP_MOTOR RF_OUTLET RF_INLET transmission type",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Brake pressureOFF OFF ON retention Manual Brake pressureON ON ON reduction",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "The ACTIVE COMMAND MODE INSPECTION REFERENCE TABLE above shows an example of a right front wheel inspection.",
+      "page": 4
+     },
+     {
+      "kind": "caution",
+      "text": "• To protect the ABS HU/CM, the solenoid valve and the pump motor used during active command mode stay on for only 10 s or less each time they are switched on.",
+      "page": 4
+     },
+     {
+      "kind": "note",
+      "text": "• When working with two people, one should press on the brake pedal, and the other should attempt to rotate the wheel being inspected.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Send the command while depressing the brake pedal and attempting to rotate the wheel being inspected.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Performing the inspection above determines the following:",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• The ABS HU/CM brake lines are normal.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• The ABS HU/CM hydraulic system is not significantly abnormal (including inside ABS HU/CM).",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• The ABS HU/CM internal electrical parts (solenoid, motor and other parts) are normal.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• The ABS HU/CM output system wiring harnesses (solenoid valve, relay system) are normal.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• However, the following items cannot be verified.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction of ABS HU/CM input system wiring harnesses and parts",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Extremely small leaks in the ABS HU/CM internal hydraulic system",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction with intermittent occurrence of the above items",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Locating DLC-2 Connector",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "On-vehicle functional check of the ABS hydraulic unit/control module (HU/CM). First confirm that there is no mechanical brake drag, then use M-MDS active command mode to cycle the pump motor and the inlet/outlet solenoid valves for each wheel while the brake pedal is held, to confirm that the HU/CM can hold and release pressure at that wheel.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (or equivalent scan tool) connected to DLC-2 (under dash, left of steering column)"
+     ],
+     "steps": [
+      "Preparation: make sure the battery is fully charged.",
+      "Turn the ignition ON and verify that the ABS warning light goes out after approx. 3 s, then turn the ignition OFF.",
+      "Jack up the vehicle and support it evenly on safety stands. Shift to neutral and release the parking brake.",
+      "Verify that all four wheels rotate. Spin each wheel by hand and check for brake drag. If there is drag, do a regular brake inspection. If there is no drag, continue with the HU/CM operation inspection.",
+      "Operation inspection: complete the preparation above, then connect the M-MDS to the DLC-2.",
+      "Set up active command mode for the wheel being tested. Example for the right front wheel (manual transmission):\n- Brake pressure retention: PMP_MOTOR OFF, RF_OUTLET OFF, RF_INLET ON.\n- Brake pressure reduction: PMP_MOTOR ON, RF_OUTLET ON, RF_INLET ON.\nUse the corresponding LF/RR/LR commands for the other wheels.",
+      "Hold the brake pedal down, try to rotate the wheel being inspected, and send the command. Check that the wheel responds to the retention and reduction commands.",
+      "A pass confirms:\n- The HU/CM brake lines are normal.\n- There is no significant hydraulic abnormality, including inside the HU/CM.\n- The internal electrical parts (solenoids, motor) are normal.\n- The output-side wiring (solenoid valve and relay systems) is normal."
+     ],
+     "cautions": [
+      "To protect the ABS HU/CM, the solenoid valves and pump motor stay on for only 10 s or less each time they are switched on in active command mode."
+     ],
+     "notes": "This is a two-person job: one presses the brake pedal while the other tries to turn the wheel. The test cannot verify:\n- Faults in the HU/CM input-side wiring and parts (e.g. wheel-speed sensors).\n- Extremely small internal hydraulic leaks.\n- Intermittent faults in any of these items.\nThe active command table printed in the manual covers the manual-transmission right front wheel only."
+    },
+    "hash": "7589e954ab9dbfd2"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/antilock_brakes",
+    "sourceYears": "2008-2009",
+    "title": "ABS System Inspection",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ABS HYDRAULIC UNIT ON-VEHICLE INSPECTION",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Preparation",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that battery is fully charged.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the ignition switch to the ON position and verify that the ABS warning light goes out after approx.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "3s .",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the ignition switch off.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Jack up the vehicle and support it evenly on safety stands.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Shift to neutral.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Release the parking brake.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Verify that all four wheels rotate.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Rotate the wheels by hand, and verify there is no brake drag.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any brake drag, perform regular brake inspection.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no brake drag, perform ABS HU/CM operation inspection.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Operation Inspection",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform \"Preparation\".",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS or equivalent to the DLC-2.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Set up an active command mode inspection according to the combination of commands below.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Locating DLC-2 Connector",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "ACTIVE COMMAND MODE INSPECTION REFERENCE TABLE",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Command name Operation Command condition PMP_MOTOR RF_OUTLET RF_INLET transmission type",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Brake pressureOFF OFF ON retention Manual Brake pressureON ON ON reduction",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "The ACTIVE COMMAND MODE INSPECTION REFERENCE TABLE above shows an example of a right front wheel inspection.",
+      "page": 4
+     },
+     {
+      "kind": "caution",
+      "text": "• To protect the ABS HU/CM, the solenoid valve and the pump motor used during active command mode stay on for only 10 s or less each time they are switched on.",
+      "page": 4
+     },
+     {
+      "kind": "note",
+      "text": "• When working with two people, one should press on the brake pedal, and the other should attempt to rotate the wheel being inspected.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Send the command while depressing the brake pedal and attempting to rotate the wheel being inspected.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Performing the inspection above determines the following:",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• The ABS HU/CM brake lines are normal.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• The ABS HU/CM hydraulic system is not significantly abnormal (including inside ABS HU/CM).",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• The ABS HU/CM internal electrical parts (solenoid, motor and other parts) are normal.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• The ABS HU/CM output system wiring harnesses (solenoid valve, relay system) are normal.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• However, the following items cannot be verified.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction of ABS HU/CM input system wiring harnesses and parts",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Extremely small leaks in the ABS HU/CM internal hydraulic system",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction with intermittent occurrence of the above items",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Locating DLC-2 Connector",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "On-vehicle functional check of the ABS hydraulic unit/control module (HU/CM). First confirm that there is no mechanical brake drag, then use M-MDS active command mode to cycle the pump motor and the inlet/outlet solenoid valves for each wheel while the brake pedal is held, to confirm that the HU/CM can hold and release pressure at that wheel.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (or equivalent scan tool) connected to DLC-2 (under dash, left of steering column)"
+     ],
+     "steps": [
+      "Preparation: make sure the battery is fully charged.",
+      "Turn the ignition ON and verify that the ABS warning light goes out after approx. 3 s, then turn the ignition OFF.",
+      "Jack up the vehicle and support it evenly on safety stands. Shift to neutral and release the parking brake.",
+      "Verify that all four wheels rotate. Spin each wheel by hand and check for brake drag. If there is drag, do a regular brake inspection. If there is no drag, continue with the HU/CM operation inspection.",
+      "Operation inspection: complete the preparation above, then connect the M-MDS to the DLC-2.",
+      "Set up active command mode for the wheel being tested. Example for the right front wheel (manual transmission):\n- Brake pressure retention: PMP_MOTOR OFF, RF_OUTLET OFF, RF_INLET ON.\n- Brake pressure reduction: PMP_MOTOR ON, RF_OUTLET ON, RF_INLET ON.\nUse the corresponding LF/RR/LR commands for the other wheels.",
+      "Hold the brake pedal down, try to rotate the wheel being inspected, and send the command. Check that the wheel responds to the retention and reduction commands.",
+      "A pass confirms:\n- The HU/CM brake lines are normal.\n- There is no significant hydraulic abnormality, including inside the HU/CM.\n- The internal electrical parts (solenoids, motor) are normal.\n- The output-side wiring (solenoid valve and relay systems) is normal."
+     ],
+     "cautions": [
+      "To protect the ABS HU/CM, the solenoid valves and pump motor stay on for only 10 s or less each time they are switched on in active command mode."
+     ],
+     "notes": "This is a two-person job: one presses the brake pedal while the other tries to turn the wheel. The test cannot verify:\n- Faults in the HU/CM input-side wiring and parts (e.g. wheel-speed sensors).\n- Extremely small internal hydraulic leaks.\n- Intermittent faults in any of these items.\nThe active command table printed in the manual covers the manual-transmission right front wheel only."
+    },
+    "hash": "7589e954ab9dbfd2"
+   }
+  }
+ },
+ {
+  "slug": "abs-hu-cm-removal-installation",
+  "title": "ABS Hu/Cm Removal/Installation",
+  "group": "antilock-brakes",
+  "system": "brakes",
+  "order": 3,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/antilock_brakes",
+    "sourceYears": "2006-2007",
+    "title": "ABS Hu/Cm Removal/Installation",
+    "pageStart": 4,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• When replacing the DSC HU/CM with a new one, configuration procedure must be performed before removing the DSC HU/CM. If configuration is not completed before removing the DSC HU/CM, DTC B2477 will be detected.\n• The internal parts of the ABS HU/CM could be damaged if dropped. Be careful not to drop the ABS HU/CM. Replace the ABS HU/CM if it is subjected to an impact.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform ABS configuration. (See ABS CONFIGURATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 4 .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying ABS HU/CM Steps (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "ABS HU/CM CONNECTOR REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the lock lever up in the direction of the arrow.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the connector toward the vehicle rear and remove it.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Lock Lever Position",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place an alignment mark on the brake pipe and ABS HU/CM.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Placing Alignment Mark On Brake Pipe & ABS HU/CM",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply protective tape to the connector to prevent brake fluid from entering.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the brake pipe.",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE (ABS HU/CM-BRAKE PIPE JOINT) INSTALLATION NOTE",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align with the mark made before removing the brake pipe and temporarily install the brake pipe to the ABS HU/CM.",
+      "page": 7
+     },
+     {
+      "kind": "caution",
+      "text": "• If the brake pipe is tightened to the specified torque, it may be difficult to install it to the vehicle. Therefore, only temporarily tighten the brake pipe so that it can still be moved.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Aligning Marks",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE INSTALLATION NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the marks made before removal and install the brake pipe to the ABS HU/CM and brake pipe joint referring to Fig. 7 .",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the brake pipe to the specified torque using the SST (49 0259 770B).",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "ABS HU/CM CONNECTOR INSTALLATION NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "After connecting the connector, verify that the lock lever Is completely pushed in.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Verifying Lock Lever Is Completely Pushed In",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying ABS HU/CM Steps (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Lock Lever Position",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Placing Alignment Mark On Brake Pipe & ABS HU/CM",
+      "page": 7
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Aligning Marks",
+      "page": 8
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Verifying Lock Lever Is Completely Pushed In",
+      "page": 9
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "ABS Configuration",
+      "slug": "abs-configuration"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Brake pipe flare nuts at ABS HU/CM and brake pipe joint (callout 2, tightened with SST)",
+      "nm": "12.8—21.6",
+      "kgf": "1.31—2.20 kgf·m",
+      "ftlbf": "9.5—15.9 ft·lbf",
+      "nmMin": 12.8,
+      "nmMax": 12.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Nut (callout 3)",
+      "nm": "6—10",
+      "kgf": "62—101 kgf·cm",
+      "inlbf": "54—88 in·lbf",
+      "nmMin": 6,
+      "nmMax": 6,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Brake pipe (ABS HU/CM—brake pipe joint) flare nuts (callout 5, tightened with SST)",
+      "nm": "12.8—21.6",
+      "kgf": "1.31—2.20 kgf·m",
+      "ftlbf": "9.5—15.9 ft·lbf",
+      "nmMin": 12.8,
+      "nmMax": 12.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the ABS hydraulic unit/control module (HU/CM) and its brake pipes from the engine compartment. It is needed when replacing the ABS HU/CM. ABS configuration must be performed before the old unit is removed.",
+     "removeFirst": [
+      "Perform ABS configuration with the M-MDS before removing the unit (see ABS CONFIGURATION)"
+     ],
+     "specialTools": [
+      "SST 49 0259 770B (flare nut wrench, 10 mm across flats)",
+      "M-MDS or equivalent (for ABS configuration)"
+     ],
+     "steps": [
+      "Perform ABS configuration with the M-MDS connected to DLC-2 before removing the unit.",
+      "Disconnect the ABS HU/CM connector: pull the lock lever up in the direction of the arrow, then pull the connector toward the vehicle rear.",
+      "Before removing the brake pipes, place alignment marks on each brake pipe and on the ABS HU/CM.",
+      "Apply protective tape to the HU/CM connector to keep brake fluid out.",
+      "Disconnect the brake pipes (2) at the HU/CM and at the brake pipe joint using SST 49 0259 770B.",
+      "Remove the nut (3).",
+      "Remove the ABS HU/CM together with its brake pipes (4).",
+      "Remove the brake pipes (ABS HU/CM to brake pipe joint) (5) from the HU/CM.",
+      "Remove the ABS HU/CM (6).",
+      "Install in the reverse order of removal.",
+      "Brake pipes (ABS HU/CM to brake pipe joint): align the marks and install them on the HU/CM finger-tight only, so they can still move. Do not torque them yet.",
+      "Nut (3): tighten to 6-10 N·m {62-101 kgf·cm, 54-88 in·lbf}.",
+      "Brake pipes: align the marks and connect each pipe to the correct port per Fig. 7. Ports on the HU/CM are LF, RR, LR and RF, plus master cylinder primary and secondary. Tighten all flare nuts with SST 49 0259 770B to 12.8-21.6 N·m {1.31-2.20 kgf·m, 9.5-15.9 ft·lbf}.",
+      "Connect the ABS HU/CM connector and verify that the lock lever is pushed completely in (locked)."
+     ],
+     "cautions": [
+      "When replacing the unit with a new one, perform the configuration procedure before removing the old unit; otherwise DTC B2477 will be detected. The manual's caution refers to the DSC HU/CM here.",
+      "The ABS HU/CM internal parts can be damaged if dropped. Do not drop it, and replace the unit if it has taken an impact.",
+      "Only temporarily tighten the HU/CM-to-joint brake pipes before installing the unit. If they are fully torqued first, the unit may be difficult to fit to the vehicle.",
+      "Keep brake fluid out of the HU/CM connector; tape it during pipe removal."
+     ],
+     "notes": "Alignment marks made at removal keep each pipe on its correct port; cross-check with the Fig. 7 port layout (LF, RR, LR, RF, MC primary and secondary). This section does not cover brake bleeding or post-install checks; refer to the related procedures as required."
+    },
+    "hash": "d46670b2a356701d"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/antilock_brakes",
+    "sourceYears": "2008-2009",
+    "title": "ABS Hu/Cm Removal/Installation",
+    "pageStart": 4,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• When replacing the DSC HU/CM with a new one, configuration procedure must be performed before removing the DSC HU/CM. If configuration is not completed before removing the DSC HU/CM, DTC B2477 will be detected.\n• The internal parts of the ABS HU/CM could be damaged if dropped. Be careful not to drop the ABS HU/CM. Replace the ABS HU/CM if it is subjected to an impact.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform ABS configuration. (See ABS CONFIGURATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 4 .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying ABS HU/CM Steps (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "ABS HU/CM CONNECTOR REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the lock lever up in the direction of the arrow.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the connector toward the vehicle rear and remove it.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Lock Lever Position",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place an alignment mark on the brake pipe and ABS HU/CM.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Placing Alignment Mark On Brake Pipe & ABS HU/CM",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply protective tape to the connector to prevent brake fluid from entering.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the brake pipe.",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE (ABS HU/CM-BRAKE PIPE JOINT) INSTALLATION NOTE",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align with the mark made before removing the brake pipe and temporarily install the brake pipe to the ABS HU/CM.",
+      "page": 7
+     },
+     {
+      "kind": "caution",
+      "text": "• If the brake pipe is tightened to the specified torque, it may be difficult to install it to the vehicle. Therefore, only temporarily tighten the brake pipe so that it can still be moved.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Aligning Marks",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE PIPE INSTALLATION NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the marks made before removal and install the brake pipe to the ABS HU/CM and brake pipe joint referring to Fig. 7 .",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the brake pipe to the specified torque using the SST (49 0259 770B).",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "ABS HU/CM CONNECTOR INSTALLATION NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "After connecting the connector, verify that the lock lever Is completely pushed in.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Verifying Lock Lever Is Completely Pushed In",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying ABS HU/CM Steps (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Lock Lever Position",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Placing Alignment Mark On Brake Pipe & ABS HU/CM",
+      "page": 7
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Aligning Marks",
+      "page": 8
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Verifying Lock Lever Is Completely Pushed In",
+      "page": 9
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "ABS Configuration",
+      "slug": "abs-configuration"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Brake pipe flare nuts at ABS HU/CM and brake pipe joint (callout 2, tightened with SST)",
+      "nm": "12.8—21.6",
+      "kgf": "1.31—2.20 kgf·m",
+      "ftlbf": "9.5—15.9 ft·lbf",
+      "nmMin": 12.8,
+      "nmMax": 12.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Nut (callout 3)",
+      "nm": "6—10",
+      "kgf": "62—101 kgf·cm",
+      "inlbf": "54—88 in·lbf",
+      "nmMin": 6,
+      "nmMax": 6,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     },
+     {
+      "fastener": "Brake pipe (ABS HU/CM—brake pipe joint) flare nuts (callout 5, tightened with SST)",
+      "nm": "12.8—21.6",
+      "kgf": "1.31—2.20 kgf·m",
+      "ftlbf": "9.5—15.9 ft·lbf",
+      "nmMin": 12.8,
+      "nmMax": 12.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 4"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the ABS hydraulic unit/control module (HU/CM) and its brake pipes from the engine compartment. It is needed when replacing the ABS HU/CM. ABS configuration must be performed before the old unit is removed.",
+     "removeFirst": [
+      "Perform ABS configuration with the M-MDS before removing the unit (see ABS CONFIGURATION)"
+     ],
+     "specialTools": [
+      "SST 49 0259 770B (flare nut wrench, 10 mm across flats)",
+      "M-MDS or equivalent (for ABS configuration)"
+     ],
+     "steps": [
+      "Perform ABS configuration with the M-MDS connected to DLC-2 before removing the unit.",
+      "Disconnect the ABS HU/CM connector: pull the lock lever up in the direction of the arrow, then pull the connector toward the vehicle rear.",
+      "Before removing the brake pipes, place alignment marks on each brake pipe and on the ABS HU/CM.",
+      "Apply protective tape to the HU/CM connector to keep brake fluid out.",
+      "Disconnect the brake pipes (2) at the HU/CM and at the brake pipe joint using SST 49 0259 770B.",
+      "Remove the nut (3).",
+      "Remove the ABS HU/CM together with its brake pipes (4).",
+      "Remove the brake pipes (ABS HU/CM to brake pipe joint) (5) from the HU/CM.",
+      "Remove the ABS HU/CM (6).",
+      "Install in the reverse order of removal.",
+      "Brake pipes (ABS HU/CM to brake pipe joint): align the marks and install them on the HU/CM finger-tight only, so they can still move. Do not torque them yet.",
+      "Nut (3): tighten to 6-10 N·m {62-101 kgf·cm, 54-88 in·lbf}.",
+      "Brake pipes: align the marks and connect each pipe to the correct port per Fig. 7. Ports on the HU/CM are LF, RR, LR and RF, plus master cylinder primary and secondary. Tighten all flare nuts with SST 49 0259 770B to 12.8-21.6 N·m {1.31-2.20 kgf·m, 9.5-15.9 ft·lbf}.",
+      "Connect the ABS HU/CM connector and verify that the lock lever is pushed completely in (locked)."
+     ],
+     "cautions": [
+      "When replacing the unit with a new one, perform the configuration procedure before removing the old unit; otherwise DTC B2477 will be detected. The manual's caution refers to the DSC HU/CM here.",
+      "The ABS HU/CM internal parts can be damaged if dropped. Do not drop it, and replace the unit if it has taken an impact.",
+      "Only temporarily tighten the HU/CM-to-joint brake pipes before installing the unit. If they are fully torqued first, the unit may be difficult to fit to the vehicle.",
+      "Keep brake fluid out of the HU/CM connector; tape it during pipe removal."
+     ],
+     "notes": "Alignment marks made at removal keep each pipe on its correct port; cross-check with the Fig. 7 port layout (LF, RR, LR, RF, MC primary and secondary). This section does not cover brake bleeding or post-install checks; refer to the related procedures as required."
+    },
+    "hash": "d46670b2a356701d"
+   }
+  }
+ },
+ {
+  "slug": "abs-configuration",
+  "title": "ABS Configuration",
+  "group": "antilock-brakes",
+  "system": "brakes",
+  "order": 4,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/antilock_brakes",
+    "sourceYears": "2006-2007",
+    "title": "ABS Configuration",
+    "pageStart": 9,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS or equivalent to the DLC-2.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Locating DLC-2 Connector",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the Vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select the \"Module Programming\".",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Programming\".",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Module Programming\".",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Then, select the \"Programmable Module Installation\" and \"ABS\" from the screen menu.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Perform the configuration according to the directions on the screen.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Retrieve DTCs using the M-MDS, then verify if DTCs are present.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If a DTC is present, perform the applicable DTC inspection. (See ON-BOARD DIAGNOSTIC (ABS) -- MX-5 MIATA )",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Locating DLC-2 Connector",
+      "page": 10
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Configures a new or replacement ABS HU/CM (ABS hydraulic unit/control module) to the vehicle using the M-MDS. It is done after the ABS HU/CM has been installed, followed by a DTC check.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (IDS laptop PC or PDS Pocket PC) or equivalent"
+     ],
+     "steps": [
+      "Connect the M-MDS or equivalent to the DLC-2, located under the dash to the left of the steering column (Fig. 9).",
+      "After the vehicle is identified, go to module programming from the M-MDS initial screen. On the IDS (laptop) select \"Module Programming\". On the PDS (Pocket PC) select \"Programming\", then \"Module Programming\".",
+      "Select \"Programmable Module Installation\", then \"ABS\" from the screen menu.",
+      "Perform the configuration following the on-screen directions.",
+      "Retrieve DTCs with the M-MDS and check whether any are present. If a DTC is present, perform the applicable DTC inspection (see ON-BOARD DIAGNOSTIC (ABS) -- MX-5 MIATA)."
+     ],
+     "cautions": [],
+     "notes": "Perform this configuration after replacing the ABS HU/CM."
+    },
+    "hash": "1f21ed4b79c0a0c6"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/antilock_brakes",
+    "sourceYears": "2008-2009",
+    "title": "ABS Configuration",
+    "pageStart": 9,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS or equivalent to the DLC-2.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Locating DLC-2 Connector",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the Vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select the \"Module Programming\".",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Programming\".",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Module Programming\".",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Then, select the \"Programmable Module Installation\" and \"ABS\" from the screen menu.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Perform the configuration according to the directions on the screen.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Retrieve DTCs using the M-MDS, then verify if DTCs are present.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If a DTC is present, perform the applicable DTC inspection. (See ON-BOARD DIAGNOSTIC (ABS) -- MX-5 MIATA )",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Locating DLC-2 Connector",
+      "page": 10
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Configures a new or replacement ABS HU/CM (ABS hydraulic unit/control module) to the vehicle using the M-MDS. It is done after the ABS HU/CM has been installed, followed by a DTC check.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (IDS laptop PC or PDS Pocket PC) or equivalent"
+     ],
+     "steps": [
+      "Connect the M-MDS or equivalent to the DLC-2, located under the dash to the left of the steering column (Fig. 9).",
+      "After the vehicle is identified, go to module programming from the M-MDS initial screen. On the IDS (laptop) select \"Module Programming\". On the PDS (Pocket PC) select \"Programming\", then \"Module Programming\".",
+      "Select \"Programmable Module Installation\", then \"ABS\" from the screen menu.",
+      "Perform the configuration following the on-screen directions.",
+      "Retrieve DTCs with the M-MDS and check whether any are present. If a DTC is present, perform the applicable DTC inspection (see ON-BOARD DIAGNOSTIC (ABS) -- MX-5 MIATA)."
+     ],
+     "cautions": [],
+     "notes": "Perform this configuration after replacing the ABS HU/CM."
+    },
+    "hash": "1f21ed4b79c0a0c6"
+   }
+  }
+ },
+ {
+  "slug": "abs-hu-cm-inspection",
+  "title": "ABS Hu/Cm Inspection",
+  "group": "antilock-brakes",
+  "system": "brakes",
+  "order": 5,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/antilock_brakes",
+    "sourceYears": "2006-2007",
+    "title": "ABS Hu/Cm Inspection",
+    "pageStart": 10,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the ABS HU/CM connector.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the negative battery cable.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Attach the tester lead to the ABS HU/CM harness side connector, then inspect voltage, continuity or resistance according to the standard (reference value) on STANDARD (REFERENCE VALUE)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "TABLE .",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "STANDARD (REFERENCE VALUE)",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Identifying ABS HU/CM Connector Terminals",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "STANDARD (REFERENCE VALUE) TABLE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Measured MeasuredterminalInspection Terminal Signal name Connected to Standard item(measuredItem(s) condition)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness Ground (ABSA-groundContinuity A Ground point Continuity (A- motor) pointdetected ground point)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Power supply Under anyharness B(ABS motorBattery Voltage B+ condition (B- operation) battery)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Power supplyUnder anyharness C Battery Voltage B+ (solenoid) condition (C-",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "battery)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness Ground (ABSD-groundContinuity D Ground point Continuity (D- system) pointdetected ground point)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (E-LF",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ABS E-LF ABS wheel- LF wheel-LF ABSwheel-speed Continuityspeed Espeed sensorwheel-speedContinuitysensor detectedsensor (ground)sensorconnector connector terminal B terminal B)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (F-LF F-LF ABS ABS LF wheel-LF ABSwheel-speed Continuitywheel- Fspeed sensorwheel-speedContinuitysensor detectedspeed (single)sensorconnector sensor terminal A connector terminal A)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (G-LR G-LR ABS ABS LR wheel-LR ABSwheel-speed Continuitywheel- Gspeed sensorwheel-speedContinuitysensor detectedspeed (signal)sensorconnector sensor terminal A connector terminal A)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (H-LR H-LR ABS ABS LR wheel-LR ABSwheel-speed Continuitywheel- Hspeed sensorwheel-speedContinuitysensor detectedspeed (ground)sensorconnector sensor terminal B connector terminal B)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness I-RR ABS (I-RR RR wheel-RR ABSwheel-speed ContinuityABS Ispeed sensorwheel-speedContinuitysensor detectedwheel- (signal)sensorconnector speed terminal A sensor connector terminal",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "A)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "IgnitionB+ • Wiring switch at ONharness",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "(J- Power supplyIgnition J Voltageignition (system)switch switch)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Ignition1 V or less - switch is off.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "K - - - - - -",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (L-RR L-RR ABS ABS RR wheel-RR ABSwheel-speed Continuitywheel- Lspeed sensorwheel-speedContinuitysensor detectedspeed (ground)sensorconnector sensor terminal B connector terminal B)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (M-RF M-RF ABS ABS RF wheel-RF ABSwheel-speed Continuitywheel- Mspeed sensorwheel-speedContinuitysensor detectedspeed (signal)sensorconnector sensor terminal A connector terminal A)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "N-brakeB+ switch (Brake• Wiring pedalharness depressed)(N-brake N Brake switch Brake switch Voltage Y-brake1 V or lessswitch) switch (Brake• Brake pedal notswitch depressed)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness RF wheel-RF ABS(O-RF Continuity Ospeed sensorwheel-speedContinuity ABS O-RF ABSdetected (ground)sensorwheel- wheel-speed speed sensor sensor connector terminal B connector terminal",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "B)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "P - - - - - -",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Q - - - - - -",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "R - - - - - -",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "S - - - - - -",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "T - - - - - -",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "U - - - - - -",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "V - - - - - -",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "W - - - - - -",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "X - - - - - -",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Y CAN_L DLC-2Continuity Y-DLC-2Continuity• Wiring (CAN_L)terminaldetected harness",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "CAN_L.(Y-DLC- 2 terminal CAN_L)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Z CAN_H DLC-2Continuity Z-DLC-2Continuity• Wiring (CAN_H)terminaldetected harness",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "CAN_H(Z-DLC- 2 terminal CAN_H)",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "Identifying ABS HU/CM Connector Terminals",
+      "page": 11
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical inspection of the ABS hydraulic unit/control module (HU/CM) wiring harness. With the HU/CM connector unplugged, voltage and continuity are checked at the harness-side connector terminals against the standard (reference value) table. The check covers power supplies, grounds, the four wheel-speed sensor circuits, the brake switch and the CAN lines.",
+     "removeFirst": [
+      "ABS HU/CM connector (disconnect)"
+     ],
+     "specialTools": [
+      "Multimeter/tester"
+     ],
+     "steps": [
+      "Disconnect the ABS HU/CM connector.",
+      "Connect the negative battery cable.",
+      "Probe the harness-side connector (Fig. 10) and check each terminal against the standard (reference value) table.",
+      "A (ABS motor ground) and D (ABS system ground): continuity to ground point.",
+      "B (ABS motor power supply) and C (solenoid power supply): B+ under any condition.",
+      "J (system power supply via ignition switch): B+ with ignition ON; 1 V or less with ignition OFF.",
+      "N (brake switch): B+ with brake pedal depressed; 1 V or less with pedal not depressed (table lists the released check as 'Y-brake switch'). If out of spec, inspect the wiring harness and the brake switch.",
+      "Wheel-speed sensor circuits (continuity to sensor connector): E (LF ground) to LF terminal B; F (LF signal) to LF terminal A.",
+      "G (LR signal) to LR terminal A; H (LR ground) to LR terminal B.",
+      "I (RR signal) to RR terminal A; L (RR ground) to RR terminal B.",
+      "M (RF signal) to RF terminal A; O (RF ground) to RF terminal B.",
+      "CAN: Y (CAN_L) to DLC-2 CAN_L terminal, continuity; Z (CAN_H) to DLC-2 CAN_H terminal, continuity.",
+      "Terminals K and P through X are unused (no check).",
+      "If any value is out of standard, inspect the indicated wiring harness circuit for open or short."
+     ],
+     "cautions": [],
+     "notes": "Terminal F is labeled 'single' in the table but is the LF wheel-speed sensor signal circuit. Sensor connector terminal A is signal and terminal B is ground for all four wheels."
+    },
+    "hash": "c2ea81d9e6975cf7"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/antilock_brakes",
+    "sourceYears": "2008-2009",
+    "title": "ABS Hu/Cm Inspection",
+    "pageStart": 10,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the ABS HU/CM connector.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the negative battery cable.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Attach the tester lead to the ABS HU/CM harness side connector, then inspect voltage, continuity or resistance according to the standard (reference value) on STANDARD (REFERENCE VALUE)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "TABLE .",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "STANDARD (REFERENCE VALUE)",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Identifying ABS HU/CM Connector Terminals",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "STANDARD (REFERENCE VALUE) TABLE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Measured MeasuredterminalInspection Item Terminal Signal name Connected to Standard item(measured(s) condition)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Ground (ABSContinuityharness (A- A Ground point Continuity A-ground point motor) detectedground",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "point)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Power supply• Wiring Under any B(ABS motorBattery Voltage B+ harness (B- condition operation)battery)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Power supplyUnder any C Battery Voltage B+ harness (C- (solenoid) condition battery)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring Ground (ABSContinuityharness (D- D Ground point Continuity D-ground point system) detectedground",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "point)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring E-LF ABSharness (E- LF wheel-LF ABSwheel-speedLF ABS Continuity Espeed sensorwheel-speedContinuitysensorwheel-speed detected (ground)sensorconnectorsensor terminal Bconnector terminal B)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring F-LF ABSharness (F- LF wheel-LF ABSwheel-speedLF ABS Continuity Fspeed sensorwheel-speedContinuitysensorwheel-speed detected (single)sensorconnectorsensor terminal Aconnector",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "terminal A)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring G-LR ABSharness (G- LR wheel-LR ABSwheel-speedLR ABS Continuity Gspeed sensorwheel-speedContinuitysensorwheel-speed detected (signal)sensorconnectorsensor terminal Aconnector",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "terminal A)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring H-LR ABSharness (H- LR wheel-LR ABSwheel-speedLR ABS Continuity Hspeed sensorwheel-speedContinuitysensorwheel-speed detected (ground)sensorconnectorsensor terminal Bconnector",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "terminal B)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring I-RR ABSharness (I- RR wheel-RR ABSwheel-speedRR ABS Continuity Ispeed sensorwheel-speedContinuitysensorwheel-speed detected (signal)sensorconnectorsensor terminal Aconnector",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "terminal A)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Ignition switchB+ • Wiring",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "at ONharness (J- Power supplyIgnitionignition J Voltage (system)switch switch)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Ignition switch1 V or less - is off.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "K - - - - - -",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring L-RR ABSharness (L- RR wheel-RR ABSwheel-speedRR ABS Continuity Lspeed sensorwheel-speedContinuitysensorwheel-speed detected (ground)sensorconnectorsensor terminal Bconnector",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "terminal B)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (M-",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "M-RF ABS RF ABS RF wheel-RF ABSwheel-speed Continuitywheel-speed Mspeed sensorwheel-speedContinuitysensor detectedsensor (signal)sensorconnector connector terminal A terminal A)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "N-brake switchB+ • Wiring (Brake pedalharness (N- depressed)brake N Brake switch Brake switch Voltage Y-brake switch1 V or lessswitch) (Brake pedal• Brake not depressed)switch",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring O-RF ABSharness (O- RF wheel-RF ABSwheel-speedRF ABS Continuity Ospeed sensorwheel-speedContinuitysensorwheel-speed detected (ground)sensorconnectorsensor terminal Bconnector",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "terminal B)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "P - - - - - -",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Q - - - - - -",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "R - - - - - -",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "S - - - - - -",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "T - - - - - -",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "U - - - - - -",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "V - - - - - -",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "W - - - - - -",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "X - - - - - -",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Y CAN_L DLC-2Continuity Y-DLC-2Continuity• Wiring",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "(CAN_L)terminaldetected harness (Y- CAN_L.DLC-2",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "terminal CAN_L)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Z CAN_H DLC-2Continuity Z-DLC-2Continuity• Wiring",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "(CAN_H)terminaldetected harness (Z- CAN_HDLC-2",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "terminal CAN_H)",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "Identifying ABS HU/CM Connector Terminals",
+      "page": 11
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical check of the ABS hydraulic unit/control module (HU/CM) wiring harness. With the HU/CM connector unplugged, you measure voltage and continuity at the harness-side connector against the manual's Standard (Reference Value) table to find harness, power, ground, wheel-speed sensor, brake switch or CAN faults.",
+     "removeFirst": [
+      "Disconnect the ABS HU/CM connector"
+     ],
+     "specialTools": [
+      "Multimeter/tester (voltage and continuity)"
+     ],
+     "steps": [
+      "Disconnect the ABS HU/CM connector.",
+      "Connect the negative battery cable.",
+      "Probe the HU/CM wiring-harness-side connector (terminals A–Z, Fig. 10) and compare each reading to the standard below. If a reading is out of standard, inspect the wiring listed for that terminal.",
+      "A, ground (ABS motor): continuity to ground point.",
+      "B, power supply (ABS motor): B+ under any condition.",
+      "C, power supply (solenoid): B+ under any condition.",
+      "D, ground (ABS system): continuity to ground point.",
+      "Wheel-speed sensors, continuity from the HU/CM terminal to the sensor connector: LF E→terminal B (ground), F→terminal A (signal); LR G→terminal A (signal), H→terminal B (ground); RR I→terminal A (signal), L→terminal B (ground); RF M→terminal A (signal), O→terminal B (ground).",
+      "J, power supply (system): B+ with ignition ON; 1 V or less with ignition OFF.",
+      "N, brake switch: B+ with brake pedal depressed; 1 V or less with pedal not depressed. If out of standard, check the harness and the brake switch.",
+      "Y, CAN_L: continuity to DLC-2 terminal CAN_L.",
+      "Z, CAN_H: continuity to DLC-2 terminal CAN_H.",
+      "Terminals K and P–X are unused."
+     ],
+     "cautions": [],
+     "notes": "The table has apparent typos. For the brake switch 'pedal not depressed' check it lists 'Y-brake switch', but terminal N is evidently meant. Terminal F is labelled 'single' where 'signal' is evidently meant. If a wiring-harness item fails, repair the harness between the listed points. No torque values apply to this procedure."
+    },
+    "hash": "3807dd5a98bf53b3"
+   }
+  }
+ },
+ {
+  "slug": "front-abs-wheel-speed-sensor-removal-installation",
+  "title": "Front ABS Wheel-Speed Sensor Removal/Installation",
+  "group": "antilock-brakes",
+  "system": "brakes",
+  "order": 6,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/antilock_brakes",
+    "sourceYears": "2006-2007",
+    "title": "Front ABS Wheel-Speed Sensor Removal/Installation",
+    "pageStart": 14,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the mudguard.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in the table.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying Front ABS Wheel-Speed Sensor (With Torque Specifications)",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying Front ABS Wheel-Speed Sensor (With Torque Specifications)",
+      "page": 15
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Harness bracket bolt (callout 2, upper bolt in inset)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 15,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Harness bracket bolt (callout 2, main view)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 15,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Bolt at knuckle, lower bolt in inset (callout 2, likely the sensor mounting bolt)",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "70-95 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 15,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the front ABS wheel-speed sensor and its harness, for replacement of a faulty sensor or when the sensor must come out for other work such as the clearance inspection.",
+     "removeFirst": [
+      "Mudguard"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the mudguard.",
+      "Disconnect the front ABS wheel-speed sensor connector (1) and release the harness from its clip.",
+      "Remove the bolts (2) holding the sensor and its harness brackets.",
+      "Remove the front ABS wheel-speed sensor (3) from the knuckle and route the harness out.",
+      "Install in the reverse order of removal.",
+      "Torque the harness bracket bolts to 18.6–25.5 N·m and the sensor bolt at the knuckle to 7.8–10.8 N·m.",
+      "Reconnect the connector and refit the harness clip."
+     ],
+     "cautions": [],
+     "notes": "Fig. 11 shows three bolts (2) with two different torques. The 7.8–10.8 N·m bolt is the lower one in the inset at the knuckle, which is most likely the sensor mounting bolt. The two 18.6–25.5 N·m bolts hold the harness brackets. Make sure the harness is routed and clipped as originally fitted so it cannot contact moving suspension parts. The sensor-to-rotor clearance can be checked per the Front ABS Wheel-Speed Sensor Inspection procedure."
+    },
+    "hash": "759aad817e727919"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/antilock_brakes",
+    "sourceYears": "2008-2009",
+    "title": "Front ABS Wheel-Speed Sensor Removal/Installation",
+    "pageStart": 13,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the mudguard.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in the table.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying Front ABS Wheel-Speed Sensor (With Torque Specifications)",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying Front ABS Wheel-Speed Sensor (With Torque Specifications)",
+      "page": 14
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Harness bracket bolt (callout 2, upper bolt in inset)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Harness bracket bolt (callout 2, main view)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Bolt at knuckle, lower bolt in inset (callout 2, likely the sensor mounting bolt)",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "70-95 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 14,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the front ABS wheel-speed sensor and its harness, for replacement of a faulty sensor or when the sensor must come out for other work such as the clearance inspection.",
+     "removeFirst": [
+      "Mudguard"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the mudguard.",
+      "Disconnect the front ABS wheel-speed sensor connector (1) and release the harness from its clip.",
+      "Remove the bolts (2) holding the sensor and its harness brackets.",
+      "Remove the front ABS wheel-speed sensor (3) from the knuckle and route the harness out.",
+      "Install in the reverse order of removal.",
+      "Torque the harness bracket bolts to 18.6–25.5 N·m and the sensor bolt at the knuckle to 7.8–10.8 N·m.",
+      "Reconnect the connector and refit the harness clip."
+     ],
+     "cautions": [],
+     "notes": "Fig. 11 shows three bolts (2) with two different torques. The 7.8–10.8 N·m bolt is the lower one in the inset at the knuckle, which is most likely the sensor mounting bolt. The two 18.6–25.5 N·m bolts hold the harness brackets. Make sure the harness is routed and clipped as originally fitted so it cannot contact moving suspension parts. The sensor-to-rotor clearance can be checked per the Front ABS Wheel-Speed Sensor Inspection procedure."
+    },
+    "hash": "759aad817e727919"
+   }
+  }
+ },
+ {
+  "slug": "front-abs-wheel-speed-sensor-inspection",
+  "title": "Front ABS Wheel-Speed Sensor Inspection",
+  "group": "antilock-brakes",
+  "system": "brakes",
+  "order": 7,
+  "status": "differs",
+  "diffKind": "text",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/antilock_brakes",
+    "sourceYears": "2006-2007",
+    "title": "Front ABS Wheel-Speed Sensor Inspection",
+    "pageStart": 15,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "INSTALLATION VISUAL INSPECTION",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following items:",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Excessive play of the ABS wheel-speed sensor",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Deformation of the ABS wheel-speed sensor",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "CLEARANCE INSPECTION",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front ABS wheel-speed sensor.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the distance between the front ABS wheel-speed sensor installation surface and the ABS sensor rotor. This is dimension A.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Measure the distance between the front ABS wheel-speed sensor installation surface and the tip of ABS wheel-speed sensor. This is dimension B.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Calculate the clearance between the front ABS wheel-speed sensor and the ABS sensor rotor using the following formula:",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Clearance (mm {in}) = A - B",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the clearance between the ABS sensor rotor and the front ABS wheel-speed sensor is as indicated below.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace it.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Clearance",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "3-1.0 mm {0.012-0.057 in}",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Measuring Distance Between Front ABS Wheel-Speed Sensor Installation Surface & ABS",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Wheel-Speed Sensor Tip",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "SENSOR OUTPUT VALUE INSPECTION",
+      "page": 16
+     },
+     {
+      "kind": "caution",
+      "text": "• Resistance inspection using other testers may cause damage to the",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "ABS wheel-speed sensor internal circuit. Be sure to use the M-MDS or equivalent to inspect the ABS wheel-speed sensor.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch off.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS or equivalent to the DLC-2.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Locating DLC-2 Connector",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select the following PIDs using the M-MDS or equivalent:",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• LF_WSPD",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "(LF wheel-speed sensor)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• RF_WSPD",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "(RF wheel-speed sensor)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Start the engine and drive the vehicle.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the display of the M-MDS or equivalent shows the same value as the speedometer.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the front ABS wheel-speed sensor.",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Measuring Distance Between Front ABS Wheel-Speed Sensor Installation Surface & ABS",
+      "page": 16
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Locating DLC-2 Connector",
+      "page": 17
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the front ABS wheel-speed sensors in three ways: a visual check of the installed sensor, a measurement of the air gap between the sensor tip and the ABS sensor rotor, and a live wheel-speed check on a drive using the M-MDS. Use it when diagnosing front wheel-speed sensor faults or ABS warnings.",
+     "removeFirst": [
+      "Front ABS wheel-speed sensor (clearance inspection only)"
+     ],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) or equivalent scan tool, connected at DLC-2",
+      "Depth gauge or vernier caliper for measuring dimensions A and B"
+     ],
+     "steps": [
+      "Installation visual check: inspect the installed sensor for excessive play and for deformation. Replace any faulty part.",
+      "Clearance check: remove the front ABS wheel-speed sensor.",
+      "Measure dimension A, from the sensor installation surface to the ABS sensor rotor.",
+      "Measure dimension B, from the sensor installation surface to the tip of the sensor.",
+      "Calculate clearance = A - B. Specification is 0.3-1.0 mm {0.012-0.057 in}. If it is out of spec, replace the faulty part.",
+      "Output check: turn the ignition switch off and connect the M-MDS or equivalent to DLC-2 (under the dash, left of the steering column).",
+      "Select PIDs LF_WSPD (LF wheel-speed sensor) and RF_WSPD (RF wheel-speed sensor).",
+      "Start the engine and drive the vehicle. Confirm the M-MDS reading matches the speedometer. If it does not, replace the front ABS wheel-speed sensor."
+     ],
+     "cautions": [
+      "Do not check sensor resistance with other testers. This can damage the ABS wheel-speed sensor's internal circuit. Use only the M-MDS or equivalent to inspect the sensor."
+     ],
+     "notes": "The printed inch conversion for the clearance (0.057 in) does not match 1.0 mm (about 0.039 in); go by the mm value. This section gives no tightening torques. When reinstalling the sensor after the clearance check, use the torques from the front ABS wheel-speed sensor removal/installation procedure (Fig. 11)."
+    },
+    "hash": "fbe49032b85eb3a8"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/antilock_brakes",
+    "sourceYears": "2008-2009",
+    "title": "Front ABS Wheel-Speed Sensor Inspection",
+    "pageStart": 14,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "INSTALLATION VISUAL INSPECTION",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following items:",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Excessive play of the ABS wheel-speed sensor",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Deformation of the ABS wheel-speed sensor",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "CLEARANCE INSPECTION",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front ABS wheel-speed sensor.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the distance between the front ABS wheel-speed sensor installation surface and the ABS sensor rotor. This is dimension A.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Measure the distance between the front ABS wheel-speed sensor installation surface and the tip of ABS wheel-speed sensor. This is dimension B.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Calculate the clearance between the front ABS wheel-speed sensor and the ABS sensor rotor using the following formula:",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Clearance (mm {in}) = A - B",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the clearance between the ABS sensor rotor and the front ABS wheel-speed sensor is as indicated below.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace it.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Clearance",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "3-1.0 mm {0.012-0.057 in}",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Measuring Distance Between Front ABS Wheel-Speed Sensor Installation Surface & ABS",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Wheel-Speed Sensor Tip",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "SENSOR OUTPUT VALUE INSPECTION",
+      "page": 16
+     },
+     {
+      "kind": "caution",
+      "text": "• Resistance inspection using other testers may cause damage to the ABS wheel-speed sensor internal circuit. Be sure to use the M-MDS or equivalent to inspect the ABS wheel-speed sensor.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch off.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS or equivalent to the DLC-2.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Locating DLC-2 Connector",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select the following PIDs using the M-MDS or equivalent:",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• LF_WSPD",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "(LF wheel-speed sensor)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• RF_WSPD",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "(RF wheel-speed sensor)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Start the engine and drive the vehicle.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the front ABS wheel-speed sensor.",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Measuring Distance Between Front ABS Wheel-Speed Sensor Installation Surface & ABS",
+      "page": 15
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Locating DLC-2 Connector",
+      "page": 16
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the front ABS wheel-speed sensors in three ways: a visual check of the installed sensor, a measurement of the sensor-to-sensor-rotor air gap, and a live-data output check with the M-MDS while driving. Use it when diagnosing ABS/DSC wheel-speed DTCs or after sensor or hub work.",
+     "removeFirst": [
+      "Front ABS wheel-speed sensor (clearance inspection only; see Front ABS Wheel-Speed Sensor Removal/Installation)"
+     ],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) or equivalent scan tool, connected at the DLC-2",
+      "Depth gauge or calipers to measure dimensions A and B"
+     ],
+     "steps": [
+      "Installation visual inspection: with the sensor installed, check it for excessive play and for deformation. Replace any faulty part.",
+      "Clearance inspection: remove the front ABS wheel-speed sensor.",
+      "Measure from the sensor installation surface on the knuckle to the ABS sensor rotor. This is dimension A.",
+      "Measure from the sensor's installation surface to the sensor tip. This is dimension B.",
+      "Calculate clearance = A - B. Spec is 0.3-1.0 mm {0.012-0.057 in}. If it is out of spec, replace the faulty part (sensor or rotor).",
+      "Sensor output inspection: turn the ignition switch off and connect the M-MDS or equivalent to the DLC-2 under the left side of the dash.",
+      "Select PIDs LF_WSPD (LF wheel-speed sensor) and RF_WSPD (RF wheel-speed sensor).",
+      "Start the engine and drive the vehicle. Verify that each PID reads the same as the speedometer. If a reading is wrong, replace that front ABS wheel-speed sensor."
+     ],
+     "cautions": [
+      "Do not check the wheel-speed sensor's resistance with an ohmmeter or other tester. This can damage the sensor's internal circuit. Check the sensor only with the M-MDS or equivalent."
+     ],
+     "notes": "Clearance spec is printed as 0.3-1.0 mm {0.012-0.057 in}. The inch figure does not match 1.0 mm (about 0.039 in), so work to the mm value. After the clearance check, reinstall the sensor per the removal/installation procedure. This inspection section has no torque values of its own."
+    },
+    "hash": "df7d30c4b932fde0"
+   }
+  }
+ },
+ {
+  "slug": "rear-abs-wheel-speed-sensor-removal-installation",
+  "title": "Rear ABS Wheel-Speed Sensor Removal/Installation",
+  "group": "antilock-brakes",
+  "system": "brakes",
+  "order": 8,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/antilock_brakes",
+    "sourceYears": "2006-2007",
+    "title": "Rear ABS Wheel-Speed Sensor Removal/Installation",
+    "pageStart": 18,
+    "pageEnd": 18,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the trunk end trim. (See TRUNK END TRIM REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the partition board. (See PARTITION BOARD REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the trunk side trim. (See TRUNK SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the fuel-filler pipe protector. (See FUEL TANK REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 14 .",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Identifying Rear ABS Wheel-Speed Sensor (With Torque Specifications)",
+      "page": 18
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Identifying Rear ABS Wheel-Speed Sensor (With Torque Specifications)",
+      "page": 18
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Trunk End Trim Removal/Installation",
+      "slug": "trunk-end-trim-removal-installation"
+     },
+     {
+      "text": "Partition Board Removal/Installation",
+      "slug": "partition-board-removal-installation"
+     },
+     {
+      "text": "Trunk Side Trim Removal/Installation",
+      "slug": "trunk-side-trim-removal-installation"
+     },
+     {
+      "text": "Fuel Tank Removal/Installation [LF]",
+      "slug": "fuel-tank-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Bolt (callout 2), upper position: harness bracket bolt above the sensor",
+      "nm": "18.6—25.5",
+      "kgf": "1.9—2.6 kgf-m",
+      "ftlbf": "13.8—18.8 ft-lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 14"
+     },
+     {
+      "fastener": "Bolt (callout 2), lower position: sensor mounting bolt at the knuckle",
+      "nm": "7.8—10.8",
+      "kgf": "80—110 kgf-cm",
+      "inlbf": "70—95 in-lbf",
+      "nmMin": 7.8,
+      "nmMax": 7.8,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 14"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear ABS wheel-speed sensor and its harness, from the connector inside the trunk area down to the sensor head at the rear knuckle. Done when replacing a faulty sensor or damaged sensor harness.",
+     "removeFirst": [
+      "Trunk end trim",
+      "Partition board",
+      "Trunk side trim",
+      "Fuel-filler pipe protector (see FUEL TANK REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the trunk end trim, partition board, trunk side trim and fuel-filler pipe protector.",
+      "Disconnect the rear ABS wheel-speed sensor connector (1), accessed from the trunk side.",
+      "Remove the bolts (2): the upper bolt on the harness bracket and the lower bolt holding the sensor at the knuckle.",
+      "Release the harness clips and grommet along the sensor harness routing, then remove the rear ABS wheel-speed sensor (3).",
+      "Install in the reverse order of removal. Torque the upper bolt to 18.6–25.5 N·m {1.9–2.6 kgf·m, 13.8–18.8 ft·lbf} and the lower bolt to 7.8–10.8 N·m {80–110 kgf·cm, 70–95 in·lbf}.",
+      "Route the harness as removed, with the clips and grommet fully seated and the connector fully engaged."
+     ],
+     "cautions": [],
+     "notes": "Removal order from Fig. 14: connector, then bolts, then sensor. The figure inset shows the harness clips. After installation, perform the REAR ABS WHEEL-SPEED SENSOR INSPECTION. Visually check for looseness or play of the sensor, deformation of the sensor, and deformation or damage of the sensor rotor, and replace parts as needed."
+    },
+    "hash": "bd592808bff2abce"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/antilock_brakes",
+    "sourceYears": "2008-2009",
+    "title": "Rear ABS Wheel-Speed Sensor Removal/Installation",
+    "pageStart": 17,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the trunk end trim. (See TRUNK END TRIM REMOVAL/INSTALLATION .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the partition board. (See PARTITION BOARD REMOVAL/INSTALLATION .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the trunk side trim. (See TRUNK SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the fuel-filler pipe protector. (See FUEL TANK REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 14 .",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Identifying Rear ABS Wheel-Speed Sensor (With Torque Specifications)",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Identifying Rear ABS Wheel-Speed Sensor (With Torque Specifications)",
+      "page": 17
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Trunk End Trim Removal/Installation",
+      "slug": "trunk-end-trim-removal-installation"
+     },
+     {
+      "text": "Partition Board Removal/Installation",
+      "slug": "partition-board-removal-installation"
+     },
+     {
+      "text": "Trunk Side Trim Removal/Installation",
+      "slug": "trunk-side-trim-removal-installation"
+     },
+     {
+      "text": "Fuel Tank Removal/Installation [LF]",
+      "slug": "fuel-tank-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Bolt (callout 2), upper position: harness bracket bolt above the sensor",
+      "nm": "18.6—25.5",
+      "kgf": "1.9—2.6 kgf-m",
+      "ftlbf": "13.8—18.8 ft-lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 17,
+      "figure": "Fig. 14"
+     },
+     {
+      "fastener": "Bolt (callout 2), lower position: sensor mounting bolt at the knuckle",
+      "nm": "7.8—10.8",
+      "kgf": "80—110 kgf-cm",
+      "inlbf": "70—95 in-lbf",
+      "nmMin": 7.8,
+      "nmMax": 7.8,
+      "source": "figure",
+      "page": 17,
+      "figure": "Fig. 14"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear ABS wheel-speed sensor and its harness, from the connector inside the trunk area down to the sensor head at the rear knuckle. Done when replacing a faulty sensor or damaged sensor harness.",
+     "removeFirst": [
+      "Trunk end trim",
+      "Partition board",
+      "Trunk side trim",
+      "Fuel-filler pipe protector (see FUEL TANK REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the trunk end trim, partition board, trunk side trim and fuel-filler pipe protector.",
+      "Disconnect the rear ABS wheel-speed sensor connector (1), accessed from the trunk side.",
+      "Remove the bolts (2): the upper bolt on the harness bracket and the lower bolt holding the sensor at the knuckle.",
+      "Release the harness clips and grommet along the sensor harness routing, then remove the rear ABS wheel-speed sensor (3).",
+      "Install in the reverse order of removal. Torque the upper bolt to 18.6–25.5 N·m {1.9–2.6 kgf·m, 13.8–18.8 ft·lbf} and the lower bolt to 7.8–10.8 N·m {80–110 kgf·cm, 70–95 in·lbf}.",
+      "Route the harness as removed, with the clips and grommet fully seated and the connector fully engaged."
+     ],
+     "cautions": [],
+     "notes": "Removal order from Fig. 14: connector, then bolts, then sensor. The figure inset shows the harness clips. After installation, perform the REAR ABS WHEEL-SPEED SENSOR INSPECTION. Visually check for looseness or play of the sensor, deformation of the sensor, and deformation or damage of the sensor rotor, and replace parts as needed."
+    },
+    "hash": "bd592808bff2abce"
+   }
+  }
+ },
+ {
+  "slug": "rear-abs-wheel-speed-sensor-inspection",
+  "title": "Rear ABS Wheel-Speed Sensor Inspection",
+  "group": "antilock-brakes",
+  "system": "brakes",
+  "order": 9,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/antilock_brakes",
+    "sourceYears": "2006-2007",
+    "title": "Rear ABS Wheel-Speed Sensor Inspection",
+    "pageStart": 18,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "INSTALLATION VISUAL INSPECTION",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following items:",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Excessive looseness or play of the ABS wheel-speed sensor",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Deformation of the ABS wheel-speed sensor",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Deformation or damage of the ABS sensor rotor",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "CLEARANCE INSPECTION",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the clearance between the ABS sensor rotor and the ABS wheel-speed sensor.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, check for improper installation, and replace if necessary.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Clearance",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "8-1.6 mm {0.032-0.062 in}",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Inspecting ABS Sensor-To-Rotor Clearance",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "SENSOR OUTPUT VALUE INSPECTION",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch off.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS or equivalent to the DLC-2.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Locating DLC-2 Connector",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select the following PIDs using the M-MDS or equivalent:",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• LR_WSPD",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "(LR wheel-speed sensor)",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• RR_WSPD",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "(RR wheel-speed sensor)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Start the engine and drive the vehicle.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the display of the M-MDS or equivalent shows the same value as the speedometer.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the rear ABS wheel-speed sensor.",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "Inspecting ABS Sensor-To-Rotor Clearance",
+      "page": 19
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Locating DLC-2 Connector",
+      "page": 20
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the rear ABS wheel-speed sensors: visual check of the installed sensor and sensor rotor, sensor-to-rotor clearance check, and a live-data output check with the M-MDS while driving. Use when diagnosing ABS/DSC wheel-speed faults or after sensor/hub work.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) or equivalent scan tool, connected at DLC-2",
+      "Feeler gauge (for sensor-to-rotor clearance check)"
+     ],
+     "steps": [
+      "Installation visual inspection: check for excessive looseness or play of the ABS wheel-speed sensor, deformation of the sensor, and deformation or damage of the ABS sensor rotor. Replace any faulty part.",
+      "Clearance inspection: measure the gap between the ABS sensor rotor teeth and the wheel-speed sensor tip. Spec: 0.8-1.6 mm {0.032-0.062 in}. If out of spec, check for improper installation and replace parts as necessary.",
+      "Sensor output inspection: turn the ignition switch off and connect the M-MDS or equivalent to the DLC-2, located under the driver's side of the dash.",
+      "Select PIDs LR_WSPD (LR wheel-speed sensor) and RR_WSPD (RR wheel-speed sensor).",
+      "Start the engine and drive the vehicle. Verify the M-MDS readings match the speedometer. If a reading is wrong, replace that rear ABS wheel-speed sensor."
+     ],
+     "cautions": [
+      "Connect the M-MDS with the ignition switch off.",
+      "The output check is done while driving. Have an assistant read the scan tool, or use a safe test area."
+     ],
+     "notes": "No torque values are given in this inspection section. The rear sensor bolt torques are in the preceding REAR ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION procedure."
+    },
+    "hash": "5f56b6130e80a091"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/antilock_brakes",
+    "sourceYears": "2008-2009",
+    "title": "Rear ABS Wheel-Speed Sensor Inspection",
+    "pageStart": 17,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "INSTALLATION VISUAL INSPECTION",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following items:",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Excessive looseness or play of the ABS wheel-speed sensor",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Deformation of the ABS wheel-speed sensor",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Deformation or damage of the ABS sensor rotor",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "CLEARANCE INSPECTION",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify the clearance between the ABS sensor rotor and the ABS wheel-speed sensor.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, check for improper installation, and replace if necessary.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Clearance",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "8-1.6 mm {0.032-0.062 in}",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Inspecting ABS Sensor-To-Rotor Clearance",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "SENSOR OUTPUT VALUE INSPECTION",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch off.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS or equivalent to the DLC-2.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Locating DLC-2 Connector",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select the following PIDs using the M-MDS or equivalent:",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• LR_WSPD",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "(LR wheel-speed sensor)",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• RR_WSPD",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "(RR wheel-speed sensor)",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Start the engine and drive the vehicle.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the display of the M-MDS or equivalent shows the same value as the speedometer.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the rear ABS wheel-speed sensor.",
+      "page": 19
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "Inspecting ABS Sensor-To-Rotor Clearance",
+      "page": 18
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Locating DLC-2 Connector",
+      "page": 19
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Inspection of the rear ABS wheel-speed sensors: visual check of the installed sensor and sensor rotor, sensor-to-rotor clearance check, and a live-data output check with the M-MDS while driving. Use when diagnosing ABS/DSC wheel-speed faults or after sensor/hub work.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) or equivalent scan tool, connected at DLC-2",
+      "Feeler gauge (for sensor-to-rotor clearance check)"
+     ],
+     "steps": [
+      "Installation visual inspection: check for excessive looseness or play of the ABS wheel-speed sensor, deformation of the sensor, and deformation or damage of the ABS sensor rotor. Replace any faulty part.",
+      "Clearance inspection: measure the gap between the ABS sensor rotor teeth and the wheel-speed sensor tip. Spec: 0.8-1.6 mm {0.032-0.062 in}. If out of spec, check for improper installation and replace parts as necessary.",
+      "Sensor output inspection: turn the ignition switch off and connect the M-MDS or equivalent to the DLC-2, located under the driver's side of the dash.",
+      "Select PIDs LR_WSPD (LR wheel-speed sensor) and RR_WSPD (RR wheel-speed sensor).",
+      "Start the engine and drive the vehicle. Verify the M-MDS readings match the speedometer. If a reading is wrong, replace that rear ABS wheel-speed sensor."
+     ],
+     "cautions": [
+      "Connect the M-MDS with the ignition switch off.",
+      "The output check is done while driving. Have an assistant read the scan tool, or use a safe test area."
+     ],
+     "notes": "No torque values are given in this inspection section. The rear sensor bolt torques are in the preceding REAR ABS WHEEL-SPEED SENSOR REMOVAL/INSTALLATION procedure."
+    },
+    "hash": "5f56b6130e80a091"
+   }
+  }
+ }
+]

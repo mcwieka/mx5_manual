@@ -1,0 +1,118 @@
+[
+ {
+  "slug": "driveline-axle-technical-data",
+  "title": "Driveline/Axle Technical Data",
+  "group": "driveline-axle-technical-data",
+  "system": "drivetrain",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/driveline_axle_tech_data",
+    "sourceYears": "2006-2007",
+    "title": "Driveline/Axle Technical Data",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DRIVELINE/AXLE TECHNICAL DATA",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Item Specification",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Maximum front wheel bearing play 0.05 mm {0.002 in}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Maximum rear wheel bearing play 0.05 mm {0.002 in}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Drive shaft length Left side: 778.5-788.5 {30.65-31.04} Right side: 818.5-828.5 {32.22-32.62}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Differential oil Grade: API service GL-5 Viscosity: SAE 90, SAE 80W-90, SAE 75W-90 (Not available from Mazda) Capacity (approx. quantity):",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "6-0.8 L {0.63-0.85 US qt, 0.53-0.70 Imp qt}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Backlash of pinion gear and side gear 0.1 mm {0.004 in} or less",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Differential pinion height 0.038 mm {0.0015 in} or less",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Differential drive pinion preload 1.3-1.8 N.m {14-18 kgf.cm, 12.1-15.6 in.lbf}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Backlash of drive pinion and ring gear Standard: 0.09-0.11 mm {0.0035-0.0043 in} Minimum value: 0.05 mm {0.0020 in} or more Variance: 0.07 mm {0.0028 in} or less",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Propeller shaft maximum runout 0.4 mm {0.016 in}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Propeller shaft initial torque (Reference value) 0.29-0.98 N.m",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Differential drive pinion preload",
+      "nm": "1.3-1.8",
+      "kgf": "14-18 kgf.cm",
+      "inlbf": "12.1-15.6 in.lbf",
+      "nmMin": 1.3,
+      "nmMax": 1.8,
+      "source": "text",
+      "page": 1
+     },
+     {
+      "fastener": "Propeller shaft initial torque (Reference value)",
+      "nm": "0.29-0.98",
+      "nmMin": 0.29,
+      "nmMax": 0.98,
+      "source": "text",
+      "page": 1
+     }
+    ],
+    "summary": {
+     "overview": "Specification table for the MX-5 Miata driveline and axles. It lists wheel bearing play limits, drive shaft lengths, differential oil, differential gear backlash, pinion height and preload, and propeller shaft runout and initial torque. There are no procedure steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Specifications:\n- Front and rear wheel bearing play: 0.05 mm {0.002 in} max.\n- Drive shaft length: left 778.5-788.5 {30.65-31.04}, right 818.5-828.5 {32.22-32.62}. Units are not printed but appear to be mm {in}.\n- Differential oil: API GL-5, SAE 90, 80W-90 or 75W-90 (not available from Mazda). Capacity approx. 0.6-0.8 L {0.63-0.85 US qt, 0.53-0.70 Imp qt}.\n- Pinion gear to side gear backlash: 0.1 mm {0.004 in} or less.\n- Differential pinion height: 0.038 mm {0.0015 in} or less.\n- Drive pinion preload: 1.3-1.8 N·m {14-18 kgf·cm, 12.1-15.6 in·lbf}.\n- Drive pinion to ring gear backlash: standard 0.09-0.11 mm {0.0035-0.0043 in}; minimum 0.05 mm {0.0020 in} or more; variance 0.07 mm {0.0028 in} or less.\n- Propeller shaft runout: 0.4 mm {0.016 in} max.\n- Propeller shaft initial torque (reference value): 0.29-0.98 N·m.\n\nThe pinion preload and propeller shaft initial torque are measured rotational torques, not fastener tightening torques, so the torque list is empty."
+    },
+    "hash": "3838467c1d8a4576"
+   }
+  }
+ }
+]

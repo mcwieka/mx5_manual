@@ -1,0 +1,2057 @@
+[
+ {
+  "slug": "lubrication-system-location-index",
+  "title": "Lubrication System Location Index [LF]",
+  "group": "lubrication",
+  "system": "cooling-lubrication",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lubrication",
+    "sourceYears": "2006-2007",
+    "title": "Lubrication System Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Lubrication System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Lubrication System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the LF engine lubrication system (Fig. 1). It shows where the main components sit on the engine and points to the procedure for each one. Both the with-oil-cooler and without-oil-cooler versions are shown. There are no work steps in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Components and where to find their procedures: (1) Oil pressure switch, see OIL PRESSURE INSPECTION [LF]; (2) Oil filter, see OIL FILTER REPLACEMENT [LF]; (3) Oil cooler (oil-cooler-equipped vehicles only), see OIL COOLER REMOVAL/INSTALLATION [LF]; (4) Oil pan, with oil pan drain plug and washer, see OIL PAN REMOVAL/INSTALLATION [LF]; (5) Oil strainer, see OIL PUMP REMOVAL/INSTALLATION [LF]; (6) Oil pump components (pump, sprocket, chain), see OIL PUMP REMOVAL/INSTALLATION [LF]. The figure gives no torque values."
+    },
+    "hash": "b7965517dc18566c"
+   }
+  }
+ },
+ {
+  "slug": "engine-oil-level-inspection",
+  "title": "Engine Oil Level Inspection [LF]",
+  "group": "lubrication",
+  "system": "cooling-lubrication",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lubrication",
+    "sourceYears": "2006-2007",
+    "title": "Engine Oil Level Inspection [LF]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Position the vehicle on level ground.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Warm up the engine.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Stop the engine and allow approx. 5 min. before continuing.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the dipstick and verify that the oil level is between the F and L marks on the dipstick.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If the oil level is below the L mark, add engine oil.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Mark On Dipstick",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Mark On Dipstick",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the engine oil level on the dipstick of the LF engine to confirm it sits between the L and F marks, and tells you to top up if it is low.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Park the vehicle on level ground.",
+      "Warm up the engine.",
+      "Stop the engine and wait approx. 5 min. before checking.",
+      "Pull the dipstick and verify the oil level is between the F and L marks (Fig. 2).",
+      "If the level is below the L mark, add engine oil."
+     ],
+     "cautions": [],
+     "notes": "Check only on level ground with a warm engine, after the 5-minute settling time, or the reading will be wrong. Fig. 2 shows the L (low) mark toward the dipstick tip and the F (full) mark above it."
+    },
+    "hash": "10c9529d47aaa392"
+   }
+  }
+ },
+ {
+  "slug": "engine-oil-replacement",
+  "title": "Engine Oil Replacement [LF]",
+  "group": "lubrication",
+  "system": "cooling-lubrication",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lubrication",
+    "sourceYears": "2006-2007",
+    "title": "Engine Oil Replacement [LF]",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Hot engine and engine oil can cause severe burns. Turn off the engine and wait until it and the engine oil have cooled.\n• A vehicle that is lifted but not securely supported on safety stands is dangerous. It can slip or fall, causing death or serious injury. Never work around or under a lifted vehicle if it is not securely supported on safety stands.\n• Continuous exposure to USED engine oil has caused skin cancer in laboratory mice. Protect your skin by washing with soap and water immediately after working with engine oil.",
+      "page": 2
+     },
+     {
+      "kind": "caution",
+      "text": "• In case you spill engine oil on the exhaust system, wipe it off completely. If you fail to wipe the spilled engine oil, it will produce fumes because of the heat.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Position the vehicle on level ground.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the oil filler cap.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the oil pan drain plug.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Drain the engine oil into a container.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the oil pan drain plug with a new washer.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Oil pan drain plug tightening torque",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "30-41 N.m {3.1-4.1 kgf.m, 23-30 ft.lbf}",
+      "page": 3
+     },
+     {
+      "kind": "note",
+      "text": "• The amount of residual oil in the engine can vary according to factors such as the replacement method and oil temperature. Verify the oil level after engine oil replacement.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Refill the following type and amount of the engine oil.",
+      "page": 3
+     },
+     {
+      "kind": "note",
+      "text": "• The maintenance intervals on scheduled maintenance table (See SCHEDULED MAINTENANCE ) can only be supported with the use of the following oils.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "ENGINE OIL SPECIFICATION",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Item U.S.A. and CANADA Except U.S.A. and CANADA",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Engine oil grade",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "API SL or ILSAC",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Engine oil viscosity 5W-20",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "1 Engine oil capacity (approx. quantity) (AT, 5MT)*",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Oil replacement: 3.9 L {4.1 US qt, 3.4 Imp qt}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Oil and oil filter replacement: 4.3 L {4.5 US qt, 3.8 Imp qt}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Total (dry engine): 4.6 L {4.9 US qt, 4.0 Imp qt}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "2 Engine oil capacity (approx. quanity) (AT, 5MT)*",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Oil replacement: 4.05 L {4.28 US qt, 3.56 Imp qt}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Oil and oil filter replacement: 4.45 L {4.70 US qt, 3.92 Imp qt}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Total (dry engine): 4.75 L {5.02 US qt, 4.18 Imp qt}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Engine oil capacity (approx. quanity) (6MT)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Oil replacement: 4.05 L {4.28 US qt, 3.56 Imp qt}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Oil and oil filter replacement: 4.55 L {4.81 US qt, 4.00 Imp qt}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Total (dry engine): 4.85 L {5.12 US qt, 4.27 Imp qt}",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "1 *:Applied VIN (Assumed)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC15F*7# 100001-130613",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC16F*7# 100001-130613",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC25F*7# 100001-130613",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC26F*7# 100001-130613",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "2 *:Applied VIN (Assumed)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC15F*7# 130614-",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC16F*7# 130614-",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC25F*7# 130614-",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC26F*7# 130614-",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install the oil filler cap.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Start the engine and confirm that there is no oil leakage.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• If there is oil leakage, repair or replace the applicable part.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Inspect the oil level. (See ENGINE OIL LEVEL INSPECTION [LF] .)",
+      "page": 4
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Engine Oil Level Inspection [LF]",
+      "slug": "engine-oil-level-inspection"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Oil pan drain plug (with new washer)",
+      "nm": "30-41",
+      "kgf": "3.1-4.1 kgf.m",
+      "ftlbf": "23-30 ft.lbf",
+      "nmMin": 30,
+      "nmMax": 41,
+      "source": "text",
+      "page": 3
+     }
+    ],
+    "summary": {
+     "overview": "Draining and refilling the engine oil on the LF (2.0L) engine, including drain plug torque, oil grade/viscosity, and refill capacities by VIN range and transmission.",
+     "removeFirst": [
+      "Oil filler cap"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Park the vehicle on level ground; let the engine and oil cool.",
+      "Remove the oil filler cap.",
+      "Remove the oil pan drain plug and drain the oil into a container.",
+      "Install the drain plug with a NEW washer; torque to 30-41 N·m {3.1-4.1 kgf·m, 23-30 ft·lbf}.",
+      "Refill with API SL or ILSAC (API 'for gasoline engines' certified) 5W-20 oil. Approx. capacities: AT/5MT up to VIN ...130613: oil only 3.9 L {4.1 US qt}, oil + filter 4.3 L {4.5 US qt}, dry 4.6 L {4.9 US qt}. AT/5MT from VIN ...130614: oil only 4.05 L {4.28 US qt}, oil + filter 4.45 L {4.70 US qt}, dry 4.75 L {5.02 US qt}. 6MT: oil only 4.05 L {4.28 US qt}, oil + filter 4.55 L {4.81 US qt}, dry 4.85 L {5.12 US qt}.",
+      "Install the oil filler cap.",
+      "Start the engine and check for oil leaks; repair or replace any leaking part.",
+      "Check the oil level on the dipstick (see ENGINE OIL LEVEL INSPECTION [LF])."
+     ],
+     "cautions": [
+      "Hot engine and oil can cause severe burns: shut off the engine and let it and the oil cool first.",
+      "Never work under a lifted vehicle unless it is securely supported on safety stands.",
+      "Prolonged contact with used engine oil has caused skin cancer in lab mice: wash skin with soap and water immediately after contact.",
+      "Wipe any oil spilled on the exhaust system off completely, or it will smoke from the heat."
+     ],
+     "notes": "The drain plug washer is single-use: always fit a new one. Capacities are approximate, because residual oil varies with the drain method and oil temperature, so always confirm the level on the dipstick after refilling. The scheduled maintenance intervals are only supported with API SL/ILSAC 5W-20 oil. VIN split for AT/5MT: JM1 NC15F/NC16F/NC25F/NC26F *7# 100001-130613 vs. 130614 and later."
+    },
+    "hash": "a6e25c8e22cbdd49"
+   }
+  }
+ },
+ {
+  "slug": "oil-pressure-inspection",
+  "title": "Oil Pressure Inspection [LF]",
+  "group": "lubrication",
+  "system": "cooling-lubrication",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lubrication",
+    "sourceYears": "2006-2007",
+    "title": "Oil Pressure Inspection [LF]",
+    "pageStart": 4,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Hot engine and engine oil can cause severe burns. Turn off the engine and wait until it and the engine oil have cooled.\n• A vehicle that is lifted but not securely supported on safety stands is dangerous. It can slip or fall, causing death or serious injury. Never work around or under a lifted vehicle if it is not securely supported on safety stands.\n• Continuous exposure to USED engine oil has caused skin cancer in laboratory mice. Protect your skin by washing with soap and water immediately after working with engine oil.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the oil pressure switch.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Screw the SSTs into the oil pressure switch installation hole.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Connect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Warm up the engine to normal operating temperature.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Run the engine at the specified speed, and note the gauge readings.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, inspect for the cause and repair or replace if necessary.",
+      "page": 5
+     },
+     {
+      "kind": "note",
+      "text": "• The oil pressure can vary with oil viscosity and temperature.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Screwing SST Into Oil Pressure Switch Installation Hole",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Oil pressure (reference value) [oil temperature: 100°C {212°F}]",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "2 337-591 kPa {3.44-6.03 kgf/cm, 49.0-85.8 psi} min [3,000 rpm]",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Stop the engine and wait until it is cool.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Disconnect the negative battery cable.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the SSTs.",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• Make sure that there is no sealant between 1.0-2.0 mm {0.04- 0.07 in} from the end of the oil pressure switch to prevent a possible operation malfunction.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Apply silicone sealant to the oil pressure switch threads as shown in Fig. 4 .",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Install the oil pressure switch.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "12-18 N.m {1.3-1.8 kgf.m, 9-13 ft.lbf}",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Connect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Install the battery cover.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Start the engine and confirm that there is no oil leakage.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If there is oil leakage, repair or replace the applicable part.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Applying Silicone Sealant To Oil Pressure Switch Threads",
+      "page": 6
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Screwing SST Into Oil Pressure Switch Installation Hole",
+      "page": 5
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Applying Silicone Sealant To Oil Pressure Switch Threads",
+      "page": 6
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Oil pressure switch",
+      "nm": "12-18",
+      "kgf": "1.3-1.8 kgf.m",
+      "ftlbf": "9-13 ft.lbf",
+      "nmMin": 12,
+      "nmMax": 18,
+      "source": "text",
+      "page": 6
+     }
+    ],
+    "summary": {
+     "overview": "Checks engine oil pressure on the LF (2.0L) engine by fitting a mechanical gauge (SSTs) in place of the oil pressure switch, running the engine warm at 3,000 rpm, then reinstalling the switch with sealant. Used when diagnosing low oil pressure, a lit oil warning light, or lubrication/bearing noise complaints.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Oil pressure switch"
+     ],
+     "specialTools": [
+      "SST 49 0187 280A (oil pressure gauge)",
+      "SST 49 E019 001 (gauge adapter/hose, screws into oil pressure switch hole)",
+      "Silicone sealant (for oil pressure switch threads)"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the oil pressure switch.",
+      "Screw SST 49 E019 001 into the oil pressure switch hole and connect gauge SST 49 0187 280A.",
+      "Reconnect the negative battery cable.",
+      "Warm the engine to normal operating temperature.",
+      "Run at 3,000 rpm and read the gauge. Spec (reference, oil temp 100°C {212°F}): 337-591 kPa {3.44-6.03 kgf/cm², 49.0-85.8 psi} min. If out of spec, find the cause and repair or replace parts as needed.",
+      "Stop the engine and let it cool. Disconnect the negative battery cable and remove the SSTs.",
+      "Apply silicone sealant to the oil pressure switch threads. Keep the first 1.0-2.0 mm {0.04-0.07 in} from the switch tip free of sealant.",
+      "Install the oil pressure switch and torque to 12-18 N·m {1.3-1.8 kgf·m, 9-13 ft·lbf}.",
+      "Reconnect the negative battery cable and install the battery cover.",
+      "Start the engine and check for oil leaks. Repair or replace parts if leaking."
+     ],
+     "cautions": [
+      "Hot engine and hot oil can cause severe burns. Turn off the engine and let it and the oil cool before removing or installing the switch or SSTs.",
+      "Never work under a lifted vehicle unless it is securely supported on safety stands.",
+      "Used engine oil has caused skin cancer in laboratory mice. Wash skin with soap and water right after contact.",
+      "Keep sealant off the 1.0-2.0 mm at the tip of the oil pressure switch, or the switch may malfunction."
+     ],
+     "notes": "Oil pressure varies with oil viscosity and temperature, so take the reading with the oil fully warm (spec is referenced to 100°C oil). The pressure value is a reference minimum at 3,000 rpm."
+    },
+    "hash": "7b6eca82a23775be"
+   }
+  }
+ },
+ {
+  "slug": "oil-filter-replacement",
+  "title": "Oil Filter Replacement [LF]",
+  "group": "lubrication",
+  "system": "cooling-lubrication",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lubrication",
+    "sourceYears": "2006-2007",
+    "title": "Oil Filter Replacement [LF]",
+    "pageStart": 7,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Hot engine and engine oil can cause severe burns. Turn off the engine and wait until it and the engine oil have cooled.\n• A vehicle that is lifted but not securely supported on safety stands is dangerous. It can slip or fall, causing death or serious injury. Never work around or under a lifted vehicle if it is not securely supported on safety stands.\n• Continuous exposure to USED engine oil has caused skin cancer in laboratory mice. Protect your skin by washing with soap and water immediately after working with engine oil.",
+      "page": 7
+     },
+     {
+      "kind": "caution",
+      "text": "• In case you spill engine oil on the exhaust system, wipe it off completely. If you fail to wipe the spilled engine oil, it will produce fumes because of the heat.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the oil filter using a commercially available, cup-type oil filter wrench (76 mm {3.0 in} diameter, 15 sided).",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Use a clean rag to wipe off the mounting surface.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Apply clean engine oil to the gasket of a new oil filter.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten the oil filter using a cup-type oil filter wrench and according to the instruction on the package or side of the oil filter.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque (reference value)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "15-20 N.m {1.6-2.0 kgf.m, 11-14 ft.lbf}",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Removing Oil Filter",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Start the engine and confirm that there is no oil leakage.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If there is oil leakage, repair or replace the applicable part.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Inspect the oil level. (See ENGINE OIL LEVEL INSPECTION [LF] .)",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Removing Oil Filter",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Engine Oil Level Inspection [LF]",
+      "slug": "engine-oil-level-inspection"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Oil filter (reference value; follow filter package/side instructions)",
+      "nm": "15-20",
+      "kgf": "1.6-2.0 kgf.m",
+      "ftlbf": "11-14 ft.lbf",
+      "nmMin": 15,
+      "nmMax": 20,
+      "source": "text",
+      "page": 7
+     }
+    ],
+    "summary": {
+     "overview": "Replacement of the engine oil filter on the LF (2.0L) engine, done at oil service intervals or whenever the filter must be renewed. Covers removal with a cup-type wrench, installing and torquing a new filter, then checking for leaks and verifying oil level.",
+     "removeFirst": [],
+     "specialTools": [
+      "Commercially available cup-type oil filter wrench, 76 mm {3.0 in} diameter, 15 sided"
+     ],
+     "steps": [
+      "Make sure the engine and oil have cooled. If the vehicle is lifted, support it securely on safety stands.",
+      "Remove the oil filter using the cup-type oil filter wrench (76 mm, 15 sided).",
+      "Wipe the filter mounting surface clean with a clean rag.",
+      "Apply clean engine oil to the gasket of the new oil filter.",
+      "Install the new filter. Tighten it with the cup-type wrench according to the instructions on the filter package or filter side. Reference torque is 15-20 N·m {1.6-2.0 kgf·m, 11-14 ft·lbf}.",
+      "Start the engine and confirm there is no oil leakage. If it leaks, repair or replace the applicable part.",
+      "Inspect the oil level (see ENGINE OIL LEVEL INSPECTION [LF])."
+     ],
+     "cautions": [
+      "Hot engine and engine oil can cause severe burns. Turn off the engine and let it and the oil cool before starting.",
+      "Never work around or under a lifted vehicle unless it is securely supported on safety stands. It can slip or fall, causing death or serious injury.",
+      "Used engine oil has caused skin cancer in lab mice. Wash skin with soap and water immediately after contact.",
+      "Wipe any oil spilled on the exhaust system off completely, or it will produce fumes when hot."
+     ],
+     "notes": "The filter is accessed from underneath the vehicle (Fig. 5). The 15-20 N·m value is a reference only. The filter manufacturer's tightening instructions on the package or filter body take precedence. Always use a new filter with an oiled gasket."
+    },
+    "hash": "2f8df588bdc2593e"
+   }
+  }
+ },
+ {
+  "slug": "oil-pan-removal-installation",
+  "title": "Oil Pan Removal/Installation [LF]",
+  "group": "lubrication",
+  "system": "cooling-lubrication",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lubrication",
+    "sourceYears": "2006-2007",
+    "title": "Oil Pan Removal/Installation [LF]",
+    "pageStart": 8,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Hot engine and engine oil can cause severe burns. Turn off the engine and wait until it and the engine oil have cooled.\n• A vehicle that is lifted but not securely supported on safety stands is dangerous. It can slip or fall, causing death or serious injury. Never work around or under a lifted vehicle if it is not securely supported on safety stands.\n• Continuous exposure to USED engine oil has caused skin cancer in laboratory mice. Protect your skin by washing with soap and water immediately after working with engine oil.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Drain the engine oil. (See ENGINE OIL REPLACEMENT [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Loosen the water pump pulley bolt and remove the drive belt. (See DRIVE BELT REPLACEMENT",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "[LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the front suspension tower bar (joint, right side, and left side). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the P/S oil pump with the hose and pipe sill connected. Position the P/S oil pump out of the way. (See POWER STEERING OIL PUMP REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the crankshaft position (CKP) sensor. (See CRANKSHAFT POSITION (CKP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the engine front cover. (See TIMING CHAIN REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the transverse member. (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Remove the member bracket. (MT) (See TRANSMISSION REMOVAL/INSTALLATION [M15M- D] .) (See TRANSMISSION REMOVAL/INSTALLATION [P66M-D] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Remove in the order indicated in Fig. 6 .",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Install in the reverse order of removal.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Refill the specified type and amount of the engine oil. (See ENGINE OIL REPLACEMENT [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Start the engine and confirm that there is no oil leakage.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If there is oil leakage, repair or replace the applicable part.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Inspect the oil level. (See ENGINE OIL LEVEL INSPECTION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Inspect for the ignition timing and idle speed. (See ENGINE TUNE-UP [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Oil Pan Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "OIL PAN REMOVAL NOTE",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• Lift up the engine approx. 25 mm {0.98 in} to assure clearance for the oil pan removal, then remove the oil pan.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the windshield wiper arm. (See WIPER ARM AND BLADE REMOVAL/INSTALLATION .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the cowl grille. (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the side cowl grille. (See SIDE COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the engine compartment service hole cover. (See EGR VALVE REMOVAL/INSTALLATION [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the front tires.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Support the engine using the SST.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Supporting Engine Using SST",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the engine mount rubber installation nuts.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Engine Mount Rubber Installation Nuts (With Torque Specifications)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Lift up the engine approx. 25 mm {0.98 in} using the SST.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the oil pan installation bolts.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the oil pan using the separator tool.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Removing Oil Pan Using Separator Tool",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the oil pan.",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "OIL PAN INSTALLATION NOTE",
+      "page": 12
+     },
+     {
+      "kind": "caution",
+      "text": "• Apply the silicon sealant in a single, unbroken line around the whole perimeter.\n• Using bolts with the old seal adhering could cause cracks in the housing.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Completely clean and remove any oil, dirt, sealant or other foreign material that may be adhering to the housing and oil pan.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "When reusing the oil pan installation bolts, clean any old sealant from the bolts.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Identifying Old Sealant On Oil Pan Bolts",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Use a square ruler to align the oil pan and the cylinder block junction side on the engine front cover side.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Aligning Oil Pan & Cylinder Block Junction Side On Engine Front Cover Side Using",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Square Ruler",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Apply silicone sealant to the oil pan along the inside of the bolt holes as shown in Fig. 12 .",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Thickness",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "2-3.2 mm {0.087-0.126 in}",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Applying Silicone Sealant To Oil Pan",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Tighten the bolts in the order shown in Fig. 13 .",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "17-23 N.m {1.8-2.3 kgf.m, 12.6-16.9 ft.lbf}",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Identifying Tightening Sequence Of Oil Pan Bolts",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Tighten the oil pan-transmission installation bolts.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "37-52 N.m {3.8-5.3 kgf.m, 28-38 ft.lbf}",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Tightening Oil Pan-Transmission Installation Bolts",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Oil Pan Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Supporting Engine Using SST",
+      "page": 10
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Engine Mount Rubber Installation Nuts (With Torque Specifications)",
+      "page": 11
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Removing Oil Pan Using Separator Tool",
+      "page": 12
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Identifying Old Sealant On Oil Pan Bolts",
+      "page": 13
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Aligning Oil Pan & Cylinder Block Junction Side On Engine Front Cover Side Using",
+      "page": 14
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Applying Silicone Sealant To Oil Pan",
+      "page": 15
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Identifying Tightening Sequence Of Oil Pan Bolts",
+      "page": 16
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Tightening Oil Pan-Transmission Installation Bolts",
+      "page": 17
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Engine Oil Replacement [LF]",
+      "slug": "engine-oil-replacement"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Power Steering Oil Pump Removal/Installation",
+      "slug": "power-steering-oil-pump-removal-installation"
+     },
+     {
+      "text": "Crankshaft Position (CKP) Sensor Removal/Installation [LF]",
+      "slug": "crankshaft-position-ckp-sensor-removal-installation"
+     },
+     {
+      "text": "Timing Chain Removal/Installation [LF]",
+      "slug": "timing-chain-removal-installation"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Transmission Removal/Installation [M15M- D]"
+     },
+     {
+      "text": "Transmission Removal/Installation [P66M-D]"
+     },
+     {
+      "text": "Engine Oil Level Inspection [LF]",
+      "slug": "engine-oil-level-inspection"
+     },
+     {
+      "text": "Engine Tune-Up [LF]",
+      "slug": "engine-tune-up"
+     },
+     {
+      "text": "Wiper Arm and Blade Removal/Installation",
+      "slug": "wiper-arm-and-blade-removal-installation"
+     },
+     {
+      "text": "Cowl Grille Removal/Installation",
+      "slug": "cowl-grille-removal-installation"
+     },
+     {
+      "text": "Side Cowl Grille Removal/Installation",
+      "slug": "side-cowl-grille-removal-installation"
+     },
+     {
+      "text": "EGR Valve Removal/Installation [LF]",
+      "slug": "egr-valve-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Oil pan bolts (tighten in Fig. 13 sequence)",
+      "nm": "17-23",
+      "kgf": "1.8-2.3 kgf.m",
+      "ftlbf": "12.6-16.9 ft.lbf",
+      "nmMin": 17,
+      "nmMax": 23,
+      "source": "text",
+      "page": 15
+     },
+     {
+      "fastener": "Oil pan-transmission installation bolts",
+      "nm": "37-52",
+      "kgf": "3.8-5.3 kgf.m",
+      "ftlbf": "28-38 ft.lbf",
+      "nmMin": 37,
+      "nmMax": 52,
+      "source": "text",
+      "page": 16
+     },
+     {
+      "fastener": "Oil pan bolts (pan-to-block)",
+      "nm": "17-23",
+      "kgf": "1.8-2.3 kgf·m",
+      "ftlbf": "12.6-16.9 ft·lbf",
+      "nmMin": 17,
+      "nmMax": 23,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 6"
+     },
+     {
+      "fastener": "Oil pan-transmission installation bolts (three 37-52 callouts on Fig. 6)",
+      "nm": "37-52",
+      "kgf": "3.8-5.3 kgf·m",
+      "ftlbf": "28-38 ft·lbf",
+      "nmMin": 37,
+      "nmMax": 52,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 6"
+     },
+     {
+      "fastener": "Engine mount rubber installation nuts, upper (both sides)",
+      "nm": "74.5-97.0",
+      "kgf": "7.60-9.89 kgf·m",
+      "ftlbf": "55.0-71.5 ft·lbf",
+      "nmMin": 74.5,
+      "nmMax": 97,
+      "source": "figure",
+      "page": 11,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Engine mount rubber installation nuts, lower (on mount rubber studs, both sides)",
+      "nm": "74.5-105",
+      "kgf": "7.60-10.7 kgf·m",
+      "ftlbf": "55.0-77.4 ft·lbf",
+      "nmMin": 74.5,
+      "nmMax": 105,
+      "source": "figure",
+      "page": 11,
+      "figure": "Fig. 8"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the oil pan on the LF 2.0L engine, e.g. to reseal a leaking pan or to access the oil pump and lower engine. Because of the front-end layout, the engine front cover must come off and the engine must be supported on the SST and raised about 25 mm to clear the pan.",
+     "removeFirst": [
+      "Battery and battery tray",
+      "Air cleaner",
+      "Engine oil (drain)",
+      "Drive belt (loosen water pump pulley bolt first)",
+      "Front suspension tower bar (joint, right side, left side)",
+      "Plug hole plate",
+      "Ignition coils",
+      "P/S oil pump (leave hose and pipe connected; position it aside)",
+      "Crankshaft position (CKP) sensor",
+      "Engine front cover (per Timing Chain Removal/Installation)",
+      "Transverse member",
+      "Member bracket (MT)"
+     ],
+     "specialTools": [
+      "SST 49 E017 5A0 (engine support)",
+      "Separator tool (for breaking the oil pan sealant)",
+      "Square ruler (oil pan alignment)",
+      "Silicone sealant"
+     ],
+     "steps": [
+      "Removal prep: remove the windshield wiper arms, cowl grille, side cowl grilles and the engine compartment service hole cover (per EGR valve R/I). Remove the front tires.",
+      "Support the engine with SST 49 E017 5A0.",
+      "Remove the engine mount rubber installation nuts (Fig. 8).",
+      "Using the SST, lift the engine approx. 25 mm {0.98 in} to get clearance for the oil pan.",
+      "Remove the oil pan installation bolts, including the oil pan-transmission bolts.",
+      "Break the sealant with the separator tool by tapping it in with a mallet, then remove the oil pan.",
+      "Installation is the reverse of removal, with the following notes.",
+      "Completely clean all oil, dirt, old sealant and foreign material from the housing and oil pan mating surfaces.",
+      "If reusing the oil pan bolts, clean all old sealant off the threads.",
+      "Fit the pan, using a square ruler to align the oil pan flush with the cylinder block junction on the engine front cover side.",
+      "Apply silicone sealant to the oil pan along the inside of the bolt holes, 2.2-3.2 mm {0.087-0.126 in} bead, as one continuous unbroken line around the whole perimeter (Fig. 12).",
+      "Tighten the oil pan bolts in sequence 1-13 per Fig. 13 to 17-23 N·m {1.8-2.3 kgf·m, 12.6-16.9 ft·lbf}. The sequence starts at the center of the pan and works outward, alternating sides.",
+      "Tighten the oil pan-transmission installation bolts to 37-52 N·m {3.8-5.3 kgf·m, 28-38 ft·lbf}.",
+      "Lower the engine and install the engine mount rubber nuts: upper nuts 74.5-97.0 N·m, lower nuts 74.5-105 N·m. Remove the SST.",
+      "Reinstall the remaining components in reverse order of removal.",
+      "Refill engine oil with the specified type and amount (see Engine Oil Replacement).",
+      "Start the engine and check for oil leaks; repair or replace parts as needed.",
+      "Inspect the oil level.",
+      "Inspect ignition timing and idle speed (Engine Tune-Up)."
+     ],
+     "cautions": [
+      "Hot engine and oil cause severe burns. Let the engine and oil cool before starting.",
+      "Never work under a lifted vehicle unless it is securely supported on safety stands.",
+      "Used engine oil is a skin cancer hazard. Wash skin with soap and water immediately after contact.",
+      "Apply the silicone sealant in a single, unbroken bead around the whole perimeter.",
+      "Old sealant left on reused bolts can bottom out in the holes and crack the housing. Clean the bolts thoroughly."
+     ],
+     "notes": "The engine front cover must be removed (Timing Chain R/I procedure), so the related timing chain and front cover installation notes apply on reassembly. The member bracket is removed on MT vehicles only. Lift the engine only about 25 mm on the SST."
+    },
+    "hash": "881cfbc3977010f8"
+   }
+  }
+ },
+ {
+  "slug": "oil-pump-removal-installation",
+  "title": "Oil Pump Removal/Installation [LF]",
+  "group": "lubrication",
+  "system": "cooling-lubrication",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lubrication",
+    "sourceYears": "2006-2007",
+    "title": "Oil Pump Removal/Installation [LF]",
+    "pageStart": 17,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Hot engine and engine oil can cause severe burns. Turn off the engine and wait until it and the engine oil have cooled.\n• A vehicle that is lifted but not securely supported on safety stands is dangerous. It can slip or fall, causing death or serious injury. Never work around or under a lifted vehicle if it is not securely supported on safety stands.\n• Continuous exposure to USED engine oil has caused skin cancer in laboratory mice. Protect your skin by washing with soap and water immediately after working with engine oil.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Drain the engine oil. (See ENGINE OIL REPLACEMENT [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Loosen the water pump pulley bolt and remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the front suspension tower bar (joint, right side, and left side). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the plug hole plate. (See PLUG HOLE PLATE REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the ignition coils. (See IGNITION COIL REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the P/S oil pump with the hose and pipe sill connected. Position the P/S oil pump out of the way. (See POWER STEERING OIL PUMP REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the crankshaft position (CKP) sensor. (See CRANKSHAFT POSITION (CKP) SENSOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the engine front cover. (See TIMING CHAIN REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the transverse member. (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Remove the member bracket. (MT) (See TRANSMISSION REMOVAL/INSTALLATION [M15M- D] .) (See TRANSMISSION REMOVAL/INSTALLATION [P66M-D] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Remove the oil pan. (See OIL PAN REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Remove in the order indicated in Fig. 15 .",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Install in the reverse order of removal.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Refill the specified type and amount of the engine oil. (See ENGINE OIL REPLACEMENT [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Start the engine and confirm that there is no oil leakage.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If there is oil leakage, repair or replace the applicable part.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Inspect the oil level. (See ENGINE OIL LEVEL INSPECTION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Inspect for the ignition timing and idle speed. (See ENGINE TUNE-UP [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Inspect the oil pressure. (See OIL PRESSURE INSPECTION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Identifying Removal Order Of Oil Pump (With Torque Specifications)",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "OIL PUMP SPROCKET REMOVAL/INSTALLATION NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Temporarily install the crankshaft pulley and crankshaft pulley lock bolt to the crankshaft, and lock the oil pump against rotation as shown in figure.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Installing SST To Oil Pump Sprocket",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove/install the oil pump sprocket, and then remove the crankshaft pulley lock bolt.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "20-30 N.m {2.1-3.0 kgf.m, 14.8-22.1 ft.lbf}",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "OIL PUMP INSTALLATION NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten the oil pump bolts in two steps in the order shown in Fig. 17 .",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Step 1: 8-12 N.m {82-122 kgf.cm, 71-105 in.lbf}",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Step 2: 17-23 N.m {1.8-2.3 kgf.m, 12.6-16.9 ft.lbf}",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Tightening Oil Pump Bolts",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "Identifying Removal Order Of Oil Pump (With Torque Specifications)",
+      "page": 18
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Installing SST To Oil Pump Sprocket",
+      "page": 19
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Tightening Oil Pump Bolts",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Engine Oil Replacement [LF]",
+      "slug": "engine-oil-replacement"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Plug Hole Plate Removal/Installation [LF]",
+      "slug": "plug-hole-plate-removal-installation"
+     },
+     {
+      "text": "Ignition Coil Removal/Installation [LF]",
+      "slug": "ignition-coil-removal-installation"
+     },
+     {
+      "text": "Power Steering Oil Pump Removal/Installation",
+      "slug": "power-steering-oil-pump-removal-installation"
+     },
+     {
+      "text": "Crankshaft Position (CKP) Sensor Removal/Installation [LF]",
+      "slug": "crankshaft-position-ckp-sensor-removal-installation"
+     },
+     {
+      "text": "Timing Chain Removal/Installation [LF]",
+      "slug": "timing-chain-removal-installation"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Transmission Removal/Installation [M15M- D]"
+     },
+     {
+      "text": "Transmission Removal/Installation [P66M-D]"
+     },
+     {
+      "text": "Oil Pan Removal/Installation [LF]",
+      "slug": "oil-pan-removal-installation"
+     },
+     {
+      "text": "Engine Oil Level Inspection [LF]",
+      "slug": "engine-oil-level-inspection"
+     },
+     {
+      "text": "Engine Tune-Up [LF]",
+      "slug": "engine-tune-up"
+     },
+     {
+      "text": "Oil Pressure Inspection [LF]",
+      "slug": "oil-pressure-inspection"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Oil pump sprocket bolt",
+      "nm": "20-30",
+      "kgf": "2.1-3.0 kgf.m",
+      "ftlbf": "14.8-22.1 ft.lbf",
+      "nmMin": 20,
+      "nmMax": 30,
+      "source": "text",
+      "page": 19
+     },
+     {
+      "fastener": "Oil pump bolts - step 1 (sequence per Fig. 17)",
+      "nm": "8-12",
+      "kgf": "82-122 kgf.cm",
+      "inlbf": "71-105 in.lbf",
+      "nmMin": 8,
+      "nmMax": 12,
+      "source": "text",
+      "page": 19
+     },
+     {
+      "fastener": "Oil pump bolts - step 2 (sequence per Fig. 17)",
+      "nm": "17-23",
+      "kgf": "1.8-2.3 kgf.m",
+      "ftlbf": "12.6-16.9 ft.lbf",
+      "nmMin": 17,
+      "nmMax": 23,
+      "source": "text",
+      "page": 19
+     },
+     {
+      "fastener": "Oil strainer bolt",
+      "nm": "8.0-11.5",
+      "kgf": "82-117 kgf·cm",
+      "inlbf": "71-101 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Oil pump chain guide bolts",
+      "nm": "8.0-11.5",
+      "kgf": "82-117 kgf·cm",
+      "inlbf": "71-101 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Oil pump chain tensioner bolts",
+      "nm": "8.0-11.5",
+      "kgf": "82-117 kgf·cm",
+      "inlbf": "71-101 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Oil pump sprocket bolt",
+      "nm": "20-30",
+      "kgf": "2.1-3.0 kgf·m",
+      "ftlbf": "14.8-22.1 ft·lbf",
+      "nmMin": 20,
+      "nmMax": 30,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Oil pump bolts (A) - step 1",
+      "nm": "8-12",
+      "kgf": "82-122 kgf·cm",
+      "inlbf": "71-105 in·lbf",
+      "nmMin": 8,
+      "nmMax": 12,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Oil pump bolts (A) - step 2",
+      "nm": "17-23",
+      "kgf": "1.8-2.3 kgf·m",
+      "ftlbf": "12.6-16.9 ft·lbf",
+      "nmMin": 17,
+      "nmMax": 23,
+      "source": "figure",
+      "page": 18,
+      "figure": "Fig. 15"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the chain-driven oil pump on the LF 2.0L engine, along with its strainer, chain guide, chain tensioner, chain and sprocket. Needed for oil pump replacement or low-oil-pressure repair. Access requires removing the engine front cover (timing chain cover) and the oil pan.",
+     "removeFirst": [
+      "Battery and battery tray",
+      "Air cleaner",
+      "Drain engine oil",
+      "Drive belt (loosen water pump pulley bolt first)",
+      "Front suspension tower bar (joint, right side, left side)",
+      "Plug hole plate",
+      "Ignition coils",
+      "P/S oil pump, with hose and pipe still connected, positioned out of the way",
+      "Crankshaft position (CKP) sensor",
+      "Engine front cover (see Timing Chain Removal/Installation)",
+      "Transverse member",
+      "Member bracket (MT)",
+      "Oil pan"
+     ],
+     "specialTools": [
+      "SST marked at the oil pump sprocket in Fig. 15 (part number not given in this excerpt)",
+      "Crankshaft pulley and crankshaft pulley lock bolt, temporarily installed to hold the crankshaft"
+     ],
+     "steps": [
+      "Do all the prep removals listed above, ending with the oil pan.",
+      "Remove the oil strainer and its O-ring.",
+      "Remove the oil pump chain guide.",
+      "Remove the oil pump chain tensioner.",
+      "Remove the oil pump chain.",
+      "Remove the oil pump sprocket. First temporarily fit the crankshaft pulley and crankshaft pulley lock bolt to the crankshaft. Hold the pulley with a wrench and loosen the sprocket bolt (Fig. 16), then remove the crankshaft pulley lock bolt.",
+      "Remove the oil pump.",
+      "Install in the reverse order of removal.",
+      "Tighten the oil pump bolts in two steps, in the sequence 1-2-3-4 shown in Fig. 17. Step 1: 8-12 N·m {82-122 kgf·cm, 71-105 in·lbf}. Step 2: 17-23 N·m {1.8-2.3 kgf·m, 12.6-16.9 ft·lbf}.",
+      "Install the oil pump sprocket with the crankshaft held the same way as on removal. Torque the sprocket bolt to 20-30 N·m {2.1-3.0 kgf·m, 14.8-22.1 ft·lbf}, then remove the crankshaft pulley lock bolt.",
+      "Install the chain, chain tensioner and chain guide. Torque the tensioner and guide bolts to 8.0-11.5 N·m {82-117 kgf·cm, 71-101 in·lbf}.",
+      "Fit a new oil strainer O-ring coated with engine oil. Install the strainer and torque its bolts to 8.0-11.5 N·m {82-117 kgf·cm, 71-101 in·lbf}.",
+      "Reinstall the oil pan, member bracket, transverse member, front cover and the other removed components.",
+      "Refill engine oil with the specified type and amount.",
+      "Start the engine and check for oil leaks; repair or replace any leaking part.",
+      "Check the oil level.",
+      "Check ignition timing and idle speed.",
+      "Check oil pressure."
+     ],
+     "cautions": [
+      "Hot engine and engine oil can cause severe burns. Let the engine and oil cool before starting work.",
+      "Never work under a lifted vehicle unless it is securely supported on safety stands.",
+      "Prolonged contact with used engine oil is a skin cancer risk. Wash skin with soap and water immediately after contact."
+     ],
+     "notes": "The oil strainer O-ring is one-time-use (marked R in Fig. 15); replace it and coat it with engine oil. The oil pump bolts must be tightened in two stages in the Fig. 17 sequence (1, 2, 3, 4). The crankshaft pulley lock bolt is only a temporary holding device for the sprocket bolt; remove it after torquing."
+    },
+    "hash": "e0b9caf3b337a02b"
+   }
+  }
+ },
+ {
+  "slug": "oil-cooler-removal-installation",
+  "title": "Oil Cooler Removal/Installation [LF]",
+  "group": "lubrication",
+  "system": "cooling-lubrication",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/lubrication",
+    "sourceYears": "2006-2007",
+    "title": "Oil Cooler Removal/Installation [LF]",
+    "pageStart": 20,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Hot engine and engine oil can cause severe burns. Turn off the engine and wait until it and the engine oil have cooled.\n• A vehicle that is lifted but not securely supported on safety stands is dangerous. It can slip or fall, causing death or serious injury. Never work around or under a lifted vehicle if it is not securely supported on safety stands.\n• Continuous exposure to USED engine oil has caused skin cancer in laboratory mice. Protect your skin by washing with soap and water immediately after working with engine oil.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the under cover. (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the under guard. (LF engine MT models) (See TRANSMISSION REMOVAL/INSTALLATION [P66M-D] .) (See TRANSMISSION REMOVAL/INSTALLATION [M15M-D] .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the side cover. (LH)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove oil filter. (See OIL FILTER REPLACEMENT [LF].)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove in the order indicated in the table.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Use a clean rag to wipe off the mounting surface on the oil filter adapter and the oil cooler.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Install in the reverse order of the removal.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Refill the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Start the engine and confirm that there is no oil leakage.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• If there is oil leakage, repair or replace the applicable part.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Inspect the oil level. (See ENGINE COOLANT LEVEL INSPECTION [LF] .)",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Oil Cooler Components",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "OIL COOLER ITEM DESCRIPTION",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "1 Water hose",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "2 Oil pressure switch connector",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "3 Oil cooler and oil filter adapter component",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "4 Oil cooler",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "OIL COOLER REMOVAL NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Secure the oil cooler and oil filter adapter component in a vise.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Loosen the oil cooler fitting bolt.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the oil cooler.",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Oil Cooler Components",
+      "page": 22
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Transmission Removal/Installation [P66M-D]"
+     },
+     {
+      "text": "Transmission Removal/Installation [M15M-D]"
+     },
+     {
+      "text": "Oil Filter Replacement [LF]",
+      "slug": "oil-filter-replacement"
+     },
+     {
+      "text": "Engine Coolant Level Inspection [LF]",
+      "slug": "engine-coolant-level-inspection"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Oil cooler fitting bolt",
+      "nm": "34-40",
+      "kgf": "3.5-4.0 kgf·m",
+      "ftlbf": "25.1-29.4 ft·lbf",
+      "nmMin": 34,
+      "nmMax": 40,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 18"
+     },
+     {
+      "fastener": "Oil cooler and oil filter adapter assembly mounting bolts (to cylinder block)",
+      "nm": "20-30",
+      "kgf": "2.1-3.0 kgf·m",
+      "ftlbf": "14.8-22.1 ft·lbf",
+      "nmMin": 20,
+      "nmMax": 30,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 18"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the LF engine's water-cooled oil cooler. The oil cooler and oil filter adapter come off the block as one assembly, and the cooler is then separated from the adapter on the bench. Use this when replacing the oil cooler, its seals, or the adapter gasket.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Engine coolant (drain; see ENGINE COOLANT REPLACEMENT [LF])",
+      "Under cover (see TRANSVERSE MEMBER REMOVAL/INSTALLATION)",
+      "Under guard (LF engine MT models; see TRANSMISSION REMOVAL/INSTALLATION [P66M-D]/[M15M-D])",
+      "Side cover (LH)",
+      "Oil filter (see OIL FILTER REPLACEMENT [LF])"
+     ],
+     "specialTools": [
+      "Bench vise (to hold the oil cooler/oil filter adapter assembly)"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Drain the engine coolant.",
+      "Remove the under cover, the under guard (MT models) and the LH side cover.",
+      "Remove the oil filter.",
+      "Disconnect the two water hoses from the oil cooler.",
+      "Disconnect the oil pressure switch connector.",
+      "Remove the oil cooler and oil filter adapter assembly from the block (adapter bolts). Discard the adapter-to-block gasket.",
+      "On the bench, clamp the assembly in a vise, loosen the oil cooler fitting bolt and remove the oil cooler from the adapter.",
+      "Wipe the mounting surfaces on the oil filter adapter and the oil cooler with a clean rag.",
+      "Install in the reverse order of removal using a new gasket and new oil cooler seal (both marked R). Apply engine oil where the figure shows the oil symbol (oil cooler seal face).",
+      "Torque the oil cooler fitting bolt to 34-40 N·m {3.5-4.0 kgf·m, 25.1-29.4 ft·lbf}.",
+      "Torque the oil filter adapter mounting bolts to 20-30 N·m {2.1-3.0 kgf·m, 14.8-22.1 ft·lbf}.",
+      "Reconnect the oil pressure switch connector and the water hoses, then reinstall the oil filter and the covers.",
+      "Refill the engine coolant.",
+      "Start the engine and check for oil leaks. If there is a leak, repair or replace the affected part.",
+      "Inspect the engine oil level, and also check the coolant level."
+     ],
+     "cautions": [
+      "Hot engine and engine oil can cause severe burns. Turn off the engine and let it and the oil cool before starting work.",
+      "Never work under a lifted vehicle unless it is securely supported on safety stands.",
+      "Used engine oil has caused skin cancer in laboratory mice. Wash skin with soap and water right after contact."
+     ],
+     "notes": "The adapter-to-block gasket and the oil cooler seal are marked R in Fig. 18: replace them, they are one-time use. Step 13 says 'inspect the oil level' but its cross-reference points to ENGINE COOLANT LEVEL INSPECTION, so check both the oil and coolant levels. Removing the oil filter and cooler loses some oil, so top up as needed."
+    },
+    "hash": "bebe408fca49192b"
+   }
+  }
+ }
+]

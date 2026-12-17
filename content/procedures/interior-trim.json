@@ -1,0 +1,5287 @@
+[
+ {
+  "slug": "interior-trim-location-index",
+  "title": "Interior Trim Location Index",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Interior Trim Location Index",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Interior Trim Components (1 Of 3)",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Location Of Interior Trim Components (2 Of 3)",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Location Of Interior Trim Components (3 Of 3)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "DETACHABLE HARDTOP",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Location Of Detachable Hardtop Components",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Interior Trim Components (1 Of 3)",
+      "page": 1
+     },
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Location Of Interior Trim Components (2 Of 3)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Location Of Interior Trim Components (3 Of 3)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Location Of Detachable Hardtop Components",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for MX-5 (NC) interior trim components. It contains no procedure steps, only three figures (cabin front, cabin rear/rear package area, trunk) and a detachable hardtop figure that identify each trim panel. Cabin front (Fig. 1): A-pillar trim, meter hood, front header trim, dashboard, decoration panel, ventilator grille, side panel, glove compartment, side wall, console panel, console, knee bolster, lower panel, front side trim, column cover, door trim. Cabin rear (Fig. 2): scuff plate, back trim, tire house trim, quarter trim, seat back bar lower garnish, seat back bar garnish, aeroboard, rear package trim, rear side trim, side shelf. Trunk (Fig. 3): trunk end trim, partition board, trunk mat, trunk side trim. Detachable hardtop (Fig. 4): B-pillar upper trim, rear trim, headliner, shock-absorbing pad.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Use this index to identify the trim panel name, then go to that part's own removal/installation procedure. The excerpt also shows the start of the Dashboard Removal/Installation procedure, which is not part of this index."
+    },
+    "hash": "4484dadf7408d898"
+   }
+  }
+ },
+ {
+  "slug": "dashboard-removal-installation",
+  "title": "Dashboard Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Dashboard Removal/Installation",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Glove compartment (See GLOVE COMPARTMENT REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Side wall (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Console panel (See CONSOLE PANEL REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Center panel unit (See CENTER PANEL UNIT REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Lower panel (See LOWER PANEL REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Knee bolster (See KNEE BOLSTER REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Column cover (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Driver-side air bag module (See DRIVER-SIDE AIR BAG MODULE REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Steering wheel (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Combination switch (See COMBINATION SWITCH REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Steering shaft (See STEERING WHEEL AND COLUMN REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Meter hood (See METER HOOD REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Instrument cluster (See INSTRUMENT CLUSTER REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Side panel (See SIDE PANEL REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Hood release lever (See HOOD LATCH AND RELEASE LEVER REMOVAL/INSTALLATION[ADVANCED KEYLESS SYSTEM] .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Female wedge (See CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "A-pillar trim (See A-PILLAR TRIM REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Front side trim (See FRONT SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Fuse box No.1",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Fuse Box No.1",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the dashboard harness connectors.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in the figure.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Dashboard (With Torque Specifications)",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Fuse Box No.1",
+      "page": 4
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Dashboard (With Torque Specifications)",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Glove Compartment Removal/Installation",
+      "slug": "glove-compartment-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Console Panel Removal/Installation",
+      "slug": "console-panel-removal-installation"
+     },
+     {
+      "text": "Center Panel Unit Removal/Installation",
+      "slug": "center-panel-unit-removal-installation"
+     },
+     {
+      "text": "Lower Panel Removal/Installation",
+      "slug": "lower-panel-removal-installation"
+     },
+     {
+      "text": "Knee Bolster Removal/Installation",
+      "slug": "knee-bolster-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     },
+     {
+      "text": "Driver-Side Air Bag Module Removal/Installation",
+      "slug": "driver-side-air-bag-module-removal-installation"
+     },
+     {
+      "text": "Steering Wheel and Column Removal/Installation",
+      "slug": "steering-wheel-and-column-removal-installation"
+     },
+     {
+      "text": "Combination Switch Removal/Installation",
+      "slug": "combination-switch-removal-installation"
+     },
+     {
+      "text": "Meter Hood Removal/Installation",
+      "slug": "meter-hood-removal-installation"
+     },
+     {
+      "text": "Instrument Cluster Removal/Installation",
+      "slug": "instrument-cluster-removal-installation"
+     },
+     {
+      "text": "Side Panel Removal/Installation",
+      "slug": "side-panel-removal-installation"
+     },
+     {
+      "text": "Hood Latch and Release Lever Removal/Installation [Advanced Keyless System]",
+      "slug": "hood-latch-and-release-lever-removal-installation-advanced-keyless-system"
+     },
+     {
+      "text": "Convertible Top Disassembly/Assembly",
+      "slug": "convertible-top-disassembly-assembly"
+     },
+     {
+      "text": "A-Pillar Trim Removal/Installation",
+      "slug": "a-pillar-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Front Side Trim Removal/Installation",
+      "slug": "front-side-trim-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Bolt A (dashboard side mounting bolt, callout 8)",
+      "nm": "15.7-22.5",
+      "kgf": "1.61-2.29 kgf·m",
+      "ftlbf": "11.6-16.5 ft·lbf",
+      "nmMin": 15.7,
+      "nmMax": 22.5,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 6"
+     },
+     {
+      "fastener": "Bolt B (dashboard lower side mounting bolt, callout 9)",
+      "nm": "15.7-22.5",
+      "kgf": "1.61-2.29 kgf·m",
+      "ftlbf": "11.6-16.5 ft·lbf",
+      "nmMin": 15.7,
+      "nmMax": 22.5,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 6"
+     },
+     {
+      "fastener": "Bolt E (driver-side dashboard bolt, callout 12)",
+      "nm": "15.7-22.5",
+      "kgf": "1.61-2.29 kgf·m",
+      "ftlbf": "11.6-16.5 ft·lbf",
+      "nmMin": 15.7,
+      "nmMax": 22.5,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 6"
+     },
+     {
+      "fastener": "Nut (heater/A/C unit, callout 6)",
+      "nm": "6.9-9.8",
+      "kgf": "70.4-99.9 kgf·cm",
+      "inlbf": "61.1-86.7 in·lbf",
+      "nmMin": 6.9,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 6"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the complete dashboard assembly, which is mounted together with the heater/A/C unit. It is needed for heater unit or evaporator service, harness work behind the dash, or dashboard replacement. A large amount of interior trim, the steering column and the driver air bag must come out first.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect)",
+      "Console",
+      "Glove compartment",
+      "Side wall",
+      "Console panel",
+      "Center panel unit",
+      "Lower panel",
+      "Knee bolster",
+      "Column cover",
+      "Driver-side air bag module",
+      "Steering wheel",
+      "Combination switch",
+      "Steering shaft",
+      "Meter hood",
+      "Instrument cluster",
+      "Side panel",
+      "Hood release lever",
+      "Female wedge",
+      "A-pillar trim",
+      "Scuff plate",
+      "Front side trim",
+      "Fuse box No.1"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the trim and components listed in removeFirst, in that order. This includes the driver-side air bag module, steering wheel, combination switch and steering shaft.",
+      "Remove fuse box No.1, located on the driver-side lower dash left of the steering column.",
+      "Disconnect the dashboard harness connectors.",
+      "Disconnect the heater/A/C unit connectors: evaporator temperature sensor connector, short code connector, power MOS FET connector, blower motor connector, airflow mode actuator connector.",
+      "Remove the nuts (6) at the heater/A/C unit.",
+      "Remove the covers (7) over the side bolts.",
+      "Remove Bolt A (8) at each end of the dashboard.",
+      "Remove Bolt B (9) at the lower side mounts.",
+      "Remove Bolt C (10) and Bolt D (11) at the center stay.",
+      "Remove Bolt E (12) on the driver side.",
+      "Remove the dashboard (13).",
+      "Install in the reverse order of removal. Torque Bolts A, B and E to 15.7-22.5 N·m. Torque the heater unit nuts to 6.9-9.8 N·m.",
+      "Reconnect all harness connectors and the negative battery cable."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before removing the driver-side air bag module. Follow the referenced air bag module procedures for handling and storing the module."
+     ],
+     "notes": "No torque values are printed for Bolt C (10) or Bolt D (11) in the figure. Make sure all dashboard and heater/A/C unit connectors are reconnected before reinstalling the trim."
+    },
+    "hash": "da8f78015f532971"
+   }
+  }
+ },
+ {
+  "slug": "dashboard-disassembly-assembly",
+  "title": "Dashboard Disassembly/Assembly",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Dashboard Disassembly/Assembly",
+    "pageStart": 5,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the following parts:",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Decoration panel (See DECORATION PANEL REMOVAL/INSTALLATION .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Hazard warning switch (See HAZARD WARNING SWITCH REMOVAL/INSTALLATION .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Center speaker cover (See CENTER SPEAKER REMOVAL/INSTALLATION .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Center speaker (vehicles with BOSE) (See CENTER SPEAKER REMOVAL/INSTALLATION .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Passenger-side air bag module (See PASSENGER-SIDE AIR BAG MODULE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disassemble in the order indicated in Fig. 7 .",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Exploded View Of Dashboard",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 7",
+      "caption": "Exploded View Of Dashboard",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Decoration Panel Removal/Installation",
+      "slug": "decoration-panel-removal-installation"
+     },
+     {
+      "text": "Hazard Warning Switch Removal/Installation",
+      "slug": "hazard-warning-switch-removal-installation"
+     },
+     {
+      "text": "Center Speaker Removal/Installation",
+      "slug": "center-speaker-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Strips the removed dashboard assembly down to its individual parts (wiring harness, ducts, member, panels, grilles, nozzles, switch panel) and reassembles it. Use it when replacing the dashboard panel, dashboard member or any duct or component mounted on the dash.",
+     "removeFirst": [
+      "Decoration panel",
+      "Hazard warning switch",
+      "Center speaker cover",
+      "Center speaker (vehicles with BOSE)",
+      "Passenger-side air bag module"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the decoration panel, hazard warning switch, center speaker cover, center speaker (BOSE vehicles) and passenger-side air bag module, each per its own removal procedure.",
+      "Disassemble in the Fig. 7 order: (1) dashboard wiring harness, (2) pins, (3) defroster duct, (4) center duct, (5) striker, (6) dashboard member, (7) dashboard panel, (8) dashboard lower panel, (9) shower ducts, (10) lower ventilator grilles, (11) side demister nozzles, (12) switch panel.",
+      "Assemble in the reverse order of disassembly, then refit the parts removed in step 1."
+     ],
+     "cautions": [],
+     "notes": "This procedure works on the dashboard after it has been removed from the vehicle (see DASHBOARD REMOVAL/INSTALLATION, Fig. 6). The torque values printed in Fig. 6 belong to that removal/installation procedure, not to this one. Fig. 7 gives no tightening torques. When removing and refitting the passenger-side air bag module, follow the handling precautions in its own procedure."
+    },
+    "hash": "9faf9ee58fc1d6f7"
+   }
+  }
+ },
+ {
+  "slug": "column-cover-removal-installation",
+  "title": "Column Cover Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Column Cover Removal/Installation",
+    "pageStart": 7,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the tab A, then remove the upper column cover.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the screws, then remove the lower column cover.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the ignition key illumination. (See IGNITION KEY ILLUMINATION BULB REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Removing Upper & Lower Column Cover",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Removing Upper & Lower Column Cover",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Ignition Key Illumination Bulb Removal/Installation",
+      "slug": "ignition-key-illumination-bulb-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the upper and lower steering column covers (e.g., for access to column switches, ignition key illumination, or dash work).",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Release the tabs A (multiple clips around the cover edges, see Fig. 8), then remove the upper column cover.",
+      "Remove the three screws from underneath, then remove the lower column cover.",
+      "Remove the ignition key illumination from the cover (see IGNITION KEY ILLUMINATION BULB REMOVAL/INSTALLATION).",
+      "Install in the reverse order of removal: refit key illumination, lower cover with 3 screws, then snap upper cover tabs A into place."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications are given for the column cover screws. Tabs A are plastic hook clips; disengage carefully to avoid breaking them."
+    },
+    "hash": "8fc74560f2cbbd8c"
+   }
+  }
+ },
+ {
+  "slug": "glove-compartment-removal-installation",
+  "title": "Glove Compartment Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Glove Compartment Removal/Installation",
+    "pageStart": 7,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the dumper clip.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Bend the stoppers inward, then remove.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the glove compartment downward and pull the pins.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the glove compartment.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Removing Glove Compartment",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Removing Glove Compartment",
+      "page": 8
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the glove compartment from the passenger side of the dashboard, e.g. for access behind the dash or to replace the compartment.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Detach the damper clip (printed as 'dumper clip') at the right side of the glove compartment.",
+      "Bend the stoppers inward and release them.",
+      "Swing the glove compartment downward and pull it free of the hinge pins.",
+      "Remove the glove compartment.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No fasteners or torque values. The damper clip connects the compartment's damper; reconnect it on installation so the door opens slowly."
+    },
+    "hash": "110b640e7245f2b7"
+   }
+  }
+ },
+ {
+  "slug": "lower-panel-removal-installation",
+  "title": "Lower Panel Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Lower Panel Removal/Installation",
+    "pageStart": 8,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the lower panel outward and detach clips A and tab B.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the lower panel downward and remove the tabs C.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the lower panel.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing Lower Panel",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "Removing Lower Panel",
+      "page": 9
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the dash lower panel (under-dash trim panel). It is held only by clips A, tab B and tabs C, so no tools or fasteners are involved.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Pull the lower panel outward (rearward) to detach clips A and tab B at the upper edge.",
+      "Swing the lower panel downward and unhook tabs C at the lower edge.",
+      "Remove the lower panel.",
+      "Install in the reverse order of removal: engage tabs C first, swing the panel up, then seat tab B and press clips A home."
+     ],
+     "cautions": [],
+     "notes": "Fig. 10 shows clip and tab locations. Clips A are push-in retainers at the top of the panel (one on each side portion). Tab B is a hook at the upper outer edge. Tabs C are at the lower edge, two of them. No torque specifications apply."
+    },
+    "hash": "d824d1d1c9ed77a0"
+   }
+  }
+ },
+ {
+  "slug": "meter-hood-removal-installation",
+  "title": "Meter Hood Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Meter Hood Removal/Installation",
+    "pageStart": 9,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the meter hood upward and detach clips A.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the meter hood.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Detaching \"A\" Clips",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Detaching \"A\" Clips",
+      "page": 10
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes the instrument cluster meter hood (the shroud over the gauges) by unclipping it from the dashboard. Needed for access to the instrument cluster and surrounding dash parts.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Pull the meter hood straight upward to release clips A (four clips: two along the top front edge and one at each lower side end, per Fig. 11).",
+      "Remove the meter hood.",
+      "Install in the reverse order of removal: align clips A and press the hood down until all clips seat."
+     ],
+     "cautions": [],
+     "notes": "Clip-retained only; no fasteners or torque specs. Clip locations are shown on Fig. 11 (Detaching \"A\" Clips), page 2 of the excerpt."
+    },
+    "hash": "061cd67f118b8912"
+   }
+  }
+ },
+ {
+  "slug": "ventilator-grille-removal-installation",
+  "title": "Ventilator Grille Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Ventilator Grille Removal/Installation",
+    "pageStart": 10,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DRIVER'S SIDE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the decoration panel, (driver's side) (See DRIVER'S SIDE .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the screws.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the ventilator grille.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Removing Ventilator Grille",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "PASSENGER'S SIDE",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the side wall. (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the center panel unit. (See CENTER PANEL UNIT REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the glove compartment. (See GLOVE COMPARTMENT REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the decoration panel, (passenger's side) (See PASSENGER'S SIDE .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the screws.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the ventilator grille.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing Decoration Panel (Passenger's Side)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "CENTER",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the side wall. (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the center panel unit. (See CENTER PANEL UNIT REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the glove compartment. (See GLOVE COMPARTMENT REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the decoration panel, (passenger's side) (See PASSENGER'S SIDE .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the screws.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the ventilator grille.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install in the reverse order of removal.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Removing Decoration Panel (Center)",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Removing Ventilator Grille",
+      "page": 11
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Removing Decoration Panel (Passenger's Side)",
+      "page": 12
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Removing Decoration Panel (Center)",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Driver's Side"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Center Panel Unit Removal/Installation",
+      "slug": "center-panel-unit-removal-installation"
+     },
+     {
+      "text": "Glove Compartment Removal/Installation",
+      "slug": "glove-compartment-removal-installation"
+     },
+     {
+      "text": "Passenger's Side"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the dashboard ventilator (air vent) grilles. The driver's side grille comes out once its decoration panel is off. The passenger's side and center grilles mount to the passenger-side/center decoration panel, which needs more trim removed and the battery disconnected first.",
+     "removeFirst": [
+      "Driver's side: Decoration panel (driver's side)",
+      "Passenger's side / Center: Battery cover",
+      "Passenger's side / Center: Negative battery cable (disconnect)",
+      "Passenger's side / Center: Side wall",
+      "Passenger's side / Center: Center panel unit",
+      "Passenger's side / Center: Glove compartment",
+      "Passenger's side / Center: Decoration panel (passenger's side)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "DRIVER'S SIDE: Remove the driver's side decoration panel.",
+      "DRIVER'S SIDE: Remove the screws (2 per Fig. 12) securing the ventilator grille to the decoration panel, then remove the grille.",
+      "DRIVER'S SIDE: Install in reverse order of removal.",
+      "PASSENGER'S SIDE: Remove the battery cover and disconnect the negative battery cable.",
+      "PASSENGER'S SIDE: Remove the side wall, the center panel unit and the glove compartment.",
+      "PASSENGER'S SIDE: Remove the passenger's side decoration panel.",
+      "PASSENGER'S SIDE: Remove the screws (2 per Fig. 13) and remove the ventilator grille from the decoration panel.",
+      "PASSENGER'S SIDE: Install in reverse order of removal and reconnect the negative battery cable.",
+      "CENTER: Do the same preparation as for the passenger's side (battery cover, negative cable, side wall, center panel unit, glove compartment, passenger's side decoration panel).",
+      "CENTER: Remove the screws (2 per grille, 4 total per Fig. 14) and remove the center ventilator grilles from the decoration panel.",
+      "CENTER: Install in reverse order of removal and reconnect the negative battery cable."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications are given; the grilles are held by small screws into plastic, so don't overtighten. The center procedure text is identical to the passenger's side procedure; Fig. 14 shows the center grilles mounted in the same long decoration panel that comes out in the passenger's side procedure. The figure captions in this printout appear shifted relative to the headings: Fig. 12 follows the driver's side steps, Fig. 13 the passenger's side, and Fig. 14 the center."
+    },
+    "hash": "f3bce6c1d56c7ba6"
+   }
+  }
+ },
+ {
+  "slug": "side-panel-removal-installation",
+  "title": "Side Panel Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Side Panel Removal/Installation",
+    "pageStart": 13,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the side panel outward and detach clips A.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the side panel rearward and detach tab B from the dashboard.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the side panel.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Detaching Tab B From Dashboard",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "Detaching Tab B From Dashboard",
+      "page": 14
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the dashboard side panel (end cap at the outer edge of the dash) on the 2006-2007 MX-5. It is held by clips A and one tab B and comes off by hand. No fasteners or torques are involved.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Pull the side panel outward to release clips A along its inner edge (Fig. 15).",
+      "Pull the side panel rearward to release tab B at the lower end from the dashboard.",
+      "Remove the side panel.",
+      "Install in the reverse order of removal: engage tab B in the dashboard first, then press the panel in to seat clips A."
+     ],
+     "cautions": [],
+     "notes": "Panel is retained only by clips A and tab B. Pull outward first, then rearward, so tab B is not broken. Check the clips and replace any that are damaged before installing."
+    },
+    "hash": "1c639aa58c75fa0e"
+   }
+  }
+ },
+ {
+  "slug": "knee-bolster-removal-installation",
+  "title": "Knee Bolster Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Knee Bolster Removal/Installation",
+    "pageStart": 14,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the lower panel. (See LOWER PANEL REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the screws.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the knee bolster.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Removing Knee Bolster",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 16",
+      "caption": "Removing Knee Bolster",
+      "page": 15
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Lower Panel Removal/Installation",
+      "slug": "lower-panel-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes the lower dash knee bolster (the metal bracket/brace behind the lower panel under the steering column) for access to the lower dash area, and reinstalls it.",
+     "removeFirst": [
+      "Lower panel (see LOWER PANEL REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the lower panel.",
+      "Remove the knee bolster screws (Fig. 16 shows four screws: two on the left mount and two on the right mount).",
+      "Remove the knee bolster.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications are given for the knee bolster screws."
+    },
+    "hash": "48070df0a6ce2dca"
+   }
+  }
+ },
+ {
+  "slug": "side-wall-removal-installation",
+  "title": "Side Wall Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Side Wall Removal/Installation",
+    "pageStart": 15,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Do not pull the side wall ends outward to remove the side wall. The side wall and clips could be damaged.",
+      "page": 15
+     },
+     {
+      "kind": "note",
+      "text": "• The removal procedure is the same for the driver's side.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Insert a tape-wrapped flathead screwdriver between the side wall and console panel, and detach clips A and B, pins C, and tab D while pulling the side wall in the direction shown by the arrow.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the side wall.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Removing Side Wall",
+      "page": 16
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Removing Side Wall",
+      "page": 16
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the center console side wall (the trim panel between the console panel and the dash/footwell). The panel is held by clips, pins and a tab only, with no fasteners. The same procedure applies to both the passenger and driver sides.",
+     "removeFirst": [],
+     "specialTools": [
+      "Flathead screwdriver wrapped in protective tape"
+     ],
+     "steps": [
+      "Insert a tape-wrapped flathead screwdriver between the side wall and the console panel.",
+      "Pull the side wall in the direction of the arrow in Fig. 17 (rearward along the console) to release clips A and B, pins C and tab D.",
+      "Remove the side wall.",
+      "Install in the reverse order of removal, seating tab D, pins C and clips A and B."
+     ],
+     "cautions": [
+      "Do not pull the side wall ends outward to remove it. The side wall and its clips could be damaged."
+     ],
+     "notes": "The procedure is the same for the driver's side. There are no screws or bolts and no torque values."
+    },
+    "hash": "9a2f90de1b7c6cbb"
+   }
+  }
+ },
+ {
+  "slug": "console-removal-installation",
+  "title": "Console Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Console Removal/Installation",
+    "pageStart": 16,
+    "pageEnd": 19,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the selector lever knob (AT), shift lever knob (MT).",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove in the order indicated in Fig. 18 .",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Identifying Console",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT COVER REMOVAL NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Adhere protective tape in the shaded area shown in the figure and remove the clips using a fastener remover inserted in the position indicated by the arrow.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Identifying Front Cover Clips & Protective Tape",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the front cover in the direction shown in the figure.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Removing Front Cover",
+      "page": 19
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 18",
+      "caption": "Identifying Console",
+      "page": 18
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Identifying Front Cover Clips & Protective Tape",
+      "page": 18
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Removing Front Cover",
+      "page": 19
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the center console (with its front/rear covers, parking brake boot and connectors) for access to the shifter, parking brake, power window switch wiring and components under the console.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Selector lever knob (AT) / shift lever knob (MT)"
+     ],
+     "specialTools": [
+      "Fastener remover (clip tool)",
+      "Protective tape"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the selector lever knob (AT) or shift lever knob (MT).",
+      "Remove the front cover (clips B): put protective tape on the console in the shaded area in front of the cover's lower edge. Insert the fastener remover at the arrowed position to release the clips, then lift the cover up and off.",
+      "Remove the rear cover. It is held by clips A, clips B and tabs D.",
+      "Remove the hole cover.",
+      "Remove the parking brake lever boot (clips A/B, tab C), then separate the parking brake lever boot plate from it (tabs D, push clip).",
+      "Remove the console screws (front and rear) and lift the console. Disconnect the power window main switch connector and the indicator compartment connector (AT), then remove the console.",
+      "Install in the reverse order of removal. Seat all clips and tabs fully, and reconnect the power window main switch and indicator compartment (AT) connectors before securing the console."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before starting.",
+      "Use protective tape and a fastener remover when prying the front cover so the console surface is not damaged."
+     ],
+     "notes": "Fig. 18 removal order: 1 Front cover, 2 Rear cover, 3 Hole cover, 4 Parking brake lever boot, 5 Parking brake lever boot plate, 6 Console, 7 Power window main switch connector, 8 Indicator compartment connector (AT). No torque specs are given for the console screws."
+    },
+    "hash": "af707a74e9f63f70"
+   }
+  }
+ },
+ {
+  "slug": "console-disassembly-assembly",
+  "title": "Console Disassembly/Assembly",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Console Disassembly/Assembly",
+    "pageStart": 19,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 21 .",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Disassembling/Assembling Console",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 21",
+      "caption": "Disassembling/Assembling Console",
+      "page": 20
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Breaks down the removed center console into its sub-parts: the shift boot (MT) or indicator compartment (AT) and the cup holder. Use it when replacing any of these parts or the console body.",
+     "removeFirst": [
+      "Console (see CONSOLE REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "With the console on the bench, disassemble in the order of Fig. 21:",
+      "1. Boot (MT) or indicator compartment (AT): remove the screws and separate it from the console.",
+      "2. Cup holder (labeled 'Cop holder' in the figure): remove its screws and separate it from the underside of the console.",
+      "Assemble in the reverse order of disassembly."
+     ],
+     "cautions": [],
+     "notes": "The MT boot and the AT indicator compartment are model-specific, so only one applies to a given car. The manual gives no torque values for the console screws."
+    },
+    "hash": "0d5e90ad1a1d3425"
+   }
+  }
+ },
+ {
+  "slug": "console-panel-removal-installation",
+  "title": "Console Panel Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Console Panel Removal/Installation",
+    "pageStart": 20,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the console. (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the side wall. (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the screws.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Pull the console panel outward and detach tabs A and pins B.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disconnect the seat warmer switch connector. (Vehicles with seat warmer)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Disconnect the accessory socket connector.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the console panel.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Install in the reverse order of removal.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Removing Console Panel",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 22",
+      "caption": "Removing Console Panel",
+      "page": 21
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the console panel (lower center panel below the climate controls, carrying the seat warmer switches and accessory socket), e.g. for access behind it or to replace the panel or its switches.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable disconnected (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Console (see CONSOLE REMOVAL/INSTALLATION)",
+      "Side wall (see SIDE WALL REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the console and the side wall.",
+      "Remove the two screws at the upper corners of the console panel (Fig. 22).",
+      "Pull the console panel outward to release tabs A and pins B.",
+      "Disconnect the seat warmer switch connector (vehicles with seat warmer) and the accessory socket connector.",
+      "Remove the console panel.",
+      "Install in the reverse order of removal: reconnect the connectors, engage tabs A and pins B, then fit the screws."
+     ],
+     "cautions": [],
+     "notes": "No torque values are specified for this procedure. Seat warmer connector applies only to vehicles with seat warmer."
+    },
+    "hash": "cb6b6f1174ad7be3"
+   }
+  }
+ },
+ {
+  "slug": "a-pillar-trim-removal-installation",
+  "title": "A-Pillar Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 14,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "A-Pillar Trim Removal/Installation",
+    "pageStart": 21,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the female wedge. (See CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY .)",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the A-pillar trim, then disengage clips A and B.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Pull the A-pillar trim upward, then disengage tabs C from the body.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the A-pillar trim.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Removing A-Pillar Trim",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 23",
+      "caption": "Removing A-Pillar Trim",
+      "page": 22
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Convertible Top Disassembly/Assembly",
+      "slug": "convertible-top-disassembly-assembly"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the A-pillar trim panel, held by clips A and B and tabs C at the bottom. Needed for access behind the A-pillar and as a prerequisite for front header trim removal.",
+     "removeFirst": [
+      "Female wedge (see CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the female wedge (see CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY).",
+      "Pull the A-pillar trim away from the pillar to disengage clips A and B (Fig. 23).",
+      "Pull the A-pillar trim upward to disengage tabs C at the lower end from the body.",
+      "Remove the A-pillar trim.",
+      "Install in the reverse order of removal: engage tabs C first, then seat clips A and B, then refit the female wedge."
+     ],
+     "cautions": [],
+     "notes": "No fasteners and no torque specs; the trim is retained by clips only. Fig. 23 shows the clip A and clip B locations and the tab C location."
+    },
+    "hash": "1f1c83dd09360dd5"
+   }
+  }
+ },
+ {
+  "slug": "front-header-trim-removal-installation",
+  "title": "Front Header Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 15,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Front Header Trim Removal/Installation",
+    "pageStart": 22,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "REMOVAL",
+      "page": 22
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not twist or drop the front header trim, otherwise the vanity mirror could be damaged.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the female wedge. (See CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the map light. (See MAP LIGHT REMOVAL/INSTALLATION .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the A-pillar trim. (See A-PILLAR TRIM REMOVAL/INSTALLATION .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the screws.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Pull the front header trim toward you, then disengage the clips A and pin B from the body.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the front header trim.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Removing Front Header Trim",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "INSTALLATION",
+      "page": 23
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not twist or drop the front header trim, otherwise the vanity mirror could be damaged.\n• If the front header trim is installed with the sunvisor pulled up, the vanity mirror could be damaged. Always install the front header trim with the sunvisor pulled down.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the pin A and clip B.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull down the sunvisor on the right, then install pin C and clips D.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Pull down the sunvisor on the left, then install pin E and clips F.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the screw.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the A-pillar trim. (See A-PILLAR TRIM REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install the map light. (See MAP LIGHT REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install the female wedge. (See CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY .)",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Installing Front Header Trim",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Connect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install the battery cover.",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 24",
+      "caption": "Removing Front Header Trim",
+      "page": 23
+     },
+     {
+      "label": "Fig. 25",
+      "caption": "Installing Front Header Trim",
+      "page": 24
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Convertible Top Disassembly/Assembly",
+      "slug": "convertible-top-disassembly-assembly"
+     },
+     {
+      "text": "Map Light Removal/Installation",
+      "slug": "map-light-removal-installation"
+     },
+     {
+      "text": "A-Pillar Trim Removal/Installation",
+      "slug": "a-pillar-trim-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the front header (windshield header) trim panel above the windshield, which carries the sunvisors/vanity mirrors. Needed for access to the header area or replacement of the trim.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Female wedge (see CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY)",
+      "Map light (see MAP LIGHT REMOVAL/INSTALLATION)",
+      "A-pillar trim (see A-PILLAR TRIM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the female wedge, map light and A-pillar trim.",
+      "Remove the two screws (Fig. 24).",
+      "Pull the front header trim toward you and disengage clips A and pins B from the body; remove the trim without twisting or dropping it.",
+      "Installation: engage center pin A and clip B (Fig. 25 lettering).",
+      "Pull down the right sunvisor, then engage pin C and clips D.",
+      "Pull down the left sunvisor, then engage pin E and clips F.",
+      "Install the screws.",
+      "Install the A-pillar trim, map light and female wedge.",
+      "Connect the negative battery cable and install the battery cover."
+     ],
+     "cautions": [
+      "Do not twist or drop the front header trim; the vanity mirror can be damaged.",
+      "Always install the front header trim with the sunvisors pulled down; installing with the sunvisors up can damage the vanity mirror."
+     ],
+     "notes": "Clip/pin lettering in the removal figure (Fig. 24: clips A, pins B) differs from the installation figure (Fig. 25: pins A/C/E, clips B/D/F). No torque specifications are given."
+    },
+    "hash": "722cb59c04326188"
+   }
+  }
+ },
+ {
+  "slug": "quarter-trim-removal-installation",
+  "title": "Quarter Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 16,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Quarter Trim Removal/Installation",
+    "pageStart": 24,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the side striker (detachable bale hardtop).",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the fastener.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the clips A.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pull the quarter trim upward and detach clips B.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the seat belt from the quarter trim through the slit in the quarter trim and remove the quarter trim.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Removing Quarter Trim",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 26",
+      "caption": "Removing Quarter Trim",
+      "page": 25
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the interior quarter trim panel (behind the door, around the seat belt) for access to the quarter area or seat belt hardware, or for trim replacement.",
+     "removeFirst": [
+      "Side striker (detachable bale hardtop only)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the side striker (vehicles with the detachable bale hardtop).",
+      "Remove the fastener at the lower rear of the quarter trim.",
+      "Release the A retainers along the front edge of the trim. The text calls them clips A; Fig. 26 labels them TAB A.",
+      "Pull the quarter trim upward to detach clips B.",
+      "Pass the seat belt webbing out through the slit in the quarter trim and remove the trim.",
+      "Install in the reverse order of removal. Engage clips B, route the seat belt back through the slit, then install the fastener and the side striker."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given for this procedure. The text refers to 'clips A', but Fig. 26 labels the A retainers as tabs, so they may hook in rather than pull out like clips. Make sure the seat belt is routed correctly through the slit and is not twisted or pinched after installation."
+    },
+    "hash": "935ae82309ac79fa"
+   }
+  }
+ },
+ {
+  "slug": "door-trim-removal-installation",
+  "title": "Door Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 17,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Door Trim Removal/Installation",
+    "pageStart": 25,
+    "pageEnd": 27,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the covers.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the screws.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Detach clips A from the door trim using fastener remover.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Pull the door trim upward and detach tabs B from the door.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disconnect the power outer mirror switch connector, (driver's side)",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Removing Door Trim",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the inner handle cover.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the door trim.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Install in the reverse order of removal.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Removing Inner Handle Cover",
+      "page": 27
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 27",
+      "caption": "Removing Door Trim",
+      "page": 26
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Removing Inner Handle Cover",
+      "page": 27
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the interior door trim panel, e.g. for access to the door regulator, lock, speaker or mirror wiring. The panel is held by two screws behind covers, clips A around the edge, and tabs B along the top edge.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Fastener remover (trim clip tool)"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the covers: the one in the inner handle pocket and the one near the armrest/pull area (Fig. 27).",
+      "Remove the two screws under the covers.",
+      "Use a fastener remover to release clips A around the perimeter and lower area of the door trim.",
+      "Pull the door trim upward to free tabs B along the top edge from the door.",
+      "Disconnect the power outer mirror switch connector (driver's side).",
+      "Remove the inner handle cover by releasing tabs A and B (Fig. 28).",
+      "Remove the door trim.",
+      "Install in the reverse order of removal. Engage tabs B at the top first, then seat clips A, then refit the screws and covers. Reconnect the mirror switch connector and the negative battery cable."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before working on the door so the electrical components are not damaged."
+     ],
+     "notes": "Lift the panel upward to release tabs B; do not pull it straight out. Replace any clips that break or deform on removal. Remember the mirror switch connector on the driver's side before pulling the panel fully away."
+    },
+    "hash": "e52c85303b16d13e"
+   }
+  }
+ },
+ {
+  "slug": "door-trim-disassembly-assembly",
+  "title": "Door Trim Disassembly/Assembly",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 18,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Door Trim Disassembly/Assembly",
+    "pageStart": 27,
+    "pageEnd": 28,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 29 .",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Identifying Door Trim Components",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 28
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 29",
+      "caption": "Identifying Door Trim Components",
+      "page": 28
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Disassembly and reassembly of the door trim panel (already removed from the door) into its sub-components: handle pull, armrest, switch panel, cup holder and door trim base panel. Needed when replacing any of these trim pieces.",
+     "removeFirst": [
+      "Door trim (remove from door per DOOR TRIM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disassemble in the order shown in Fig. 29: 1) Handle pull (screw, tab A); 2) Armrest (screws, tabs B, clips D, tab E); 3) Switch panel (tabs B); 4) Cup holder (tabs C); 5) Door trim (base panel remains).",
+      "Release the tabs (A, B, C, E) and clips (D) carefully; remove the screws securing the handle pull and armrest from the back of the trim.",
+      "Assemble in the reverse order of disassembly, making sure all tabs and clips are fully seated before refitting the screws."
+     ],
+     "cautions": [],
+     "notes": "Fig. 29 shows three screws (handle pull/armrest) plus tabs A, B, C, E and clips D. Inspect clips and tabs for damage and replace broken ones before assembly. No torque specifications given."
+    },
+    "hash": "303331a22527dbe1"
+   }
+  }
+ },
+ {
+  "slug": "aeroboard-removal-installation",
+  "title": "Aeroboard Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 19,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Aeroboard Removal/Installation",
+    "pageStart": 28,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Insert a tape-wrapped flathead screwdriver into the service hole.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Twist the flathead screwdriver as indicated by the arrow to remove the clips A and tab B.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the aeroboard.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Identifying Aeroboard",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 30",
+      "caption": "Identifying Aeroboard",
+      "page": 29
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the aeroboard (wind blocker panel mounted between the seat back bars behind the seats). It is pried out at its service hole, and it must also come off before the seat back bar lower garnish can be removed.",
+     "removeFirst": [],
+     "specialTools": [
+      "Flathead screwdriver wrapped in protective tape"
+     ],
+     "steps": [
+      "Insert a tape-wrapped flathead screwdriver into the service hole at the lower edge of the aeroboard.",
+      "Twist the screwdriver in the direction shown by the arrow (Fig. 30) to release the clips A and tab B along the bottom of the aeroboard.",
+      "Lift out and remove the aeroboard.",
+      "Install in the reverse order of removal: seat tab B and the clips A into the body openings and press the aeroboard down until it is fully engaged."
+     ],
+     "cautions": [
+      "Wrap the screwdriver tip with tape to avoid scratching the aeroboard and surrounding trim."
+     ],
+     "notes": "Retention is by multiple clips A plus one center tab B. Check the clips for damage and replace any that are broken before reinstalling."
+    },
+    "hash": "875ffc1faaa57f11"
+   }
+  }
+ },
+ {
+  "slug": "seat-back-bar-lower-garnish-removal-installation",
+  "title": "Seat Back Bar Lower Garnish Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 20,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Seat Back Bar Lower Garnish Removal/Installation",
+    "pageStart": 29,
+    "pageEnd": 32,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "EXCEPT POWER RETRACTABLE HARDTOP",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the following parts:",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Back trim (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the fasteners.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Slide the seat back bar lower garnish to the vehicle rear and detach clips A and pin B.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the seat back bar lower garnish.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Removing Seat Back Bar Lower Garnish",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the following parts:",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "a. Console (See CONSOLE REMOVAL/INSTALLATION.)",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "b. Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION.)",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "c. Scuff plate (SCUFF PLATE REMOVAL/INSTALLATION.)",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "d. Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION.)",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "e. Aeroboard (See AEROBOARD REMOVAL/INSTALLATION.)",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "f. Seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION.)",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "g. Back trim (See BACK TRIM REMOVAL/INSTALLATION.)",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "h. Roof hook. (See ROOF HOOK REMOVAL/INSTALLATION in EXTERIOR TRIM article",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the clip A.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the roof stopper.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Identifying Clip A Of Roof Stopper",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the fasteners.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Slide the seat back bar lower garnish to the vehicle rear and detach clips B and pin C.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Identifying Clips B & C Of Seat Back Bar Lower Garnish",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the seat back bar lower garnish.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 32
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 31",
+      "caption": "Removing Seat Back Bar Lower Garnish",
+      "page": 30
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Identifying Clip A Of Roof Stopper",
+      "page": 31
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Identifying Clips B & C Of Seat Back Bar Lower Garnish",
+      "page": 32
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Seat Back Bar Garnish Removal/Installation",
+      "slug": "seat-back-bar-garnish-removal-installation"
+     },
+     {
+      "text": "Back Trim Removal/Installation",
+      "slug": "back-trim-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the seat back bar lower garnish (the trim panel below the seat back bar behind the seats). Two variants: soft top (except Power Retractable Hardtop) and Power Retractable Hardtop (PRHT), which additionally requires removing the roof hook and roof stopper.",
+     "removeFirst": [
+      "Console",
+      "Quarter trim",
+      "Scuff plate",
+      "Tire house trim",
+      "Aeroboard",
+      "Seat back bar garnish",
+      "Back trim",
+      "Roof hook (PRHT only; see ROOF HOOK REMOVAL/INSTALLATION in EXTERIOR TRIM article)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Except PRHT: Remove console, quarter trim, scuff plate, tire house trim, aeroboard, seat back bar garnish and back trim.",
+      "Except PRHT: Remove the fasteners along the top edge of the garnish.",
+      "Except PRHT: Slide the seat back bar lower garnish toward the vehicle rear to detach clips A and pin B, then remove the garnish.",
+      "PRHT: Remove console, quarter trim, scuff plate, tire house trim, aeroboard, seat back bar garnish, back trim and roof hook.",
+      "PRHT: Remove clip A and remove the roof stopper (Fig. 32).",
+      "PRHT: Remove the fasteners along the top edge of the garnish.",
+      "PRHT: Slide the seat back bar lower garnish toward the vehicle rear to detach clips B and pin C, then remove the garnish (Fig. 33).",
+      "Both: Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Clip/pin letters differ between versions. Except PRHT: clips A and pin B. PRHT: clip A is the roof stopper clip, and the garnish uses clips B and pin C. The garnish must slide rearward to release its clips. Pull it rearward rather than prying it straight off."
+    },
+    "hash": "01e52f999a631b64"
+   }
+  }
+ },
+ {
+  "slug": "back-trim-removal-installation",
+  "title": "Back Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 21,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Back Trim Removal/Installation",
+    "pageStart": 32,
+    "pageEnd": 34,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the following parts:",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Front seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the open hook lever outward and remove it while pinching the tabs as shown in Fig. 34 .",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Removing Rear Seat Back Bar Garnish",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the fasteners.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Identifying Seat Back Trim",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pull the back trim outward and detach clips A and B.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the back trim.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 34
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 34",
+      "caption": "Removing Rear Seat Back Bar Garnish",
+      "page": 33
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Identifying Seat Back Trim",
+      "page": 33
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Seat Back Bar Garnish Removal/Installation",
+      "slug": "seat-back-bar-garnish-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the back trim panel (the trim behind the seats, below the seat back crossmember/seat back bar lower garnish). Needed for access behind the seats or to replace the trim. Separate figure versions exist for soft top and Power Retractable Hardtop (PRHT) cars.",
+     "removeFirst": [
+      "Console",
+      "Quarter trim",
+      "Scuff plate",
+      "Tire house trim",
+      "Aeroboard",
+      "Front seat back bar garnish"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove, in order: console, quarter trim, scuff plate, tire house trim, aeroboard, front seat back bar garnish.",
+      "Remove the open hook lever: pinch the two tabs and pull the lever outward (Fig. 34).",
+      "Remove the fasteners securing the back trim (Fig. 35). Locations differ between soft top and PRHT models.",
+      "Pull the back trim outward to release clips A and B.",
+      "Remove the back trim.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Fig. 35 shows the back trim layout for both soft top (except PRHT) and PRHT models. Clips A and B are pull-off retainers; check them for damage and replace any that are broken before installing. No torque values are given for this procedure."
+    },
+    "hash": "d3358c3ef3b27da9"
+   }
+  }
+ },
+ {
+  "slug": "seat-back-bar-garnish-removal-installation",
+  "title": "Seat Back Bar Garnish Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 22,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Seat Back Bar Garnish Removal/Installation",
+    "pageStart": 34,
+    "pageEnd": 35,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the front seat back bar garnish outward and detach tabs A and pins B.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the front seat back bar garnish.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Identifying Front Seat Back Bar Garnish",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the screws.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pull the rear seat back bar garnish upward and detach clips A.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the rear seat back bar garnish.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Identifying Rear Seat Back Bar Garnish",
+      "page": 35
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 36",
+      "caption": "Identifying Front Seat Back Bar Garnish",
+      "page": 34
+     },
+     {
+      "label": "Fig. 37",
+      "caption": "Identifying Rear Seat Back Bar Garnish",
+      "page": 35
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the front and rear seat back bar (roll hoop) garnishes behind the seats. Needed for access to the roll bar area and as a prerequisite for jobs such as side shelf removal.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Front garnish: pull the front seat back bar garnish outward to release tabs A and pins B (Fig. 36), then remove it.",
+      "Rear garnish: remove the two screws (Fig. 37).",
+      "Pull the rear seat back bar garnish upward to release clips A, then remove it.",
+      "Install in the reverse order of removal: rear garnish first (seat clips A, install screws), then front garnish (engage tabs A and pins B)."
+     ],
+     "cautions": [],
+     "notes": "No torque values are specified. Front garnish is held by tabs A and pins B only (no screws). Rear garnish is held by clips A plus two screws."
+    },
+    "hash": "aa94403a8f9e8514"
+   }
+  }
+ },
+ {
+  "slug": "side-shelf-removal-installation",
+  "title": "Side Shelf Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 23,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Side Shelf Removal/Installation",
+    "pageStart": 35,
+    "pageEnd": 37,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "EXCEPT POWER RETRACTABLE HARDTOP",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the following parts:",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Front seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Back trim (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Seat belt set plate (See SEAT BELT REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Seat back crossmember assembly (See SEAT BACK CROSSMEMBER ASSEMBLY REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Rear side trim (See REAR SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Rear package trim (See REAR PACKAGE TRIM REMOVAL/INSTALLATION .)",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the fasteners.",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Pull the side shelf outward and detach clip A.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the side shelf.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Identifying Side Shelf",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Fully open the deck panel.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the following parts:",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "a. Console (See CONSOLE REMOVAL/INSTALLATION.)",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "b. Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION.)",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "c. Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION.)",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "d. Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION.)",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "e. Aeroboard (See AEROBOARD REMOVAL/INSTALLATION.)",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "f. Seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION.)",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "g. Back trim (See BACK TRIM REMOVAL/INSTALLATION.)",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "h. Rear side trim (See REAR SIDE TRIM REMOVAL/INSTALLATION.)",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the fasteners.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pull the side shelf outward and detach clip A.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the side shelf.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Identifying Side Shelf & Fasteners",
+      "page": 37
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 38",
+      "caption": "Identifying Side Shelf",
+      "page": 36
+     },
+     {
+      "label": "Fig. 39",
+      "caption": "Identifying Side Shelf & Fasteners",
+      "page": 37
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Seat Back Bar Garnish Removal/Installation",
+      "slug": "seat-back-bar-garnish-removal-installation"
+     },
+     {
+      "text": "Back Trim Removal/Installation",
+      "slug": "back-trim-removal-installation"
+     },
+     {
+      "text": "Seat Belt Removal/Installation"
+     },
+     {
+      "text": "Seat Back Crossmember Assembly Removal/Installation",
+      "slug": "seat-back-crossmember-assembly-removal-installation"
+     },
+     {
+      "text": "Rear Side Trim Removal/Installation",
+      "slug": "rear-side-trim-removal-installation"
+     },
+     {
+      "text": "Rear Package Trim Removal/Installation",
+      "slug": "rear-package-trim-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the side shelf (the trim panel behind the seats at the side of the rear deck area). There are separate procedures for soft-top/detachable-hardtop cars (except Power Retractable Hardtop) and for Power Retractable Hardtop (PRHT) cars.",
+     "removeFirst": [
+      "Except PRHT: Console",
+      "Except PRHT: Quarter trim",
+      "Except PRHT: Scuff plate",
+      "Except PRHT: Tire house trim",
+      "Except PRHT: Aeroboard",
+      "Except PRHT: Front seat back bar garnish",
+      "Except PRHT: Back trim",
+      "Except PRHT: Seat belt set plate",
+      "Except PRHT: Seat back crossmember assembly",
+      "Except PRHT: Rear side trim",
+      "Except PRHT: Rear package trim",
+      "PRHT: Fully open the deck panel first, then remove the console, quarter trim, scuff plate, tire house trim, aeroboard, seat back bar garnish, back trim and rear side trim, in that order"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Except PRHT: Remove the preliminary parts in the order listed (console through rear package trim).",
+      "Except PRHT: Remove the side shelf fasteners (Fig. 38).",
+      "Except PRHT: Pull the side shelf outward to detach clip A, then remove the side shelf.",
+      "PRHT: Fully open the deck panel, then remove the preliminary parts in the order listed (console through rear side trim).",
+      "PRHT: Remove the fasteners (Fig. 39). These include the push-type fasteners and the seal fastener at the bottom. The shelf sits next to the deck panel link upper bracket.",
+      "PRHT: Pull the side shelf outward to detach clip A, then remove the side shelf.",
+      "Install in the reverse order of removal, making sure clip A engages fully."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications are given; the side shelf is retained only by plastic fasteners and clip A. On PRHT cars the bottom of the shelf uses a seal fastener; refit it so the seal is intact."
+    },
+    "hash": "e9f50e76feb34a05"
+   }
+  }
+ },
+ {
+  "slug": "b-pillar-upper-trim-removal-detachable-hardtop",
+  "title": "B-Pillar Upper Trim Removal [Detachable Hardtop]",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 24,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "B-Pillar Upper Trim Removal [Detachable Hardtop]",
+    "pageStart": 37,
+    "pageEnd": 38,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the detachable hardtop.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the B-pillar garnish.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the side lock.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disengage the B-pillar upper trim clips A using a fastener remover.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "While cutting the double-sided adhesive tape using a screwdriver or a razor, separate the B-pillar upper trim from the body.",
+      "page": 37
+     },
+     {
+      "kind": "warning",
+      "text": "• Using a razor with bare hands can cause injury. Always wear gloves when using a razor.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the B-pillar upper trim.",
+      "page": 38
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 40: Removing B-Pillar Upper Trim",
+      "page": 38
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 40",
+      "caption": "Removing B-Pillar Upper Trim",
+      "page": 38
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes the B-pillar upper trim on cars fitted with the detachable hardtop. The trim is held by clips A and double-sided adhesive tape, so the tape must be cut to free it.",
+     "removeFirst": [
+      "Detachable hardtop",
+      "B-pillar garnish",
+      "Side lock"
+     ],
+     "specialTools": [
+      "Fastener remover",
+      "Screwdriver or razor (for cutting double-sided adhesive tape)",
+      "Protective gloves"
+     ],
+     "steps": [
+      "Remove the detachable hardtop.",
+      "Remove the B-pillar garnish.",
+      "Remove the side lock.",
+      "Disengage the B-pillar upper trim clips A with a fastener remover.",
+      "Cut the double-sided adhesive tape with a screwdriver or razor while separating the B-pillar upper trim from the body. Wear gloves.",
+      "Remove the B-pillar upper trim."
+     ],
+     "cautions": [
+      "Using a razor with bare hands can cause injury. Always wear gloves when using a razor."
+     ],
+     "notes": "Installation is a separate procedure. Remove the old adhesive and clean the bonding surfaces. If the trim is reused, apply primer and new double-sided tape. A new trim comes with tape already attached."
+    },
+    "hash": "67852eb414a5d567"
+   }
+  }
+ },
+ {
+  "slug": "b-pillar-upper-trim-installation-detachable-hardtop",
+  "title": "B-Pillar Upper Trim Installation [Detachable Hardtop]",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 25,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "B-Pillar Upper Trim Installation [Detachable Hardtop]",
+    "pageStart": 38,
+    "pageEnd": 39,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• Double-sided adhesive tape has already been attached to the new rear door garnish.",
+      "page": 38
+     },
+     {
+      "kind": "warning",
+      "text": "• Using a razor with bare hands can cause injury. Always wear gloves when using a razor.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When installing a new B-pillar upper trim, follow the procedure below:",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the adhesive remaining on the body using razor.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove any grease or dirt from the adhesion surface of the body.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "When reusing the B-pillar upper trim, follow the procedure below:",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the adhesive remaining on the B-pillar upper trim and the body using a razor.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove any grease or dirt from the adhesion surface of the B-pillar upper trim and the body.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Apply primer to the bonding area of the B-pillar upper trim.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Attach double-sided adhesive tape to the B-pillar upper trim as shown in Fig. 41.",
+      "page": 39
+     },
+     {
+      "kind": "note",
+      "text": "• Use 3M GT7108 double-sided adhesive tape or equivalent.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Peel off the backing of the double-sided adhesive tape, then install the B-pillar upper trim to the detachable hardtop.",
+      "page": 39
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 41: Identifying Double-Sided Adhesive Tape To B-Pillar Upper Trim",
+      "page": 39
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 41",
+      "caption": "Identifying Double-Sided Adhesive Tape To B-Pillar Upper Trim",
+      "page": 39
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reinstalls the B-pillar upper trim onto the detachable hardtop using double-sided adhesive tape. Covers surface prep for both a new trim (tape pre-applied) and a reused trim (tape must be replaced).",
+     "removeFirst": [],
+     "specialTools": [
+      "Razor (for removing old adhesive)",
+      "Primer (for reused trim bonding area)",
+      "3M GT7108 double-sided adhesive tape or equivalent (reused trim only)",
+      "Gloves"
+     ],
+     "steps": [
+      "New B-pillar upper trim: remove remaining adhesive from the body with a razor, then clean grease/dirt from the body adhesion surface. New trim already has double-sided tape attached.",
+      "Reused B-pillar upper trim: remove remaining adhesive from both the trim and the body with a razor, and clean grease/dirt from both adhesion surfaces.",
+      "Reused trim: apply primer to the trim's bonding area, then attach new double-sided adhesive tape at the location shown in Fig. 41 (3M GT7108 or equivalent).",
+      "Peel the backing off the double-sided tape and install the B-pillar upper trim to the detachable hardtop."
+     ],
+     "cautions": [
+      "Always wear gloves when using a razor; using one bare-handed can cause injury."
+     ],
+     "notes": "New trim comes with double-sided tape pre-attached (the manual's note refers to it as the 'rear door garnish'). Use 3M GT7108 double-sided adhesive tape or equivalent when reusing the trim. Surfaces must be free of old adhesive, grease and dirt for proper adhesion."
+    },
+    "hash": "38a3611fd7acf4e0"
+   }
+  }
+ },
+ {
+  "slug": "tire-house-trim-removal-installation",
+  "title": "Tire House Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 26,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Tire House Trim Removal/Installation",
+    "pageStart": 39,
+    "pageEnd": 40,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the quarter trim. (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the scuff plate. (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the fasteners.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pull the tire house trim outward and detach clips A.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the tire house trim.",
+      "page": 39
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 42: Removing Tire House Trim",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 40
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 42",
+      "caption": "Removing Tire House Trim",
+      "page": 40
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the tire house (rear wheel-arch) interior trim panel. It is needed for access behind the panel, and it must come off before the rear package trim can be removed.",
+     "removeFirst": [
+      "Quarter trim (see QUARTER TRIM REMOVAL/INSTALLATION)",
+      "Scuff plate (see SCUFF PLATE REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the quarter trim.",
+      "Remove the scuff plate.",
+      "Remove the fasteners securing the tire house trim (Fig. 42; it sits next to the back trim).",
+      "Pull the tire house trim outward to detach clips A.",
+      "Remove the tire house trim.",
+      "Install in the reverse order of removal, seating clips A fully and refitting the fasteners."
+     ],
+     "cautions": []
+    },
+    "hash": "1360063f65aea696"
+   }
+  }
+ },
+ {
+  "slug": "rear-package-trim-removal-installation",
+  "title": "Rear Package Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 27,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Rear Package Trim Removal/Installation",
+    "pageStart": 40,
+    "pageEnd": 41,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the following parts:",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Front seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Back trim (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Seat belt set plate (See SEAT BELT REMOVAL/INSTALLATION .)",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Seat back crossmember assembly (See SEAT BACK CROSSMEMBER ASSEMBLY REMOVAL/INSTALLATION .)",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Rear side trim (See REAR SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the fasteners.",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the pins A and B.",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the rear package trim.",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 41
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 43: Removing Rear Package Trim",
+      "page": 41
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 43",
+      "caption": "Removing Rear Package Trim",
+      "page": 41
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Seat Back Bar Garnish Removal/Installation",
+      "slug": "seat-back-bar-garnish-removal-installation"
+     },
+     {
+      "text": "Back Trim Removal/Installation",
+      "slug": "back-trim-removal-installation"
+     },
+     {
+      "text": "Seat Belt Removal/Installation"
+     },
+     {
+      "text": "Seat Back Crossmember Assembly Removal/Installation",
+      "slug": "seat-back-crossmember-assembly-removal-installation"
+     },
+     {
+      "text": "Rear Side Trim Removal/Installation",
+      "slug": "rear-side-trim-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the rear package trim (the molded panel behind the seats/over the rear bulkhead) on the NC MX-5. It is needed for access to the rear bulkhead area or to replace the trim. A long list of surrounding interior trim must come out first.",
+     "removeFirst": [
+      "Console",
+      "Quarter trim",
+      "Scuff plate",
+      "Tire house trim",
+      "Aeroboard",
+      "Front seat back bar garnish",
+      "Back trim",
+      "Seat belt set plate",
+      "Seat back crossmember assembly",
+      "Rear side trim"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the prerequisite parts in the order listed: console, quarter trim, scuff plate, tire house trim, aeroboard, front seat back bar garnish, back trim, seat belt set plate, seat back crossmember assembly, rear side trim.",
+      "Remove the push-type fasteners holding the rear package trim. Fig. 43 shows them at the ends, near the side shelf.",
+      "Detach pins A (along the top edge) and pins B (at the lower corners, engaging the body/side shelf area).",
+      "Remove the rear package trim.",
+      "Install in the reverse order of removal. Make sure pins A and B seat fully and all fasteners are refitted."
+     ],
+     "cautions": [],
+     "notes": "The procedure gives no torque specifications; the trim is held only by push fasteners and pins. Replace any fasteners or pins that are damaged during removal. The seat belt set plate and seat back crossmember are disturbed along the way, so follow their own procedures for reinstallation, including any torque specs and seat belt function checks."
+    },
+    "hash": "735deec99fd56d7e"
+   }
+  }
+ },
+ {
+  "slug": "decoration-panel-removal-installation",
+  "title": "Decoration Panel Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 28,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Decoration Panel Removal/Installation",
+    "pageStart": 41,
+    "pageEnd": 43,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DRIVER'S SIDE",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the decoration panel outward and detach clips A.",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the decoration panel.",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 41
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 44: Pulling Decoration Panel Outward & Detach Clips A (Driver'S Side)",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "PASSENGER'S SIDE",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the side wall. (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the center panel unit. (See CENTER PANEL UNIT REMOVAL/INSTALLATION .)",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the glove compartment. (See GLOVE COMPARTMENT REMOVAL/INSTALLATION .)",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the three screws.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Pull the decoration panel outward and detach clips A and B.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the decoration panel.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install in the reverse order of removal.",
+      "page": 42
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 45: Pulling Decoration Panel Outward (Passenger's Side)",
+      "page": 43
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 44",
+      "caption": "Pulling Decoration Panel Outward & Detach Clips A (Driver'S Side)",
+      "page": 42
+     },
+     {
+      "label": "Fig. 45",
+      "caption": "Pulling Decoration Panel Outward (Passenger's Side)",
+      "page": 43
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Center Panel Unit Removal/Installation",
+      "slug": "center-panel-unit-removal-installation"
+     },
+     {
+      "text": "Glove Compartment Removal/Installation",
+      "slug": "glove-compartment-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the instrument panel decoration panels: the driver's side panel around the gauge cluster/vent (clip-retained only) and the passenger's side panel across the dash (screws and clips, requires interior disassembly).",
+     "removeFirst": [
+      "Driver's side: none",
+      "Passenger's side: Battery cover",
+      "Passenger's side: Negative battery cable (disconnect)",
+      "Passenger's side: Side wall",
+      "Passenger's side: Center panel unit",
+      "Passenger's side: Glove compartment"
+     ],
+     "specialTools": [],
+     "steps": [
+      "DRIVER'S SIDE: Pull the decoration panel outward to release clips A (Fig. 44), then remove the panel.",
+      "Driver's side: Install in the reverse order of removal, seating all clips A.",
+      "PASSENGER'S SIDE: Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the side wall, center panel unit, and glove compartment.",
+      "Remove the three screws (Fig. 45).",
+      "Pull the decoration panel outward to release clips A and B, then remove the panel.",
+      "Passenger's side: Install in the reverse order of removal, seating all clips A and B before installing the three screws."
+     ],
+     "cautions": [
+      "Passenger's side: Disconnect the negative battery cable before starting. The dash area being worked on is near airbag and electrical components."
+     ],
+     "notes": "Clip A is a claw-type clip and clip B is a push-in clip (see figure insets). Pull straight outward to avoid breaking the clips. No torque specifications are given for this procedure."
+    },
+    "hash": "cbb9f5064ec83d32"
+   }
+  }
+ },
+ {
+  "slug": "front-side-trim-removal-installation",
+  "title": "Front Side Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 29,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Front Side Trim Removal/Installation",
+    "pageStart": 43,
+    "pageEnd": 44,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the scuff plate. (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the seaming welt.",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the fastener.",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pull the front side trim toward you, then disengage clip A and pin B from the body.",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the front side trim.",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 43
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 46: Removing Front Side Trim",
+      "page": 44
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 46",
+      "caption": "Removing Front Side Trim",
+      "page": 44
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the front side trim (kick panel) in the footwell ahead of the door opening, held by a fastener, clip A and pin B. Needed for access behind the kick panel or for trim replacement.",
+     "removeFirst": [
+      "Scuff plate (see SCUFF PLATE REMOVAL/INSTALLATION)",
+      "Seaming welt (pull back from the door opening flange at the trim edge)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the scuff plate: pull it upward while detaching tabs C, then release clips A and D and pins B (4) and E (1) from the body.",
+      "Remove the seaming welt from the door opening flange along the trim edge.",
+      "Remove the fastener at the lower part of the front side trim.",
+      "Pull the front side trim toward you to disengage clip A (upper) and pin B from the body.",
+      "Remove the front side trim.",
+      "Install in the reverse order of removal: engage clip A and pin B, install the fastener, refit the seaming welt, then install the scuff plate."
+     ],
+     "cautions": [],
+     "notes": "Fig. 46 shows clip A in the upper area and pin B below it, with the single fastener near the bottom of the trim. No torque specifications apply."
+    },
+    "hash": "c09ed67f05aacfd4"
+   }
+  }
+ },
+ {
+  "slug": "scuff-plate-removal-installation",
+  "title": "Scuff Plate Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 30,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Scuff Plate Removal/Installation",
+    "pageStart": 44,
+    "pageEnd": 45,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull the scuff plate upward while detaching tabs C, and then detach clips A and D, and pins B (4), E (1) from the body, and remove the scuff plate.",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 44
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 47: Removing Scuff Plate",
+      "page": 45
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 47",
+      "caption": "Removing Scuff Plate",
+      "page": 45
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the door-opening scuff plate (sill trim), which is held by tabs, clips and pins. It comes off when servicing the sill area or adjacent interior trim.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Pull the scuff plate upward to release tabs C at each end (see Fig. 47).",
+      "Detach clips A and D, then pins B (4) and pin E (1) from the body, and remove the scuff plate.",
+      "Install in the reverse order of removal: engage tabs C, then seat clips A and D and pins B and E fully."
+     ],
+     "cautions": [],
+     "notes": "No fasteners or torque values. Fig. 47 shows the locations: clips A along the lower edge, clips D along the upper edge, pins B (4) along the lower edge, pin E (1) at the rear end, and tabs C at the front and rear ends. Replace any clips or pins damaged during removal."
+    },
+    "hash": "1213dbbcdfe117be"
+   }
+  }
+ },
+ {
+  "slug": "rear-trim-removal-detachable-hardtop",
+  "title": "Rear Trim Removal [Detachable Hardtop]",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 31,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Rear Trim Removal [Detachable Hardtop]",
+    "pageStart": 45,
+    "pageEnd": 46,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the detachable hardtop.",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Cut the double-sided adhesive tape using a flathead screwdriver or razor.",
+      "page": 45
+     },
+     {
+      "kind": "warning",
+      "text": "• Using a razor with bare hands can cause injury. Always wear gloves when using a razor.",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the rear trim.",
+      "page": 45
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 48: Identifying Rear Trim",
+      "page": 46
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 48",
+      "caption": "Identifying Rear Trim",
+      "page": 46
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes the rear trim strip that is bonded with double-sided adhesive tape to the inside of the detachable hardtop. Needed when replacing the trim or re-bonding it.",
+     "removeFirst": [
+      "Detachable hardtop"
+     ],
+     "specialTools": [
+      "Flathead screwdriver or razor (to cut adhesive tape)",
+      "Protective gloves"
+     ],
+     "steps": [
+      "Remove the detachable hardtop from the vehicle.",
+      "Cut through the double-sided adhesive tape holding the rear trim to the hardtop using a flathead screwdriver or razor.",
+      "Remove the rear trim."
+     ],
+     "cautions": [
+      "Always wear gloves when using a razor; using a razor with bare hands can cause injury."
+     ],
+     "notes": "The trim is held only by double-sided tape, so plan on re-taping at installation. A new rear trim comes with tape already attached. If reusing the trim, remove the old tape from the trim and hardtop, degrease both surfaces, and apply 3M GT7108 double-sided tape or equivalent (per the installation procedure)."
+    },
+    "hash": "98535f2c5e0b7483"
+   }
+  }
+ },
+ {
+  "slug": "rear-trim-installation-detachable-hardtop",
+  "title": "Rear Trim Installation [Detachable Hardtop]",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 32,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Rear Trim Installation [Detachable Hardtop]",
+    "pageStart": 46,
+    "pageEnd": 47,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• Double-sided adhesive tape has already been attached to the new rear trim.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "When installing a new rear trim, follow the procedure below:",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the double-sided tape from the detachable hardtop.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove any grease or dirt from the adhesion surface of the detachable hardtop.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "When reusing the rear trim, follow the procedure below:",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the double-sided adhesive tape from the rear trim and detachable hardtop.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove any grease or dirt from the adhesion surface of the rear trim and the detachable hardtop.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Attach double-sided adhesive tape to the rear trim as shown in Fig. 49.",
+      "page": 46
+     },
+     {
+      "kind": "note",
+      "text": "• Use 3M GT7108 double-sided adhesive tape or equivalent.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Peel off the ends of the double-sided adhesive tape and attach the rear trim to the detachable hardtop.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Peel off the tape backings from double-sided adhesive tape and attach it.",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 49: Attaching Double-Sided Adhesive Tape To Rear Trim",
+      "page": 47
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 49",
+      "caption": "Attaching Double-Sided Adhesive Tape To Rear Trim",
+      "page": 47
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Installs the rear trim strip onto the detachable hardtop using double-sided adhesive tape, either as a new part (tape pre-applied) or by reusing the old trim with fresh tape.",
+     "removeFirst": [],
+     "specialTools": [
+      "3M GT7108 double-sided adhesive tape or equivalent (only when reusing the rear trim)"
+     ],
+     "steps": [
+      "New rear trim: remove the old double-sided tape from the detachable hardtop and clean all grease/dirt from the hardtop adhesion surface. New trim comes with tape already attached.",
+      "Reused rear trim: remove the old double-sided tape from both the rear trim and the hardtop, clean grease/dirt from both adhesion surfaces, then apply new tape (3M GT7108 or equivalent) to the rear trim as shown in Fig. 49.",
+      "Peel back only the ends of the tape backing, position the rear trim on the detachable hardtop and tack it in place.",
+      "Peel off the remaining tape backing and press the rear trim firmly into place."
+     ],
+     "cautions": [],
+     "notes": "Fig. 49 shows tape runs along the length of the trim. Section A-A shows tape on two faces of the trim profile. Peeling only the ends first lets you fine-tune alignment before full adhesion."
+    },
+    "hash": "74fa7739e8849ff3"
+   }
+  }
+ },
+ {
+  "slug": "rear-side-trim-removal-installation",
+  "title": "Rear Side Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 33,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Rear Side Trim Removal/Installation",
+    "pageStart": 47,
+    "pageEnd": 49,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "EXCEPT POWER RETRACTABLE HARDTOP",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the following parts:",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Front seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Back trim (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Seat belt set plate (See SEAT BELT REMOVAL/INSTALLATION .)",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Seat back crossmember assembly (See SEAT BACK CROSSMEMBER ASSEMBLY REMOVAL/INSTALLATION .)",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the fasteners.",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Pull the rear side trim outward and detach pins A, B and tab C.",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the rear side trim.",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 48
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 50: Removing Rear Side Trim",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the following parts:",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "a. Console (See CONSOLE REMOVAL/INSTALLATION.)",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "b. Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION.)",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "c. Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION.)",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "d. Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION.)",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "e. Aeroboard (See AEROBOARD REMOVAL/INSTALLATION.)",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "f. Seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION.)",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "g. Back trim (See BACK TRIM REMOVAL/INSTALLATION.)",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the power retractable hardtop drain hose. (See POWER RETRACTABLE HARDTOP DRAIN HOSE REMOVAL/INSTALLATION in EXTERIOR TRIM article.)",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the fasteners.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the clip A and pin.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the rear side trim.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 48
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 51: Identifying Rear Side Trim & Fasteners",
+      "page": 49
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 50",
+      "caption": "Removing Rear Side Trim",
+      "page": 48
+     },
+     {
+      "label": "Fig. 51",
+      "caption": "Identifying Rear Side Trim & Fasteners",
+      "page": 49
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Seat Back Bar Garnish Removal/Installation",
+      "slug": "seat-back-bar-garnish-removal-installation"
+     },
+     {
+      "text": "Back Trim Removal/Installation",
+      "slug": "back-trim-removal-installation"
+     },
+     {
+      "text": "Seat Belt Removal/Installation"
+     },
+     {
+      "text": "Seat Back Crossmember Assembly Removal/Installation",
+      "slug": "seat-back-crossmember-assembly-removal-installation"
+     },
+     {
+      "text": "POWER RETRACTABLE HARDTOP DRAIN HOSE REMOVAL/INSTALLATION in EXTERIOR TRIM article"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the rear side trim panel behind the seats, with separate procedures for soft-top (except Power Retractable Hardtop) and Power Retractable Hardtop (PRHT) models. Needed for access to the rear quarter/body side area behind the cabin.",
+     "removeFirst": [
+      "Console",
+      "Quarter trim",
+      "Scuff plate",
+      "Tire house trim",
+      "Aeroboard",
+      "Seat back bar garnish (front seat back bar garnish on non-PRHT)",
+      "Back trim",
+      "Except PRHT only: Seat belt set plate (see SEAT BELT REMOVAL/INSTALLATION)",
+      "Except PRHT only: Seat back crossmember assembly",
+      "PRHT only: Disconnect power retractable hardtop drain hose (see POWER RETRACTABLE HARDTOP DRAIN HOSE REMOVAL/INSTALLATION, Exterior Trim)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Except PRHT: Remove console, quarter trim, scuff plate, tire house trim, aeroboard, front seat back bar garnish, back trim, seat belt set plate and seat back crossmember assembly.",
+      "Except PRHT: Remove the fasteners (Fig. 50).",
+      "Except PRHT: Pull the rear side trim outward to detach pins A and B and tab C, then remove the rear side trim.",
+      "PRHT: Remove console, quarter trim, scuff plate, tire house trim, aeroboard, seat back bar garnish and back trim.",
+      "PRHT: Disconnect the power retractable hardtop drain hose.",
+      "PRHT: Remove the fasteners, then remove clip A and the pin (Fig. 51), and remove the rear side trim.",
+      "Both versions: Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Procedure differs by roof type: the non-PRHT version requires removing the seat belt set plate and seat back crossmember assembly; the PRHT version requires disconnecting the hardtop drain hose instead. Reconnect the PRHT drain hose properly on reassembly. The manual gives no torque specifications for this procedure; follow the referenced seat belt and seat back crossmember procedures for their fasteners."
+    },
+    "hash": "77f33c000be49c6e"
+   }
+  }
+ },
+ {
+  "slug": "trunk-side-trim-removal-installation",
+  "title": "Trunk Side Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 34,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Trunk Side Trim Removal/Installation",
+    "pageStart": 49,
+    "pageEnd": 50,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the trunk end trim. (See TRUNK END TRIM REMOVAL/INSTALLATION .)",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the partition board. (See PARTITION BOARD REMOVAL/INSTALLATION .)",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the fasteners.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the trunk side trim.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 49
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 52: Identifying Trunk Side Trim",
+      "page": 50
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 52",
+      "caption": "Identifying Trunk Side Trim",
+      "page": 50
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Trunk End Trim Removal/Installation",
+      "slug": "trunk-end-trim-removal-installation"
+     },
+     {
+      "text": "Partition Board Removal/Installation",
+      "slug": "partition-board-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the trunk side trim panels (RH and LH) in the trunk, e.g. for access to wiring or components behind the trim. Panels are held by push-type plastic fasteners only.",
+     "removeFirst": [
+      "Trunk end trim (see TRUNK END TRIM REMOVAL/INSTALLATION)",
+      "Partition board (see PARTITION BOARD REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the trunk end trim.",
+      "Remove the partition board.",
+      "Remove the push-type fasteners securing the trunk side trim (Fig. 52: RH side 4 fasteners, LH side 5 fasteners).",
+      "Remove the trunk side trim.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Fig. 52 (labelled 'Identifying Trunk Side Trim') shows fastener locations for the RH and LH trims. No torque specifications apply; replace any broken plastic fasteners."
+    },
+    "hash": "5c74cbac45d9f34f"
+   }
+  }
+ },
+ {
+  "slug": "partition-board-removal-installation",
+  "title": "Partition Board Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 35,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Partition Board Removal/Installation",
+    "pageStart": 50,
+    "pageEnd": 51,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the fasteners.",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the partition board.",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 51
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 53: Identifying Partition Board",
+      "page": 51
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 53",
+      "caption": "Identifying Partition Board",
+      "page": 51
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the trunk partition board (the trim panel at the front of the trunk compartment), held in place by push-type plastic fasteners.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the partition board fasteners (Fig. 53 shows five push-type fasteners: one at each lower corner, one at each upper corner, and one at the center).",
+      "Remove the partition board.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No removal prerequisites are listed in this section. Fig. 52 on page 1 belongs to the preceding trunk side trim procedure and should not be confused with this one. Replace any damaged plastic fasteners."
+    },
+    "hash": "2d01d198ca99b9bb"
+   }
+  }
+ },
+ {
+  "slug": "trunk-end-trim-removal-installation",
+  "title": "Trunk End Trim Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 36,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Trunk End Trim Removal/Installation",
+    "pageStart": 51,
+    "pageEnd": 52,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the fasteners.",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the trunk compartment light connector.",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the trunk rid cancel switch connector.",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the trunk end trim.",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 51
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 54: Identifying Trunk End Trim",
+      "page": 52
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 54",
+      "caption": "Identifying Trunk End Trim",
+      "page": 52
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the trunk end trim (the trim panel at the rear of the trunk compartment), which carries the trunk compartment light and the trunk lid cancel switch connectors.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the fasteners (two clip fasteners along the top edge per Fig. 54).",
+      "Disconnect the trunk compartment light connector.",
+      "Disconnect the trunk lid cancel switch connector.",
+      "Remove the trunk end trim, releasing it from the locating pins (PIN A, Fig. 54).",
+      "Install in the reverse order of removal. Engage the trim on the pins (PIN A), then reconnect both connectors before refitting the fasteners."
+     ],
+     "cautions": [],
+     "notes": "The manual text reads \"trunk rid cancel switch\"; this is a typo for the trunk lid cancel switch. Before refitting the fasteners, check that the trunk compartment light and the cancel switch work. No torque specifications apply."
+    },
+    "hash": "5b2667088808bb91"
+   }
+  }
+ },
+ {
+  "slug": "trunk-mat-removal-installation",
+  "title": "Trunk Mat Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 37,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Trunk Mat Removal/Installation",
+    "pageStart": 52,
+    "pageEnd": 53,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the fasteners.",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the trunk mat.",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the seal fasteners.",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 52
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 55: Identifying Trunk Mat",
+      "page": 53
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 55",
+      "caption": "Identifying Trunk Mat",
+      "page": 53
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the trunk floor mat, which is held by plastic fasteners on top and seal fasteners underneath. Done for access to the trunk floor or to replace the mat.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the fasteners securing the trunk mat (Fig. 55).",
+      "Remove the trunk mat.",
+      "Remove the seal fasteners from the trunk floor.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "Fig. 55 on excerpt page 2 shows the fastener and seal fastener locations. Fig. 54 on page 1 belongs to the preceding trunk end trim procedure. No torque values are specified for this procedure."
+    },
+    "hash": "153707327dd42a6b"
+   }
+  }
+ },
+ {
+  "slug": "shock-absorbing-pad-removal-installation-detachable-hardtop",
+  "title": "Shock Absorbing PAD Removal/Installation [Detachable Hardtop]",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 38,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Shock Absorbing PAD Removal/Installation [Detachable Hardtop]",
+    "pageStart": 53,
+    "pageEnd": 54,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the detachable hardtop.",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the following parts:",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "B-pillar garnish",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Side lock",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "B-pillar upper trim (See B-PILLAR UPPER TRIM REMOVAL [DETACHABLE HARDTOP] , B-PILLAR UPPER TRIM INSTALLATION [DETACHABLE HARDTOP] .)",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Male wedge cover",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Top lock cover",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Headliner (See HEADLINER REMOVAL/INSTALLATION [DETACHABLE HARDTOP] .)",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Pull the shock absorbing pad rearward and detach clips A.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the shock-absorbing pad.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 54
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 56: Identifying Shock-Absorbing Pad",
+      "page": 54
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 56",
+      "caption": "Identifying Shock-Absorbing Pad",
+      "page": 54
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "B-Pillar Upper Trim Removal [Detachable Hardtop], B-Pillar Upper Trim Installation [Detachable Hardtop]"
+     },
+     {
+      "text": "Headliner Removal/Installation [Detachable Hardtop]",
+      "slug": "headliner-removal-installation-detachable-hardtop"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the shock-absorbing pad on the inside of the detachable hardtop (along the B-pillar/roof side area). The pad is held by clips and comes out once the hardtop is off the car and the surrounding trim and headliner are removed.",
+     "removeFirst": [
+      "Detachable hardtop",
+      "B-pillar garnish",
+      "Side lock",
+      "B-pillar upper trim (see B-PILLAR UPPER TRIM REMOVAL/INSTALLATION [DETACHABLE HARDTOP])",
+      "Male wedge cover",
+      "Top lock cover",
+      "Headliner (see HEADLINER REMOVAL/INSTALLATION [DETACHABLE HARDTOP])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the detachable hardtop from the vehicle.",
+      "Remove in order: B-pillar garnish, side lock, B-pillar upper trim, male wedge cover, top lock cover, headliner.",
+      "Pull the shock-absorbing pad rearward to release clips A (3 clips shown in Fig. 56).",
+      "Remove the shock-absorbing pad.",
+      "Install in the reverse order of removal, making sure all clips A are fully engaged."
+     ],
+     "cautions": [],
+     "notes": "No torque values or one-time-use parts are specified for this procedure. Fig. 56 shows the pad location and clip A positions."
+    },
+    "hash": "d903c1a65957db08"
+   }
+  }
+ },
+ {
+  "slug": "headliner-removal-installation-detachable-hardtop",
+  "title": "Headliner Removal/Installation [Detachable Hardtop]",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 39,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Headliner Removal/Installation [Detachable Hardtop]",
+    "pageStart": 54,
+    "pageEnd": 55,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the detachable hardtop.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the following parts:",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "B-pillar garnish.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Side lock.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "B-pillar upper trim. (See B-PILLAR UPPER TRIM REMOVAL [DETACHABLE HARDTOP] .)",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Male wedge cover.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Top lock cover.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the fasteners.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pull the headliner outward and remove it.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 54
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 57: Identifying Headliner",
+      "page": 55
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 57",
+      "caption": "Identifying Headliner",
+      "page": 55
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "B-Pillar Upper Trim Removal [Detachable Hardtop]",
+      "slug": "b-pillar-upper-trim-removal-detachable-hardtop"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the headliner inside the detachable hardtop. It is held by plastic fasteners and is removed after the hardtop is off the car and the surrounding trim has been removed.",
+     "removeFirst": [
+      "Detachable hardtop",
+      "B-pillar garnish",
+      "Side lock",
+      "B-pillar upper trim (see B-PILLAR UPPER TRIM REMOVAL [DETACHABLE HARDTOP])",
+      "Male wedge cover",
+      "Top lock cover"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the detachable hardtop from the vehicle.",
+      "Remove the following, in order: B-pillar garnish, side lock, B-pillar upper trim, male wedge cover, top lock cover.",
+      "Remove the headliner fasteners. Fig. 57 shows two along the front/top edge and two in the center area.",
+      "Pull the headliner outward and remove it.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications are given for this procedure. Inspect the plastic fasteners and replace any that are damaged so the headliner stays secure."
+    },
+    "hash": "36970896f1cd1fc0"
+   }
+  }
+ },
+ {
+  "slug": "floor-covering-removal-installation",
+  "title": "Floor Covering Removal/Installation",
+  "group": "interior-trim",
+  "system": "body-interior",
+  "order": 40,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/interior_trim",
+    "sourceYears": "2006-2007",
+    "title": "Floor Covering Removal/Installation",
+    "pageStart": 55,
+    "pageEnd": 58,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Seat (See SEAT REMOVAL/INSTALLATION .)",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Console (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Side wall (See SIDE WALL REMOVAL/INSTALLATION",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Console panel (See CONSOLE PANEL REMOVAL/INSTALLATION .)",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Foot rest",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Front side trim (See FRONT SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Front seat back bar garnish (See SEAT BACK BAR GARNISH",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "REMOVAL/INSTALLATION .)",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Back trim (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Cut away the floor covering as shown in Fig. 58.",
+      "page": 56
+     },
+     {
+      "kind": "note",
+      "text": "• The cut part needs to match up when installing the floor covering.",
+      "page": 56
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 58: Identifying Floor Covering Cutting Line",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the fasteners.",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the floor covering.",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 56
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 59: Removing Floor Covering Fasteners",
+      "page": 57
+     },
+     {
+      "kind": "text",
+      "text": "REAR FLOOR COVERING (POWER RETRACTABLE HARDTOP)",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Fully open the deck panel.",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the side shelf. (See SIDE SHELF REMOVAL/INSTALLATION.)",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the stoppers.",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the fasteners.",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the rear floor covering.",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 57
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 60: Identifying Rear Floor Covering",
+      "page": 58
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 58",
+      "caption": "Identifying Floor Covering Cutting Line",
+      "page": 56
+     },
+     {
+      "label": "Fig. 59",
+      "caption": "Removing Floor Covering Fasteners",
+      "page": 57
+     },
+     {
+      "label": "Fig. 60",
+      "caption": "Identifying Rear Floor Covering",
+      "page": 58
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Seat Removal/Installation",
+      "slug": "seat-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Console Panel Removal/Installation",
+      "slug": "console-panel-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Front Side Trim Removal/Installation",
+      "slug": "front-side-trim-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Back Trim Removal/Installation",
+      "slug": "back-trim-removal-installation"
+     },
+     {
+      "text": "Side Shelf Removal/Installation",
+      "slug": "side-shelf-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the main cabin floor covering (carpet) on the MX-5 (NC). The covering must be cut at a specified line to come out, so it is a major interior teardown. The section also covers the rear floor covering on Power Retractable Hardtop (PRHT) models.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect; see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Seat",
+      "Console",
+      "Side wall",
+      "Console panel",
+      "Foot rest",
+      "Quarter trim",
+      "Scuff plate",
+      "Front side trim",
+      "Tire house trim",
+      "Aeroboard",
+      "Front seat back bar garnish",
+      "Back trim"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove, in this order: seat, console, side wall, console panel, foot rest, quarter trim, scuff plate, front side trim, tire house trim, aeroboard, front seat back bar garnish, back trim.",
+      "Cut the floor covering along the cutting line shown in Fig. 58.",
+      "Remove the floor covering fasteners (fasteners A and B, both sides, per Fig. 59).",
+      "Remove the floor covering.",
+      "Install in the reverse order of removal. Line up the cut edges when refitting the covering.",
+      "Rear floor covering (PRHT only): fully open the deck panel, then remove the side shelf (see SIDE SHELF REMOVAL/INSTALLATION).",
+      "Rear floor covering (PRHT only): remove the stoppers (clip-type) and the fasteners, then remove the rear floor covering.",
+      "Rear floor covering (PRHT only): install in the reverse order of removal."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before removing the seats and interior trim."
+     ],
+     "notes": "The floor covering has to be cut at the line shown in Fig. 58 to remove it. Make the cut cleanly so the cut edges match up on installation. Fig. 59 shows two fastener types: A along the outer edges and B in the centre/tunnel area. Expect to replace any damaged trim fasteners or clips. There are no torque specifications for this procedure."
+    },
+    "hash": "b4c6f20b95703e1d"
+   }
+  }
+ }
+]

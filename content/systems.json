@@ -1,0 +1,130 @@
+[
+ {
+  "id": "engine",
+  "name": "Engine Mechanical",
+  "description": "Engine service, overhaul and technical data",
+  "groups": [
+   "engine-overhaul",
+   "engine-mechanical",
+   "engine-technical-data"
+  ]
+ },
+ {
+  "id": "fuel-emissions",
+  "name": "Fuel, Intake, Exhaust & Engine Control",
+  "description": "Fuel delivery, intake air, exhaust, emissions and PCM",
+  "groups": [
+   "emission-system",
+   "engine-control-system",
+   "exhaust-system",
+   "fuel-system",
+   "intake-air-system"
+  ]
+ },
+ {
+  "id": "cooling-lubrication",
+  "name": "Cooling & Lubrication",
+  "description": "Radiator, water pump, thermostat, oil system",
+  "groups": [
+   "cooling-system",
+   "lubrication"
+  ]
+ },
+ {
+  "id": "drivetrain",
+  "name": "Drivetrain",
+  "description": "Clutch, transmissions, propeller shaft, differential, drive shafts",
+  "groups": [
+   "manual-transmission-5-speed-overhaul",
+   "manual-transmission-6-speed-overhaul",
+   "automatic-transmission-overhaul",
+   "clutch",
+   "differential",
+   "drive-shafts",
+   "driveline-axle-technical-data",
+   "propeller-shaft"
+  ]
+ },
+ {
+  "id": "suspension-steering",
+  "name": "Suspension, Axles & Steering",
+  "description": "Front/rear suspension, hubs, knuckles, power steering",
+  "groups": [
+   "front-axle",
+   "front-suspension",
+   "power-steering",
+   "rear-axle",
+   "rear-suspension",
+   "suspension-troubleshooting"
+  ]
+ },
+ {
+  "id": "brakes",
+  "name": "Brakes, ABS & DSC",
+  "description": "Service brakes, parking brake, ABS and stability control",
+  "groups": [
+   "abs-on-board-diagnostic",
+   "antilock-brakes",
+   "brake-system",
+   "brakes-general-procedures",
+   "dsc",
+   "parking-brakes"
+  ]
+ },
+ {
+  "id": "electrical",
+  "name": "Electrical & Lighting",
+  "description": "Charging, starting, ignition, lighting, instruments, wiring",
+  "groups": [
+   "advanced-keyless-entry",
+   "charging-system",
+   "cruise-control",
+   "electrical-component-locations",
+   "entertainment",
+   "ignition-system",
+   "instrument-cluster-troubleshooting",
+   "instrumentation",
+   "keyless-entry",
+   "lighting-system",
+   "power-systems",
+   "power-window-troubleshooting",
+   "starting-system",
+   "wiper-washer",
+   "wiring"
+  ]
+ },
+ {
+  "id": "body-interior",
+  "name": "Body, Interior & Restraints",
+  "description": "Panels, doors, trim, seats, roof, airbags",
+  "groups": [
+   "airbags",
+   "body-panels",
+   "doors-and-liftgate",
+   "exterior-trim",
+   "interior-trim",
+   "power-roof",
+   "seats",
+   "windows-and-mirrors"
+  ]
+ },
+ {
+  "id": "hvac",
+  "name": "HVAC",
+  "description": "Heater, ventilation and air conditioning",
+  "groups": [
+   "hvac",
+   "hvac-2",
+   "hvac-3"
+  ]
+ },
+ {
+  "id": "general",
+  "name": "General & Owner's Info",
+  "description": "Owner's manual and general troubleshooting",
+  "groups": [
+   "owners-manual",
+   "troubleshooting"
+  ]
+ }
+]

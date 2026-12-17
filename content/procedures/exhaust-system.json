@@ -1,0 +1,361 @@
+[
+ {
+  "slug": "exhaust-system-inspection",
+  "title": "Exhaust System Inspection [LF]",
+  "group": "exhaust-system",
+  "system": "fuel-emissions",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/exhaust_system",
+    "sourceYears": "2006-2007",
+    "title": "Exhaust System Inspection [LF]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Start the engine and inspect each exhaust system component for exhaust gas leakage.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If there is leakage, repair or replace the appropriate component.",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Running check of the LF engine exhaust system for exhaust gas leaks at each component and joint. Use it as a routine inspection or when an exhaust leak, noise or smell is suspected.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Start the engine and inspect each exhaust system component for exhaust gas leakage.",
+      "If leakage is found, repair or replace the leaking component."
+     ],
+     "cautions": [
+      "Exhaust components get hot quickly with the engine running and can cause severe burns. Avoid contact while inspecting, and let the system cool before doing any repair work."
+     ]
+    },
+    "hash": "c1c6dbce74d3a1d6"
+   }
+  }
+ },
+ {
+  "slug": "exhaust-system-removal-installation",
+  "title": "Exhaust System Removal/Installation [LF]",
+  "group": "exhaust-system",
+  "system": "fuel-emissions",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/exhaust_system",
+    "sourceYears": "2006-2007",
+    "title": "Exhaust System Removal/Installation [LF]",
+    "pageStart": 1,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• A hot engine and exhaust system can cause severe burns. Turn off the engine and wait until they are cool before servicing the exhaust system.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in the table.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Exhaust System (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "kind": "heading",
+      "text": "EXHAUST MANIFOLD INSULATOR (UPPER) REMOVAL NOTE",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery and battery tray. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the under cover. (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the suspension tower bar (joint) and (right side). (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the generator. (See GENERATOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the insulator.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Removing Insulator",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "EXHAUST MANIFOLD REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the front HO2S connector and rear HO2S connector.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Move the water pipe and heater hose slightly out of the way.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the ventilation hose from the cylinder head. (See QUICK RELEASE CONNECTOR (EMISSION SYSTEM) REMOVAL/INSTALLATION [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Heater Hose & Water Pipe",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Exhaust System (With Torque Specifications)",
+      "page": 2
+     },
+     {
+      "label": "Fig. 2",
+      "caption": "Removing Insulator",
+      "page": 3
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Heater Hose & Water Pipe",
+      "page": 4
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Generator Removal/Installation [LF]",
+      "slug": "generator-removal-installation"
+     },
+     {
+      "text": "Quick Release Connector (Emission System) Removal/Installation [LF]",
+      "slug": "quick-release-connector-emission-system-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Exhaust manifold insulator (upper) bolts",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "70-95 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 1"
+     },
+     {
+      "fastener": "Rear HO2S (tightened with SST)",
+      "nm": "29-49",
+      "kgf": "3.0-4.9 kgf·m",
+      "ftlbf": "22-36 ft·lbf",
+      "nmMin": 29,
+      "nmMax": 49,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 1"
+     },
+     {
+      "fastener": "Front HO2S (tightened with SST)",
+      "nm": "29-49",
+      "kgf": "3.0-4.9 kgf·m",
+      "ftlbf": "22-36 ft·lbf",
+      "nmMin": 29,
+      "nmMax": 49,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 1"
+     },
+     {
+      "fastener": "Exhaust manifold to cylinder head nuts",
+      "nm": "43-64",
+      "kgf": "4.4-6.5 kgf·m",
+      "ftlbf": "32-47 ft·lbf",
+      "nmMin": 43,
+      "nmMax": 64,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 1"
+     },
+     {
+      "fastener": "Middle pipe to exhaust manifold flange nuts (with springs)",
+      "nm": "38-52",
+      "kgf": "3.9-5.3 kgf·m",
+      "ftlbf": "29-38 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 52,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 1"
+     },
+     {
+      "fastener": "Main silencer to middle pipe nuts (R - replace)",
+      "nm": "38-52",
+      "kgf": "3.9-5.3 kgf·m",
+      "ftlbf": "29-38 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 52,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 1"
+     },
+     {
+      "fastener": "Exhaust manifold bracket bolt",
+      "nm": "38-52",
+      "kgf": "3.9-5.3 kgf·m",
+      "ftlbf": "29-38 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 52,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 1"
+     },
+     {
+      "fastener": "Exhaust manifold bracket nut (R - replace; nut below bracket, callout 7)",
+      "nm": "38-52",
+      "kgf": "3.9-5.3 kgf·m",
+      "ftlbf": "29-38 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 52,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 1"
+     },
+     {
+      "fastener": "Tunnel member bolts",
+      "nm": "17.6-26.4",
+      "kgf": "1.8-2.5 kgf·m",
+      "ftlbf": "13.0-19.4 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.4,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 1"
+     },
+     {
+      "fastener": "Member bracket (MT) bolts",
+      "nm": "17.6-26.4",
+      "kgf": "1.80-2.69 kgf·m",
+      "ftlbf": "13.0-19.4 ft·lbf",
+      "nmMin": 17.6,
+      "nmMax": 26.4,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 1"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the LF engine exhaust system: main silencer, middle pipe, the tunnel member and member bracket (MT) that block access, the exhaust manifold insulators, the exhaust manifold and bracket, and the front and rear HO2S. Use it when replacing any exhaust component or repairing an exhaust leak found during inspection.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "SST for front and rear HO2S removal/installation (part number not given in this excerpt)"
+     ],
+     "steps": [
+      "Let the engine and exhaust cool completely.",
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the main silencer from the middle pipe. The gasket and nuts at this joint are marked R (replace).",
+      "Remove the member bracket (MT only).",
+      "Remove the tunnel member.",
+      "Remove the middle pipe from the exhaust manifold. The flange nuts have springs.",
+      "To remove the exhaust manifold insulator (upper), first remove the following: battery and battery tray; drive belt; under cover (see TRANSVERSE MEMBER REMOVAL/INSTALLATION); front suspension tower bar (joint and right side); generator. Then remove the upper insulator.",
+      "Remove the exhaust manifold insulator (lower).",
+      "Remove the exhaust manifold bracket.",
+      "Before removing the exhaust manifold: disconnect the front and rear HO2S connectors, move the water pipe and heater hose slightly out of the way (Fig. 3), and disconnect the ventilation hose from the cylinder head (quick release connector).",
+      "Remove the exhaust manifold. The manifold gasket is marked R (replace).",
+      "Remove the rear HO2S and front HO2S using the SST.",
+      "Install in the reverse order of removal. Use new gaskets and nuts where marked R, and tighten to the figure torques: manifold 43-64 N·m; middle pipe and silencer flanges 38-52 N·m; HO2S 29-49 N·m with the SST; tunnel member and member bracket 17.6-26.4 N·m; upper insulator 7.8-10.8 N·m.",
+      "Start the engine and check every joint for exhaust leaks."
+     ],
+     "cautions": [
+      "A hot engine and exhaust system can cause severe burns. Turn off the engine and wait until they are cool before servicing the exhaust system."
+     ],
+     "notes": "Parts marked R in Fig. 1 must be replaced on reassembly: the gasket and nut at the main silencer/middle pipe joint, the exhaust manifold gasket, and the nut at the exhaust manifold bracket. Install the HO2S with the SST. The member bracket is fitted to MT vehicles only."
+    },
+    "hash": "fb3fe3714807775e"
+   }
+  }
+ }
+]

@@ -1,0 +1,1024 @@
+[
+ {
+  "slug": "refrigerant-system-service-warnings",
+  "title": "Refrigerant System Service Warnings",
+  "group": "hvac-2",
+  "system": "hvac",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_2",
+    "sourceYears": "2006-2007",
+    "title": "Refrigerant System Service Warnings",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "USING/HANDLING UNAPPROVED REFRIGERANT",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Using a flammable refrigerant, such as OZ-12, in this vehicle is dangerous. In an accident, the refrigerant may catch fire, resulting in serious injury or death. When servicing this vehicle, use only R-134a.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Checking for system leakage on a vehicle that has been serviced with flammable refrigerant, such as OZ-12, is dangerous. Conventional leak detectors use an electronically generated arc which can ignite the refrigerant, causing serious injury or death. If a flammable refrigerant may have been used to service the system, or if you suspect a flammable refrigerant has been used, contact the local fire marshal or EPA office for information on handling the refrigerant.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "HANDLING REFRIGERANT",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Avoid breathing air conditioning refrigerant or lubricant vapor. Exposure may irritate eyes, nose and throat. Also, due to environmental concerns, use service equipment certified to meet the requirements of SAE J2210 (R-134a recycling equipment) when draining R-134a from the air conditioning system. If accidental system discharge occurs, ventilate work area before resuming service.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Do not pressure test or leak test R-134a service equipment and/or vehicle air conditioning system with compressed air. Some mixtures of air and R-134a have been shown to be combustible at elevated pressures. These mixtures, if ignited, may cause injury or property damage. Additional health and safety information may be obtained from refrigerant manufacturers.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Do not allow the refrigerant to leak near fire or any kind of heat. A poisonous gas may be generated if the refrigerant gas contacts fire or heat such as from cigarettes and heaters. When carrying out any operation that can cause refrigerant leakage, extinguish or remove the above- mentioned heat sources and maintain adequate ventilation.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Handling liquid refrigerant is dangerous. A drop of it on the skin can result in localized frostbite. When handling the refrigerant, wear gloves and safety goggles. If refrigerant splashes into the eyes, immediately wash them with clean water and consult a doctor.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "STORING REFRIGERANT",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• The refrigerant container is highly pressurized. If it is subjected to high heat, it could explode, scattering metal fragments and liquid refrigerant that can seriously injure you. Store the refrigerant at temperatures below 40°C {104°F}.",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "General safety warnings for servicing the R-134a air conditioning refrigerant system: approved refrigerant only, safe handling of refrigerant and lubricant vapor, and safe storage of refrigerant containers. Read before any A/C service work. Contains no procedure steps or torques.",
+     "removeFirst": [],
+     "specialTools": [
+      "Refrigerant recovery/recycling equipment certified to SAE J2210 (R-134a)",
+      "Gloves and safety goggles"
+     ],
+     "steps": [],
+     "cautions": [
+      "Use only R-134a. Flammable refrigerants such as OZ-12 can catch fire in an accident and cause serious injury or death.",
+      "If the system may have been serviced with a flammable refrigerant, do not leak check with a conventional electronic detector, since its arc can ignite the refrigerant. Contact the local fire marshal or EPA office for handling information.",
+      "Avoid breathing refrigerant or lubricant vapor, which irritates the eyes, nose and throat. Recover R-134a only with SAE J2210-certified equipment. After an accidental discharge, ventilate the work area before continuing.",
+      "Never pressure test or leak test the A/C system or R-134a service equipment with compressed air. Air/R-134a mixtures can be combustible at elevated pressure.",
+      "Keep refrigerant away from flame and heat sources such as cigarettes and heaters, because contact produces a poisonous gas. Remove heat sources and keep good ventilation during any work that can release refrigerant.",
+      "Liquid refrigerant causes frostbite on skin. Wear gloves and safety goggles. If refrigerant gets in the eyes, flush with clean water immediately and see a doctor.",
+      "Refrigerant containers are highly pressurized and can explode if overheated. Store them below 40°C {104°F}."
+     ],
+     "notes": "This is a warnings section only. The next section, Refrigerant System Service Cautions (handling compressor oil), starts at the end of this page."
+    },
+    "hash": "b9eab0d5c2efca0c"
+   }
+  }
+ },
+ {
+  "slug": "refrigerant-system-service-cautions",
+  "title": "Refrigerant System Service Cautions",
+  "group": "hvac-2",
+  "system": "hvac",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_2",
+    "sourceYears": "2006-2007",
+    "title": "Refrigerant System Service Cautions",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "HANDLING COMPRESSOR OIL",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Use only DH-PR compressor oil for this vehicle. Using PAG oil other than DH-PR compressor oil can damage the A/C compressor.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Do not spill DH-PR compressor oil on the vehicle. A drop of compressor oil on the vehicle surface can eat away at the paint. If oil gets on the vehicle, wipe it off immediately.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• DH-PR compressor oil (PAG oil) has a higher moisture absorption efficiency than the previously used mineral oil. If moisture mixes with the compressor oil, the refrigerant system could be damaged.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Therefore, install caps immediately after using the compressor oil or removing refrigerant system parts to prevent moisture absorption.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Moisture Absorption Efficiency Graph",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Moisture Absorption Efficiency Graph",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "General service cautions for handling the A/C compressor oil (DH-PR PAG oil) used in the NC MX-5 refrigerant system. Applies whenever the refrigerant system is opened, parts are replaced, or compressor oil is added.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [
+      "Use only DH-PR compressor oil; other PAG oils can damage the A/C compressor.",
+      "Do not spill DH-PR oil on the vehicle: it attacks paint. Wipe off any spill immediately.",
+      "DH-PR (PAG) oil absorbs moisture much more readily than mineral oil (see Fig. 1), and moisture in the oil can damage the refrigerant system. Cap the oil container immediately after use, and cap refrigerant system parts and openings immediately after removal."
+     ],
+     "notes": "Fig. 1 shows that PAG oil absorbs moisture rapidly and saturates, while mineral oil absorbs essentially none. Keep the system and oil exposure time to a minimum."
+    },
+    "hash": "3950062ac806c4cf"
+   }
+  }
+ },
+ {
+  "slug": "refrigerant-system-general-procedures",
+  "title": "Refrigerant System General Procedures",
+  "group": "hvac-2",
+  "system": "hvac",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_2",
+    "sourceYears": "2006-2007",
+    "title": "Refrigerant System General Procedures",
+    "pageStart": 2,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "MANIFOLD GAUGE SET INSTALLATION",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Fully close the valves of the manifold gauge.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the charging hoses to the high/low pressure side joints of the manifold gauge.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Connect the quick couplers to the ends of the charging hoses.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the quick couplers to the charging valves.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Connecting Charging Hoses To High/Low Pressure Side Joints Of Manifold Gauge",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Connecting Charging Hoses To High/Low Pressure Side Joints Of Manifold Gauge",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "General procedure for connecting a manifold gauge set to the A/C refrigerant system's high- and low-pressure charging valves. It is used before refrigerant system diagnosis, recovery, evacuation or charging.",
+     "removeFirst": [],
+     "specialTools": [
+      "Manifold gauge set with charging hoses and quick couplers (R-134a)"
+     ],
+     "steps": [
+      "Fully close both valves on the manifold gauge.",
+      "Connect the charging hoses to the high-pressure and low-pressure side joints of the manifold gauge.",
+      "Connect the quick couplers to the ends of the charging hoses.",
+      "Remove the caps from the vehicle's high-pressure and low-pressure charging valves. Connect the quick couplers to the charging valves: low-pressure hose to the low-pressure valve, high-pressure hose to the high-pressure valve (per Fig. 2)."
+     ],
+     "cautions": [],
+     "notes": "Fig. 2 shows the caps removed from both charging valves before the couplers go on. Refit the caps after disconnecting the gauges. No tightening torques are specified for this procedure."
+    },
+    "hash": "33e769fe88abe3ca"
+   }
+  }
+ },
+ {
+  "slug": "refrigerant-charging",
+  "title": "Refrigerant Charging",
+  "group": "hvac-2",
+  "system": "hvac",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_2",
+    "sourceYears": "2006-2007",
+    "title": "Refrigerant Charging",
+    "pageStart": 3,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Avoid breathing air conditioning refrigerant or lubricant vapor. Exposure may irritate eyes, nose and throat. Also, due to environmental concerns, use service equipment certified to meet the requirements of SAE J2210 (R-134a recycling equipment) when draining R-134a from the air conditioning system. If accidental system discharge occurs, ventilate work area before resuming service.",
+      "page": 3
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not exceed the specification when charging the system with refrigerant. Doing so will decrease the efficiency of the air conditioner or damage the refrigeration cycle parts.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "CHARGING RECYCLED R-134A REFRIGERANT",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect an R-134a recovery/recycling/recharging device to the vehicle and follow the device manufacturer's instructions.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "CHARGING NEW R-134A REFRIGERANT",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the manifold gauge set.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the tap pin side of the charging hose to the air purge valve of the manifold gauge.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Connect the vacuum pump hose to the center joint of the manifold gauge.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the vacuum pump hose to the vacuum pump.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Connect the charging hose to the refrigerant tank.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Place the refrigerant tank on the scale.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Connecting Vacuum Pump Hose To Center Joint Of Manifold Gauge",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Open all the valves of the manifold gauge.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Manifold Valves Gauge Closed",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• Close the manifold gauge valve immediately after stopping the vacuum pump. If the valve is left open, the vacuum pump oil will back flow into the refrigeration cycle and cause a decrease in the efficiency of the air conditioner.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Start the vacuum pump and let it operate for 15 min .",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Verify that high- and low-pressure side readings of the manifold gauge are at -101 kPa {-760 mmHg, -",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 29,
+      "text": "9 inHg} . Close each valve of the manifold gauge.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Stop the vacuum pump and wait for 5 min .",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Inspect the high- and low-pressure side readings of the manifold gauge.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If the reading has changed, inspect for leakage and then repeat from Step 7.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If the reading has not changed, go to next step.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Open the valve of the refrigerant tank.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Weigh the refrigerant tank to charge the suitable amount of refrigerant.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: View Of High & Low-Pressure Side Manifold Gauge Set",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Refrigerant type",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "R-134a",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Regular amount of refrigerant (approx. quantity)",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "450 g {15.9 oz}",
+      "page": 6
+     },
+     {
+      "kind": "warning",
+      "text": "• If the refrigerant system is charged with a large amount of refrigerant when checking for gas leakage, and if any leakage should occur, the refrigerant will be released into the atmosphere. In order to prevent the accidental release of refrigerant which can destroy the ozone layer in the stratosphere, follow the proper procedures and charge with only a small amount of refrigerant when checking for gas leakage.\n• If charging the system with refrigerant by service cans or refrigerant tank, running the engine with the high-pressure side valve open is dangerous. Pressure within the service cans or refrigerant tank will increase and they could explode, scattering metal fragments and liquid refrigerant that can seriously injure you. Therefore, do not open the high-pressure side valve while the engine is running.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Open the low-pressure side valve of the manifold gauge.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Connecting Manifold Gauge Set",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "2",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "When the high-pressure side reading increases to 98 kPa {1.0 kgf/cm, 14 psi} , close the low-pressure side valve of the manifold gauge.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Inspect for leakage from the cooler pipe/hose connections using a gas leak tester.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no leakage, go to Step 18.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If leakage is found at a loose joint, tighten the joint, go to next step.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Inspect for leakage again.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no leakage after tightening the joint, go to next step.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If there is still a leakage at the same joint, discharge the refrigerant and then repair the joint. Repeat the charging procedure from Step 7.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying High & Low-Pressure Side Readings Of Manifold Gauge",
+      "page": 8
+     },
+     {
+      "kind": "warning",
+      "text": "• If charging the system with refrigerant by service cans or refrigerant tank, running the engine with the high-pressure side valve open is dangerous. Pressure within the service cans or refrigerant tank will increase and they could explode, scattering metal fragments and liquid refrigerant that can seriously injure you. Therefore, do not open the high-pressure side valve while the engine is running.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 18,
+      "text": "Open the low-pressure side valve of the manifold gauge and charge with refrigerant until the weight of refrigerant tank has decreased 200 g {7.06 oz} from the amount in Step 13.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Connecting Manifold Gauge Set",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 19,
+      "text": "Close the low-pressure side valve of the manifold gauge.",
+      "page": 9
+     },
+     {
+      "kind": "warning",
+      "text": "• If charging the system with refrigerant by service cans or refrigerant tank, running the engine with the high-pressure side valve open is dangerous. Pressure within the service cans or refrigerant tank will increase and they could explode, scattering metal fragments and liquid refrigerant that can seriously injure you. Therefore, do not open the high-pressure side valve while the engine is running.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: View Of High & Low-Pressure Side Manifold Gauge Set",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 20,
+      "text": "Start the engine and actuate the A/C compressor.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 21,
+      "text": "Open the low-pressure side valve of the manifold gauge and charge with refrigerant until the weight of the refrigerant tank has decreased 450 g {15.9 oz} from the amount in Step 13.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 22,
+      "text": "Close the low-pressure side valve of the manifold gauge and the valve of the refrigerant tank.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 23,
+      "text": "Stop the engine and A/C compressor.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 24,
+      "text": "Inspect for leakage using a gas leak tester.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no leakage, go to Step 26.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If leakage is found at a loose joint, tighten the joint, then go to next step.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Connecting Manifold Gauge Set",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 25,
+      "text": "Inspect for leakage again.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• If there is still leakage after tightening the joint, go to next step.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• If there is still leakage at the same joint, discharge the refrigerant and then repair the joint. Repeat the charging procedure from Step 7.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 26,
+      "text": "Remove the manifold gauge set.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 27,
+      "text": "Install the caps to the charging valves.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Installing Caps To Charging Valves",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Connecting Vacuum Pump Hose To Center Joint Of Manifold Gauge",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Manifold Valves Gauge Closed",
+      "page": 5
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "View Of High & Low-Pressure Side Manifold Gauge Set",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Connecting Manifold Gauge Set",
+      "page": 7
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying High & Low-Pressure Side Readings Of Manifold Gauge",
+      "page": 8
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Connecting Manifold Gauge Set",
+      "page": 9
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "View Of High & Low-Pressure Side Manifold Gauge Set",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Connecting Manifold Gauge Set",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Installing Caps To Charging Valves",
+      "page": 12
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Charges the NC MX-5 A/C system with R-134a, either with a recovery/recycling/recharging machine (recycled refrigerant) or manually with new refrigerant using a manifold gauge set, vacuum pump and scale, including evacuation, vacuum hold check and leak checks. Needed after any repair that opened the refrigerant circuit or after recovery.",
+     "removeFirst": [
+      "Refrigerant recovered/system discharged (if repairing an open system)",
+      "Caps removed from high- and low-pressure charging valves"
+     ],
+     "specialTools": [
+      "R-134a recovery/recycling/recharging device (SAE J2210 certified) for recycled refrigerant",
+      "Manifold gauge set with charging hoses and quick couplers",
+      "Vacuum pump with hose",
+      "R-134a refrigerant tank and scale",
+      "Gas leak tester"
+     ],
+     "steps": [
+      "Recycled R-134a: connect an R-134a recovery/recycling/recharging device and follow the device manufacturer's instructions.",
+      "New R-134a: install manifold gauge set to the high/low charging valves. Connect tap-pin side of charging hose to the manifold air purge valve, vacuum pump hose to the manifold center joint and to the vacuum pump, charging hose to the refrigerant tank; place tank on the scale.",
+      "(Step 7) Open all manifold gauge valves. Run vacuum pump 15 min.",
+      "Verify high and low sides read -101 kPa {-760 mmHg, -29.9 inHg}; close each manifold valve immediately, then stop the pump.",
+      "Wait 5 min and recheck both readings. If reading changed, find the leak and repeat from Step 7; if unchanged, continue.",
+      "(Step 13) Open the refrigerant tank valve and record the tank weight.",
+      "Open the low-pressure manifold valve; when the high-pressure side reading rises to 98 kPa {1.0 kgf/cm², 14 psi}, close the low-pressure valve.",
+      "Leak check cooler pipe/hose connections with a gas leak tester. If a loose joint leaks, tighten and recheck; if it still leaks, discharge refrigerant, repair joint, and repeat from Step 7.",
+      "Open the low-pressure valve and charge until tank weight has dropped 200 g {7.06 oz} from Step 13 weight; close the low-pressure valve.",
+      "Start engine and run the A/C compressor. Open the low-pressure valve and charge until tank weight has dropped 450 g {15.9 oz} total from Step 13 weight.",
+      "Close the low-pressure valve and the refrigerant tank valve; stop engine and A/C.",
+      "Leak check with gas leak tester. If a loose joint leaks, tighten and recheck; if it still leaks, discharge, repair, and repeat from Step 7.",
+      "Remove the manifold gauge set and install the caps on the charging valves."
+     ],
+     "cautions": [
+      "Avoid breathing refrigerant or lubricant vapor (irritates eyes, nose, throat); use SAE J2210-certified recovery equipment; ventilate the area after any accidental discharge.",
+      "Do not exceed the specified refrigerant amount — overcharge reduces A/C efficiency and can damage cycle components.",
+      "Close the manifold gauge valves immediately when stopping the vacuum pump, or pump oil will back-flow into the system.",
+      "Never open the high-pressure side valve with the engine running when charging from cans or a tank — the container can explode.",
+      "Charge only a small amount of refrigerant for leak checks to avoid releasing refrigerant to the atmosphere."
+     ],
+     "notes": "Refrigerant type R-134a; regular charge approx. 450 g {15.9 oz}. All charging of new refrigerant is through the low-pressure side only. No torque specifications are given in this procedure."
+    },
+    "hash": "3e297922e323a8d8"
+   }
+  }
+ },
+ {
+  "slug": "refrigerant-recovery",
+  "title": "Refrigerant Recovery",
+  "group": "hvac-2",
+  "system": "hvac",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_2",
+    "sourceYears": "2006-2007",
+    "title": "Refrigerant Recovery",
+    "pageStart": 12,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Avoid breathing air conditioning refrigerant or lubricant vapor. Exposure may irritate eyes, nose and throat. Also, due to environmental concerns, use service equipment certified to meet the requirements of SAE J2210 (R-134a recycling equipment) when draining R-134a from the air conditioning system. If accidental system discharge occurs, ventilate work area before resuming service.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect an R-134a recovery/recycling/recharging device to the vehicle and follow the device manufacturer's instructions.",
+      "page": 12
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Recovers (drains) the R-134a refrigerant from the A/C system using certified recovery/recycling equipment, needed before opening any part of the refrigerant circuit.",
+     "removeFirst": [],
+     "specialTools": [
+      "R-134a recovery/recycling/recharging device certified to SAE J2210"
+     ],
+     "steps": [
+      "Connect an R-134a recovery/recycling/recharging device to the vehicle's charging valves.",
+      "Recover the refrigerant following the device manufacturer's instructions."
+     ],
+     "cautions": [
+      "Avoid breathing A/C refrigerant or lubricant vapor; it can irritate eyes, nose and throat.",
+      "Use only service equipment certified to SAE J2210 (R-134a recycling equipment) when draining R-134a; do not vent to atmosphere.",
+      "If accidental system discharge occurs, ventilate the work area before resuming service."
+     ]
+    },
+    "hash": "f5becc151f5c5024"
+   }
+  }
+ },
+ {
+  "slug": "refrigerant-pressure-check",
+  "title": "Refrigerant Pressure Check",
+  "group": "hvac-2",
+  "system": "hvac",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_2",
+    "sourceYears": "2006-2007",
+    "title": "Refrigerant Pressure Check",
+    "pageStart": 12,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the manifold gauge.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Start the engine and arrow it to reach operating temperature.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "During pressure check, run the engine at a constant 1,500 rpm .",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Set the fan speed MAX-HI.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Turn the A/C switch on.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Set to RECIRCULATE mode.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Set the temperature control to MAX COLD.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Set to VENT mode.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Close all the doors and all the windows.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Measure the manifold gauge reading and ambient temperature.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Verify that the high and low pressure readings are within each shaded zone.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, inspect the refrigerant system according to the troubleshooting chart. See SYMPTOM TROUBLESHOOTING .",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Pressure Readings Of Manifold Gauge & Ambient Temperature Graph",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Pressure Readings Of Manifold Gauge & Ambient Temperature Graph",
+      "page": 14
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Static performance check of the R-134a A/C system: with the engine at operating temperature and A/C at maximum cooling, read high- and low-side manifold gauge pressures and compare them against ambient temperature using the Fig. 12 graph. Used to confirm normal operation or to direct troubleshooting.",
+     "removeFirst": [],
+     "specialTools": [
+      "A/C manifold gauge set (R-134a)",
+      "Ambient thermometer"
+     ],
+     "steps": [
+      "Connect the manifold gauge to the high- and low-pressure charging valves.",
+      "Start the engine and let it reach operating temperature. Hold a constant 1,500 rpm for the whole check.",
+      "Set the HVAC controls: fan speed MAX-HI, A/C switch ON, RECIRCULATE mode, temperature control MAX COLD, VENT mode.",
+      "Close all doors and windows.",
+      "Record the high- and low-side gauge readings and the ambient temperature.",
+      "Check both readings against the shaded zones in Fig. 12 at the measured ambient temperature.",
+      "Approximate high side: about 0.9-1.0 MPa at 10°C (50°F), rising to about 1.8-2.0 MPa at 40°C (104°F).",
+      "Approximate low side: about 0.10-0.12 MPa from 10-20°C (50-68°F), rising to about 0.16-0.18 MPa at 40°C (104°F).",
+      "If either reading is outside its zone, diagnose the system per SYMPTOM TROUBLESHOOTING."
+     ],
+     "cautions": [
+      "Avoid breathing refrigerant or lubricant vapor; it irritates the eyes, nose and throat.",
+      "Use SAE J2210-certified R-134a equipment.",
+      "Ventilate the area after any accidental discharge."
+     ],
+     "notes": "Readings must be taken at a steady 1,500 rpm with the doors and windows closed, or they are not valid against the graph. Read exact limits from the Fig. 12 graph. The graph's °F axis misprints 35°C as {86}; it should read 95°F. Refit the caps to the charging valves after disconnecting the gauges (Fig. 11). The same pressure check is step 1 of the Refrigerant System Performance Test."
+    },
+    "hash": "05213825cf1bc1e2"
+   }
+  }
+ },
+ {
+  "slug": "refrigerant-system-performance-test",
+  "title": "Refrigerant System Performance Test",
+  "group": "hvac-2",
+  "system": "hvac",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/hvac_2",
+    "sourceYears": "2006-2007",
+    "title": "Refrigerant System Performance Test",
+    "pageStart": 14,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the refrigerant pressure. (See REFRIGERANT PRESSURE CHECK .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Place a dry-bulb thermometer in the driver-side center ventilator outlet.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Start the engine and arrow it to reach operating temperature.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "During pressure check, run the engine at a constant 1,500 rpm .",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Set the fan speed MAX-HI.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Turn the A/C switch on.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Set to RECIRCULATE mode.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Set the temperature control to MAX COLD.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Set to VENT mode.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Close all the doors and windows.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Wait until the air conditioner output temperature stabilizes.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Stabilized condition",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• The A/C compressor repeatedly turns on and off at regular intervals.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "After the blower air is stabilized, read the dry-bulb thermometer.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Verify the ambient temperature.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Verify that the temperature reading is in the shaded zone.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If the there is any malfunction, inspect the refrigerant system according to the troubleshooting chart. See SYMPTOM TROUBLESHOOTING .",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Center Ventilation Temperature Graph",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Center Ventilation Temperature Graph",
+      "page": 15
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Refrigerant Pressure Check",
+      "slug": "refrigerant-pressure-check"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks A/C cooling performance by measuring the air temperature at the driver-side center vent under fixed test conditions and comparing it with the ambient temperature on the Fig. 13 graph. Use it after confirming refrigerant pressures, when diagnosing poor A/C cooling or verifying a repair.",
+     "removeFirst": [
+      "Refrigerant pressure check (verify system pressures first)"
+     ],
+     "specialTools": [
+      "Dry-bulb thermometer",
+      "Means to measure ambient temperature"
+     ],
+     "steps": [
+      "Do the refrigerant pressure check first (see REFRIGERANT PRESSURE CHECK).",
+      "Place a dry-bulb thermometer in the driver-side center ventilator outlet.",
+      "Start the engine and let it reach operating temperature. Hold a steady 1,500 rpm for the test.",
+      "Set the controls: fan speed MAX-HI, A/C switch ON, RECIRCULATE mode, temperature control MAX COLD, VENT mode.",
+      "Close all doors and windows.",
+      "Wait until the A/C outlet temperature stabilizes. Stabilized means the A/C compressor cycles on and off at regular intervals.",
+      "Read the dry-bulb thermometer, then note the ambient temperature.",
+      "Plot the center vent temperature against ambient temperature on Fig. 13. The reading must fall in the shaded zone, which is at or below the plotted line.",
+      "If the reading is outside the zone, diagnose the refrigerant system using the SYMPTOM TROUBLESHOOTING chart."
+     ],
+     "cautions": [],
+     "notes": "Fig. 13 (excerpt page 2) shows the maximum acceptable center-vent temperature versus ambient temperature (10–40°C {50–104°F}). The limit line is roughly flat at about 3°C at 10–20°C ambient, rises gradually to about 4–4.5°C at 25–30°C, then climbs to about 8°C {46°F} at 40°C ambient. These are approximate graph readings; use the figure for the exact limit. The graph's 35°C label reads {86°F} by misprint; it should be 95°F. The manual's 'arrow it' in step 3 is a typo for 'allow it'. Fig. 12 on page 1 belongs to the preceding pressure check procedure."
+    },
+    "hash": "daaee91f3a242bc8"
+   }
+  }
+ }
+]

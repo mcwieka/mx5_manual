@@ -1,0 +1,870 @@
+[
+ {
+  "slug": "front-axle-location-index",
+  "title": "Front Axle Location Index",
+  "group": "front-axle",
+  "system": "suspension-steering",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_axle",
+    "sourceYears": "2006-2007",
+    "title": "Front Axle Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Front Axle Assembly",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Front Axle Assembly",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the NC MX-5 front axle components. Fig. 1 identifies the wheel hub/steering knuckle (callout 1) and the wheel hub bolt (callout 2) on the front suspension assembly. No procedure steps or torque values are given in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Reference-only section. For the work itself, see the related procedures, starting with Wheel Hub, Steering Knuckle Inspection (maximum front wheel bearing axial play 0.05 mm {0.002 in})."
+    },
+    "hash": "40f3e173b7a6f310"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_axle",
+    "sourceYears": "2008-2009",
+    "title": "Front Axle Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Front Axle Assembly",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Front Axle Assembly",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the NC MX-5 front axle components. Fig. 1 identifies the wheel hub/steering knuckle (callout 1) and the wheel hub bolt (callout 2) on the front suspension assembly. No procedure steps or torque values are given in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Reference-only section. For the work itself, see the related procedures, starting with Wheel Hub, Steering Knuckle Inspection (maximum front wheel bearing axial play 0.05 mm {0.002 in})."
+    },
+    "hash": "40f3e173b7a6f310"
+   }
+  }
+ },
+ {
+  "slug": "wheel-hub-steering-knuckle-inspection",
+  "title": "Wheel Hub, Steering Knuckle Inspection",
+  "group": "front-axle",
+  "system": "suspension-steering",
+  "order": 1,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_axle",
+    "sourceYears": "2006-2007",
+    "title": "Wheel Hub, Steering Knuckle Inspection",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "WHEEL BEARING LOOSENESS INSPECTION",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the magnetic vase and dial gauge as shown in Fig. 2 , and inspect the wheel bearing for axial looseness.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the wheel hub component.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Maximum front wheel bearing play",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "05 mm {0.002 in}",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Inspect Wheel Bearing For Axial Looseness",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Inspect Wheel Bearing For Axial Looseness",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the front wheel bearing for axial (in/out) play with a dial gauge on a magnetic base. If play exceeds the limit, the wheel hub component is replaced.",
+     "removeFirst": [],
+     "specialTools": [
+      "Magnetic base (stand) and dial gauge"
+     ],
+     "steps": [
+      "Mount the magnetic base and dial gauge as shown in Fig. 2, with the plunger against the hub face.",
+      "Push and pull the hub in the axial direction and read the play on the gauge.",
+      "Maximum front wheel bearing play is 0.05 mm {0.002 in}. If play exceeds this, replace the wheel hub component."
+     ],
+     "cautions": [],
+     "notes": "Fig. 2 shows the gauge set up on the hub with the brake disc off. The manual does not separately list removing the wheel, caliper or disc for this check. The hub is serviced as a component (hub and bearing), so the bearing is not replaced separately."
+    },
+    "hash": "1b0b8c5a80438a0a"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_axle",
+    "sourceYears": "2008-2009",
+    "title": "Wheel Hub, Steering Knuckle Inspection",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "WHEEL BEARING LOOSENESS INSPECTION",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the magnetic vase and dial gauge as shown in Fig. 2 , and inspect the wheel bearing for axial looseness.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the wheel hub component.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Maximum front wheel bearing play",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "05 mm {0.002 in}",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Inspect Wheel Bearing For Axial Looseness",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Inspect Wheel Bearing For Axial Looseness",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the front wheel bearing for axial (in/out) play with a dial gauge on a magnetic base. If play exceeds the limit, the wheel hub component is replaced.",
+     "removeFirst": [],
+     "specialTools": [
+      "Magnetic base (stand) and dial gauge"
+     ],
+     "steps": [
+      "Mount the magnetic base and dial gauge as shown in Fig. 2, with the plunger against the hub face.",
+      "Push and pull the hub in the axial direction and read the play on the gauge.",
+      "Maximum front wheel bearing play is 0.05 mm {0.002 in}. If play exceeds this, replace the wheel hub component."
+     ],
+     "cautions": [],
+     "notes": "Fig. 2 shows the gauge set up on the hub with the brake disc off. The manual does not separately list removing the wheel, caliper or disc for this check. The hub is serviced as a component (hub and bearing), so the bearing is not replaced separately."
+    },
+    "hash": "1b0b8c5a80438a0a"
+   }
+  }
+ },
+ {
+  "slug": "front-wheel-hub-bolt-replacement",
+  "title": "Front Wheel Hub Bolt Replacement",
+  "group": "front-axle",
+  "system": "suspension-steering",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_axle",
+    "sourceYears": "2006-2007",
+    "title": "Front Wheel Hub Bolt Replacement",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the brake caliper component and disc plate.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wheel hub bolt using the SST as shown in Fig. 3 .",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Removing Wheel Hub Bolt Using SST",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Place a new wheel hub bolt in the wheel hub.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the wheel hub bolt by placing a proper sized washer on the hub, and tightening the nut as shown in Fig. 4 .",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Installing Wheel Hub Bolt By Placing Proper Sized Washer On Hub & Tightening Nut",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Removing Wheel Hub Bolt Using SST",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Installing Wheel Hub Bolt By Placing Proper Sized Washer On Hub & Tightening Nut",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Replaces a damaged front wheel hub bolt (wheel stud) by pressing the old stud out of the hub with an SST and drawing the new stud in with a washer and wheel nut.",
+     "removeFirst": [
+      "Brake caliper component",
+      "Disc plate"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (hub bolt remover)",
+      "Brass bar (to hold the hub while tightening the nut)",
+      "Proper sized washer and wheel nut (to draw the new bolt in)"
+     ],
+     "steps": [
+      "Remove the brake caliper component and disc plate.",
+      "Push the wheel hub bolt out of the hub using SST 49 T028 3A0 (Fig. 3): fit the SST over the hub and drive the bolt out with its screw.",
+      "Insert a new wheel hub bolt into the wheel hub from the back.",
+      "Place a proper sized washer over the bolt on the hub face, thread on a wheel nut, and tighten the nut to draw the bolt fully into the hub, holding the hub from turning with a brass bar between the other hub bolts (Fig. 4).",
+      "Remove the nut and washer and confirm the bolt head is fully seated against the back of the hub.",
+      "Reinstall the disc plate and brake caliper component."
+     ],
+     "cautions": [],
+     "notes": "Always use a new wheel hub bolt. The manual gives no torque for this procedure; draw the bolt in only until fully seated."
+    },
+    "hash": "848f2930cdbbce6e"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_axle",
+    "sourceYears": "2008-2009",
+    "title": "Front Wheel Hub Bolt Replacement",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the brake caliper component and disc plate.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wheel hub bolt using the SST as shown in Fig. 3 .",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Removing Wheel Hub Bolt Using SST",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Place a new wheel hub bolt in the wheel hub.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the wheel hub bolt by placing a proper sized washer on the hub, and tightening the nut as shown in Fig. 4 .",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Installing Wheel Hub Bolt By Placing Proper Sized Washer On Hub & Tightening Nut",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Removing Wheel Hub Bolt Using SST",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Installing Wheel Hub Bolt By Placing Proper Sized Washer On Hub & Tightening Nut",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Replaces a damaged front wheel hub bolt (wheel stud) by pressing the old stud out of the hub with an SST and drawing the new stud in with a washer and wheel nut.",
+     "removeFirst": [
+      "Brake caliper component",
+      "Disc plate"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (hub bolt remover)",
+      "Brass bar (to hold the hub while tightening the nut)",
+      "Proper sized washer and wheel nut (to draw the new bolt in)"
+     ],
+     "steps": [
+      "Remove the brake caliper component and disc plate.",
+      "Push the wheel hub bolt out of the hub using SST 49 T028 3A0 (Fig. 3): fit the SST over the hub and drive the bolt out with its screw.",
+      "Insert a new wheel hub bolt into the wheel hub from the back.",
+      "Place a proper sized washer over the bolt on the hub face, thread on a wheel nut, and tighten the nut to draw the bolt fully into the hub, holding the hub from turning with a brass bar between the other hub bolts (Fig. 4).",
+      "Remove the nut and washer and confirm the bolt head is fully seated against the back of the hub.",
+      "Reinstall the disc plate and brake caliper component."
+     ],
+     "cautions": [],
+     "notes": "Always use a new wheel hub bolt. The manual gives no torque for this procedure; draw the bolt in only until fully seated."
+    },
+    "hash": "848f2930cdbbce6e"
+   }
+  }
+ },
+ {
+  "slug": "wheel-hub-steering-knuckle-removal-installation",
+  "title": "Wheel Hub, Steering Knuckle Removal/Installation",
+  "group": "front-axle",
+  "system": "suspension-steering",
+  "order": 3,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_axle",
+    "sourceYears": "2006-2007",
+    "title": "Wheel Hub, Steering Knuckle Removal/Installation",
+    "pageStart": 4,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, disconnect the ABS wheel-speed sensor harness connector (axle side) and fix it to an appropriate place where the sensor will not be pulled by mistake while servicing the vehicle.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 5 .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "After installation, inspect front wheel alignment. (See FRONT WHEEL ALIGNMENT .)",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Wheel Hub, Steering Knuckle Components (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE CALIPER COMPONENT REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Suspend the brake caliper component using a cable or equivalent.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Suspending Brake Caliper",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB BOLT REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the wheel hub bolt only if there is an abnormality.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the wheel hub bolts from the wheel hub using a press.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Removing Wheel Hub Bolts From Wheel Hub Using Press",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB BOLT INSTALLATION NOTE",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press in new wheel hub bolts into the wheel hub using a press.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Pressing In New Wheel Hub Bolts Into Wheel Hub Using Press",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Wheel Hub, Steering Knuckle Components (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Suspending Brake Caliper",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Removing Wheel Hub Bolts From Wheel Hub Using Press",
+      "page": 7
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Pressing In New Wheel Hub Bolts Into Wheel Hub Using Press",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "ABS wheel-speed sensor mounting bolt",
+      "nm": "7.8—10.8",
+      "kgf": "80—110 kgf·cm",
+      "inlbf": "70—95 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 7.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Brake caliper component mounting bolt (top callout above knuckle, near item 2)",
+      "nm": "78.4—101.9",
+      "kgf": "8.00—10.39 kgf·m",
+      "ftlbf": "57.82—75.15 ft·lbf",
+      "nmMin": 78.4,
+      "nmMax": 78.4,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Front upper arm ball joint nut (top of knuckle)",
+      "nm": "56.0—72.0",
+      "kgf": "5.72—7.34 kgf·m",
+      "ftlbf": "41.4—53.1 ft·lbf",
+      "nmMin": 56,
+      "nmMax": 56,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Front upper arm bolt (item 7)",
+      "nm": "84.0—98.0",
+      "kgf": "8.57—9.99 kgf·m",
+      "ftlbf": "62.0—72.2 ft·lbf",
+      "nmMin": 84,
+      "nmMax": 84,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Tie-rod end nut at knuckle steering arm (position B, marked R; attribution inferred from figure)",
+      "nm": "47.0—59.0",
+      "kgf": "4.80—6.01 kgf·m",
+      "ftlbf": "34.7—43.5 ft·lbf",
+      "nmMin": 47,
+      "nmMax": 47,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Stabilizer control link nut (lower) (item 5)",
+      "nm": "43.1—60.8",
+      "kgf": "4.40—6.19 kgf·m",
+      "ftlbf": "31.8—44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Front lower arm ball joint nut (bottom of knuckle)",
+      "nm": "109.0—141.0",
+      "kgf": "11.12—14.37 kgf·m",
+      "ftlbf": "80.40—103.9 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Wheel hub component to steering knuckle bolt (inset view)",
+      "nm": "54.0—60.0",
+      "kgf": "5.51—6.11 kgf·m",
+      "ftlbf": "39.9—44.2 ft·lbf",
+      "nmMin": 54,
+      "nmMax": 54,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the front wheel hub component and steering knuckle (including the dust cover and wheel hub bolts/studs). Needed for hub bearing, knuckle or stud replacement. Front wheel alignment must be inspected afterwards.",
+     "removeFirst": [
+      "Front wheel and tire (implied, not stated in the excerpt)",
+      "ABS wheel-speed sensor harness connector (axle side): disconnect it and secure it out of the way"
+     ],
+     "specialTools": [
+      "SST ball joint/tie-rod end separator at tie-rod end, front upper arm ball joint and front lower arm ball joint (marked 'SST' in Fig. 5; part number not given in excerpt)",
+      "Hydraulic press (wheel hub bolt removal/installation)"
+     ],
+     "steps": [
+      "Disconnect the ABS wheel-speed sensor harness connector (axle side) and secure it where it cannot be pulled.",
+      "Remove in the Fig. 5 order: (1) ABS wheel-speed sensor; (2) brake caliper component, suspended with a cable or equivalent and not hanging on the hose; (3) disc plate; (4) tie-rod end, separated with the SST; (5) stabilizer control link nut (lower); (6) front upper arm ball joint, separated with the SST; (7) front upper arm bolt; (8) front lower arm ball joint, separated with the SST; (9) steering knuckle component.",
+      "Separate the steering knuckle component on the bench: (10) steering knuckle; (11) dust cover; (12) wheel hub bolts; (13) wheel hub component.",
+      "Wheel hub bolts: remove only if abnormal. Press them out of the hub with a press, then press new hub bolts into the hub with a press.",
+      "Install in the reverse order of removal and tighten to the Fig. 5 torques. Replace parts marked 'R', including the wheel hub bolts.",
+      "After installation, inspect front wheel alignment (see FRONT WHEEL ALIGNMENT)."
+     ],
+     "cautions": [
+      "Disconnect and secure the ABS wheel-speed sensor harness connector (axle side) before starting. A pulled sensor harness can open-circuit.",
+      "Suspend the brake caliper with a cable or equivalent. Do not let it hang on the brake hose."
+     ],
+     "notes": "Parts marked 'R' in Fig. 5 are not reusable: the wheel hub bolts (12) and the nut at the knuckle steering arm near the tie-rod end. Fig. 4, at the end of the preceding section, shows an on-car alternative for seating a hub bolt: put a suitable washer over the stud and draw it in with a wheel nut while holding the hub with a brass bar. Front wheel alignment inspection is required after installation."
+    },
+    "hash": "96cec64bb2bcc45f"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_axle",
+    "sourceYears": "2008-2009",
+    "title": "Wheel Hub, Steering Knuckle Removal/Installation",
+    "pageStart": 4,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, disconnect the ABS wheel-speed sensor harness connector (axle side) and fix it to an appropriate place where the sensor will not be pulled by mistake while servicing the vehicle.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 5 .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "After installation, inspect front wheel alignment. (See FRONT WHEEL ALIGNMENT .)",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Wheel Hub, Steering Knuckle Components (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE CALIPER COMPONENT REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Suspend the brake caliper component using a cable or equivalent.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Suspending Brake Caliper",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB BOLT REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the wheel hub bolt only if there is an abnormality.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the wheel hub bolts from the wheel hub using a press.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Removing Wheel Hub Bolts From Wheel Hub Using Press",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB BOLT INSTALLATION NOTE",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press in new wheel hub bolts into the wheel hub using a press.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Pressing New Wheel Hub Bolts Into Wheel Hub Using Press",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Wheel Hub, Steering Knuckle Components (With Torque Specifications)",
+      "page": 5
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Suspending Brake Caliper",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Removing Wheel Hub Bolts From Wheel Hub Using Press",
+      "page": 7
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Pressing New Wheel Hub Bolts Into Wheel Hub Using Press",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "ABS wheel-speed sensor bolt (callout 1)",
+      "nm": "7.8–10.8",
+      "kgf": "80–110 kgf·cm",
+      "inlbf": "70–95 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 7.8,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Brake caliper component mounting bolt (leader near callout 2; inferred)",
+      "nm": "78.4–101.9",
+      "kgf": "8.00–10.39 kgf·m",
+      "ftlbf": "57.82–75.15 ft·lbf",
+      "nmMin": 78.4,
+      "nmMax": 78.4,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Nut at top of steering knuckle (likely front upper arm ball joint nut, callout 6; inferred)",
+      "nm": "56.0–72.0",
+      "kgf": "5.72–7.34 kgf·m",
+      "ftlbf": "41.4–53.1 ft·lbf",
+      "nmMin": 56,
+      "nmMax": 56,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Front upper arm bolt (callout 7)",
+      "nm": "84.0–98.0",
+      "kgf": "8.57–9.99 kgf·m",
+      "ftlbf": "62.0–72.2 ft·lbf",
+      "nmMin": 84,
+      "nmMax": 84,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Nut at knuckle arm, point B, marked R (likely tie-rod end nut, callout 4; inferred)",
+      "nm": "47.0–59.0",
+      "kgf": "4.80–6.01 kgf·m",
+      "ftlbf": "34.7–43.5 ft·lbf",
+      "nmMin": 47,
+      "nmMax": 47,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Front lower arm ball joint nut (bottom of knuckle, callout 8/9 area)",
+      "nm": "109.0–141.0",
+      "kgf": "11.12–14.37 kgf·m",
+      "ftlbf": "80.40–103.9 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Stabilizer control link nut (lower) (callout 5)",
+      "nm": "43.1–60.8",
+      "kgf": "4.40–6.19 kgf·m",
+      "ftlbf": "31.8–44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     },
+     {
+      "fastener": "Wheel hub component-to-steering knuckle bolt (inset view)",
+      "nm": "54.0–60.0",
+      "kgf": "5.51–6.11 kgf·m",
+      "ftlbf": "39.9–44.2 ft·lbf",
+      "nmMin": 54,
+      "nmMax": 54,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the front wheel hub and steering knuckle assembly, including the dust cover and the press-in wheel hub bolts (studs). Needed for hub bearing/hub replacement, knuckle replacement or damaged hub bolts.",
+     "removeFirst": [
+      "Front wheel (implied; not stated in excerpt)",
+      "Disconnect the ABS wheel-speed sensor harness connector (axle side) and secure the harness so it cannot be pulled"
+     ],
+     "specialTools": [
+      "SST (ball joint/tie-rod end puller; part number not given in excerpt) for tie-rod end, front upper arm ball joint and front lower arm ball joint",
+      "Hydraulic press (wheel hub bolt removal/installation)",
+      "Cable or wire to suspend the brake caliper"
+     ],
+     "steps": [
+      "Disconnect the ABS wheel-speed sensor harness connector (axle side) and secure the harness out of the way.",
+      "Remove the ABS wheel-speed sensor (1).",
+      "Remove the brake caliper component (2) without disconnecting the hose and hang it from the suspension with a cable or equivalent. Do not let it hang by the hose.",
+      "Remove the disc plate (3).",
+      "Separate the tie-rod end (4) from the knuckle using the SST.",
+      "Remove the stabilizer control link nut (lower) (5).",
+      "Separate the front upper arm ball joint (6) using the SST.",
+      "Remove the front upper arm bolt (7).",
+      "Separate the front lower arm ball joint (8) using the SST.",
+      "Remove the steering knuckle component (9) from the vehicle.",
+      "On the bench, separate the steering knuckle (10), dust cover (11) and wheel hub component (13).",
+      "Wheel hub bolts (12): press out only if there is an abnormality. Press new hub bolts into the hub with a press.",
+      "Install in the reverse order of removal. Tighten all fasteners to the Fig. 5 torques and replace parts marked R in the figure.",
+      "After installation, inspect front wheel alignment (see FRONT WHEEL ALIGNMENT)."
+     ],
+     "cautions": [
+      "Disconnect and secure the ABS wheel-speed sensor harness before starting. If the harness gets pulled by mistake, the wiring can break open-circuit.",
+      "Suspend the brake caliper on a cable. Do not let it hang by the brake hose."
+     ],
+     "notes": "Parts marked R in Fig. 5 are one-time-use: the wheel hub bolts (12) and the nut at the knuckle arm (point B, next to the 47.0–59.0 callout). Remove the wheel hub bolts only if they are abnormal; always press in new ones. Fig. 4 (previous procedure) shows an alternative way to seat a hub bolt: put a proper-sized washer on the hub and draw the bolt in with a wheel nut. Front wheel alignment check is required after installation. Several torque callouts in Fig. 5 have leader lines that are not tied to a numbered legend item, so their fastener names are inferred."
+    },
+    "hash": "116af3f4fa551a81"
+   }
+  }
+ }
+]

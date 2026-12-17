@@ -1,0 +1,773 @@
+[
+ {
+  "slug": "seat-location-index",
+  "title": "Seat Location Index",
+  "group": "seats",
+  "system": "body-interior",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/seats",
+    "sourceYears": "2006-2007",
+    "title": "Seat Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Seat Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Seat Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index showing where the seat-related components are on the NC MX-5: the seats, the seat warmer units (in the seat cushion and seatback), and the seat warmer switches (on the center console below the audio/climate panel). No procedure steps; reference only.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 = Seat, 2 = Seat warmer unit (inside seat cushion/back), 3 = Seat warmer switch (center console, ahead of shifter). Seats contain side air bags, so follow the air bag service warnings before handling them (see Seat Removal/Installation)."
+    },
+    "hash": "f70570484e147704"
+   }
+  }
+ },
+ {
+  "slug": "seat-removal-installation",
+  "title": "Seat Removal/Installation",
+  "group": "seats",
+  "system": "body-interior",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/seats",
+    "sourceYears": "2006-2007",
+    "title": "Seat Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Handling the seat (side air bag) improperly can accidentally deploy the side air bag module, which may seriously injure you. Read the air bag system service warnings and cautions before handling the seat. (See AIR BAG SYSTEM SERVICE WARNINGS .) (See AIR BAG SYSTEM SERVICE CAUTIONS .)",
+      "page": 1
+     },
+     {
+      "kind": "caution",
+      "text": "• When the passenger's seat is removed, perform the seat weight sensor inspection using the WDS or equivalent after installing the passenger's seat. (See SEAT WEIGHT SENSOR INSPECTION .)\n• When the passenger's seat is replaced with a new one, perform the seat weight sensor calibration using the WDS or equivalent. (See SEAT WEIGHT SENSOR CALIBRATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch to the LOCK position.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery cover.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable and wait for 1 min or more . (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Press connector tab A in the direction of the arrow.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Pressing Connector Tab A",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Pull out the connector lock in the direction of the arrow and disconnect the connector.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Pulling Out Connector Lock",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Insert your hand through part as shown in Fig. 4 the figure and pull the anchor cover outward, (passenger's seat)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Detach the clip tabs and slide the anchor cover to the vehicle front and remove it. (passenger's seat)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the lower anchor installation bolt of the seat belt, (passenger's seat) (See SEAT BELT REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Pulling Anchor Cover Outward",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the bolts, then remove the seat.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Install in the reverse order of removal.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Perform the weight sensor initialization procedure. (See SEAT WEIGHT SENSOR CALIBRATION .)",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Removing Seat Bolts (With Torque Specifications)",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Pressing Connector Tab A",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Pulling Out Connector Lock",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Pulling Anchor Cover Outward",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Removing Seat Bolts (With Torque Specifications)",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Air Bag System Service Warnings",
+      "slug": "air-bag-system-service-warnings"
+     },
+     {
+      "text": "Air Bag System Service Cautions",
+      "slug": "air-bag-system-service-cautions"
+     },
+     {
+      "text": "Seat Weight Sensor Inspection",
+      "slug": "seat-weight-sensor-inspection"
+     },
+     {
+      "text": "Seat Weight Sensor Calibration",
+      "slug": "seat-weight-sensor-calibration"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Seat Belt Removal/Installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Seat mounting bolts",
+      "nm": "36.3-54.0",
+      "kgf": "3.71-5.51 kgf·m",
+      "ftlbf": "26.8-39.8 ft·lbf",
+      "nmMin": 36.3,
+      "nmMax": 54,
+      "source": "figure",
+      "page": 5,
+      "figure": "Fig. 5"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls a front seat (with side air bag) from the NC MX-5. The passenger's seat also requires seat-belt lower anchor removal and a seat weight sensor inspection or calibration with the WDS after installation.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (disconnect and wait 1 min or more)",
+      "Passenger's seat only: seat belt anchor cover and seat belt lower anchor installation bolt"
+     ],
+     "specialTools": [
+      "WDS or equivalent (seat weight sensor inspection/calibration, passenger's seat)"
+     ],
+     "steps": [
+      "Turn the ignition switch to LOCK.",
+      "Remove the battery cover. Disconnect the negative battery cable and wait 1 min or more before continuing.",
+      "Under the seat, press connector tab A in the direction of the arrow. Pull out the connector lock and disconnect the seat harness connector.",
+      "Passenger's seat only: insert your hand at the point shown in Fig. 4 and pull the seat belt anchor cover outward. Detach the clip tabs, slide the cover toward the vehicle front and remove it.",
+      "Passenger's seat only: remove the seat belt lower anchor installation bolt (see SEAT BELT REMOVAL/INSTALLATION).",
+      "Remove the 4 seat mounting bolts (2 front, 2 rear) and lift out the seat.",
+      "Install in the reverse order of removal. Torque the seat bolts to 36.3-54.0 N·m {3.71-5.51 kgf·m, 26.8-39.8 ft·lbf}.",
+      "Passenger's seat: perform the seat weight sensor inspection with the WDS after installation. If the seat was replaced with a new one, perform the seat weight sensor calibration/initialization instead."
+     ],
+     "cautions": [
+      "Mishandling the seat can accidentally deploy the side air bag module and cause serious injury. Read the air bag system service warnings and cautions before handling the seat.",
+      "Disconnect the negative battery cable and wait at least 1 minute before disconnecting the seat connector.",
+      "After removing the passenger's seat, perform the seat weight sensor inspection with the WDS once it is reinstalled. If the seat is replaced with a new one, perform the seat weight sensor calibration."
+     ],
+     "notes": "Steps 6-8 (anchor cover and seat belt lower anchor bolt) apply only to the passenger's seat. The manual's final step calls for the weight sensor initialization (SEAT WEIGHT SENSOR CALIBRATION) after installation. The seat belt lower anchor bolt torque is given in SEAT BELT REMOVAL/INSTALLATION, not in this procedure."
+    },
+    "hash": "a2cad9ba1cc229fe"
+   }
+  }
+ },
+ {
+  "slug": "seat-disassembly-assembly",
+  "title": "Seat Disassembly/Assembly",
+  "group": "seats",
+  "system": "body-interior",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/seats",
+    "sourceYears": "2006-2007",
+    "title": "Seat Disassembly/Assembly",
+    "pageStart": 5,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Handling the seat (side air bag, seat weight sensor) improperly can accidentally deploy the side air bag, which may seriously injure you. Read the service warnings and cautions before handling the seat. (See AIR BAG SYSTEM SERVICE WARNINGS .) (See AIR BAG SYSTEM SERVICE CAUTIONS .)",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• If any of the following work is performed, perform the seat weight sensor calibration using the WDS or equivalent. (See SEAT WEIGHT SENSOR CALIBRATION .)\n• Replacement with a new seat weight sensor\n• Replacement with a new seat weight sensor control module\n• Replacement with new passenger-side seat parts\n• Disassembly of the passenger-side seat\n• If any of the following work is performed, perform the seat weight sensor inspection using the WDS or equivalent. (See SEAT WEIGHT",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "SENSOR INSPECTION .)",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Removal of the passenger-side seat",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Loosening and retightening of passenger's seat fixing bolts",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 6 .",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "DRIVER'S SEAT",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Driver's Seat Components (With Torque Specifications)",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "PASSENGER'S SEAT",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Passenger's Seat Components (With Torque Specifications)",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Driver's Seat Components (With Torque Specifications)",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Passenger's Seat Components (With Torque Specifications)",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Air Bag System Service Warnings",
+      "slug": "air-bag-system-service-warnings"
+     },
+     {
+      "text": "Air Bag System Service Cautions",
+      "slug": "air-bag-system-service-cautions"
+     },
+     {
+      "text": "Seat Weight Sensor Calibration",
+      "slug": "seat-weight-sensor-calibration"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Driver's seat side air bag module fasteners (callout 8)",
+      "nm": "4.5-8.0",
+      "kgf": "46-81 kgf·cm",
+      "inlbf": "40-70 in·lbf",
+      "nmMin": 4.5,
+      "nmMax": 8,
+      "source": "figure",
+      "page": 6,
+      "figure": "Fig. 6"
+     },
+     {
+      "fastener": "Driver's seat buckle bolt (callout 11)",
+      "nm": "40-50",
+      "kgf": "4.1-5.0 kgf·m",
+      "ftlbf": "30-36 ft·lbf",
+      "nmMin": 40,
+      "nmMax": 50,
+      "source": "figure",
+      "page": 6,
+      "figure": "Fig. 6"
+     },
+     {
+      "fastener": "Driver's seat fastener at lower inboard seat frame near buckle/slide adjuster (exact part not labeled)",
+      "nm": "32.3-55.9",
+      "kgf": "3.3-5.7 kgf·m",
+      "ftlbf": "24-41 ft·lbf",
+      "nmMin": 32.3,
+      "nmMax": 55.9,
+      "source": "figure",
+      "page": 6,
+      "figure": "Fig. 6"
+     },
+     {
+      "fastener": "Passenger's seat side air bag module fasteners (callout 8)",
+      "nm": "4.5-8.0",
+      "kgf": "46-81 kgf·cm",
+      "inlbf": "40-70 in·lbf",
+      "nmMin": 4.5,
+      "nmMax": 8,
+      "source": "figure",
+      "page": 7,
+      "figure": "Fig. 7"
+     },
+     {
+      "fastener": "Passenger's seat buckle bolt (callout 10)",
+      "nm": "40-50",
+      "kgf": "4.1-5.0 kgf·m",
+      "ftlbf": "30-36 ft·lbf",
+      "nmMin": 40,
+      "nmMax": 50,
+      "source": "figure",
+      "page": 7,
+      "figure": "Fig. 7"
+     }
+    ],
+    "summary": {
+     "overview": "Teardown and reassembly of the driver's and passenger's seats (trim, pads, side air bag module, slide adjuster/sensors, buckle) on the bench. Needed when replacing seat trim, pads, the side air bag module, the seat track position sensor, or passenger-side seat weight sensor parts.",
+     "removeFirst": [
+      "Seat (removed from vehicle per the seat removal procedure)"
+     ],
+     "specialTools": [
+      "WDS or equivalent (seat weight sensor calibration/inspection, passenger seat)"
+     ],
+     "steps": [
+      "Read the air bag system service warnings and cautions before handling the seat.",
+      "Driver's seat disassembly order (Fig. 6): seat belt guide, recliner lever, side cover, seat cushion trim, seat cushion pad, seat back trim, seat back pad, side air bag module, slide adjuster, seat track position sensor, buckle, seat frame.",
+      "Passenger's seat disassembly order (Fig. 7): seat belt guide, recliner lever, side cover, seat cushion trim, seat cushion pad, seat back trim, seat back pad, side air bag module, seat weight sensor control module, buckle, seat frame.",
+      "Assemble in the reverse order of disassembly. Side air bag module fasteners 4.5-8.0 N·m; buckle 40-50 N·m; driver's seat lower frame fastener 32.3-55.9 N·m.",
+      "Passenger seat: after replacing the seat weight sensor or seat weight sensor control module, replacing passenger seat parts, or disassembling the passenger seat, perform seat weight sensor calibration with WDS.",
+      "Passenger seat: after removing the seat or loosening/retightening its fixing bolts, perform seat weight sensor inspection with WDS."
+     ],
+     "cautions": [
+      "Improper handling of the seat (side air bag, seat weight sensor) can accidentally deploy the side air bag and cause serious injury; follow the air bag system service warnings and cautions.",
+      "Seat weight sensor calibration with WDS is required after replacing the seat weight sensor, the seat weight sensor control module, passenger-side seat parts, or after disassembling the passenger seat.",
+      "Seat weight sensor inspection with WDS is required after removing the passenger seat or loosening/retightening the passenger seat fixing bolts."
+     ],
+     "notes": "Driver's seat has a seat track position sensor (callout 10). The passenger's seat has a seat weight sensor control module (callout 9) instead. The 32.3-55.9 N·m callout in Fig. 6 is not clearly tied to a numbered part."
+    },
+    "hash": "c5f704a2162a615e"
+   }
+  }
+ },
+ {
+  "slug": "seat-warmer-switch-removal-installation",
+  "title": "Seat Warmer Switch Removal/Installation",
+  "group": "seats",
+  "system": "body-interior",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/seats",
+    "sourceYears": "2006-2007",
+    "title": "Seat Warmer Switch Removal/Installation",
+    "pageStart": 7,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the console. (See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the side wall. (See SIDE WALL REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the console panel. (See CONSOLE PANEL REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Squeeze the tabs of seat warmer switch and pull it outward to remove it.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Squeezing Tabs To Remove Seat Warmer Switch",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Squeezing Tabs To Remove Seat Warmer Switch",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     },
+     {
+      "text": "Side Wall Removal/Installation",
+      "slug": "side-wall-removal-installation"
+     },
+     {
+      "text": "Console Panel Removal/Installation",
+      "slug": "console-panel-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the seat warmer switch(es) mounted in the console panel, for replacing a faulty switch or to gain access behind the panel.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Console (see CONSOLE REMOVAL/INSTALLATION)",
+      "Side wall (see SIDE WALL REMOVAL/INSTALLATION)",
+      "Console panel (see CONSOLE PANEL REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the console, then the side wall, then the console panel.",
+      "Squeeze the tabs on both sides of the seat warmer switch and push/pull it outward out of the console panel (Fig. 8).",
+      "Install in the reverse order of removal: press the switch into the console panel until the tabs lock, then refit the console panel, side wall and console, and reconnect the negative battery cable."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before starting work."
+     ],
+     "notes": "Two seat warmer switches (driver and passenger) sit side by side in the console panel. Fig. 7 (passenger's seat components) at the top of the excerpt belongs to the previous procedure, so its torque values do not apply here. This procedure has no torque specifications."
+    },
+    "hash": "372daced422fed51"
+   }
+  }
+ },
+ {
+  "slug": "seat-warmer-switch-inspection",
+  "title": "Seat Warmer Switch Inspection",
+  "group": "seats",
+  "system": "body-interior",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/seats",
+    "sourceYears": "2006-2007",
+    "title": "Seat Warmer Switch Inspection",
+    "pageStart": 8,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DRIVER'S SIDE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the seat warmer switch terminals is as indicated in Fig. 9 .",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 9 , replace the seat warmer switch.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Drivers Seat Warmer Switch Continuity Table",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Identifying Seat Warmer Switch Connector",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "PASSENGER'S SIDE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the seat warmer switch terminals is as indicated in Fig. 11 .",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 11 , replace the seat warmer switch.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Passengers Seat Warmer Switch Continuity Table",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Identifying Seat Warmer Switch Connector (Passenger's Side)",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Drivers Seat Warmer Switch Continuity Table",
+      "page": 9
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Identifying Seat Warmer Switch Connector",
+      "page": 9
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Passengers Seat Warmer Switch Continuity Table",
+      "page": 10
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Identifying Seat Warmer Switch Connector (Passenger's Side)",
+      "page": 10
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench continuity check of the driver's and passenger's seat warmer switches. It confirms the heater contact (H–F) and the two built-in bulbs (B–H indicator, A–G illumination) at each switch position. Replace the switch if the readings do not match the table.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ohmmeter / multimeter (continuity)"
+     ],
+     "steps": [
+      "Identify the switch connector terminals (Fig. 10 driver, Fig. 12 passenger; viewed from the arrow side). Top row: G, blank, A. Bottom row: H, F, *, B.",
+      "Driver's side, switch ON: B–H continuity through a bulb, H–F direct continuity, A–G continuity through a bulb (Fig. 9).",
+      "Driver's side, switch OFF: B–H through a bulb and A–G through a bulb only; no continuity to F.",
+      "Passenger's side: same check against Fig. 11. ON gives B–H (bulb), H–F (continuity) and A–G (bulb); OFF gives B–H (bulb) and A–G (bulb) only.",
+      "If any reading does not match the table, replace the seat warmer switch."
+     ],
+     "cautions": [],
+     "notes": "The inspection is done with the switch out of the car. The preceding figure (Fig. 8) shows the switch being released from the console panel by squeezing its two side tabs. Bulb paths (B–H, A–G) read through the bulb filament, so expect low resistance rather than a dead short. Driver and passenger switches use identical continuity tables and pinouts."
+    },
+    "hash": "963c1bdd1440cfaf"
+   }
+  }
+ },
+ {
+  "slug": "seat-warmer-unit-inspection",
+  "title": "Seat Warmer Unit Inspection",
+  "group": "seats",
+  "system": "body-interior",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/seats",
+    "sourceYears": "2006-2007",
+    "title": "Seat Warmer Unit Inspection",
+    "pageStart": 10,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the seat. (See SEAT REMOVAL/INSTALLATION .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the seat cushion trim. (See SEAT DISASSEMBLY/ASSEMBLY .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "While inspecting for continuity between the terminals A and B of the connector, use a dryer to warm the thermostat of the seat warmer unit on seat cushion.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Applying Hot Air To Thermostat Of Seat Warmer Unit On Seat Cushion",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that the continuity between the seat warmer terminals is as indicated in Fig. 14 .",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in Fig. 14 , replace the seat warmer unit.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Seat Warmer Unit Continuity Table",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Identifying Seat Warmer Connector",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Applying Hot Air To Thermostat Of Seat Warmer Unit On Seat Cushion",
+      "page": 11
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Seat Warmer Unit Continuity Table",
+      "page": 12
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Identifying Seat Warmer Connector",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Seat Removal/Installation",
+      "slug": "seat-removal-installation"
+     },
+     {
+      "text": "Seat Disassembly/Assembly",
+      "slug": "seat-disassembly-assembly"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the seat cushion seat warmer unit's built-in thermostat by heating it with a hair dryer while monitoring continuity between seat warmer connector terminals A and B. Used when diagnosing a seat heater that does not heat or does not cycle.",
+     "removeFirst": [
+      "Seat (see SEAT REMOVAL/INSTALLATION)",
+      "Seat cushion trim (see SEAT DISASSEMBLY/ASSEMBLY)"
+     ],
+     "specialTools": [
+      "Hair dryer / heat gun (low heat)",
+      "Thermometer (placed at the thermostat)",
+      "Ohmmeter / continuity tester"
+     ],
+     "steps": [
+      "Remove the seat from the vehicle.",
+      "Remove the seat cushion trim to expose the seat warmer unit, its thermostat and its 2-pin connector (terminals A and B).",
+      "Connect the continuity tester across seat warmer connector terminals A and B. Place a thermometer at the thermostat.",
+      "Warm the thermostat with a dryer while watching continuity and temperature.",
+      "Verify the result: continuity A–B when the thermostat is below approx. 27–33 °C {81–91 °F}; no continuity (open) above approx. 37–43 °C {99–109 °F}.",
+      "If the result is not as specified, replace the seat warmer unit.",
+      "Reinstall the seat cushion trim and the seat."
+     ],
+     "cautions": [
+      "Heat the thermostat gently with a dryer and monitor the temperature to avoid damaging the seat trim, pad or heater element."
+     ],
+     "notes": "Seat warmer unit connector: terminal A over terminal B (2-pin), viewed from the harness side. The heater element and thermostat are in series between A and B, so an open reading at room temperature means a faulty unit (open element or thermostat). The switch inspection (Figs. 11–12) belongs to the preceding procedure."
+    },
+    "hash": "da332331a10c9e26"
+   }
+  }
+ }
+]

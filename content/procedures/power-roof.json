@@ -1,0 +1,2455 @@
+[
+ {
+  "slug": "symptom-troubleshooting-index-power-retractable-hardtop",
+  "title": "Symptom Troubleshooting Index [Power Retractable Hardtop]",
+  "group": "power-roof",
+  "system": "body-interior",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_roof",
+    "sourceYears": "2006-2007",
+    "title": "Symptom Troubleshooting Index [Power Retractable Hardtop]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "SYMPTOM TROUBLESHOOTING INDEX[POWER RETRACTABLE HARDTOP]",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "No. TROUBLESHOOTING ITEM DESCRIPTION",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "1 Power retractable hardtop warning buzzerPower retractable hardtop warning buzzer sounds sounds continuouslycontinuously while vehicle is stopped",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "2 Power retractable hardtop indicator lightPower retractable hardtop indicator light flashes flashingwhen power retractable hardtop is stopped",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "3 Power retractable hardtop does not start toPower retractable hardtop does not start to open openwhen power retractable hardtop (open) switch is pressed",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "4 Power retractable hardtop does not start toPower retractable hardtop does not start to close closewhen power retractable hardtop (close) switch is pressed",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "5 Power retractable hardtop stops whilePower retractable hardtop stops while power operatingretractable hardtop is opening/closing",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Index table listing the five power retractable hardtop (PRHT) symptom troubleshooting items, used to pick the correct diagnostic chart for the customer complaint. No repair steps in this section. Items: No.1 warning buzzer sounds continuously while vehicle is stopped; No.2 PRHT indicator light flashes when the hardtop is stopped; No.3 hardtop does not start to open when the open switch is pressed; No.4 hardtop does not start to close when the close switch is pressed; No.5 hardtop stops while opening/closing.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Index only: go to the matching NO. 1-5 symptom procedure for diagnosis. Possible causes for No. 1 (continuous buzzer) begin on the same page: the PRHT control module sends a buzzer operation signal to the instrument cluster. Causes listed are a PRHT control module malfunction, or the module not seeing the operation permission conditions. Those conditions are vehicle speed detected, or a transmission position other than neutral (MT) or N/P (AT) detected. Other listed causes are a system malfunction detected by the PRHT control module and an instrument cluster malfunction; the text is cut off at the end of the excerpt."
+    },
+    "hash": "c77479c438dc8b20"
+   }
+  }
+ },
+ {
+  "slug": "no-1-power-retractable-hardtop-warning-buzzer-sounds-continuously-power-retractable-hardto",
+  "title": "NO. 1 Power Retractable Hardtop Warning Buzzer Sounds Continuously [Power Retractable Hardtop]",
+  "group": "power-roof",
+  "system": "body-interior",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_roof",
+    "sourceYears": "2006-2007",
+    "title": "NO. 1 Power Retractable Hardtop Warning Buzzer Sounds Continuously [Power Retractable Hardtop]",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP WARNING BUZZER SOUNDS CONTINUOUSLY[POWER RETRACTABLE HARDTOP] POSSIBLE CAUSES",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "1 Power retractable hardtop warning buzzer sounds continuously",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "DESCRIPTION • Power retractable hardtop warning buzzer sounding continuously while the vehicle is stopped.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module sends an buzzer operation signal to the instrument cluster.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module malfunction",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module cannot detect the power retractable hardtop permission condition signal.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Vehicle speed detected POSSIBLE CAUSE",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Transmission position detected (except for transmission neutral (MT)/N or P position (AT) detected)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module detects a system malfunction",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Instrument cluster malfunction (Buzzer sounds regardless of the instruction from the power retractable hardtop control module)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• When performing the asterisked (*) troubleshooting inspection, slightly shake the wiring harness and connectors while performing the inspection to determine whether poor contact points are the cause of any intermittent malfunction. If there is a problem, verify that the connectors, terminals and wiring harness are connected correctly and undamaged.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP WARNING BUZZER SOUNDS CONTINUOUSLY[POWER RETRACTABLE HARDTOP] DIAGNOSTIC PROCEDURE",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "1 VERIFY THAT PRESENT DTC ISYes Retrieve the DTC for the power retractable STOREDhardtop control module using the M-MDS. If the DTC is displayed, perform the",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Stop the vehicle.appropriate troubleshooting procedure. Then go to the next step.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Shift to P or N position (AT)/neutral position (MT).",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that power retractable hardtop indicator light status.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Is the power retractable hardtopNo Go to the next step. indicator light flashing?",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "2 VERIFY THAT POWERYes Fully open/close the roof and lock the top RETRACTABLE HARDTOPlock (if the roof is fully closed). INDICATOR LIGHTVerify the power retractable hardtop ILLUMINATESindicator light status again. If the indicator light illuminates with the",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to ONpower retractable hardtop fully open, return position.to step 1. If the indicator light illuminates with the",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the power retractable power retractable hardtop fully closed, hardtop indicator light status. inspect the top lock switch.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power retractable If the indicator light does not illuminate go hardtop indicator light illuminate? to the next step.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "No Go to the next step.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "3 INSPECT TO SEE WHETHERYes Go to the next step. MALFUNCTION IS IN OPERATION PERMISSION CONDITION SIGNAL OR ELSEWHERE",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to the DLC-",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the following PIDs.No Inspect and repair the suspected signal related wiring harness and component.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "(See PCM INSPECTION [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "(See PID/DATA MONITOR INSPECTION [SJ6A-EL] .)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "(See POWER RETRACTABLE HARDTOP CONTROL MODULE INSPECTION .)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "PCM",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• VSS",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• PNP/CPP (MT)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• CPP (MT)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "TCM (AT)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• TR",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Power Retractable Hardtop Control Module",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• VSS",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Are these monitor values normal?",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "4* INSPECT TO SEE WHETHERYes Replace the power retractable hardtop MALFUNCTION IS INcontrol module. (See POWER INSTRUMENT CLUSTERRETRACTABLE HARDTOP (BUZZER) OR POWERCONTROL MODULE RETRACTABLE HARDTOPREMOVAL/INSTALLATION .) CONTROL MODULE",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Perform the \"INSTRUMENT No Replace the instrument cluster. (See CLUSTER INPUT/OUTPUT INSTRUMENT CLUSTER CHECK MODE\". (See REMOVAL/INSTALLATION .) INSTRUMENT CLUSTER (See INSTRUMENT CLUSTER INPUT/OUTPUT CHECK DISASSEMBLY/ASSEMBLY .) MODE .)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Does the buzzer sound with check code 14?",
+      "page": 3
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "PCM Inspection [LF]",
+      "slug": "pcm-inspection"
+     },
+     {
+      "text": "Pid/Data Monitor Inspection [SJ6A-El]"
+     },
+     {
+      "text": "Power Retractable Hardtop Control Module Inspection",
+      "slug": "power-retractable-hardtop-control-module-inspection"
+     },
+     {
+      "text": "Power Instrument Clusterretractable Hardtop (Buzzer) or Powercontrol Module Retractable Hardtopremoval/Installation"
+     },
+     {
+      "text": "CLUSTER INPUT/OUTPUT INSTRUMENT CLUSTER CHECK MODE\". (See REMOVAL/INSTALLATION .) INSTRUMENT CLUSTER (See INSTRUMENT CLUSTER INPUT/OUTPUT CHECK DISASSEMBLY/ASSEMBLY .) MODE"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic procedure for when the power retractable hardtop (PRHT) warning buzzer sounds continuously while the vehicle is stopped. Possible causes: the PRHT control module commanding the buzzer because of a module malfunction, a missing operation-permission signal (vehicle speed detected, or transmission not in neutral (MT) / N or P (AT)), or a detected system malfunction; or an instrument cluster malfunction (buzzer sounds without a command from the PRHT control module).",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2"
+     ],
+     "steps": [
+      "Step 1 – Check for a stored DTC: stop the vehicle, shift to P/N (AT) or neutral (MT), ignition ON. Is the PRHT indicator light flashing? Yes: retrieve PRHT control module DTCs with M-MDS, run the matching DTC troubleshooting, then go to Step 2. No: go to Step 2.",
+      "Step 2 – Ignition ON. Does the PRHT indicator light illuminate? Yes: fully open or fully close the roof, and lock the top lock if closed, then recheck the light. If it stays lit with the top fully open, return to Step 1. If it stays lit with the top fully closed, inspect the top lock switch. If it goes out, go to Step 3. No: go to Step 3.",
+      "Step 3 – Check the operation-permission signals: connect M-MDS to DLC-2 and monitor PIDs. PCM: VSS, PNP/CPP (MT), CPP (MT). TCM (AT): TR. PRHT control module: VSS. Refer to PCM INSPECTION [LF], PID/DATA MONITOR INSPECTION [SJ6A-EL] and POWER RETRACTABLE HARDTOP CONTROL MODULE INSPECTION. Values normal: go to Step 4. Not normal: inspect and repair the related wiring harness and component.",
+      "Step 4* – Isolate the instrument cluster (buzzer) from the PRHT control module: run INSTRUMENT CLUSTER INPUT/OUTPUT CHECK MODE. Does the buzzer sound with check code 14? Yes: replace the PRHT control module (see its REMOVAL/INSTALLATION). No: replace the instrument cluster (see INSTRUMENT CLUSTER REMOVAL/INSTALLATION and DISASSEMBLY/ASSEMBLY)."
+     ],
+     "cautions": [],
+     "notes": "For the asterisked (*) step, gently shake the wiring harness and connectors during the inspection to find intermittent poor contacts. If a problem is found, verify that connectors, terminals and harness are correctly connected and undamaged."
+    },
+    "hash": "395ed13d9fae2bc6"
+   }
+  }
+ },
+ {
+  "slug": "no-2-power-retractable-hardtop-indicator-light-flashing-power-retractable-hardtop",
+  "title": "NO. 2 Power Retractable Hardtop Indicator Light Flashing [Power Retractable Hardtop]",
+  "group": "power-roof",
+  "system": "body-interior",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_roof",
+    "sourceYears": "2006-2007",
+    "title": "NO. 2 Power Retractable Hardtop Indicator Light Flashing [Power Retractable Hardtop]",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP INDICATOR LIGHT FLASHING[POWER RETRACTABLE HARDTOP] POSSIBLE CAUSES",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "2 Power retractable hardtop indicator light flashing",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "DESCRIPTION • Power retractable hardtop indicator light flashes when the power retractable hardtop is stopped.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Locking of the top lock is unstable when it is fully closed. (Locks and unlocks repeatedly)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Top lock switch malfunction",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness between the top lock switch and the power retractable hardtop control module",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module cannot control thepower POSSIBLE CAUSE retractable hardtop indicator light operation.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module malfunction",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Short to ground in the wiring harness between power retractable hardtop control module and the power retractable hardtop indicator light.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module detects a system malfunction.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• When performing the asterisked (*) troubleshooting inspection, slightly shake the wiring harness and connectors while performing the inspection to determine whether poor contact points are the cause of any intermittent malfunction. If there is a problem, verify that the connectors, terminals and the wiring harness are connected correctly and undamaged.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP INDICATOR LIGHT FLASHING[POWER RETRACTABLE HARDTOP] DIAGNOSTIC PROCEDURE",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "1 VERIFY THAT PRESENT DTC ISYes Go to the appropriate DTC inspection. (See STOREDDTC TABLE[POWER RETRACTABLE HARDTOP] .)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to DLC-2.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Retrieve the DTC for the power retractable hardtop control moduleNo Go to the next step.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Is there a DTC present?",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "2 INSPECT TO SEE WHETHERYes Go to the next step. MALFUNCTION IS IN TOP LOCK SWITCH OR ELSEWHERE",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the power retractableNo Go to step 4. hardtop status.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Is the power retractable hardtop fully closed?",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "3 INSPECT TOP LOCK SWITCHYes Inspect and repair for an open or short circuit in the wiring harness between the",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the top lock switch. (Seetop lock switch and power retractable TOP LOCK SWITCHhardtop control module.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION[ADVANCEDNo Replace the striker switch. (See KEYLESS SYSTEM] .)CONVERTIBLE TOP",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Is the top lock switch normal?REMOVAL/INSTALLATION .)",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "4* INSPECT TO SEE WHETHERYes Replace for a short to the ground circuit. MALFUNCTION IS IN POWER RETRACTABLE HARDTOP INDICATOR LIGHT CONTROL CIRCUIT OR ELSEWHERE",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the LOCK position.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the power retractableNo Go to the next step. hardtop control module (6-pin) and power retractable hardtop switch connectors.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the continuity between the power retractable hardtop control module terminal 2C and ground.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "5 INSPECT TO SEE WHETHERYes Replace the power retractable hardtop MALFUNCTION IS IN POWERcontrol module. (See POWER RETRACTABLE HARDTOPRETRACTABLE HARDTOP INDICATOR LIGHT OR POWERCONTROL MODULE RETRACTABLE HARDTOPREMOVAL/INSTALLATION .) CONTROL MODULE No Replace the power retractable hardtop switch. (See POWER RETRACTABLE",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Reinspect malfunction condition. HARDTOP SWITCH Does the power retractable REMOVAL/INSTALLATION .) hardtop indicator light flash?",
+      "page": 5
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Storeddtc Table [Power Retractable Hardtop]"
+     },
+     {
+      "text": "Keyless System]",
+      "slug": "keyless-system"
+     },
+     {
+      "text": "Power Retractable Hardtopretractable Hardtop Indicator Light or Powercontrol Module Retractable Hardtopremoval/Installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting chart for the power retractable hardtop (PRHT) indicator light flashing while the top is stopped. Causes: the top lock cycling locked/unlocked when fully closed (bad top lock switch or its wiring), the PRHT control module unable to control the indicator (module fault or short to ground in the indicator circuit), or the module having detected a system malfunction.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2",
+      "Ohmmeter/DMM for continuity checks"
+     ],
+     "steps": [
+      "1. Connect the M-MDS to DLC-2 and read DTCs from the PRHT control module. If a DTC is present, go to the DTC TABLE [POWER RETRACTABLE HARDTOP] inspection. If none, go to step 2.",
+      "2. Check the hardtop status. If the PRHT is fully closed, go to step 3. If not, go to step 4.",
+      "3. Inspect the top lock switch (TOP LOCK SWITCH INSPECTION [ADVANCED KEYLESS SYSTEM]). If the switch is normal, check the harness between the top lock switch and the PRHT control module for an open or short and repair it. If the switch is bad, replace the striker switch (see CONVERTIBLE TOP REMOVAL/INSTALLATION).",
+      "4*. Turn the ignition switch to LOCK. Disconnect the PRHT control module 6-pin connector and the PRHT switch connector. Check continuity between PRHT control module terminal 2C and ground. If there is continuity, repair the short to ground in that circuit. If not, go to step 5.",
+      "5. Recheck the malfunction. If the indicator light still flashes, replace the PRHT control module (POWER RETRACTABLE HARDTOP CONTROL MODULE REMOVAL/INSTALLATION). If it does not flash, replace the PRHT switch (POWER RETRACTABLE HARDTOP SWITCH REMOVAL/INSTALLATION)."
+     ],
+     "cautions": [
+      "Turn the ignition switch to LOCK before disconnecting the control module and switch connectors."
+     ],
+     "notes": "On the asterisked (*) step, gently shake the harness and connectors during the check to catch intermittent poor contact. If you find a problem, confirm the connectors, terminals and harness are properly connected and undamaged. The chart calls the faulty top lock switch the 'striker switch' and points to the convertible top R/I procedure for replacing it."
+    },
+    "hash": "a4c62cc6f59598ed"
+   }
+  }
+ },
+ {
+  "slug": "no-3-power-retractable-hardtop-does-not-start-to-open-power-retractable-hardtop",
+  "title": "NO. 3 Power Retractable Hardtop Does Not Start to Open [Power Retractable Hardtop]",
+  "group": "power-roof",
+  "system": "body-interior",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_roof",
+    "sourceYears": "2006-2007",
+    "title": "NO. 3 Power Retractable Hardtop Does Not Start to Open [Power Retractable Hardtop]",
+    "pageStart": 5,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP DOES NOT START TO OPEN[POWER RETRACTABLE HARDTOP] POSSIBLE CAUSES",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "3 Power retractable hardtop does not to start open",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "DESCRIPTION • Power retractable hardtop does not start to open when the power retractable hardtop (open) switch is pressed",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module cannot detect the power retractable hardtop permission condition signal.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Improper vehicle speed detected",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Improper transmission position detected (except for transmission neutral (MT)/N or P position (AT) detected)",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module cannot detect the proper power retractable hardtop switch signal.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop (open) switch malfunction (stuck off)",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop (close) switch malfunction (stuck on)",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness between the power retractable hardtop control module and the power retractable hardtop switch.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Release of the top lock cannot be determined by the Power retractable hardtop control module.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Top lock switch malfunction",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness between the top lock switch and the power retractable hardtop control module",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module cannot detect proper deck panel and roof positions",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel open position switch signal improper",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel open position switch malfunction",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE• Deck panel open position switch improper installation",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel close position switch signal malfunction",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel close position switch malfunction",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel close position switch improper installation",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop open position switch signal malfunction",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop open position switch malfunction",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop open position switch improper installation",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop close position switch signal malfunction",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop close position switch malfunction",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop close position switch improper installation",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop link mechanics malfunction",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Excessive restriction or hesitation",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module detects a system malfunction",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "• If the following conditions are recognized, the power retractable hardtop control module invalidates the operation of the power retractable hardtop (open) switch.\n• Top lock is locked with the power retractable hardtop fully closed\n• Power retractable hardtop the fully open",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• When performing the asterisked (*) troubleshooting inspection, slightly shake the wiring harness and connectors while performing the inspection to determine whether poor contact points are the cause of any intermittent malfunction. If there is a problem, verify that the connectors, terminals and the wiring harness are connected correctly and undamaged.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP DOES NOT START TO OPEN[POWER RETRACTABLE HARDTOP] DIAGNOSTIC PROCEDURE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "1 INSPECT TO SEE WHETHERYes Go to the next step. MALFUNCTION IS IN OPERATION PERMISSION CONDITION SIGNAL OR ELSEWHERE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to the DLC-",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the following PIDs.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "(See PCM INSPECTION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "(See PID/DATA MONITORNo Inspect and repair the suspected signal INSPECTION [SJ6A-EL] .)related wiring harness and component.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "(See POWER RETRACTABLE HARDTOP CONTROL MODULE INSPECTION .)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "PCM",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• VSS",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• PNP/CPP (MT)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• CPP (MT)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "TCM (AT)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• TR",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Power Retractable Hardtop Control Module",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• VSS",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Are these monitor values normal?",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "2* INSPECT TO SEE WHETHERYes Go to step 4. MALFUNCTION IS IN POWER RETRACTABLE HARDTOP (CLOSE) SWITCH SIGNAL OR ELSEWHERE",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractable hardtop control module PID SW_CL (power retractable No Go to the next step. hardtop (close) switch) using the M-MDS without the power retractable hardtop (close) switch pressed. (See POWER RETRACTABLE HARDTOP CONTROL MODULE INSPECTION .)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Is the monitor value OFF?",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "3 INSPECT POWER RETRACTABLEYes Replace the power retractable hardtop HARDTOP (CLOSE) SWITCHswitch. (See POWER RETRACTABLE HARDTOP SWITCH",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to theREMOVAL/INSTALLATION .) LOCK position.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the power retractable hardtop switch. No Inspect and repair the wiring harness",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between between power retractable hardtop control power retractable hardtop switch module terminal 1H and power retractable component side connector hardtop switch terminal F at wiring harness terminals A and F without the side connectors. power retractable hardtop (close) switch pressed.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 2.18-2.22 kohms?",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "4 VERIFY THAT POWERYes If the indicator light is flashing: Go to the RETRACTABLE HARDTOPnext step. INDICATOR LIGHTIf the indicator light is illuminated: Go ILLUMINATIONto step 6.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position.No Go to step 9.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the power retractable hardtop indicator light status.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power retractable hardtop indicator light flash or illuminate?",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "5 VERIFY THAT PRESENTYes Go to the appropriate DTC inspection. (See MALFUNCTION DTC IS STOREDDTC TABLE[POWER RETRACTABLE HARDTOP] .)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to DLC-2.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Retrieve the DTC for the power retractable hardtop controlNo Go to NO. 2 POWER RETRACTABLE",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "module. (See DTCHARDTOP INDICATOR LIGHT INSPECTION[POWERFLASHING[POWER RETRACTABLE RETRACTABLEHARDTOP] . HARDTOP] .)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any present malfunction DTC?",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "6* INSPECT TO SEE WHETHERYes Go to step 8. MALFUNCTION IS IN TOP LOCK SWITCH OR ELSEWHERE",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to DLC-2.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractable hardtop control module PID SW_STRIKER using the M-MDSNo Go to the next step. while the top lock switch is released. (See DTC INSPECTION[POWER RETRACTABLE HARDTOP] .)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Is the monitor value OFF?",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "7 INSPECT TOP LOCK SWITCHYes Inspect and repair for an open or short circuit between the top lock switch and",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the top lock switch. (Seepower retractable hardtop control module.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "TOP LOCK SWITCH No Replace the striker switch. (See INSPECTION[ADVANCED CONVERTIBLE TOP KEYLESS SYSTEM] .) REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Is the top lock switch normal?",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "8* INSPECT POWER RETRACTABLEYes Verify that the malfunction symptom HARDTOP LIMIT SWITCH ANDappears without the roof and deck panel in DECK PANEL LIMIT SWITCHthe fully open position. If the same symptom appears, replace the power",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractableretractable hardtop control module. (See hardtop control module PIDPOWER RETRACTABLE HARDTOP",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "RHT_OP, RHT_CL, DECK_OPREMOVAL/INSTALLATION .)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "and DECK_CL using the M-No Inspect and repair suspected position MDS.sensor. (See POWER RETRACTABLE",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Do the monitoring values indicateHARDTOP LIMIT SWITCH the roof and deck panel positionsINSPECTION .) (See DECK PANEL properly?LIMIT SWITCH INSPECTION .)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "9* INSPECT TO SEE WHETHERYes Go to step 10. MALFUNCTION IS IN POWER RETRACTABLE HARDTOP (OPEN) SWITCH SIGNAL OR ELSEWHERE",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractableNo Go to the next step. hardtop control module PID SW_OP using the M-MDS while the power retractable hardtop (open) switch is pressed.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Is the monitor value ON?",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "10 INSPECT POWER RETRACTABLEYes Inspect and repair the wiring harness HARDTOP (OPEN) SWITCHbetween power retractable hardtop control module terminal 1H and power retractable",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the power retractablehardtop switch terminal F at the wiring hardtop switch.harness side connectors.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between power retractable hardtop switch connector (component side) terminal A and F while the power retractable hardtop (open) switch No Replace the power retractable hardtop is pressed. switch.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 0.99-1.01 kohms?",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "11 INSPECT POWER RETRACTABLEYes Repair or replace the malfunctioning part. HARDTOP LINK MECHANICS No Replace the power retractable hardtop control module. (See POWER",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the power retractable RETRACTABLE HARDTOP hardtop link mechanics. CONTROL MODULE",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any restriction orREMOVAL/INSTALLATION .) hesitation with power retractable hardtop operation?",
+      "page": 10
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "PCM Inspection [LF]",
+      "slug": "pcm-inspection"
+     },
+     {
+      "text": "PID/DATA MONITORNo Inspect and repair the suspected signal INSPECTION [SJ6A-EL]"
+     },
+     {
+      "text": "Power Retractable Hardtop Control Module Inspection",
+      "slug": "power-retractable-hardtop-control-module-inspection"
+     },
+     {
+      "text": "Malfunction DTC Is Storeddtc Table [Power Retractable Hardtop]"
+     },
+     {
+      "text": "Dtchardtop Indicator Light Inspection [Powerflashing [Power Retractable Retractablehardtop] . Hardtop]"
+     },
+     {
+      "text": "DTC Inspection [Power Retractable Hardtop]"
+     },
+     {
+      "text": "Inspection [Advanced Convertible Top Keyless System]"
+     },
+     {
+      "text": "DECK PANEL properly?LIMIT SWITCH INSPECTION"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom-troubleshooting chart for when the power retractable hardtop does not start to open after the hardtop (open) switch is pressed. It lists possible causes and gives an 11-step M-MDS/multimeter diagnostic flow. Possible causes are permission signals (vehicle speed, MT neutral / AT N or P), open/close switch faults, top lock switch, deck panel and roof position (limit) switches, link mechanism restriction, or the control module. This is a diagnostic chart, not a repair procedure; the flow is summarized in notes.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System), connected to DLC-2",
+      "Ohmmeter / multimeter"
+     ],
+     "steps": [],
+     "cautions": [
+      "At asterisked steps (2, 6, 8, 9), gently shake the wiring harness and connectors during the check to find intermittent poor contacts. If a problem is found, verify that connectors, terminals and harness are correctly connected and undamaged."
+     ],
+     "notes": "The module ignores the hardtop (open) switch when the top lock is locked with the hardtop fully closed, or when the hardtop is fully open.\n\nDiagnostic flow:\n1) Connect M-MDS to DLC-2 and monitor these PIDs:\n- PCM: VSS, PNP/CPP (MT), CPP (MT)\n- TCM (AT): TR\n- Hardtop module: VSS\nIf normal, go to 2. If not, repair the suspect signal wiring or component.\n2*) Monitor module PID SW_CL with the close switch not pressed. If OFF, go to 4; otherwise go to 3.\n3) Ignition LOCK, remove the hardtop switch, and measure switch component-side terminals A-F with the close switch not pressed. If 2.18-2.22 kohm, replace the hardtop switch. If not, repair the harness between module terminal 1H and switch terminal F.\n4) Ignition ON and check the hardtop indicator light. Flashing: go to 5. Illuminated: go to 6. Neither: go to 9.\n5) Retrieve module DTCs. If a present DTC exists, use the DTC table. If none, go to NO. 2 Indicator Light Flashing.\n6*) Monitor PID SW_STRIKER with the top lock switch released. If OFF, go to 8; otherwise go to 7.\n7) Inspect the top lock switch (Advanced Keyless). If normal, repair open/short in wiring between the top lock switch and the module. If not, replace the striker switch (Convertible Top R/I).\n8*) Monitor PIDs RHT_OP, RHT_CL, DECK_OP and DECK_CL.\n- Positions read correctly: confirm the symptom with roof and deck panel not fully open. If it persists, replace the hardtop control module (the manual's cross-reference reads 'Power Retractable Hardtop R/I').\n- Positions read incorrectly: inspect the hardtop limit switch and deck panel limit switch.\n9*) Monitor PID SW_OP with the open switch pressed. As printed, both Yes (ON) and No lead to step 10.\n10) Remove the hardtop switch and measure component-side terminals A-F with the open switch pressed. If 0.99-1.01 kohm, repair the harness between module 1H and switch F. If not, replace the hardtop switch.\n11) Check the hardtop link mechanism for restriction or hesitation. If found, repair or replace the faulty part. If not, replace the hardtop control module."
+    },
+    "hash": "9d13ecb0da87a181"
+   }
+  }
+ },
+ {
+  "slug": "no-4-power-retractable-hardtop-does-not-start-to-close-power-retractable-hardtop",
+  "title": "NO. 4 Power Retractable Hardtop Does Not Start to Close [Power Retractable Hardtop]",
+  "group": "power-roof",
+  "system": "body-interior",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_roof",
+    "sourceYears": "2006-2007",
+    "title": "NO. 4 Power Retractable Hardtop Does Not Start to Close [Power Retractable Hardtop]",
+    "pageStart": 10,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "HARDTOP] POSSIBLE CAUSES",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "4 Power retractable hardtop does not start to close",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "DESCRIPTION • Power retractable hardtop does not start to close when the power retractable hardtop (close) switch is pressed",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module cannot detect the power retractable hardtop permission condition signal.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Improper vehicle speed detected",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Improper transmission position detected (except for transmission neutral (MT)/N or P position (AT) detected)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module cannot detect the proper power retractable hardtop switch signal.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop (open) switch malfunction (stuck on)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop (close) switch malfunction (stuck off)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring between the power retractable hardtop control module and the power retractable hardtop switch",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module cannot detect proper deck panel and roof positions",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel open position switch signal improper",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel open position switch malfunction",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel open position switch improper installation",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness POSSIBLE CAUSE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel close position switch signal improper",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel close position switch malfunction",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel close position switch improper installation",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop open position switch signal improper",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop open position switch malfunction",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop open position switch improper installation",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop close position switch signal improper",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop close position switch malfunction",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop close position switch improper installation",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in the wiring harness",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop link mechanics malfunction",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Excessive restriction or hesitation",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module detects a system malfunction",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• When performing the asterisked (*) troubleshooting inspection, slightly shake the wiring harness and connectors while performing the inspection to determine whether poor contact points are the cause of any intermittent malfunction. If there is a problem, verify that the connectors, terminals and the wiring harness are connected correctly and undamaged.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP DOES NOT START TO CLOSE[POWER RETRACTABLE HARDTOP] DIAGNOSTIC PROCEDURE",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "1 INSPECT TO SEE WHETHERYes Go to the next step. MALFUNCTION IS IN OPERATION PERMISSION CONDITION SIGNAL OR ELSEWHERE",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to the DLC-",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the following PIDs. (See PCM INSPECTION [LF] .) (See PID/DATA MONITOR INSPECTION [SJ6A-EL] .) No Inspect and repair the suspected signal related wiring harness and component. (See POWER RETRACTABLE HARDTOP CONTROL MODULE INSPECTION .)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "PCM",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• VSS",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• PNP/CPP (MT)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• CPP (MT)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "TCM (AT)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• TR",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Power Retractable Hardtop Control Module",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• VSS",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Are these monitor values normal?",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "2* INSPECT TO SEE WHETHERYes Go to step 4. MALFUNCTION IS IN POWER RETRACTABLE HARDTOP (OPEN) SWITCH SIGNAL ORNo Go to the next step.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "ELSEWHERE",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractable hardtop control module PID SW_OP using the M-MDS without the power retractable hardtop (open) switch pressed.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "(See POWER RETRACTABLE HARDTOP CONTROL MODULE INSPECTION .)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Is the monitor value OFF?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "3 INSPECT POWER RETRACTABLEYes Replace the power retractable hardtop HARDTOP (OPEN) SWITCHswitch. (See POWER RETRACTABLE",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the power retractableHARDTOP SWITCH hardtop switch.REMOVAL/INSTALLATION .)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between power retractable hardtop switch No Inspect and repair the wiring harness component side connector between power retractable hardtop control terminals A and F without the module terminal 1H and power retractable power retractable hardtop (open) hardtop switch terminal F at wiring harness switch pressed. side connectors.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 0.99-1.01 kohms?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "4 VERIFY THAT POWERYes If the indicator light is flashing: Go to the RETRACTABLE HARDTOPnext step. INDICATOR LIGHTIf the indicator light is illuminated: Go to ILLUMINATESstep 6.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the power retractable hardtop indicator light status.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power retractable No Go to step 7. hardtop indicator light flash or illuminate?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "5 VERIFY THAT PRESENTYes Go to the appropriate DTC inspection. (See MALFUNCTION DTC IS STOREDDTC TABLE[POWER RETRACTABLE HARDTOP] .)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to DLC-2.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Retrieve the DTC for the power retractable hardtop controlNo Go to NO. 2 POWER RETRACTABLE module. (See DTCHARDTOP INDICATOR LIGHT",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION[POWERFLASHING[POWER RETRACTABLE RETRACTABLEHARDTOP] . HARDTOP] .)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any present malfunction DTC?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "6* INSPECT POWER RETRACTABLEYes Verify that the malfunction symptom HARDTOP LIMIT SWITCHappears without the roof and deck panel in the fully open position.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to DLC-2.If the same symptom appears, replace the power retractable hardtop control module.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractable (See POWER RETRACTABLE hardtop control module PID HARDTOP CONTROL MODULE RHT_OP, RHT_CL, DECK_OP REMOVAL/INSTALLATION .) and DECK_CL using the M- MDS.No Inspect and repair the suspected position sensor. (See POWER RETRACTABLE",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Do the monitoring values indicate HARDTOP LIMIT SWITCH the roof and deck panel positions INSPECTION .) properly? (See DECK PANEL LIMIT SWITCH INSPECTION .)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "7* INSPECT TO SEE WHETHERYes Go to step 9. MALFUNCTION IS IN POWER RETRACTABLE HARDTOP (CLOSE) SWITCH SIGNAL OR ELSEWHERE",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractableNo Go to the next step. hardtop control module PID SW_CL using the M-MDS while the power retractable hardtop (close) switch is pressed.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is the monitor value ON?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "8 INSPECT POWER RETRACTABLEYes Inspect and repair the wiring harness HARDTOP (CLOSE) SWITCHbetween power retractable hardtop control module terminal 1H and power retractable",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the power retractablehardtop switch terminal F at wiring harness hardtop switch.side connectors.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between the power retractable hardtop switch connector (componentNo Replace the power retractable hardtop",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "side) terminal A and F while theswitch. (See POWER RETRACTABLE open is switch pressed.HARDTOP SWITCH REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance 2.18-2.22 kohms?",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "9 INSPECT POWER RETRACTABLE Yes Repair or replace malfunctioning part.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "HARDTOP LINK MECHANICSNo Replace the power retractable hardtop control module. (See POWER",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the power retractableRETRACTABLE HARDTOP hardtop link mechanics.CONTROL MODULE REMOVAL/INSTALLATION .)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any restriction or hesitation with power retractable hardtop operation?",
+      "page": 15
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "PCM Inspection [LF]",
+      "slug": "pcm-inspection"
+     },
+     {
+      "text": "Pid/Data Monitor Inspection [SJ6A-El]"
+     },
+     {
+      "text": "Power Retractable Hardtop Control Module Inspection",
+      "slug": "power-retractable-hardtop-control-module-inspection"
+     },
+     {
+      "text": "Malfunction DTC Is Storeddtc Table [Power Retractable Hardtop]"
+     },
+     {
+      "text": "POWER RETRACTABLE hardtop control module PID HARDTOP CONTROL MODULE RHT_OP, RHT_CL, DECK_OP REMOVAL/INSTALLATION"
+     },
+     {
+      "text": "Deck Panel Limit Switch Inspection",
+      "slug": "deck-panel-limit-switch-inspection"
+     },
+     {
+      "text": "POWER RETRACTABLE open is switch pressed.HARDTOP SWITCH REMOVAL/INSTALLATION"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom-troubleshooting chart for a power retractable hardtop (PRHT) that will not start to close when the close switch is pressed. It lists the possible causes and a 9-step M-MDS diagnostic flow. Possible causes: no operation-permission signal (vehicle speed, or the car not in neutral (MT) / N or P (AT)); a bad switch signal (open switch stuck on, close switch stuck off, or a harness fault); wrong deck panel or roof position switch signals; binding link mechanics; or a system malfunction detected by the module. This section has no removal/installation steps.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (connected to DLC-2)",
+      "Ohmmeter"
+     ],
+     "steps": [],
+     "cautions": [],
+     "notes": "Diagnostic flow: (1) With the M-MDS on DLC-2, monitor PCM VSS, PNP/CPP (MT) and CPP (MT), TCM TR (AT), and PRHT control module VSS. If any value is abnormal, repair that signal's harness or component. (2*) Monitor PID SW_OP with the open switch NOT pressed. If OFF, go to step 4; if not, go to step 3. (3) Remove the PRHT switch and measure switch terminals A–F (component side), open switch not pressed. If 0.99–1.01 kΩ, replace the switch; otherwise repair the harness between control module terminal 1H and switch terminal F. (4) Ignition ON and check the PRHT indicator: flashing, go to step 5; steadily on, go to step 6; off, go to step 7. (5) Retrieve DTCs. If a present DTC is stored, go to the DTC table; if not, go to symptom NO. 2 (indicator light flashing). (6*) Monitor RHT_OP, RHT_CL, DECK_OP and DECK_CL. If positions read correctly, confirm the symptom with the roof and deck panel not fully open; if it persists, replace the control module. If positions read wrong, inspect the PRHT and deck panel limit switches. (7*) Monitor SW_CL with the close switch pressed. If ON, go to step 9; if not, go to step 8. (8) Remove the switch and measure terminals A–F with the switch pressed (the manual reads 'open switch pressed', which appears to be a misprint for the close switch). If 2.18–2.22 kΩ, repair the harness between module terminal 1H and switch terminal F; otherwise replace the switch. (9) Inspect the PRHT link mechanics. If there is restriction or hesitation, repair or replace the faulty part; if not, replace the PRHT control module. During asterisked (*) steps, gently shake the harness and connectors to find intermittent poor contacts."
+    },
+    "hash": "dac7978b09cd5df2"
+   }
+  }
+ },
+ {
+  "slug": "no-5-power-retractable-hardtop-stops-while-operating-power-retractable-hardtop",
+  "title": "NO. 5 Power Retractable Hardtop Stops While Operating [Power Retractable Hardtop]",
+  "group": "power-roof",
+  "system": "body-interior",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_roof",
+    "sourceYears": "2006-2007",
+    "title": "NO. 5 Power Retractable Hardtop Stops While Operating [Power Retractable Hardtop]",
+    "pageStart": 15,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP STOPS WHILE OPERATING[POWER RETRACTABLE HARDTOP] POSSIBLE CAUSES",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "5 Power retractable hardtop stops while operating",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "DESCRIPTION • Power retractable hardtop stops while the power retractable hardtop is opening/closing",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel does not operate while power retractable hardtop is operating",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel cannot move",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit or poor connection in the wiring harness between the left/right deck panel motor and power retractable hardtop control module",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Left/right deck panel motor malfunction",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel link mechanics malfunction (excessive restriction or hesitation)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel position cannot be detected",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel open position switch malfunction",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Deck panel close position switch malfunction",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit or poor connection in the wiring harness POSSIBLE CAUSEbetween the deck panel open position switch and the power retractable hardtop control module",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit or poor connection in wiring harness between deck panel close position switch and power retractable hardtop control module",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Foreign material caught in mechanism.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Roof does not operate while the power retractable hardtop is operating",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Roof cannot move",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit or poor connection in the wiring harness between the left/right roof motor and the power retractable hardtop control module",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Left/right roof motor malfunction",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Roof link mechanics malfunction (excessive restriction or hesitation)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Roof position cannot be detected",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop open position switch malfunction",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop close position switch malfunction",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit or poor connection in the wiring harness between the power retractable hardtop open position switch and the power retractable hardtop control module",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit or poor connection in the wiring harness between the power retractable hardtop close position switch and the power retractable hardtop control module",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Foreign material caught in mechanism.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop switch signal is interrupted while the power retractable hardtop is operating",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop (open) switch malfunction (Contact point defective)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop (close) switch malfunction (Contact point defective)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit or poor connection in the wiring harness between the power retractable hardtop control module and the power retractable hardtop switch",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module detects a system malfunction",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• When performing the asterisked (*) troubleshooting inspection, slightly shake the wiring harness and connectors while performing the inspection to determine whether poor contact points are the cause of any intermittent malfunction. If there is a problem, verify that the connectors, terminals and the wiring harness are connected correctly and undamaged.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP STOPS WHILE OPERATING[POWER RETRACTABLE HARDTOP] DIAGNOSTIC PROCEDURE",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "1 VERIFY THAT POWERYes Go to the next step. RETRACTABLE HARDTOP INDICATOR LIGHT ILLUMINATES",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ON position. No Go to step 3.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the power retractable hardtop indicator light status.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power retractable hardtop indicator light flash?",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "2 VERIFY THAT PRESENT Yes Go to the appropriate DTC inspection.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "MALFUNCTION DTC STORED(See DTC TABLE[POWER RETRACTABLE HARDTOP] .)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS to DLC-2.No Go to NO. 2 POWER",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Retrieve DTC for power retractableRETRACTABLE HARDTOP hardtop control module. (See DTCINDICATOR LIGHT FLASHING INSPECTION[POWER[POWER RETRACTABLE RETRACTABLE HARDTOP] .)HARDTOP] .",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Is there a DTC present?",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "3 INSPECT TO SEE WHETHERYes Stops during the deck panel open MALFUNCTION IS IN DECK PANELoperation: Go to the next step. OR ELSEWHEREStops during the deck panel close operation:",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the malfunction symptom.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Does the deck panel operation stop• Go to step 7. during the open or close operation?No Go to step 14.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "4 INSPECT TO SEE WHETHERYes Go to the next step. MALFUNCTION IS IN DECK PANEL OPEN POSITION SWITCH OR ELSEWHERE",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractable hardtop No Go to step 10. control module PID DECK_OP using the M-MDS at the position where the deck panel does not operate.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Is the monitor value ON (deck panel fully open)?",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "5 INSPECT DECK PANEL OPENYes Go to the next step. POSITION SWITCH",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "No Replace the deck panel limit switch. (See",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the deck panel open positionDECK PANEL LIMIT SWITCH",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "switch. (See DECK PANEL LIMITREMOVAL/INSTALLATION .) SWITCH INSPECTION .)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Is the deck panel open position switch normal?",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "6* INSPECT DECK PANEL OPENYes Adjust the deck panel open position POSITION SWITCH WIRINGswitch installation. HARNESS",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the LOCK position.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the power retractable hardtop control module (16-pin) and the deck panel open position switch connectors. No Repair for a short to the ground circuit.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Verify the continuity between power retractable hardtop control module terminal 3F and ground.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "7 INSPECT TO SEE WHETHERYes Go to the next step. MALFUNCTION IS IN DECK PANEL CLOSE POSITION SWITCH OR ELSEWHERE",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractable hardtop No Go to step 10. control module PID DECK_CL using the M-MDS when the position where the deck panel could not operate.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Is the monitor value ON (deck panel fully closed)?",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "8 INSPECT DECK PANEL CLOSEYes Go to the next step. POSITION SWITCH",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "No Replace the deck panel limit switch. (See",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the deck panel close positionDECK PANEL LIMIT SWITCH",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "switch. (See DECK PANEL LIMITREMOVAL/INSTALLATION .) SWITCH INSPECTION .)",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Is the deck panel close position switch normal?",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "9* INSPECT DECK PANEL CLOSEYes Adjust the deck panel close position POSITION SWITCH WIRINGswitch installation. HARNESS",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the LOCK position.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the power retractable hardtop control module (16-pin) and the deck panel close position switch connectors. No Repair for a short to the ground circuit.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that the continuity between the power retractable hardtop control module terminal 3F and ground.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any continuity?",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "10* INSPECT DECK PANEL MOTORYes Repair or replace malfunctioning part. WIRING HARNESS",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the LOCK position.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the power retractable hardtop control module (16-pin, 24- pin), and deck panel motor (left,No Go to the next step. right)(6-pin) connectors on both sides.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for an open or short circuit and poor connection at the following terminals:",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 3M- deck panel motor (right) terminal A",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 3E- deck panel motor (right) terminal E",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 1K- deck panel motor (right) terminal F",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 3H- deck panel motor (left) terminal A",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 3P- deck panel motor (left) terminal E",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 1O- deck panel motor (left) terminal F",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Is there an open or short circuit, or a poor connection?",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "11 INSPECT DECK PANEL MOTORYes Go to the next step.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "No Replace suspected deck panel motor. (See",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the deck panel motors on both DECK PANEL MOTOR sides. (See DECK PANEL MOTOR REMOVAL/INSTALLATION .) INSPECTION .)",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Are both deck panel motors normal?",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "12 INSPECT DECK PANEL MOTORYes Go to the next step. HALL SENSOR",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the pulse profiles for the following power retractable hardtop control module (24-pin) while theNo Replace the suspected deck panel motor. deck panel is operating using the(See DECK PANEL MOTOR oscilloscope.REMOVAL/INSTALLATION .)",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal 1K (right deck panel motor hall sensor)",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal 1O (left deck panel motor hall sensor)",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Is the pulse profile normal?",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "(See POWER RETRACTABLE HARDTOP CONTROL MODULE INSPECTION .)",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "13 INSPECT POWER RETRACTABLEYes Repair or replace the malfunctioning part. HARDTOP LINK MECHANICS",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the power retractable hardtop link mechanics.No Go to step 25.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any restriction or hesitation for the power retractable hardtop operation?",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "14 INSPECT TO SEE WHETHERYes Stops during the roof open operation: MALFUNCTION IS IN ROOF OR",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "ELSEWHERE• Go to the next step.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that malfunction symptom.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Does the roof operation stop duringStops during the roof close operation:",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "the open or close operation?",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Go to step 18.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "No Go to step 25.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "15 INSPECT TO SEE WHETHERYes Go to the next step. MALFUNCTION IS IN POWER RETRACTABLE HARDTOP OPEN POSITION SWITCH OR ELSEWHERE",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractable hardtop No Go to step 22. control module PID RHT_OP using the M-MDS at the position where the roof does operate.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Is the monitor value on (roof fully open)?",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "16 INSPECT POWER RETRACTABLEYes Go to the next step. HARDTOP OPEN POSITION SWITCH",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "No Replace the power retractable hardtop",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the power retractable hardtoplimit switch. (See POWER",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "open position switch.RETRACTABLE HARDTOP LIMIT (See POWER RETRACTABLESWITCH",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "HARDTOP LIMIT SWITCHREMOVAL/INSTALLATION .) INSPECTION .)",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Is the power retractable hardtop open position switch normal?",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "17* INSPECT POWER RETRACTABLEYes Adjust the power retractable hardtop HARDTOP OPEN POSITION SWITCHopen position switch installation. WIRING HARNESS",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the LOCK position.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the power retractable hardtop control module (24-pin) and the power retractable hardtop open position switch connectors. No Repair for a short to the ground circuit.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that continuity between power retractable hardtop control module terminal 1T-ground.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "18 INSPECT TO SEE WHETHERYes Go to the next step. MALFUNCTION IS IN POWER RETRACTABLE HARDTOP CLOSE POSITION SWITCH OR ELSEWHERE",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Monitor the power retractable hardtop control module PID RHT_CL using the M-MDS at the position where theNo Go to step 20. roof could not operate. (See POWER RETRACTABLE HARDTOP CONTROL MODULE REMOVAL/INSTALLATION .)",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Is the monitor value on (roof fully closed)?",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "19 INSPECT POWER RETRACTABLEYes Go to the next step. HARDTOP CLOSE POSITION SWITCHNo Replace the power retractable hardtop limit switch. (See POWER",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the power retractable hardtopRETRACTABLE HARDTOP LIMIT close position switch. (See POWERSWITCH RETRACTABLE HARDTOPREMOVAL/INSTALLATION .)",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "LIMIT SWITCH INSPECTION .)",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Is the power retractable hardtop close position switch normal?",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "20* INSPECT POWER RETRACTABLE Yes Adjust the power retractable hardtop",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "HARDTOP CLOSE POSITIONclose position switch installation position. SWITCH WIRING HARNESS",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the LOCK position.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the power retractable hardtop control module (24-pin) and the deck panel close position switch connectors.No Repair for a short to the ground circuit.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that continuity between power retractable hardtop control module terminal 1F-ground.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any continuity?",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "21* INSPECT ROOF MOTOR WIRINGYes Repair or replace the malfunctioning part. HARNESS",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the LOCK position.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the power retractable hardtop control module (16-pin, 24- pin), and the roof motor (left, right) (6-pin) connector on both sides.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for the open or short circuit and poor connection at the following terminals:",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 3I-roof motor (right) terminal A",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 3A-No Go to the next step. roof motor (right) terminal E",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 1I-roof motor (right) terminal D",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 3C- roof motor (left) terminal A",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 3L- roof motor (left) terminal E",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Power retractable hardtop control module terminal 1M- roof motor (left) terminal D",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Is there an open or short circuit, or a poor connection?",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "22 INSPECT ROOF MOTORYes Go to the next step.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "No Replace the suspected roof motor. (See",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the both side roof motor hall ROOF MOTOR sensors on both side. (See ROOF REMOVAL/INSTALLATION .) MOTOR INSPECTION .)",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Are both roof motors normal?",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "23 INSPECT ROOF MOTOR HALLYes Go to the next step. SENSOR",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the pulse profiles for the following power retractable hardtop No Replace the suspected roof motor. (See control module (24-pin) while the ROOF MOTOR roof is operating using the REMOVAL/INSTALLATION .) oscilloscope.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal 1I (right side roof motor hall sensor)",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal 1M (left side roof motor hall sensor)",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Is the pulse profile normal? (See POWER RETRACTABLE HARDTOP CONTROL MODULE INSPECTION .)",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "24 INSPECT POWER RETRACTABLEYes Repair or replace the malfunctioning part. HARDTOP LINK MECHANICS",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the roof link mechanics.No Go to the next step.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Does the roof operation stop during open or close operation?",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "25 INSPECT POWER RETRACTABLEYes Go to the next step. HARDTOP SWITCH",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the power retractable hardtop No Replace the power retractable hardtop switch. switch. (See POWER RETRACTABLE",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the resistance between HARDTOP SWITCH power retractable hardtop switch REMOVAL/INSTALLATION .) connector (component side) terminals A and F.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Is the resistance normal?",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Power retractable hardtop (open) switch pressed: 0.99-1.01 kohms Power retractable hardtop (close) switch pressed: 2.18-2.22 kohms",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "26* INSPECT POWER RETRACTABLEYes Repair or replace the malfunctioning part. HARDTOP SWITCH WIRING HARNESS",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "No Replace the power retractable hardtop",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• Turn the ignition switch to the ONcontrol module. (See POWER",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "position.RETRACTABLE HARDTOP",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the power retractableCONTROL MODULE hardtop control module (24-pin) andREMOVAL/INSTALLATION .) power retractable hardtop switch connectors.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for an open or short circuit and poor connection between the power retractable hardtop control module terminal 1H and the power retractable hardtop switch terminal F.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any open or short circuit, or poor connection?",
+      "page": 24
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "DTC Table [Power Retractable Hardtop]",
+      "slug": "dtc-table"
+     },
+     {
+      "text": "Dtcindicator Light Flashing Inspection [Power [Power Retractable Retractable Hardtop]"
+     },
+     {
+      "text": "Deck Panel Limitremoval/Installation"
+     },
+     {
+      "text": "Deck Panel Motor Removal/Installation",
+      "slug": "deck-panel-motor-removal-installation"
+     },
+     {
+      "text": "DECK PANEL MOTOR oscilloscope.REMOVAL/INSTALLATION"
+     },
+     {
+      "text": "Power Retractable Hardtop Control Module Inspection",
+      "slug": "power-retractable-hardtop-control-module-inspection"
+     },
+     {
+      "text": "Power Retractable Hardtop Control Module Removal/Installation",
+      "slug": "power-retractable-hardtop-control-module-removal-installation"
+     },
+     {
+      "text": "Powerswitch Retractable Hardtopremoval/Installation"
+     },
+     {
+      "text": "Roof Removal/Installation"
+     },
+     {
+      "text": "control module (24-pin) while the ROOF MOTOR roof is operating using the REMOVAL/INSTALLATION"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom-troubleshooting chart (No. 5) for when the power retractable hardtop stops partway while opening or closing. It lists possible causes and gives a 26-step yes/no diagnostic flow. It isolates the fault to the deck panel, the roof, the hardtop switch, or the control module: position switches, motor wiring, motors and Hall sensors, link mechanics, switch resistance and switch harness. It contains no removal or installation steps.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (connected to DLC-2) for DTC retrieval and PID monitoring (DECK_OP, DECK_CL, RHT_OP, RHT_CL)",
+      "Oscilloscope (motor Hall sensor pulse profiles)",
+      "Ohmmeter / multimeter"
+     ],
+     "steps": [],
+     "cautions": [
+      "Turn the ignition switch to LOCK before disconnecting the control module or switch connectors for harness checks. Exception: step 26 as printed says turn the ignition ON.",
+      "On asterisked (*) steps, lightly shake the harness and connectors during the check to reveal intermittent poor contact. Verify connectors, terminals and harness are correctly connected and undamaged."
+     ],
+     "notes": "POSSIBLE CAUSES: deck panel or roof cannot move, from motor wiring open/short, motor fault, or link binding. Deck panel or roof position not detected, from an open/close position switch fault or its wiring. Foreign material in the mechanism. Hardtop open/close switch signal interrupted (switch contacts or switch-to-module wiring). Control module detects a system malfunction.\n\nDIAGNOSTIC FLOW:\n1) Ignition ON. Does the hardtop indicator flash? Yes: step 2. No: step 3.\n2) Retrieve DTCs from the hardtop control module with the M-MDS. DTC present: do that DTC inspection. None: go to chart No. 2 (indicator light flashing).\n3) Does the deck panel stop? During open: step 4. During close: step 7. No: step 14.\n4) Is PID DECK_OP ON (deck fully open)? No: step 10.\n5) Inspect the deck panel open position switch. Bad: replace the deck panel limit switch.\n6*) Module 16-pin and switch connectors disconnected. Continuity between module terminal 3F and ground? Yes: adjust the open switch installation. No: repair the short to ground circuit.\n7) Is PID DECK_CL ON (deck fully closed)? No: step 10.\n8) Inspect the deck panel close position switch. Bad: replace the deck panel limit switch.\n9*) Continuity between module terminal 3F and ground? Yes: adjust the close switch installation. No: repair the short to ground circuit.\n10*) Module 16/24-pin and deck panel motor 6-pin connectors (both sides) disconnected. Check for open/short or poor connection on these circuits. Any fault: repair.\n- Right motor: 3M–A, 3E–E, 1K–F.\n- Left motor: 3H–A, 3P–E, 1O–F.\n11) Inspect both deck panel motors. Bad: replace.\n12) Scope Hall sensor pulses at module 24-pin terminal 1K (right) and 1O (left) while the deck operates. Abnormal: replace that deck panel motor.\n13) Is there restriction or hesitation in the link mechanics? Yes: repair. No: step 25.\n14) Does the roof stop? During open: step 15. During close: step 18. No: step 25.\n15) Is PID RHT_OP on? No: step 22.\n16) Inspect the hardtop open position switch. Bad: replace the hardtop limit switch.\n17*) Module 24-pin disconnected. Continuity between terminal 1T and ground? Yes: adjust the switch installation. No: repair the short to ground circuit.\n18) Is PID RHT_CL on? No: step 20.\n19) Inspect the hardtop close position switch. Bad: replace the limit switch.\n20*) Continuity between terminal 1F and ground? Yes: adjust the close switch installation. No: repair the short to ground circuit.\n21*) Roof motor wiring, with module 16/24-pin and roof motor 6-pin connectors (both sides) disconnected. Any fault: repair.\n- Right motor: 3I–A, 3A–E, 1I–D.\n- Left motor: 3C–A, 3L–E, 1M–D.\n22) Inspect both roof motors. Bad: replace.\n23) Scope Hall sensor pulses at module terminal 1I (right) and 1M (left) while the roof operates. Abnormal: replace that roof motor.\n24) Does the roof link mechanism stop during operation? Yes: repair.\n25) Remove the hardtop switch and measure resistance across switch terminals A–F. Spec: open pressed 0.99–1.01 kΩ, close pressed 2.18–2.22 kΩ. Out of spec: replace the switch.\n26*) Check for open/short or poor connection between module terminal 1H and switch terminal F. Fault: repair. OK: replace the hardtop control module.\n\nMANUAL INCONSISTENCIES (wording as printed):\n- Step 20 says to disconnect the 'deck panel close position switch' connector, although the step concerns the hardtop close position switch.\n- Steps 6 and 9 both cite terminal 3F.\n- Step 15 says monitor 'where the roof does operate'.\n- Step 4 and step 7 'No' both go to step 10.\n- Step 15 'No' goes to step 22, which skips the roof motor wiring check (step 21).\n- Step 18 'No' goes to step 20 (the close switch harness check), not to the motor checks.\nVerify against the wiring diagram where needed."
+    },
+    "hash": "11f652bfb3b7bf0f"
+   }
+  }
+ }
+]

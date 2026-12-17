@@ -1,0 +1,380 @@
+[
+ {
+  "slug": "engine-technical-data-engine-technical-data",
+  "title": "Engine Technical Data [LF]",
+  "group": "engine-technical-data",
+  "system": "engine",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/engine_technical_data",
+    "sourceYears": "2006-2007",
+    "title": "Engine Technical Data [LF]",
+    "pageStart": 1,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ENGINE TECHNICAL DATA SPECIFICATION",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Item Specification",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "IN: 0.22-0.28 mm {0.0087-0.0110 in} Valve clearance [Engine cold] EX: 0.27-0.33 mm {0.0107-0.0129 in}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Compression Standard: 1,720 kPa {17.5391 kgf/cm2 , 249.465 psi} [300 rpm] 2 Minimum: 1,204 kPa {12.277 kgf/cm, 174.58 psi} [300 rpm] Maximum difference between cylinders: 196.1 kPa 2 {2.0 kgf/cm, 28.5 psi}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Front oil seal press-in amount 0-1.0 mm {0-0.039 in}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Cylinder Head Bolt Length L 145.2-145.8 mm {5.72-5.74 in}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Cylinder Head Bolt Maximum 146.5 mm (5.77 in}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Oil control valve resistance 6.9-7.9 ohms [20°C {68°F}]",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Ignition timing Approx. BTDC 8°",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "No load: 670-770 rpm (MT), 700-800 rpm (AT) Electrical loads (38-48 A): 00-800 rpm (AT) Idle speedElectrical loads (more than 48 A): 800-900 rpm P/S ON: 700-800 rpm (MT), 750-850 rpm (AT) A/C ON: 825-925 rpm (MT), 775-875 rpm (AT)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "HC concentration: Within the regulation Idle mixture CO concentration: Within the regulation",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Oil pressure (reference value) [oil temperature: 100°337-591 kPa {3.44-6.03 kgf/cm2 , 49.0-85.8 psi}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "C {212°F}] min [3,000 rpm]",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Engine oil capacity (approx. quantity) (AT, 5MT) Oil replacement: 3.9 L {4.1 US qt, 3.4 Imp qt} Oil and oil filter replacement: 4.3 L {4.5 US qt, 3.8 Imp qt} Total (dry engine): 4.6 L {4.9 US qt, 4.0 Imp qt}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Engine oil capacity (approx. quantity) (AT, 5MT) Oil replacement: 4.05 L {4.28 US qt, 3.56 Imp qt} Oil and oil filter replacement: 4.45 L {4.70 US qt,",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "92 Imp qt} Total (dry engine): 4.75 L {5.02 US qt, 4.18 Imp qt}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Engine oil capacity (approx. quantity) (6MT) Oil replacement: 4.05 L {4.28 US qt, 3.56 Imp qt} Oil and oil filter replacement: 4.55 L {4.81 US qt,",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "00 Imp qt} Total (dry engine): 4.85 L {5.12 US qt, 4.27 Imp qt}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Engine coolant capacity (approx. quantity) 7.5 L {7.9 US qt, 6.6 Imp qt}",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Cooling system cap valve opening pressure 93.2-122.6 kPa {0.95-1.25 kgf/cm2 , 13.5-17.8 psi}",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Thermostat initial-opening temperature 80-84°C {176-183°F}",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Thermostat full-open temperature 97°C {207°F}",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Thermostat full-open lift More than 8.0 mm {0.31 in}",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "High: 9.0-12.0 A Cooling fan motor currentMiddle: 6.4-9.4 A Low: 4.8-7.8 A",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Fuel line pressure 350-410 kPa {3.57-4.18 kgf/cm2 , 50.8-59.4 psi}",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Fuel hold pressure 250 kPa {2.55 kgf/cm2 , 36.2 psi} or more",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Fuel injector resistance 11.4-12.6 ohms [20°C {68°F}]",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Fuel injector leakage amount Less than 1 drop/2 min",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Fuel injection volume 204-216 ml {204-216 cc, 12.5-13.1 cu in}/min",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Battery electrolyte specific gravity [20°C {68°F}] 1.22-1.29",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Battery load test current 46B24L (36): 135 A",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Battery back-up current Vehicles with immobilizer system: 25-45 mA Vehicles without immobilizer system: 30 mA or less",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Battery slow charge current 46B24L (36): 3.5-4.5 A",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Battery quick charge current [30 min,] 46B24L (36): 25 A",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Terminal B: B+ Generator standard voltage [IG-ON]Terminal P: Approx. 1 V or less Terminal D: Approx. 0 V",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Terminal B: 13-15 V Terminal P: Approx. 3-8 V Generator standard voltage [Idle, 20°C {68°F}]Terminal D: Turn the electrical loads (headlights, blower motor, rear window defroster) on and verify that the voltage reading increases.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "70% of the nominal output current (nominal output current: 100 A) Generator generated current minimum value [ambient temp. 20°C {68°F}, voltage 13.0-15.0 V, both engine and generator are hot]",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Generator rotor resistance (between slip rings) [20°2.0-2.3 ohm C {68°F}]",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 22.5 mm {0.89 in} Generator brush length Minimum: 5.0 mm {0.20 in}",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Generator brush spring force Standard: 4.1-5.3 N {0.42-0.54 kgf, 0.92-1.19 lbf} Minimum: 1.7 N {0.17 kgf, 0.38 lbf}",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "1-3-4-2 (all cylinders independent firing)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Firing order",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Spark plug type L3G2 18 110, L3Y1 18 110",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Spark plug gap 1.25-1.35 mm {0.050-0.053 in}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Spark plug resistance [25°C {77°F}] 3.0-7.5 ohms",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Starter no load test voltage 11 V",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Starter no load test current 90 A or less",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Starter pinion gap 0.5-2.0 mm {0.02-0.07 in}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Starter armature runout 0.1 mm {0.004 in} max.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Starter commutator diameter Standard: 29.4 mm {1.16 in} Minimum: 28.8 mm {1.13 in}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Segment groove depth of starter commutator Standard: 0.5 mm {0.02 in} Minimum: 0.2 mm {0.008 in}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Starter brush length Standard: 12.3 mm {0.48 in} Minimum: 5.5 mm {0.22 in}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Starter brush spring force Standard: 15.0-20.4 N {1.53-2.08 kgf, 3.38-4.58 lbf} Minimum: 2.75 N {0.28 kgf, 0.62 lbf}",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "() Applied VIN (Assumed)",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC15F*7# 100001-130613",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC16F*7# 100001-130613",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC25F*7# 100001-130613",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC26F*7# 100001-130613",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "() Applied VIN (Assumed)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC156F*7# 130614-",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC16F*7# 130614-",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1 NC25F*7# 130614-",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "JM1NC26F*7# 130614-",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "ENGINE OIL SPECIFICATION",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "ENGINE OIL SPECIFICATION",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Item U.S.A. and CANADA Except U.S.A. and CANADA",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Engine oil grade",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "API SL or ILSAC",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Engine oil viscosity 5W-20",
+      "page": 4
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Specification table for the LF 2.0L engine (2007 MX-5 Miata, NC), not a procedure. It lists valve clearance, compression, head bolt length, OCV resistance, ignition timing, idle speeds, oil pressure, oil and coolant capacities, and cooling system and thermostat values. It also covers fuel pressure and injector data, battery, generator and starter data, spark plug type and gap, firing order, and engine oil grade and viscosity.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Key values:\n- Valve clearance (cold): IN 0.22-0.28 mm, EX 0.27-0.33 mm.\n- Compression at 300 rpm: standard 1,720 kPa, minimum 1,204 kPa, max difference between cylinders 196.1 kPa.\n- Front oil seal press-in: 0-1.0 mm.\n- Cylinder head bolt length: 145.2-145.8 mm standard, 146.5 mm maximum.\n- OCV resistance: 6.9-7.9 ohms at 20°C.\n- Ignition timing: approx. BTDC 8°.\n- Idle, no load: 670-770 rpm (MT), 700-800 rpm (AT). The electrical-load idle line for 38-48 A is misprinted as '00-800 rpm (AT)' and is not reliable.\n- Oil pressure: 337-591 kPa at 3,000 rpm, 100°C oil.\n- Oil capacities: two rows are both labelled (AT, 5MT). One reads 3.9 / 4.3 / 4.6 L and the other 4.05 / 4.45 / 4.75 L, apparently split by VIN range (100001-130613 vs 130614-). 6MT is 4.05 L oil only, 4.55 L with filter, 4.85 L dry. Verify the VIN applicability before filling.\n- Oil: API SL or ILSAC, 5W-20.\n- Coolant: 7.5 L.\n- Radiator cap opening pressure: 93.2-122.6 kPa.\n- Thermostat: opens 80-84°C, full open 97°C, lift more than 8.0 mm.\n- Fuel line pressure: 350-410 kPa. Hold pressure: 250 kPa or more.\n- Injectors: 11.4-12.6 ohms, leakage less than 1 drop per 2 min.\n- Spark plugs: L3G2 18 110 or L3Y1 18 110, gap 1.25-1.35 mm.\n- Firing order: 1-3-4-2, with cylinder 1 at the crank pulley end.\n- Generator: nominal output 100 A. Brush length 22.5 mm standard, 5.0 mm minimum.\n- Starter: pinion gap 0.5-2.0 mm. Brush length 12.3 mm standard, 5.5 mm minimum.\n- This section contains no torque values."
+    },
+    "hash": "57389468f165c453"
+   }
+  }
+ }
+]

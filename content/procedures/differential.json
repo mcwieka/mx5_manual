@@ -1,0 +1,5487 @@
+[
+ {
+  "slug": "rear-differential-location-index",
+  "title": "Rear Differential Location Index",
+  "group": "differential",
+  "system": "drivetrain",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/differential",
+    "sourceYears": "2006-2007",
+    "title": "Rear Differential Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Rear Differential Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Rear Differential Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only: identifies where the rear differential components are on the NC MX-5 rear suspension/subframe (Fig. 1). It contains no procedure steps or torque values.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 = Differential oil, oil-fill plug and drain plug; 2 = Oil seal (side gear); 3 = Oil seal (companion flange); 4 = Rear differential. Refer to the individual procedures for each component."
+    },
+    "hash": "ef144052fb6ae170"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/differential",
+    "sourceYears": "2008-2009",
+    "title": "Rear Differential Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Rear Differential Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Rear Differential Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only: identifies where the rear differential components are on the NC MX-5 rear suspension/subframe (Fig. 1). It contains no procedure steps or torque values.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 = Differential oil, oil-fill plug and drain plug; 2 = Oil seal (side gear); 3 = Oil seal (companion flange); 4 = Rear differential. Refer to the individual procedures for each component."
+    },
+    "hash": "ef144052fb6ae170"
+   }
+  }
+ },
+ {
+  "slug": "differential-oil-inspection",
+  "title": "Differential Oil Inspection",
+  "group": "differential",
+  "system": "drivetrain",
+  "order": 1,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/differential",
+    "sourceYears": "2006-2007",
+    "title": "Differential Oil Inspection",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Park the vehicle on level ground for approx. 5min. to stabilize the differential oil.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the oil-fill plug and the washer.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Oil-Fill Plug",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect if the oil level is close to the rim of the oil-fill plug hole.",
+      "page": 2
+     },
+     {
+      "kind": "note",
+      "text": "• Each vehicle is filled with a specified amount of oil (0.7 +/- 0.1 L) when it is delivered, therefore, the oil level is lower than the lower end of the plug hole as shown in the figure. However, this has no affect on the differential function.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "If the oil level is lower than approx. 12 mm {0.47 in} from the lower end of the oil-fill plug hole, inspect for oil leakage and add the specified oil.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Oil Fill Level",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Differential oil",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Grade: API service GL-5",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Viscosity: SAE 90, SAE 80W-90, SAE 75W-90 (Not available from Mazda)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the oil-fill plug with a new washer and tighten.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-53.9 N.m {4.00-5.49 kgf.m, 29.0-39.7 ft.lbf}",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Oil-Fill Plug",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Oil Fill Level",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "DIFFERENTIAL OIL INSPECTION",
+      "nm": "2-53.9",
+      "kgf": "4.00-5.49 kgf.m",
+      "ftlbf": "29.0-39.7 ft.lbf",
+      "nmMin": 2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 3
+     },
+     {
+      "fastener": "Differential oil-fill plug (with new washer)",
+      "nm": "39.2-53.9",
+      "kgf": "4.00-5.49 kgf·m",
+      "ftlbf": "29.0-39.7 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 3
+     }
+    ],
+    "summary": {
+     "overview": "Checks the rear differential oil level at the oil-fill plug hole and tops it up if low. Done as a routine check or when a leak is suspected.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Park the vehicle on level ground and wait approx. 5 min so the differential oil settles.",
+      "Remove the oil-fill plug and washer.",
+      "Check that the oil level is close to the rim of the oil-fill plug hole.",
+      "If the level is more than approx. 12 mm {0.47 in} below the lower end of the oil-fill plug hole, inspect for oil leaks and add the specified oil (API GL-5; SAE 90, 80W-90 or 75W-90).",
+      "Install the oil-fill plug with a NEW washer and tighten to 39.2-53.9 N·m {4.00-5.49 kgf·m, 29.0-39.7 ft·lbf}."
+     ],
+     "cautions": [],
+     "notes": "Factory fill is 0.7 ± 0.1 L, so a level slightly below the lower edge of the plug hole (up to approx. 12 mm) is normal and does not affect differential function. Do not overfill to the hole rim. The oil-fill plug washer is one-time-use; always replace it. The specified oil grades are not available from Mazda."
+    },
+    "hash": "f662a4ea3daafae4"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/differential",
+    "sourceYears": "2008-2009",
+    "title": "Differential Oil Inspection",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Park the vehicle on level ground for approx. 5min. to stabilize the differential oil.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the oil-fill plug and the washer.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Oil-Fill Plug",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect if the oil level is close to the rim of the oil-fill plug hole.",
+      "page": 2
+     },
+     {
+      "kind": "note",
+      "text": "• Each vehicle is filled with a specified amount of oil (0.7 +/- 0.1 L) when it is delivered, therefore, the oil level is lower than the lower end of the plug hole as shown in the figure. However, this has no affect on the differential function.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "If the oil level is lower than approx. 12 mm {0.47 in} from the lower end of the oil-fill plug hole, inspect for oil leakage and add the specified oil.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Oil Fill Level",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Differential oil",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Grade: API service GL-5",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Viscosity: SAE 90, SAE 80W-90, SAE 75W-90 (Not available from Mazda)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the oil-fill plug with a new washer and tighten.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-53.9 N.m {4.00-5.49 kgf.m, 29.0-39.7 ft.lbf}",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Oil-Fill Plug",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Oil Fill Level",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "DIFFERENTIAL OIL INSPECTION",
+      "nm": "2-53.9",
+      "kgf": "4.00-5.49 kgf.m",
+      "ftlbf": "29.0-39.7 ft.lbf",
+      "nmMin": 2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 3
+     },
+     {
+      "fastener": "Differential oil-fill plug (with new washer)",
+      "nm": "39.2-53.9",
+      "kgf": "4.00-5.49 kgf·m",
+      "ftlbf": "29.0-39.7 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 3
+     }
+    ],
+    "summary": {
+     "overview": "Checks the rear differential oil level at the oil-fill plug hole and tops it up if low. Done as a routine check or when a leak is suspected.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Park the vehicle on level ground and wait approx. 5 min so the differential oil settles.",
+      "Remove the oil-fill plug and washer.",
+      "Check that the oil level is close to the rim of the oil-fill plug hole.",
+      "If the level is more than approx. 12 mm {0.47 in} below the lower end of the oil-fill plug hole, inspect for oil leaks and add the specified oil (API GL-5; SAE 90, 80W-90 or 75W-90).",
+      "Install the oil-fill plug with a NEW washer and tighten to 39.2-53.9 N·m {4.00-5.49 kgf·m, 29.0-39.7 ft·lbf}."
+     ],
+     "cautions": [],
+     "notes": "Factory fill is 0.7 ± 0.1 L, so a level slightly below the lower edge of the plug hole (up to approx. 12 mm) is normal and does not affect differential function. Do not overfill to the hole rim. The oil-fill plug washer is one-time-use; always replace it. The specified oil grades are not available from Mazda."
+    },
+    "hash": "f662a4ea3daafae4"
+   }
+  }
+ },
+ {
+  "slug": "differential-oil-replacement",
+  "title": "Differential Oil Replacement",
+  "group": "differential",
+  "system": "drivetrain",
+  "order": 2,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/differential",
+    "sourceYears": "2006-2007",
+    "title": "Differential Oil Replacement",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Park the vehicle on level ground.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the oil-fill plug.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the drain plug and drain the oil.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Oil Fill Plug & Drain Plug",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the drain plug with a new washer and tighten.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-53.9 N.m",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "{4.00-5.49 kgf.m, 29.0-39.7 ft.lbf}",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Add the specified oil through the oil-fill plug hole until the oil level reaches the lower end of the plug hole.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Differential oil",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Grade: API service GL-5",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Viscosity: SAE 90, SAE 80W-90, SAE 75W-90 (Not available from Mazda)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Capacity (approx. quantity): 0.6-0.8 L {0.63-0.85 US qt, 0.53-0.70 Imp qt}",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Oil-Fill Plug Hole And Differential Oil",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install the oil-fill plug with a new washer and tighten.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-53.9 N.m",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "{4.00-5.49 kgf.m, 29.0-39.7 ft.lbf}",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Oil Fill Plug & Drain Plug",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Oil-Fill Plug Hole And Differential Oil",
+      "page": 5
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "DIFFERENTIAL OIL REPLACEMENT",
+      "nm": "2-53.9",
+      "nmMin": 2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 4
+     },
+     {
+      "fastener": "DIFFERENTIAL OIL REPLACEMENT",
+      "nm": "2-53.9",
+      "nmMin": 2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 5
+     },
+     {
+      "fastener": "Differential oil-fill plug (with new washer)",
+      "nm": "39.2-53.9",
+      "kgf": "4.00-5.49 kgf·m",
+      "ftlbf": "29.0-39.7 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 4
+     }
+    ],
+    "summary": {
+     "overview": "Drain and refill of the rear differential gear oil. Drain through the drain plug, then refill through the oil-fill plug hole until the oil reaches the lower edge of the hole.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Park the vehicle on level ground.",
+      "Remove the oil-fill plug.",
+      "Remove the drain plug and drain the oil.",
+      "Install the drain plug with a new washer and tighten to 39.2-53.9 N·m {4.00-5.49 kgf·m, 29.0-39.7 ft·lbf}.",
+      "Add oil through the oil-fill plug hole until the level reaches the lower end of the plug hole. Use API GL-5, SAE 90, 80W-90 or 75W-90 (not available from Mazda). Approx. capacity is 0.6-0.8 L {0.63-0.85 US qt, 0.53-0.70 Imp qt}.",
+      "Install the oil-fill plug with a new washer and tighten to 39.2-53.9 N·m {4.00-5.49 kgf·m, 29.0-39.7 ft·lbf}."
+     ],
+     "cautions": [],
+     "notes": "Remove the fill plug before draining so you know it will come out. Both the drain and fill plug washers are one-time-use: replace them. The oil level is correct when it is at the lower end of the fill hole with the vehicle level. Both plugs are on the rear of the differential housing (Fig. 4), with the fill plug above the drain plug."
+    },
+    "hash": "7c1d77161ec82209"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/differential",
+    "sourceYears": "2008-2009",
+    "title": "Differential Oil Replacement",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Park the vehicle on level ground.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the oil-fill plug.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the drain plug and drain the oil.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Oil Fill Plug & Drain Plug",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the drain plug with a new washer and tighten.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-53.9 N.m",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "{4.00-5.49 kgf.m, 29.0-39.7 ft.lbf}",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Add the specified oil through the oil-fill plug hole until the oil level reaches the lower end of the plug hole.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Differential oil",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Grade: API service GL-5",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Viscosity: SAE 90, SAE 80W-90, SAE 75W-90 (Not available from Mazda)",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Capacity (approx. quantity): 0.6-0.8 L {0.63-0.85 US qt, 0.53-0.70 Imp qt}",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Oil-Fill Plug Hole & Differential Oil",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install the oil-fill plug with a new washer and tighten.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-53.9 N.m",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "{4.00-5.49 kgf.m, 29.0-39.7 ft.lbf}",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Oil Fill Plug & Drain Plug",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Oil-Fill Plug Hole & Differential Oil",
+      "page": 5
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "DIFFERENTIAL OIL REPLACEMENT",
+      "nm": "2-53.9",
+      "nmMin": 2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 4
+     },
+     {
+      "fastener": "DIFFERENTIAL OIL REPLACEMENT",
+      "nm": "2-53.9",
+      "nmMin": 2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 5
+     },
+     {
+      "fastener": "Differential oil-fill plug (new washer)",
+      "nm": "39.2-53.9",
+      "kgf": "4.00-5.49 kgf·m",
+      "ftlbf": "29.0-39.7 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 4
+     }
+    ],
+    "summary": {
+     "overview": "Drains and refills the rear differential gear oil. Done at the scheduled service interval or whenever the oil is contaminated or has to be replaced.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Park the vehicle on level ground.",
+      "Remove the oil-fill plug.",
+      "Remove the drain plug and drain the oil.",
+      "Install the drain plug with a new washer. Tighten to 39.2-53.9 N·m {4.00-5.49 kgf·m, 29.0-39.7 ft·lbf}.",
+      "Fill through the oil-fill plug hole until the oil level reaches the lower end of the plug hole. Use API GL-5 oil, SAE 90, 80W-90 or 75W-90. Capacity is approx. 0.6-0.8 L {0.63-0.85 US qt, 0.53-0.70 Imp qt}.",
+      "Install the oil-fill plug with a new washer. Tighten to 39.2-53.9 N·m {4.00-5.49 kgf·m, 29.0-39.7 ft·lbf}."
+     ],
+     "cautions": [],
+     "notes": "The drain plug and fill plug washers are one-time use; fit new ones every time. Remove the fill plug before the drain plug. The specified oil is not available from Mazda. The vehicle must be level for an accurate fill level. Fig. 4 shows the fill plug above the drain plug on the rear of the differential housing."
+    },
+    "hash": "eb12a42acea13fa0"
+   }
+  }
+ },
+ {
+  "slug": "oil-seal-side-gear-replacement",
+  "title": "Oil Seal (Side Gear) Replacement",
+  "group": "differential",
+  "system": "drivetrain",
+  "order": 3,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/differential",
+    "sourceYears": "2006-2007",
+    "title": "Oil Seal (Side Gear) Replacement",
+    "pageStart": 5,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the drain plug and drain the oil.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the drain plug with a new washer and tighten.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-53.9 N.m {4.00-5.49 kgf.m, 29.0-39.7 ft.lbf}",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the rear drive shaft on the differential side.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "(See REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT REMOVAL NOTE .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the clip from the rear drive shaft.",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• To prevent damaging the inside of the differential casing, wrap cloth on the end of the flathead screwdriver.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the oil seal from the differential carrier using a flathead screwdriver.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Apply differential oil to the lip of a new oil seal.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Removing Oil Seal From Differential Carrier Using Flathead Screwdriver",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Tap in the new oil seal until it reaches the differential carrier using the SSTs .",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "• Install the oil seal at a straight angle.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "After installing a new clip to the rear drive shaft, insert it into the rear differential.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "(See REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT INSTALLATION NOTE .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Verify that the rear drive shaft is held securely by the clip by pulling the outer ring on the differential side towards the axle.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Add differential oil.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "After adding the oil, perform the oil level inspection. (See DIFFERENTIAL OIL INSPECTION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Install the oil-fill plug with a new washer and tighten.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Tapping In New Oil Seal Using SSTs",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-53.9 N.m {4.00-5.49 kgf.m, 29.0-39.7 ft.lbf}",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Removing Oil Seal From Differential Carrier Using Flathead Screwdriver",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Tapping In New Oil Seal Using SSTs",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Drive Shaft, Rear Knuckle Component Removal Note"
+     },
+     {
+      "text": "Rear Drive Shaft, Rear Knuckle Component Installation Note"
+     },
+     {
+      "text": "Differential Oil Inspection",
+      "slug": "differential-oil-inspection"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "OIL SEAL (SIDE GEAR) REPLACEMENT",
+      "nm": "2-53.9",
+      "kgf": "4.00-5.49 kgf.m",
+      "ftlbf": "29.0-39.7 ft.lbf",
+      "nmMin": 2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 5
+     },
+     {
+      "fastener": "OIL SEAL (SIDE GEAR) REPLACEMENT",
+      "nm": "2-53.9",
+      "kgf": "4.00-5.49 kgf.m",
+      "ftlbf": "29.0-39.7 ft.lbf",
+      "nmMin": 2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 7
+     },
+     {
+      "fastener": "Differential oil-fill plug (new washer)",
+      "nm": "39.2-53.9",
+      "kgf": "4.00-5.49 kgf·m",
+      "ftlbf": "29.0-39.7 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 5
+     }
+    ],
+    "summary": {
+     "overview": "Replaces the rear differential side gear (drive shaft) oil seal on the differential carrier, done when the seal leaks at a rear drive shaft. Requires draining the diff oil and pulling the inner end of the rear drive shaft out of the differential.",
+     "removeFirst": [
+      "Differential oil (drain via drain plug)",
+      "Rear drive shaft, disconnected on the differential side (see REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT REMOVAL NOTE)"
+     ],
+     "specialTools": [
+      "SST 49 G030 797 (handle)",
+      "SST 49 U027 003 (seal installer)"
+     ],
+     "steps": [
+      "Remove the drain plug and drain the differential oil. Reinstall the drain plug with a new washer: 39.2-53.9 N·m {4.00-5.49 kgf·m, 29.0-39.7 ft·lbf}.",
+      "Disconnect the rear drive shaft at the differential (see REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT REMOVAL NOTE).",
+      "Remove the clip from the rear drive shaft and discard it.",
+      "Pry the oil seal out of the differential carrier with a flathead screwdriver, with its tip wrapped in cloth.",
+      "Apply differential oil to the lip of the new oil seal.",
+      "Using SSTs 49 G030 797 and 49 U027 003, tap the new seal in square until it reaches the differential carrier.",
+      "Fit a new clip to the rear drive shaft and insert the shaft into the differential (see REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT INSTALLATION NOTE).",
+      "Pull the outer ring on the differential side toward the axle to confirm the clip holds the shaft securely.",
+      "Add differential oil, then perform the oil level inspection (see DIFFERENTIAL OIL INSPECTION).",
+      "Install the oil-fill plug with a new washer: 39.2-53.9 N·m {4.00-5.49 kgf·m, 29.0-39.7 ft·lbf}."
+     ],
+     "cautions": [
+      "Wrap cloth around the end of the flathead screwdriver when prying out the seal to avoid damaging the inside of the differential casing.",
+      "Drive the new oil seal in at a straight angle; do not cock it."
+     ],
+     "notes": "Use new washers on the drain and fill plugs, a new oil seal, and a new drive shaft clip. Check the oil level per DIFFERENTIAL OIL INSPECTION after filling."
+    },
+    "hash": "1f5115b0c5853e47"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/differential",
+    "sourceYears": "2008-2009",
+    "title": "Oil Seal (Side Gear) Replacement",
+    "pageStart": 5,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the drain plug and drain the oil.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the drain plug with a new washer and tighten.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-53.9 N.m {4.00-5.49 kgf.m, 29.0-39.7 ft.lbf}",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the rear drive shaft on the differential side.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "(See REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT REMOVAL NOTE .)",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the clip from the rear drive shaft.",
+      "page": 6
+     },
+     {
+      "kind": "caution",
+      "text": "• To prevent damaging the inside of the differential casing, wrap cloth on the end of the flathead screwdriver.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the oil seal from the differential carrier using a flathead screwdriver.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Apply differential oil to the lip of a new oil seal.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Removing Oil Seal From Differential Carrier Using Flathead Screwdriver",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Tap in the new oil seal until it reaches the differential carrier using the SSTs .",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "• Install the oil seal at a straight angle.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "After installing a new clip to the rear drive shaft, insert it into the rear differential.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "(See REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT INSTALLATION NOTE .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Verify that the rear drive shaft is held securely by the clip by pulling the outer ring on the differential side towards the axle.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Add differential oil.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "After adding the oil, perform the oil level inspection. (See DIFFERENTIAL OIL INSPECTION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Install the oil-fill plug with a new washer and tighten.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Tapping In New Oil Seal Using SSTs",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 39,
+      "text": "2-53.9 N.m {4.00-5.49 kgf.m, 29.0-39.7 ft.lbf}",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Removing Oil Seal From Differential Carrier Using Flathead Screwdriver",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Tapping In New Oil Seal Using SSTs",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Drive Shaft, Rear Knuckle Component Removal Note"
+     },
+     {
+      "text": "Rear Drive Shaft, Rear Knuckle Component Installation Note"
+     },
+     {
+      "text": "Differential Oil Inspection",
+      "slug": "differential-oil-inspection"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "OIL SEAL (SIDE GEAR) REPLACEMENT",
+      "nm": "2-53.9",
+      "kgf": "4.00-5.49 kgf.m",
+      "ftlbf": "29.0-39.7 ft.lbf",
+      "nmMin": 2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 5
+     },
+     {
+      "fastener": "OIL SEAL (SIDE GEAR) REPLACEMENT",
+      "nm": "2-53.9",
+      "kgf": "4.00-5.49 kgf.m",
+      "ftlbf": "29.0-39.7 ft.lbf",
+      "nmMin": 2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 7
+     },
+     {
+      "fastener": "Differential oil-fill plug (new washer)",
+      "nm": "39.2-53.9",
+      "kgf": "4.00-5.49 kgf·m",
+      "ftlbf": "29.0-39.7 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 53.9,
+      "source": "text",
+      "page": 5
+     }
+    ],
+    "summary": {
+     "overview": "Replaces the rear differential side gear (drive shaft) oil seal on the differential carrier, done when the seal leaks at a rear drive shaft. Requires draining the diff oil and pulling the inner end of the rear drive shaft out of the differential.",
+     "removeFirst": [
+      "Differential oil (drain via drain plug)",
+      "Rear drive shaft, disconnected on the differential side (see REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT REMOVAL NOTE)"
+     ],
+     "specialTools": [
+      "SST 49 G030 797 (handle)",
+      "SST 49 U027 003 (seal installer)"
+     ],
+     "steps": [
+      "Remove the drain plug and drain the differential oil. Reinstall the drain plug with a new washer: 39.2-53.9 N·m {4.00-5.49 kgf·m, 29.0-39.7 ft·lbf}.",
+      "Disconnect the rear drive shaft at the differential (see REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT REMOVAL NOTE).",
+      "Remove the clip from the rear drive shaft and discard it.",
+      "Pry the oil seal out of the differential carrier with a flathead screwdriver, with its tip wrapped in cloth.",
+      "Apply differential oil to the lip of the new oil seal.",
+      "Using SSTs 49 G030 797 and 49 U027 003, tap the new seal in square until it reaches the differential carrier.",
+      "Fit a new clip to the rear drive shaft and insert the shaft into the differential (see REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT INSTALLATION NOTE).",
+      "Pull the outer ring on the differential side toward the axle to confirm the clip holds the shaft securely.",
+      "Add differential oil, then perform the oil level inspection (see DIFFERENTIAL OIL INSPECTION).",
+      "Install the oil-fill plug with a new washer: 39.2-53.9 N·m {4.00-5.49 kgf·m, 29.0-39.7 ft·lbf}."
+     ],
+     "cautions": [
+      "Wrap cloth around the end of the flathead screwdriver when prying out the seal to avoid damaging the inside of the differential casing.",
+      "Drive the new oil seal in at a straight angle; do not cock it."
+     ],
+     "notes": "Use new washers on the drain and fill plugs, a new oil seal, and a new drive shaft clip. Check the oil level per DIFFERENTIAL OIL INSPECTION after filling."
+    },
+    "hash": "1f5115b0c5853e47"
+   }
+  }
+ },
+ {
+  "slug": "oil-seal-companion-flange-replacement",
+  "title": "Oil Seal (Companion Flange) Replacement",
+  "group": "differential",
+  "system": "drivetrain",
+  "order": 4,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/differential",
+    "sourceYears": "2006-2007",
+    "title": "Oil Seal (Companion Flange) Replacement",
+    "pageStart": 7,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear differential. (See REAR DIFFERENTIAL REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Replace the oil seal (companion flange) referring to the rear differential disassembly/assembly procedure. (See REAR DIFFERENTIAL DISASSEMBLY .) (See REAR DIFFERENTIAL ASSEMBLY .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the rear differential. (See REAR DIFFERENTIAL REMOVAL/INSTALLATION .)",
+      "page": 7
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Rear Differential Removal/Installation",
+      "slug": "rear-differential-removal-installation"
+     },
+     {
+      "text": "Rear Differential Disassembly",
+      "slug": "rear-differential-disassembly"
+     },
+     {
+      "text": "Rear Differential Assembly",
+      "slug": "rear-differential-assembly"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Replacement of the rear differential front (companion flange/pinion) oil seal. On the NC the differential must come out of the car and the seal is replaced as part of the differential disassembly/assembly procedure.",
+     "removeFirst": [
+      "Rear differential (see REAR DIFFERENTIAL REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the rear differential (see REAR DIFFERENTIAL REMOVAL/INSTALLATION).",
+      "Replace the companion flange oil seal following the REAR DIFFERENTIAL DISASSEMBLY and REAR DIFFERENTIAL ASSEMBLY procedures.",
+      "Install the rear differential (see REAR DIFFERENTIAL REMOVAL/INSTALLATION)."
+     ],
+     "cautions": [],
+     "notes": "This section only points to other procedures. SSTs, torques (including companion flange locknut/preload), and refill details are in the referenced removal/installation and disassembly/assembly sections. The 39.2-53.9 N·m torque on this page belongs to the preceding side-seal procedure (oil-fill plug), not to this one."
+    },
+    "hash": "2483e9d5da721ac2"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/differential",
+    "sourceYears": "2008-2009",
+    "title": "Oil Seal (Companion Flange) Replacement",
+    "pageStart": 7,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear differential. (See REAR DIFFERENTIAL REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Replace the oil seal (companion flange) referring to the rear differential disassembly/assembly procedure. (See REAR DIFFERENTIAL DISASSEMBLY .) (See REAR DIFFERENTIAL ASSEMBLY .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the rear differential. (See REAR DIFFERENTIAL REMOVAL/INSTALLATION .)",
+      "page": 7
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Rear Differential Removal/Installation",
+      "slug": "rear-differential-removal-installation"
+     },
+     {
+      "text": "Rear Differential Disassembly",
+      "slug": "rear-differential-disassembly"
+     },
+     {
+      "text": "Rear Differential Assembly",
+      "slug": "rear-differential-assembly"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Replacement of the rear differential front (companion flange/pinion) oil seal. On the NC the differential must come out of the car and the seal is replaced as part of the differential disassembly/assembly procedure.",
+     "removeFirst": [
+      "Rear differential (see REAR DIFFERENTIAL REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the rear differential (see REAR DIFFERENTIAL REMOVAL/INSTALLATION).",
+      "Replace the companion flange oil seal following the REAR DIFFERENTIAL DISASSEMBLY and REAR DIFFERENTIAL ASSEMBLY procedures.",
+      "Install the rear differential (see REAR DIFFERENTIAL REMOVAL/INSTALLATION)."
+     ],
+     "cautions": [],
+     "notes": "This section only points to other procedures. SSTs, torques (including companion flange locknut/preload), and refill details are in the referenced removal/installation and disassembly/assembly sections. The 39.2-53.9 N·m torque on this page belongs to the preceding side-seal procedure (oil-fill plug), not to this one."
+    },
+    "hash": "2483e9d5da721ac2"
+   }
+  }
+ },
+ {
+  "slug": "rear-differential-removal-installation",
+  "title": "Rear Differential Removal/Installation",
+  "group": "differential",
+  "system": "drivetrain",
+  "order": 5,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/differential",
+    "sourceYears": "2006-2007",
+    "title": "Rear Differential Removal/Installation",
+    "pageStart": 7,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled by mistake while servicing the vehicle.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Drain the rear differential oil.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the middle pipe. (See EXHAUST SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the propeller shaft. (See PROPELLER SHAFT REMOVAL/INSTALLATION .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the power plant frame. (See POWER PLANT FRAME REMOVAL NOTE .) (See POWER PLANT FRAME INSTALLATION NOTE .) (See POWER PLANT FRAME REMOVAL NOTE .) (See POWER PLANT FRAME INSTALLATION NOTE .) (See POWER PLANT FRAME REMOVAL NOTE .) (See POWER PLANT FRAME INSTALLATION NOTE .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 8 .",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Add rear differential oil. (See DIFFERENTIAL OIL REPLACEMENT .)",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Rear Differential Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE CALIPER COMPONENT REMOVAL NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Suspend the brake caliper component using a cable or equivalent.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Suspending Brake Caliper",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Temporarily tighten the wheel nut to prevent the disc plate from falling off.",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT REMOVAL NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Insert a tire lever or equivalent between the rear differential and differential side outer ring, and remove the rear drive shaft.",
+      "page": 10
+     },
+     {
+      "kind": "caution",
+      "text": "• The sharp edges of the drive shaft can slice or puncture the oil seal. Be careful not to damage the oil seal when removing the drive shaft from the differential.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing Rear Drive Shaft & Rear Knuckle Components",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the rear drive shaft and rear knuckle component to the outer side, and detach the rear drive shaft from the rear differential.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "To hold the rear drive shaft and rear knuckle component, install the rear lateral link (upper) to the rear knuckle temporarily after disconnecting the rear drive shaft.",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DIFFERENTIAL REMOVAL/INSTALLATION NOTE",
+      "page": 11
+     },
+     {
+      "kind": "warning",
+      "text": "• If the rear differential falls off, it can cause serious injuries or death, and damage to the vehicle. When removing/installing the rear differential, verify that it is supported securely with a jack.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove or install the rear differential, while supporting it securely with a jack, and moving the jack gradually.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Supporting Differential With Jack",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT INSTALLATION NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install a new drive shaft clip to the clip groove at the top of the rear drive shaft with the clip opening facing upward and the clip width within the specification.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 31,
+      "text": "2 mm {1.23 in}",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After installing the clip, measure the outer diametric if it exceeds the specification, reinstall a new clip.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Apply differential oil to the differential oil seal lip.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Installing New Drive Shaft Clip To Clip Groove At Top Of Rear Drive Shaft",
+      "page": 13
+     },
+     {
+      "kind": "caution",
+      "text": "• The sharp edges of the rear drive shaft can slice or puncture the oil seal Be careful not to damage the oil seal when installing the rear drive shaft from the rear differential.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Insert the rear drive shaft into the rear differential with the clip opening facing upward.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After installation, verify that the rear drive shaft is securely held by the clip by pulling the outer ring on the differential side towards the axle.",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Rear Differential Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Suspending Brake Caliper",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Removing Rear Drive Shaft & Rear Knuckle Components",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Supporting Differential With Jack",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Installing New Drive Shaft Clip To Clip Groove At Top Of Rear Drive Shaft",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Exhaust System Removal/Installation [LF]",
+      "slug": "exhaust-system-removal-installation"
+     },
+     {
+      "text": "Propeller Shaft Removal/Installation",
+      "slug": "propeller-shaft-removal-installation"
+     },
+     {
+      "text": "Power Plant Frame Removal Note"
+     },
+     {
+      "text": "Power Plant Frame Installation Note"
+     },
+     {
+      "text": "Differential Oil Replacement",
+      "slug": "differential-oil-replacement"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "ABS wheel-speed sensor bolt (1)",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Shock absorber bolt (lower) (7)",
+      "nm": "88.0-119.0",
+      "kgf": "8.98-12.13 kgf·m",
+      "ftlbf": "65.0-87.76 ft·lbf",
+      "nmMin": 88,
+      "nmMax": 119,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Bolt near ABS sensor harness bracket, upper right of figure (exact fastener uncertain)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Upper bolt near point 'A', top left of figure (differential mount/frame area, exact fastener uncertain)",
+      "nm": "74.5-105.0",
+      "kgf": "7.60-10.70 kgf·m",
+      "ftlbf": "55.0-77.44 ft·lbf",
+      "nmMin": 74.5,
+      "nmMax": 105,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Differential mount (13) nut near point 'A'",
+      "nm": "74.5-97.0",
+      "kgf": "7.60-9.89 kgf·m",
+      "ftlbf": "55.0-71.5 ft·lbf",
+      "nmMin": 74.5,
+      "nmMax": 97,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Fastener near knuckle between callouts 9 and B, leader toward link/knuckle area (exact fastener uncertain)",
+      "nm": "73.5-93.5",
+      "kgf": "7.50-9.53 kgf·m",
+      "ftlbf": "54.3-68.9 ft·lbf",
+      "nmMin": 73.5,
+      "nmMax": 93.5,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Stabilizer control link (lower) nut (5), value printed beside callout 5",
+      "nm": "43.1-60.8",
+      "kgf": "4.40-6.19 kgf·m",
+      "ftlbf": "31.8-44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 60.8,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Nut near callout 8 (toe control link ball joint area, assignment uncertain)",
+      "nm": "31.3-42.1",
+      "kgf": "3.20-4.29 kgf·m",
+      "ftlbf": "23.1-31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 42.1,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Ball joint nut on knuckle, upper right of hub (link assignment uncertain)",
+      "nm": "109.0-135.0",
+      "kgf": "11.12-13.76 kgf·m",
+      "ftlbf": "80.40-99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 135,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Second ball joint nut on knuckle, right of disc (link assignment uncertain)",
+      "nm": "109.0-135.0",
+      "kgf": "11.12-13.76 kgf·m",
+      "ftlbf": "80.40-99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 135,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Long bolt into knuckle near callout 6, lower right (likely rear trailing link (lower) bolt (outer side), uncertain)",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Rear differential mounting nut (upper stud to mount/bracket)",
+      "nm": "126.0-154.0",
+      "kgf": "12.85-15.70 kgf·m",
+      "ftlbf": "93.0-113.5 ft·lbf",
+      "nmMin": 126,
+      "nmMax": 154,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Rear differential mounting nut (lower, beneath bracket)",
+      "nm": "126.0-154.0",
+      "kgf": "12.85-15.70 kgf·m",
+      "ftlbf": "93.0-113.5 ft·lbf",
+      "nmMin": 126,
+      "nmMax": 154,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Nut/bolt at differential front left (propeller shaft flange/power plant frame area, exact fastener uncertain)",
+      "nm": "49.0-59.0",
+      "kgf": "5.00-6.01 kgf·m",
+      "ftlbf": "36.2-43.5 ft·lbf",
+      "nmMin": 49,
+      "nmMax": 59,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear differential assembly on the NC MX-5. Required for differential replacement, companion flange oil seal replacement and differential overhaul. Both rear knuckle/drive shaft assemblies must be pulled outboard to free the differential.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove it and secure it out of the way first",
+      "Drain rear differential oil",
+      "Middle pipe (EXHAUST SYSTEM REMOVAL/INSTALLATION [LF])",
+      "Propeller shaft (PROPELLER SHAFT REMOVAL/INSTALLATION)",
+      "Power plant frame (see POWER PLANT FRAME REMOVAL/INSTALLATION NOTE)"
+     ],
+     "specialTools": [
+      "SST (ball joint separation) at the rear lateral link (upper) ball joint, rear lateral link (lower) ball joint and rear trailing link (upper) ball joint. The part number is not given in this excerpt.",
+      "Transmission/floor jack to support the differential",
+      "Tire lever or equivalent to pop the drive shafts out of the differential"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensors (axle side) and secure them where the harness cannot be pulled.",
+      "Drain the differential oil. Remove the middle pipe, the propeller shaft and the power plant frame.",
+      "Remove, in Fig. 8 order: (1) ABS wheel-speed sensor, (2) parking brake cable, (3) brake caliper component, (4) rear lateral link (upper) ball joint [SST], (5) stabilizer control link (lower), (6) rear lateral link (lower) ball joint [SST], (7) shock absorber bolt (lower), (8) toe control link ball joint, (9) rear trailing link (upper) ball joint [SST], (10) rear trailing link (lower) bolt (outer side), (11) rear drive shaft/rear knuckle component, (12) rear differential, (13) differential mount.",
+      "Brake caliper: hang it from a cable or equivalent; do not let it hang on the hose. Temporarily install a wheel nut so the disc plate does not fall off.",
+      "Drive shaft/knuckle: pry between the differential and the differential-side outer ring with a tire lever to unseat the shaft. Pull the drive shaft and knuckle outward to detach the shaft from the differential. Temporarily reattach the rear lateral link (upper) to the knuckle to hold the assembly.",
+      "Differential: support it securely on a jack and lower or raise it gradually while removing or installing.",
+      "Install in the reverse order of removal and torque all fasteners per Fig. 8.",
+      "Drive shaft installation: fit a NEW drive shaft clip in the groove at the end of the shaft with the opening facing up. Standard clip outer diameter is 31.2 mm {1.23 in}; if the measured diameter exceeds this, fit another new clip.",
+      "Coat the differential oil seal lip with differential oil. Insert the drive shaft with the clip opening facing upward, without damaging the seal.",
+      "Pull the differential-side outer ring toward the axle to confirm the clip is holding the shaft.",
+      "Apply rubber grease where indicated at the brake caliper component (Fig. 8).",
+      "Refill the rear differential oil (see DIFFERENTIAL OIL REPLACEMENT)."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor before starting. A sensor harness that gets pulled by mistake can open-circuit.",
+      "The drive shaft's sharp edges can slice or puncture the differential oil seal during removal and installation. Work carefully.",
+      "WARNING: a falling differential can cause serious injury or death. Keep it securely supported on a jack throughout removal and installation."
+     ],
+     "notes": "Parts marked 'R' in Fig. 8 must be replaced; this includes the drive shaft clips, which must be new. The SST part numbers for ball joint separation are not given in this excerpt. Several Fig. 8 torque callouts are hard to match to a specific fastener; their entries in the torque list describe position and uncertainty."
+    },
+    "hash": "e64f3c0ec44b2c7d"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/differential",
+    "sourceYears": "2008-2009",
+    "title": "Rear Differential Removal/Installation",
+    "pageStart": 7,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled by mistake while servicing the vehicle.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Drain the rear differential oil.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the middle pipe. (See EXHAUST SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the propeller shaft. (See PROPELLER SHAFT REMOVAL/INSTALLATION .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the power plant frame. (See POWER PLANT FRAME REMOVAL NOTE .) (See POWER PLANT FRAME INSTALLATION NOTE .) (See POWER PLANT FRAME REMOVAL NOTE .) (See POWER PLANT FRAME INSTALLATION NOTE .) (See POWER PLANT FRAME REMOVAL NOTE .) (See POWER PLANT FRAME INSTALLATION NOTE .)",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 8 .",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Add rear differential oil. (See DIFFERENTIAL OIL REPLACEMENT .)",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Rear Differential Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE CALIPER COMPONENT REMOVAL NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Suspend the brake caliper component using a cable or equivalent.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Suspending Brake Caliper",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Temporarily tighten the wheel nut to prevent the disc plate from falling off.",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT REMOVAL NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Insert a tire lever or equivalent between the rear differential and differential side outer ring, and remove the rear drive shaft.",
+      "page": 10
+     },
+     {
+      "kind": "caution",
+      "text": "• The sharp edges of the drive shaft can slice or puncture the oil seal. Be careful not to damage the oil seal when removing the drive shaft from the differential.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing Rear Drive Shaft & Rear Knuckle Components",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Pull the rear drive shaft and rear knuckle component to the outer side, and detach the rear drive shaft from the rear differential.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "To hold the rear drive shaft and rear knuckle component, install the rear lateral link (upper) to the rear knuckle temporarily after disconnecting the rear drive shaft.",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DIFFERENTIAL REMOVAL/INSTALLATION NOTE",
+      "page": 11
+     },
+     {
+      "kind": "warning",
+      "text": "• If the rear differential falls off, it can cause serious injuries or death, and damage to the vehicle. When removing/installing the rear differential, verify that it is supported securely with a jack.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove or install the rear differential, while supporting it securely with a jack, and moving the jack gradually.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Supporting Differential With Jack",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DRIVE SHAFT, REAR KNUCKLE COMPONENT INSTALLATION NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install a new drive shaft clip to the clip groove at the top of the rear drive shaft with the clip opening facing upward and the clip width within the specification.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Standard",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 31,
+      "text": "2 mm {1.23 in}",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After installing the clip, measure the outer diametric if it exceeds the specification, reinstall a new clip.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Apply differential oil to the differential oil seal lip.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: View Of Drive Shaft Clip To Clip Groove At Top Of Rear Drive Shaft",
+      "page": 13
+     },
+     {
+      "kind": "caution",
+      "text": "• The sharp edges of the rear drive shaft can slice or puncture the oil seal Be careful not to damage the oil seal when installing the rear drive shaft from the rear differential.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Insert the rear drive shaft into the rear differential with the clip opening facing upward.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After installation, verify that the rear drive shaft is securely held by the clip by pulling the outer ring on the differential side towards the axle.",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Rear Differential Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Suspending Brake Caliper",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Removing Rear Drive Shaft & Rear Knuckle Components",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Supporting Differential With Jack",
+      "page": 12
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "View Of Drive Shaft Clip To Clip Groove At Top Of Rear Drive Shaft",
+      "page": 13
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Exhaust System Removal/Installation [LF]",
+      "slug": "exhaust-system-removal-installation"
+     },
+     {
+      "text": "Propeller Shaft Removal/Installation",
+      "slug": "propeller-shaft-removal-installation"
+     },
+     {
+      "text": "Power Plant Frame Removal Note"
+     },
+     {
+      "text": "Power Plant Frame Installation Note"
+     },
+     {
+      "text": "Differential Oil Replacement",
+      "slug": "differential-oil-replacement"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "ABS wheel-speed sensor bolt (callout 1)",
+      "nm": "7.8-10.8",
+      "kgf": "80-110 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Bolt near ABS sensor harness bracket / rear lateral link (upper) area, upper right of figure (exact fastener uncertain)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Shock absorber lower bolt (callout 7)",
+      "nm": "88.0-119.0",
+      "kgf": "8.98-12.13 kgf·m",
+      "ftlbf": "65.0-87.76 ft·lbf",
+      "nmMin": 88,
+      "nmMax": 119,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Bolt at differential mount (A) upper attachment, top left of figure (exact fastener uncertain)",
+      "nm": "74.5-105.0",
+      "kgf": "7.60-10.70 kgf·m",
+      "ftlbf": "55.0-77.44 ft·lbf",
+      "nmMin": 74.5,
+      "nmMax": 105,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Ball joint nut at center/knuckle area below callout 7, likely a link ball joint nut (exact callout uncertain)",
+      "nm": "73.5-93.5",
+      "kgf": "7.50-9.53 kgf·m",
+      "ftlbf": "54.3-68.9 ft·lbf",
+      "nmMin": 73.5,
+      "nmMax": 93.5,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Knuckle-side nut, right of figure near hub, upper of two (exact callout uncertain)",
+      "nm": "109.0-135.0",
+      "kgf": "11.12-13.76 kgf·m",
+      "ftlbf": "80.40-99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 135,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Knuckle-side nut, right of figure near hub, lower of two (exact callout uncertain)",
+      "nm": "109.0-135.0",
+      "kgf": "11.12-13.76 kgf·m",
+      "ftlbf": "80.40-99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 135,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Bolt near rear lateral link (lower) ball joint (callout 6), lower right of hub",
+      "nm": "75.5-102.0",
+      "kgf": "7.70-10.40 kgf·m",
+      "ftlbf": "55.69-75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 102,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Stabilizer control link (lower) nut (callout 5)",
+      "nm": "43.1-60.8",
+      "kgf": "4.40-6.19 kgf·m",
+      "ftlbf": "31.8-44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 60.8,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Toe control link ball joint nut (near callout 8)",
+      "nm": "31.3-42.1",
+      "kgf": "3.20-4.29 kgf·m",
+      "ftlbf": "23.1-31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 42.1,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Differential mount nut (callout 13)",
+      "nm": "74.5-97.0",
+      "kgf": "7.60-9.89 kgf·m",
+      "ftlbf": "55.0-71.5 ft·lbf",
+      "nmMin": 74.5,
+      "nmMax": 97,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Propeller shaft to companion flange nut (front of differential)",
+      "nm": "49.0-59.0",
+      "kgf": "5.00-6.01 kgf·m",
+      "ftlbf": "36.2-43.5 ft·lbf",
+      "nmMin": 49,
+      "nmMax": 59,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Rear differential (12) mounting nut, rear/lower mount bracket",
+      "nm": "126.0-154.0",
+      "kgf": "12.85-15.70 kgf·m",
+      "ftlbf": "93.0-113.5 ft·lbf",
+      "nmMin": 126,
+      "nmMax": 154,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     },
+     {
+      "fastener": "Rear differential (12) mounting nut, lower bracket (bottom of figure)",
+      "nm": "126.0-154.0",
+      "kgf": "12.85-15.70 kgf·m",
+      "ftlbf": "93.0-113.5 ft·lbf",
+      "nmMin": 126,
+      "nmMax": 154,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 8"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear differential assembly (MX-5 NC). Required for differential overhaul, companion flange oil seal replacement, or differential/mount replacement. Both rear knuckle/drive shaft assemblies are disconnected from the differential and the unit is lowered on a jack.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove it and secure it out of the way before starting",
+      "Drain rear differential oil",
+      "Middle pipe (see EXHAUST SYSTEM REMOVAL/INSTALLATION [LF])",
+      "Propeller shaft (see PROPELLER SHAFT REMOVAL/INSTALLATION)",
+      "Power plant frame (see POWER PLANT FRAME REMOVAL/INSTALLATION NOTE)"
+     ],
+     "specialTools": [
+      "SST ball joint separator/puller, marked 'SST' in Fig. 8 at the rear lateral link (upper) ball joint, rear lateral link (lower) ball joint and rear trailing link (upper) ball joint; part number not given in this excerpt",
+      "Transmission/floor jack to support the differential",
+      "Tire lever or equivalent, for prying the drive shaft out of the differential"
+     ],
+     "steps": [
+      "Drain the differential oil. Remove the middle pipe, the propeller shaft and the power plant frame.",
+      "Remove the following in the Fig. 8 order: (1) ABS wheel-speed sensor, (2) parking brake cable, (3) brake caliper component, (4) rear lateral link (upper) ball joint, (5) stabilizer control link (lower), (6) rear lateral link (lower) ball joint, (7) shock absorber bolt (lower), (8) toe control link ball joint, (9) rear trailing link (upper) ball joint, (10) rear trailing link (lower) bolt (outer side), (11) rear drive shaft/rear knuckle component, (12) rear differential, (13) differential mount.",
+      "Brake caliper component: hang it from a cable or equivalent; do not let it hang by the hose. Temporarily install a wheel nut so the disc plate does not fall off.",
+      "Drive shaft/knuckle: put a tire lever between the differential and the differential-side outer ring and pry the drive shaft out. Pull the drive shaft and knuckle assembly outward to clear the differential.",
+      "Temporarily reattach the rear lateral link (upper) to the knuckle so it holds the drive shaft/knuckle assembly.",
+      "Differential: support it securely on a jack and lower it gradually. Install it the same way, raising it gradually on the jack.",
+      "Install in the reverse order of removal, tightening to the Fig. 8 torques. Differential to mount brackets: 126.0-154.0 N·m. Differential mount: 74.5-97.0 N·m.",
+      "Drive shaft installation: fit a NEW drive shaft clip in the groove at the shaft tip with the opening facing up. Clip outer diameter standard is 31.2 mm {1.23 in}. If it exceeds spec after fitting, install another new clip.",
+      "Coat the differential oil seal lip with differential oil. Insert the drive shaft with the clip opening facing up.",
+      "Pull the differential-side outer ring toward the axle to confirm the clip has locked the shaft.",
+      "Refill the rear differential oil (see DIFFERENTIAL OIL REPLACEMENT)."
+     ],
+     "cautions": [
+      "Remove the axle-side ABS wheel-speed sensor and secure it first. A pulled sensor can open-circuit the harness.",
+      "Drive shaft splines have sharp edges that can cut the differential oil seal; take care during removal and installation.",
+      "WARNING: a falling differential can cause serious injury or death. Keep it securely supported on a jack throughout removal and installation."
+     ],
+     "notes": "Parts marked R in Fig. 8 are replace-every-time. These are at the rear drive shaft (11), the drive shaft clip, and at the parking brake cable (2). Apply rubber grease where indicated on the brake caliper component (3). Several Fig. 8 torque leaders could not be matched with certainty to a callout; verify the fastener against the figure. Because suspension links and ball joints are disturbed, check rear wheel alignment after installation (standard practice; not stated in this excerpt)."
+    },
+    "hash": "c84d793430cb290e"
+   }
+  }
+ },
+ {
+  "slug": "rear-differential-disassembly",
+  "title": "Rear Differential Disassembly",
+  "group": "differential",
+  "system": "drivetrain",
+  "order": 6,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/differential",
+    "sourceYears": "2006-2007",
+    "title": "Rear Differential Disassembly",
+    "pageStart": 13,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• The engine stand is equipped with a self-lock mechanism, however, if the rear differential is tilted, the self-lock mechanism could become inoperative. If the rear differential unexpectedly rotates, it could cause injury, therefore do not maintain the rear differential tilted. When turning the rear differential, grasp the rotation handle firmly.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 13 .",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Exploded View Of Rear Differential Components",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "DIFFERENTIAL COMPONENT DISASSEMBLY NOTE",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the differential component to the SSTs .",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Installing Differential Component To SSTs",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "BEARING CAP DISASSEMBLY NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Mark the bearing cap and differential carrier for proper installation.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Marking Bearing Cap & Differential Carrier For Installation",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "ADJUSTMENT SHIM, SIDE BEARING OUTER RACE DISASSEMBLY NOTE",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the adjustment shim using a flathead screwdriver.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Removing Adjustment Shim Using Flathead Screwdriver",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Put left and right identification marks on the removed adjustment shims and side bearing outer races.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Putting Left & Right Identification Marks On Adjustment Shims & Side Bearing Outer",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Races",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "SIDE BEARING DISASSEMBLY NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the side bearing using the SST .",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Put left and right identification marks on the removed side bearings.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Removing Side Bearing Using SST",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "ROLL PIN DISASSEMBLY NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tap the roll pin out from the direction shown in Fig. 19 using a pin punch.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Tapping Roll Pin Out Using Pin Punch",
+      "page": 20
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT DISASSEMBLY NOTE",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the locknut while fixing the companion flange using the SST .",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Removing Locknut While Fixing Companion Flange Using SST",
+      "page": 21
+     },
+     {
+      "kind": "heading",
+      "text": "COMPANION FLANGE DISASSEMBLY NOTE",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the companion flange using the SST .",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Removing Companion Flange Using SST",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "DRIVE PINION COMPONENT DISASSEMBLY NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the removed locknut to the drive pinion top to prevent damage to the thread.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the drive pinion component by tapping the locknut lightly using a plastic hammer.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the locknut installed in Step 1.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Removing Drive Pinion Component By Tapping Locknut Using Plastic Hammer",
+      "page": 23
+     },
+     {
+      "kind": "heading",
+      "text": "REAR BEARING DISASSEMBLY NOTE",
+      "page": 23
+     },
+     {
+      "kind": "caution",
+      "text": "• The drive pinion could be damaged if it falls off. Support the drive pinion with your hand when removing the rear bearing.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear bearing using the SST and a press.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Removing Rear Bearing Using SST & Press",
+      "page": 24
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT BEARING OUTER RACE, REAR BEARING OUTER RACE DISASSEMBLY NOTE",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the bearing outer race by lightly tapping the edge of the bearing outer race using a flathead screwdriver.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Removing Bearing Outer Race By Lightly Tapping Edge Of Bearing Outer Race Using",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "Flathead Screwdriver",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Exploded View Of Rear Differential Components",
+      "page": 14
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Installing Differential Component To SSTs",
+      "page": 15
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Marking Bearing Cap & Differential Carrier For Installation",
+      "page": 16
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Removing Adjustment Shim Using Flathead Screwdriver",
+      "page": 17
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Putting Left & Right Identification Marks On Adjustment Shims & Side Bearing Outer",
+      "page": 18
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Removing Side Bearing Using SST",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Tapping Roll Pin Out Using Pin Punch",
+      "page": 20
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Removing Locknut While Fixing Companion Flange Using SST",
+      "page": 21
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Removing Companion Flange Using SST",
+      "page": 22
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Removing Drive Pinion Component By Tapping Locknut Using Plastic Hammer",
+      "page": 23
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Removing Rear Bearing Using SST & Press",
+      "page": 24
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Removing Bearing Outer Race By Lightly Tapping Edge Of Bearing Outer Race Using",
+      "page": 25
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Teardown of the removed rear differential on an engine stand: covers, differential gear case, side bearings, standard-differential internal gears, companion flange, drive pinion and its bearings, oil seals and bearing races. It is done for overhaul or replacement of internal parts. The LSD unit is removed as an assembly and is not broken down further.",
+     "removeFirst": [
+      "Rear differential (removed from vehicle)"
+     ],
+     "specialTools": [
+      "SST 49 0107 680A (engine stand)",
+      "SST 49 M005 561 (differential hanger/mounting attachment)",
+      "SST 49 0839 425C (puller – side bearing and companion flange removal)",
+      "SST 49 S120 710 (companion flange holder)",
+      "SST 49 0636 145 (bearing remover, used with a press for the pinion rear bearing)",
+      "Hydraulic press",
+      "Pin punch, plastic hammer, flathead screwdriver"
+     ],
+     "steps": [
+      "Disassemble in Fig. 13 order. Remove the breather plug, then the rear cover, then the baffle plate.",
+      "Mount the differential component on the engine stand using SSTs 49 0107 680A and 49 M005 561.",
+      "Bearing caps: before removing, put matching marks on each bearing cap and the differential carrier, then remove the caps.",
+      "Adjustment shims: remove with a flathead screwdriver and hammer. Tag the shims L/R.",
+      "Remove the differential gear case component, then the side bearing outer races. Tag the outer races L/R with their shims.",
+      "Side bearings: pull them off the gear case with SST 49 0839 425C and tag them L/R.",
+      "Remove the ring gear from the gear case.",
+      "Standard differential only: drive the roll pin out with a pin punch from the direction shown in Fig. 19.",
+      "Standard differential only: remove the pinion shaft, then the pinion gears, thrust washers, side gears and washers.",
+      "Locknut: remove it while holding the companion flange with SST 49 S120 710. Remove the washer.",
+      "Companion flange: pull it off with SST 49 0839 425C.",
+      "Remove the companion flange oil seal, then the spacer, then the front bearing.",
+      "Drive pinion component: thread the old locknut back onto the pinion to protect the threads. Tap the locknut lightly with a plastic hammer to drive the pinion out, then remove the locknut.",
+      "Remove the collapsible spacer.",
+      "Rear bearing: press it off the pinion with SST 49 0636 145 and a press, supporting the pinion by hand. Then remove the spacer from the drive pinion.",
+      "Front and rear bearing outer races: drive them out by lightly tapping their edges with a flathead screwdriver.",
+      "Remove the side gear oil seals, the oil-fill plug and the drain plug from the differential carrier."
+     ],
+     "cautions": [
+      "The engine stand self-lock can fail if the differential is left tilted, letting the unit rotate unexpectedly and causing injury. Do not leave the differential tilted, and grip the rotation handle firmly when turning it.",
+      "Support the drive pinion by hand when pressing off the rear bearing. The pinion is damaged if it falls."
+     ],
+     "notes": "Keep the bearing caps, adjustment shims, side bearing outer races and side bearings identified left/right for reassembly. The bearing caps are matched to the carrier by the marks you made. Roll pin through pinion gear (items 12-17) apply to the standard differential only. Fig. 13 lists the oil-fill and drain plugs last."
+    },
+    "hash": "dc0ea4f9e2d4192a"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/differential",
+    "sourceYears": "2008-2009",
+    "title": "Rear Differential Disassembly",
+    "pageStart": 13,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• The engine stand is equipped with a self-lock mechanism, however, if the rear differential is tilted, the self-lock mechanism could become inoperative. If the rear differential unexpectedly rotates, it could cause injury, therefore do not maintain the rear differential tilted. When turning the rear differential, grasp the rotation handle firmly.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 13 .",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Exploded View Of Rear Differential Components",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "DIFFERENTIAL COMPONENT DISASSEMBLY NOTE",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the differential component to the SSTs .",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Installing Differential Component To SSTs",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "BEARING CAP DISASSEMBLY NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Mark the bearing cap and differential carrier for proper installation.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Marking Bearing Cap & Differential Carrier For Installation",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "ADJUSTMENT SHIM, SIDE BEARING OUTER RACE DISASSEMBLY NOTE",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the adjustment shim using a flathead screwdriver.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Removing Adjustment Shim Using Flathead Screwdriver",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Put left and right identification marks on the removed adjustment shims and side bearing outer races.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Putting Left & Right Identification Marks On Adjustment Shims & Side Bearing Outer",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Races",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "SIDE BEARING DISASSEMBLY NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the side bearing using the SST .",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Put left and right identification marks on the removed side bearings.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Removing Side Bearing Using SST",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "ROLL PIN DISASSEMBLY NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tap the roll pin out from the direction shown in Fig. 19 using a pin punch.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Tapping Roll Pin Out Using Pin Punch",
+      "page": 20
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT DISASSEMBLY NOTE",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the locknut while fixing the companion flange using the SST .",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Removing Locknut While Fixing Companion Flange Using SST",
+      "page": 21
+     },
+     {
+      "kind": "heading",
+      "text": "COMPANION FLANGE DISASSEMBLY NOTE",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the companion flange using the SST .",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Removing Companion Flange Using SST",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "DRIVE PINION COMPONENT DISASSEMBLY NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the removed locknut to the drive pinion top to prevent damage to the thread.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the drive pinion component by tapping the locknut lightly using a plastic hammer.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the locknut installed in Step 1.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Removing Drive Pinion Component By Tapping Locknut Using Plastic Hammer",
+      "page": 23
+     },
+     {
+      "kind": "heading",
+      "text": "REAR BEARING DISASSEMBLY NOTE",
+      "page": 23
+     },
+     {
+      "kind": "caution",
+      "text": "• The drive pinion could be damaged if it falls off. Support the drive pinion with your hand when removing the rear bearing.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rear bearing using the SST and a press.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Removing Rear Bearing Using SST & Press",
+      "page": 24
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT BEARING OUTER RACE, REAR BEARING OUTER RACE DISASSEMBLY NOTE",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the bearing outer race by lightly tapping the edge of the bearing outer race using a flathead screwdriver.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Removing Bearing Outer Race By Lightly Tapping Edge Of Bearing Outer Race Using",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "Flathead Screwdriver",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Exploded View Of Rear Differential Components",
+      "page": 14
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Installing Differential Component To SSTs",
+      "page": 15
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Marking Bearing Cap & Differential Carrier For Installation",
+      "page": 16
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Removing Adjustment Shim Using Flathead Screwdriver",
+      "page": 17
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Putting Left & Right Identification Marks On Adjustment Shims & Side Bearing Outer",
+      "page": 18
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Removing Side Bearing Using SST",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Tapping Roll Pin Out Using Pin Punch",
+      "page": 20
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Removing Locknut While Fixing Companion Flange Using SST",
+      "page": 21
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Removing Companion Flange Using SST",
+      "page": 22
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Removing Drive Pinion Component By Tapping Locknut Using Plastic Hammer",
+      "page": 23
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Removing Rear Bearing Using SST & Press",
+      "page": 24
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Removing Bearing Outer Race By Lightly Tapping Edge Of Bearing Outer Race Using",
+      "page": 25
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Teardown of the removed rear differential on an engine stand: covers, differential gear case, side bearings, standard-differential internal gears, companion flange, drive pinion and its bearings, oil seals and bearing races. It is done for overhaul or replacement of internal parts. The LSD unit is removed as an assembly and is not broken down further.",
+     "removeFirst": [
+      "Rear differential (removed from vehicle)"
+     ],
+     "specialTools": [
+      "SST 49 0107 680A (engine stand)",
+      "SST 49 M005 561 (differential hanger/mounting attachment)",
+      "SST 49 0839 425C (puller – side bearing and companion flange removal)",
+      "SST 49 S120 710 (companion flange holder)",
+      "SST 49 0636 145 (bearing remover, used with a press for the pinion rear bearing)",
+      "Hydraulic press",
+      "Pin punch, plastic hammer, flathead screwdriver"
+     ],
+     "steps": [
+      "Disassemble in Fig. 13 order. Remove the breather plug, then the rear cover, then the baffle plate.",
+      "Mount the differential component on the engine stand using SSTs 49 0107 680A and 49 M005 561.",
+      "Bearing caps: before removing, put matching marks on each bearing cap and the differential carrier, then remove the caps.",
+      "Adjustment shims: remove with a flathead screwdriver and hammer. Tag the shims L/R.",
+      "Remove the differential gear case component, then the side bearing outer races. Tag the outer races L/R with their shims.",
+      "Side bearings: pull them off the gear case with SST 49 0839 425C and tag them L/R.",
+      "Remove the ring gear from the gear case.",
+      "Standard differential only: drive the roll pin out with a pin punch from the direction shown in Fig. 19.",
+      "Standard differential only: remove the pinion shaft, then the pinion gears, thrust washers, side gears and washers.",
+      "Locknut: remove it while holding the companion flange with SST 49 S120 710. Remove the washer.",
+      "Companion flange: pull it off with SST 49 0839 425C.",
+      "Remove the companion flange oil seal, then the spacer, then the front bearing.",
+      "Drive pinion component: thread the old locknut back onto the pinion to protect the threads. Tap the locknut lightly with a plastic hammer to drive the pinion out, then remove the locknut.",
+      "Remove the collapsible spacer.",
+      "Rear bearing: press it off the pinion with SST 49 0636 145 and a press, supporting the pinion by hand. Then remove the spacer from the drive pinion.",
+      "Front and rear bearing outer races: drive them out by lightly tapping their edges with a flathead screwdriver.",
+      "Remove the side gear oil seals, the oil-fill plug and the drain plug from the differential carrier."
+     ],
+     "cautions": [
+      "The engine stand self-lock can fail if the differential is left tilted, letting the unit rotate unexpectedly and causing injury. Do not leave the differential tilted, and grip the rotation handle firmly when turning it.",
+      "Support the drive pinion by hand when pressing off the rear bearing. The pinion is damaged if it falls."
+     ],
+     "notes": "Keep the bearing caps, adjustment shims, side bearing outer races and side bearings identified left/right for reassembly. The bearing caps are matched to the carrier by the marks you made. Roll pin through pinion gear (items 12-17) apply to the standard differential only. Fig. 13 lists the oil-fill and drain plugs last."
+    },
+    "hash": "dc0ea4f9e2d4192a"
+   }
+  }
+ },
+ {
+  "slug": "rear-differential-assembly",
+  "title": "Rear Differential Assembly",
+  "group": "differential",
+  "system": "drivetrain",
+  "order": 7,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/differential",
+    "sourceYears": "2006-2007",
+    "title": "Rear Differential Assembly",
+    "pageStart": 25,
+    "pageEnd": 52,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• The engine stand is equipped with a self-lock mechanism, however, if the rear differential is tilted, the self-lock mechanism could become inoperative. If the rear differential unexpectedly rotates, it could cause injury, therefore do not maintain the rear differential tilted. When turning the rear differential, grasp the rotation handle firmly.",
+      "page": 25
+     },
+     {
+      "kind": "note",
+      "text": "• Clean away the old silicone sealant before applying the new silicone sealant.\n• Install the rear cover within 10 min after applying the silicone sealant.\n• Allow the sealant to set at least 30 min or more after installation before filling the differential with differential oil.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble in the order indicated in Fig. 25 .",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Identifying Rear Differential Assembly Components (With Torque Specifications)",
+      "page": 26
+     },
+     {
+      "kind": "heading",
+      "text": "WASHER ASSEMBLY NOTE",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the side gear, thrust washer, pinion gear, and the pinion shaft to the gear case.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the dial gauge with the measuring probe of the dial gauge attached perpendicularly to the end of one of the pinion gear teeth.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Installing Dial Gauge",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Fix either one of the side gears.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Move the pinion gear and measure the backlash at the pinion gear top.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• If it is not within the specification, adjust by choosing the proper washer.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Backlash of pinion gear and side gear",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "1 mm {0.004 in} or less",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "WASHER TABLE",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Identification mark Part name Thickness (mm {in})",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "9 MA29 27 252 0.90 {0.0354}",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "95 MA29 27 253 0.95 {0.0374}",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "0 MA29 27 254 1.00 {0.0393}",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "05 MA29 27 256 1.05 {0.0413}",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "1 MA29 27 257 1.10 {0.0433}",
+      "page": 27
+     },
+     {
+      "kind": "heading",
+      "text": "ROLL PIN ASSEMBLY NOTE",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the differential gear case and pinion shaft pin holes.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tap the roll pin in using a pin punch.",
+      "page": 28
+     },
+     {
+      "kind": "heading",
+      "text": "RING GEAR ASSEMBLY NOTE",
+      "page": 28
+     },
+     {
+      "kind": "caution",
+      "text": "• The gear case and ring gear could be damaged if the ring gear is installed with old thread-locking compound remaining on the bolt threads. Before installing the ring gear, completely remove the old thread-locking compound from the bolt threads.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply a small amount of thread-locking compound to each of points A on the back of the ring gear, and bolt thread areas B (around the entire ring).",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Application thickness",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Back of ring gear points A:",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "3 3 Approx. 0.4 cm{0.4 cc, 0.024 cu in} (1 location approx. 0.04 cm{0.04 cc, 0.0024 cu in})",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Ring gear bolt thread points B:",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "3 3 Approx. 0.4 cm{0.4 cc, 0.024 cu in} (1 location approx. 0.04 cm{0.04 cc, 0.0024 cu in})",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Identifying Ring Gear Assembly",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the ring gear to the differential gear case and tighten the bolts in a criss-cross pattern.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 68,
+      "text": "6-83.3 N.m",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "{7.00-8.49 kgf.m, 50.6-61.4 ft.lbf}",
+      "page": 29
+     },
+     {
+      "kind": "heading",
+      "text": "SIDE BEARING ASSEMBLY NOTE",
+      "page": 29
+     },
+     {
+      "kind": "note",
+      "text": "• When assembling the side bearings, do not mix the left and right side bearings that were identified during disassembly.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the side bearing in using the SST and a press.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Pressing Side Bearing In Using SST & Press",
+      "page": 29
+     },
+     {
+      "kind": "heading",
+      "text": "OIL SEAL (SIDE GEAR) ASSEMBLY NOTE",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply differential oil to the lip of a new oil seal.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble the oil seal using the SSTs .",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Assembling Oil Seal Using SSTs",
+      "page": 30
+     },
+     {
+      "kind": "heading",
+      "text": "REAR BEARING OUTER RACE ASSEMBLY NOTE",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the rear bearing outer race into the differential carrier using the SST and a press.",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Pressing Rear Bearing Outer Race Into Differential Carrier Using SST & Press",
+      "page": 31
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT BEARING OUTER RACE ASSEMBLY NOTE",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the front bearing outer race into the differential carrier using the SST and a press.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Pressing Front Bearing Outer Race Into Differential Carrier Using SST & Press",
+      "page": 32
+     },
+     {
+      "kind": "heading",
+      "text": "SPACER ASSEMBLY NOTE",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "Pinion Height Adjustment",
+      "page": 32
+     },
+     {
+      "kind": "note",
+      "text": "• Use the installed spacer when adjusting.\n• Install the spacer with the chamfer on the SST side.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the spacer, bearing inner race (rear side), and the SST (O-ring) to the SST (49 8531 565) as shown in Fig. 32 .",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Assembling Spacer, Bearing Inner Race (Rear Side) & SST (O-Ring) To SST (49 8531 565)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert the set assembled in Step 1 from the rear side of the differential carrier.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Assemble the SST (49 8531 567) front bearing, companion flange, and a washer from the front side of the differential carrier.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Inserting Assembled Set In From Rear Side Of Differential Carrier",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten the locknut to the extent that the SST (49 8531 565) can be turned by hand.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Place the SST (49 N027 001) on top of the SST (49 8531 565).",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Place the SST on the surface plate and set the dial gauge to zero.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Placing SST On Surface Plate & Setting Dial Gauge To Zero",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Set the SSTs as shown in Fig. 35 .",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Place the measuring probe of the dial gauge at the point where the side bearing is installed in the differential carrier and measure at the lowest position. Measure the left and right sides.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Placing Measuring Probe Of Dial Gauge Where Side Bearing Is Installed In Differential",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "Carrier",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Measuring Pinion Height Adjustment Value",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Add the two (left and right) values obtained by the measurements taken in Step 8 and then divide the total by 2 . From this sum, subtract the sum of the number inscribed on the end of the drive pinion divided by 100 . (If there is no figure inscribed, use 0.) This is the pinion height adjustment value.",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "Differential pinion height",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "038 mm {0.0015 in} or less",
+      "page": 38
+     },
+     {
+      "kind": "note",
+      "text": "• When the values obtained by the measurements taken in Step 8, 9 are 0.06 mm {0.0024 in}, 0.04 mm {0.0016 in} and the tip surface of the drive pinion value is 2, the formula is ((0.06+0.04)/2)-(2/100)=0.03. Therefore, assemble a spacer 0.03 mm {0.0012} thicker than the currently assembled one. The thickness settings are in increments of 0.015 mm {0.0006}, so choose one closest in thickness and install.",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "SPACER TABLE",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "Identification mark Thickness (mm {in}) Identification mark Thickness (mm {in})",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "08 3.080 {0.1213} 29 3.290 {0.1295}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "09 3.095 {0.1220} 30 3.305 {0.1301}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "11 3.110 {0.1224} 32 3.320 {0.1307}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "12 3.125 {0.1230} 33 3.335 {0.1313}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "14 3.140 {0.1234} 35 3.350 {0.1319}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "15 3.155 {0.1242} 36 3.365 {0.1325}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "17 3.170 {0.1248} 38 3.380 {0.1331}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "18 3.185 {0.1254} 39 3.395 {0.1337}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "20 3.200 {0.1260} 41 3.410 {0.1343}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "21 3.215 {0.1266} 42 3.425 {0.1348}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "23 3.230 {0.1271} 44 3.440 {0.1354}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "24 3.245 {0.1278} 45 3.455 {0.1360}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "26 3.260 {0.1283} 47 3.470 {0.1366}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "27 3.275 {0.1289} - -",
+      "page": 38
+     },
+     {
+      "kind": "heading",
+      "text": "REAR BEARING ASSEMBLY NOTE",
+      "page": 38
+     },
+     {
+      "kind": "note",
+      "text": "• Install the spacer with the chamfer on the gear side.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the spacer selected in the pinion height adjustment to the drive pinion.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Press the drive pinion into the rear bearing using the SSTs and a press.",
+      "page": 38
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Pressing Drive Pinion Into Rear Bearing Using SSTs & Press",
+      "page": 39
+     },
+     {
+      "kind": "heading",
+      "text": "DRIVE PINION COMPONENT ASSEMBLY NOTE",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "Drive Pinion Preload Adjustment",
+      "page": 39
+     },
+     {
+      "kind": "note",
+      "text": "• Perform preload adjustment with the oil seal uninstalled.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the following parts to the drive pinion.",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• New collapsible spacer",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• Front bearing",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• New spacer",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• Companion flange",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• New washer",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• New locknut",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the serrated part of the drive pinion by hand to seat the bearing.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten the locknut temporarily tightened in Step 1 from the lower limit of the specified tightening torque using the SST , and obtain the specified preload. Record the tightening torque at this time.",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "150-380 N.m {15.3-38.7 kgf.m, 111-280 ft.lbf}",
+      "page": 40
+     },
+     {
+      "kind": "text",
+      "text": "Drive pinion preload",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "3-1.8 N.m {14-18 kgf.cm, 12-15 in.lbf}",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Tighten Locknut Using SST",
+      "page": 40
+     },
+     {
+      "kind": "text",
+      "text": "• If the specified preload cannot be obtained within the specified tightening torque, replace with a new collapsible spacer and adjust again.",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the locknut, washer, and companion flange.",
+      "page": 40
+     },
+     {
+      "kind": "heading",
+      "text": "OIL SEAL (COMPANION FLANGE) ASSEMBLY NOTE",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply differential oil to the lip of a new oil seal.",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble the oil seal using the SST .",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Assembling Oil Seal Using SST",
+      "page": 41
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT ASSEMBLY NOTE",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten a new locknut with the torque recorded at the drive pinion preload adjustment using the SST .",
+      "page": 41
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 40: Tightening Locknut Using SST",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the drive pinion preload is within the specification.",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, perform the preload adjustment again.",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "Drive pinion preload",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "3-1.8 N.m {14-18 kgf.cm, 12-15 in.lbf}",
+      "page": 42
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 41: Measuring Drive Pinion Preload",
+      "page": 43
+     },
+     {
+      "kind": "heading",
+      "text": "ADJUSTMENT SHIM ASSEMBLY NOTE",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Ring Gear Backlash Adjustment",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Stack the side bearing race and differential gear case component on the surface plate as shown in Fig. 42 and measure the height using a caliper and a ruler. This is value A.",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Standard Height A",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "151.4-152.6 mm {5.961-6.007 in}",
+      "page": 43
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 42: Measuring Height Using Caliper & Ruler",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the width of the section of the differential gear case component installed in the differential carrier. This is value B.",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "Standard width B",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "171 mm {6.73 in}",
+      "page": 44
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 43: Measuring Width Of Differential Gear Case Component In Differential Carrier",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "The combined thickness of the left and right adjustment shims is obtained by the following formula.",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "Shim thickness (mm {in}) =B-A+ (0.01-0.03 {0.0004-0.0118 in})",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "If the combined thickness of the previously assembled adjustment shims is equal to the calculated thickness, use the shims as they are.",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If the combined thickness of the previously assembled adjustment shims is not equal to the calculated thickness, or if the adjustment shims have to be replaced, select two appropriate adjustment shims from the table below.",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "ADJUSTMENT SHIM TABLE",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "Identification mark Thickness (mm {in}) Identification mark Thickness (mm {in})",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "550 5.50 {0.217} 605 6.05 {0.238}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "560 5.60 {0.220} 610 6.10 {0.240}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "565 5.65 {0.222} 615 6.15 {0.242}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "570 5.70 {0.224} 620 6.20 {0.244}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "575 5.75 {0.226} 625 6.25 {0.246}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "580 5.80 {0.228} 630 6.30 {0.248}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "585 5.85 {0.230} 635 6.35 {0.250}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "590 5.90 {0.232} 640 6.40 {0.252}",
+      "page": 46
+     },
+     {
+      "kind": "text",
+      "text": "595 5.95 {0.234} 650 6.50 {0.256}",
+      "page": 46
+     },
+     {
+      "kind": "text",
+      "text": "600 6.00 {0.236} - -",
+      "page": 46
+     },
+     {
+      "kind": "note",
+      "text": "• If the adjustment shims are to be reused, assemble the left and right shims that were identified during disassembly.\n• When assembling the side bearing races, do not mix the left and right side bearings that were identified during disassembly.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Assemble the differential gear case component and the side bearing race to the differential carrier.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Tap the selected adjustment shim between the differential carrier and the side bearing race with a plastic hammer as shown in Fig. 44 .",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 44: Tapping Selected Adjustment Shim Between Differential Carrier & Side Bearing Race",
+      "page": 46
+     },
+     {
+      "kind": "text",
+      "text": "With Plastic Hammer",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Align the bearing cap alignment marks, assemble the bearing cap, and then temporarily tighten the bolts.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install the dial gauge with the measuring probe of the dial gauge attached perpendicularly to the end of one of the ring gear teeth.",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 45: Measuring Probe Of Dial Gauge Attached To End Of One Of Ring Gear Teeth",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Secure the drive pinion and measure the backlash of the ring gear.",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "Backlash of drive pinion and ring gear",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 0.09-0.11 mm {0.0035-0.0043 in}",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "Minimum value: 0.05 mm {0.0020 in} or more",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "Variance: 0.07 mm {0.0028 in} or less",
+      "page": 47
+     },
+     {
+      "kind": "note",
+      "text": "• Measure the backlash at 4 locations around the ring gear. Make sure all of the 4 locations are within specification, and the minimum value for the 4 locations is 0.05 mm {0.0020 in} or more and the variance is 0.07 mm {0.0028 in} or less",
+      "page": 47
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 46: Measuring Backlash At 4 Locations Around Ring Gear",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "If the backlash is not within the specification, adjust the gear case component by moving it in the axial direction.",
+      "page": 48
+     },
+     {
+      "kind": "note",
+      "text": "• When moving the gear case component in the axial direction, replace the adjustment shims. If the adjustment shim on the right side is replaced with one that is 0.05 mm {0.0020 in} thicker, replace the one on the left with one that is 0.05 mm {0.0020 in} thinner.",
+      "page": 48
+     },
+     {
+      "kind": "heading",
+      "text": "BEARING CAP ASSEMBLY NOTE",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the bearing cap alignment marks and assemble the bearing cap with the arrow facing outward.",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 72,
+      "text": "6-106.9 N.m {7.41-10.91 kgf.m, 53.5-78.84 ft.lbf}",
+      "page": 48
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 47: Aligning Bearing Cap Alignment Marks & Assembling Bearing Cap",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Perform the drive pinion and ring gear tooth contact inspection.",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "DRIVE PINION, RING GEAR TOOTH CONTACT INSPECTION",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply tooth marking compound evenly to both surfaces of the ring gear.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Rotate the ring gear back and forth for several times.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the tooth contact pattern in 4 locations around the ring gear, and verify that the tooth contact points exhibit the pattern shown in Fig. 48 .",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "• If the tooth contact points are normal, wipe off the marking compound.",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "• If the tooth contact points are not normal, adjust the pinion height, then adjust the backlash.",
+      "page": 49
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 48: Inspecting Tooth Contact Pattern In Locations Around Ring Gear",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "If the toe and flank contact points appear as shown in Fig. 49 after the drive pinion and ring gear teeth contact inspection, replace the spacer with a thinner one, and move the drive pinion outward.",
+      "page": 50
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 49: Identifying Toe Contact & Flank Contact Points",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "If the heel and face contact points appear as shown in Fig. 50 after the drive pinion and ring gear teeth contact inspection, replace the spacer with a thicker one, and move the drive pinion inward.",
+      "page": 51
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 50: Identifying Heel & Face Contact Points",
+      "page": 52
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Identifying Rear Differential Assembly Components (With Torque Specifications)",
+      "page": 26
+     },
+     {
+      "label": "Fig. 26",
+      "caption": "Installing Dial Gauge",
+      "page": 27
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Identifying Ring Gear Assembly",
+      "page": 29
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Pressing Side Bearing In Using SST & Press",
+      "page": 29
+     },
+     {
+      "label": "Fig. 29",
+      "caption": "Assembling Oil Seal Using SSTs",
+      "page": 30
+     },
+     {
+      "label": "Fig. 30",
+      "caption": "Pressing Rear Bearing Outer Race Into Differential Carrier Using SST & Press",
+      "page": 31
+     },
+     {
+      "label": "Fig. 31",
+      "caption": "Pressing Front Bearing Outer Race Into Differential Carrier Using SST & Press",
+      "page": 32
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Assembling Spacer, Bearing Inner Race (Rear Side) & SST (O-Ring) To SST (49 8531 565)",
+      "page": 33
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Inserting Assembled Set In From Rear Side Of Differential Carrier",
+      "page": 34
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Placing SST On Surface Plate & Setting Dial Gauge To Zero",
+      "page": 35
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Placing Measuring Probe Of Dial Gauge Where Side Bearing Is Installed In Differential",
+      "page": 36
+     },
+     {
+      "label": "Fig. 36",
+      "caption": "Measuring Pinion Height Adjustment Value",
+      "page": 37
+     },
+     {
+      "label": "Fig. 37",
+      "caption": "Pressing Drive Pinion Into Rear Bearing Using SSTs & Press",
+      "page": 39
+     },
+     {
+      "label": "Fig. 38",
+      "caption": "Tighten Locknut Using SST",
+      "page": 40
+     },
+     {
+      "label": "Fig. 39",
+      "caption": "Assembling Oil Seal Using SST",
+      "page": 41
+     },
+     {
+      "label": "Fig. 40",
+      "caption": "Tightening Locknut Using SST",
+      "page": 42
+     },
+     {
+      "label": "Fig. 41",
+      "caption": "Measuring Drive Pinion Preload",
+      "page": 43
+     },
+     {
+      "label": "Fig. 42",
+      "caption": "Measuring Height Using Caliper & Ruler",
+      "page": 44
+     },
+     {
+      "label": "Fig. 43",
+      "caption": "Measuring Width Of Differential Gear Case Component In Differential Carrier",
+      "page": 45
+     },
+     {
+      "label": "Fig. 44",
+      "caption": "Tapping Selected Adjustment Shim Between Differential Carrier & Side Bearing Race",
+      "page": 46
+     },
+     {
+      "label": "Fig. 45",
+      "caption": "Measuring Probe Of Dial Gauge Attached To End Of One Of Ring Gear Teeth",
+      "page": 47
+     },
+     {
+      "label": "Fig. 46",
+      "caption": "Measuring Backlash At 4 Locations Around Ring Gear",
+      "page": 48
+     },
+     {
+      "label": "Fig. 47",
+      "caption": "Aligning Bearing Cap Alignment Marks & Assembling Bearing Cap",
+      "page": 49
+     },
+     {
+      "label": "Fig. 48",
+      "caption": "Inspecting Tooth Contact Pattern In Locations Around Ring Gear",
+      "page": 50
+     },
+     {
+      "label": "Fig. 49",
+      "caption": "Identifying Toe Contact & Flank Contact Points",
+      "page": 51
+     },
+     {
+      "label": "Fig. 50",
+      "caption": "Identifying Heel & Face Contact Points",
+      "page": 52
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "RING GEAR ASSEMBLY",
+      "nm": "6-83.3",
+      "nmMin": 6,
+      "nmMax": 83.3,
+      "source": "text",
+      "page": 29
+     },
+     {
+      "fastener": "Drive pinion locknut (set to achieve preload; record the torque used)",
+      "nm": "150-380",
+      "kgf": "15.3-38.7 kgf.m",
+      "ftlbf": "111-280 ft.lbf",
+      "nmMin": 150,
+      "nmMax": 380,
+      "source": "text",
+      "page": 40
+     },
+     {
+      "fastener": "DRIVE PINION COMPONENT ASSEMBLY",
+      "nm": "3-1.8",
+      "kgf": "14-18 kgf.cm",
+      "inlbf": "12-15 in.lbf",
+      "nmMin": 1.8,
+      "nmMax": 3,
+      "source": "text",
+      "page": 40
+     },
+     {
+      "fastener": "LOCKNUT ASSEMBLY",
+      "nm": "3-1.8",
+      "kgf": "14-18 kgf.cm",
+      "inlbf": "12-15 in.lbf",
+      "nmMin": 1.8,
+      "nmMax": 3,
+      "source": "text",
+      "page": 42
+     },
+     {
+      "fastener": "BEARING CAP ASSEMBLY",
+      "nm": "6-106.9",
+      "kgf": "7.41-10.91 kgf.m",
+      "ftlbf": "53.5-78.84 ft.lbf",
+      "nmMin": 6,
+      "nmMax": 106.9,
+      "source": "text",
+      "page": 48
+     },
+     {
+      "fastener": "Ring gear bolts",
+      "nm": "68.6-83.3",
+      "kgf": "7.00-8.49 kgf·m",
+      "ftlbf": "50.6-61.4 ft·lbf",
+      "nmMin": 68.6,
+      "nmMax": 83.3,
+      "source": "text",
+      "page": 29
+     },
+     {
+      "fastener": "Bearing cap bolts",
+      "nm": "72.6-106.9",
+      "kgf": "7.41-10.91 kgf·m",
+      "ftlbf": "53.5-78.84 ft·lbf",
+      "nmMin": 72.6,
+      "nmMax": 106.9,
+      "source": "text",
+      "page": 48
+     },
+     {
+      "fastener": "Ring gear bolts (callout 8)",
+      "nm": "68.6-83.3",
+      "kgf": "7.00-8.49 kgf·m",
+      "ftlbf": "50.6-61.4 ft·lbf",
+      "nmMin": 68.6,
+      "nmMax": 83.3,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Bearing cap bolts (callout 28)",
+      "nm": "72.6-106.9",
+      "kgf": "7.41-10.90 kgf·m",
+      "ftlbf": "53.55-78.84 ft·lbf",
+      "nmMin": 72.6,
+      "nmMax": 106.9,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Companion flange locknut (callout 25)",
+      "nm": "150-380",
+      "kgf": "15.3-38.7 kgf·m",
+      "ftlbf": "111-280 ft·lbf",
+      "nmMin": 150,
+      "nmMax": 380,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Breather plug (callout 31)",
+      "nm": "7.9-11.7",
+      "kgf": "81-119 kgf·cm",
+      "inlbf": "70-103 in·lbf",
+      "nmMin": 7.9,
+      "nmMax": 11.7,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Baffle plate bolt (callout 29)",
+      "nm": "8.9-12.7",
+      "kgf": "91-129 kgf·cm",
+      "inlbf": "79-112 in·lbf",
+      "nmMin": 8.9,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Oil-level plug (callout 32)",
+      "nm": "39.2-53.9",
+      "kgf": "4.00-5.49 kgf·m",
+      "ftlbf": "29.0-39.7 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 53.9,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Drain plug (callout 33)",
+      "nm": "39.2-53.9",
+      "kgf": "4.00-5.49 kgf·m",
+      "ftlbf": "29.0-39.7 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 53.9,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Rear cover mounting fasteners (near callout 30, rear cover)",
+      "nm": "37.3-51.9",
+      "kgf": "3.81-5.29 kgf·m",
+      "ftlbf": "27.6-38.2 ft·lbf",
+      "nmMin": 37.3,
+      "nmMax": 51.9,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Differential carrier studs (shown at two locations on carrier, callout 11)",
+      "nm": "39.2-57.8",
+      "kgf": "4.00-5.89 kgf·m",
+      "ftlbf": "29.0-42.6 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 57.8,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     }
+    ],
+    "summary": {
+     "overview": "Reassembly of the rear differential (standard or LSD) on an engine stand after overhaul. It covers side gear backlash, pinion height, drive pinion preload, ring gear backlash and the tooth contact check, followed by rear cover installation.",
+     "removeFirst": [
+      "Rear differential disassembled, parts cleaned and inspected; left/right side bearings, races and adjustment shims kept identified",
+      "Rear differential mounted on engine stand",
+      "Old silicone sealant cleaned from rear cover and carrier mating faces",
+      "Old thread-locking compound removed from ring gear bolt threads"
+     ],
+     "specialTools": [
+      "SST 49 UB71 525 (side bearing installer)",
+      "SST 49 G030 797 (handle) with SST 49 U027 003 (oil seal installer, side gear and companion flange seals)",
+      "SST 49 F027 004 (rear bearing outer race installer)",
+      "SST 49 F027 005 (front bearing outer race installer)",
+      "SST 49 8531 565 (pinion height gauge set, includes 49 8531 567), SST 49 H027 001 (with O-ring), SST 49 N027 001",
+      "SST 49 0727 570 (dial gauge holder/gauge body)",
+      "SST 49 F401 331 and 49 F401 337A (rear bearing installers)",
+      "SST 49 S120 710 (companion flange holder)",
+      "Engine stand, hydraulic press, dial gauge with magnetic base, surface plate, caliper and ruler, preload-type torque wrench",
+      "Thread-locking compound, silicone sealant, tooth marking compound, differential oil"
+     ],
+     "steps": [
+      "Assemble in Fig. 25 order: gear case, side gears, thrust washers, pinion gears, pinion shaft, washer, roll pin, ring gear, side bearings, differential gear case component, differential carrier, side gear oil seals, rear bearing outer race, front bearing outer race, spacer, drive pinion, rear bearing, drive pinion component, collapsible spacer, front bearing, spacer, companion flange oil seal, companion flange, washer, locknut, adjustment shims, side bearing races, bearing caps, baffle plate, rear cover, breather plug, oil-level plug, drain plug.",
+      "Side gear backlash: fit side gears, thrust washers, pinion gears and pinion shaft in the gear case. Put the dial gauge probe square to the end of a pinion gear tooth, hold one side gear and rock the pinion gear. Spec is 0.1 mm {0.004 in} or less. If out of spec, choose a different washer: 0.90/0.95/1.00/1.05/1.10 mm, marks 9/95/0/05/1, P/N MA29 27 252/253/254/256/257.",
+      "Roll pin: align the gear case and pinion shaft pin holes and tap the roll pin in with a pin punch.",
+      "Ring gear: apply thread-locking compound to the points A on the back of the ring gear (approx. 0.4 cm3 total, about 0.04 cm3 each) and to the bolt thread areas B (approx. 0.4 cm3 total). Fit the ring gear and tighten the bolts in a criss-cross pattern to 68.6-83.3 N·m.",
+      "Side bearings: press on with SST 49 UB71 525 and a press. Do not mix left and right.",
+      "Side gear oil seals: lube the lip of a new seal with differential oil and drive in with 49 U027 003 + 49 G030 797.",
+      "Press in the rear bearing outer race (49 F027 004 + 49 G030 797) and the front bearing outer race (49 F027 005 + 49 G030 797).",
+      "Pinion height, setup: use the installed spacer, chamfer toward the SST. Assemble the spacer, rear bearing inner race and 49 H027 001 (O-ring) onto 49 8531 565. Insert from the rear of the carrier. From the front, fit 49 8531 567 front bearing, companion flange and washer. Tighten the locknut only until 49 8531 565 can still be turned by hand.",
+      "Pinion height, measure: set 49 N027 001 on 49 8531 565. Zero the dial gauge (49 0727 570) on the surface plate. Measure at the lowest point of the left and right side bearing bores.",
+      "Pinion height, calculate: (L+R)/2 minus (number on pinion end ÷ 100); use 0 if no number. Target is 0.038 mm {0.0015 in} or less. Example: (0.06+0.04)/2 − 2/100 = 0.03, so fit a spacer 0.03 mm thicker. Spacers run 3.080-3.470 mm in 0.015 mm steps; pick the closest.",
+      "Rear bearing: fit the selected spacer to the drive pinion, chamfer toward the gear. Press the pinion into the rear bearing with 49 F401 331 + 49 F401 337A.",
+      "Pinion preload (oil seal NOT installed): fit a new collapsible spacer, front bearing, new spacer, companion flange, new washer and new locknut. Turn the pinion by hand to seat the bearings.",
+      "Using 49 S120 710, tighten the locknut starting from the lower limit of 150-380 N·m until preload reaches 1.3-1.8 N·m {14-18 kgf·cm, 12-15 in·lbf]. Record the torque used. If preload cannot be reached within the torque range, fit a new collapsible spacer and redo.",
+      "Remove the locknut, washer and companion flange. Lube the lip of a new companion flange oil seal with differential oil and drive in with 49 U027 003 + 49 G030 797.",
+      "Refit the companion flange and washer with a new locknut, tightened to the recorded torque with 49 S120 710. Recheck preload is 1.3-1.8 N·m; if not, redo the preload adjustment.",
+      "Ring gear backlash, shims: stack the side bearing races and gear case component on the surface plate and measure height A (std 151.4-152.6 mm). Measure carrier width B (std 171 mm). Total shim thickness (L+R) = B − A + 0.01-0.03 mm. Reuse the old shims if they match, otherwise select two from the table (5.50-6.50 mm, marks 550-650).",
+      "Fit the gear case component and side bearing races in the carrier. Tap the shims in between carrier and race with a plastic hammer. Align the bearing cap marks, fit the caps and snug the bolts.",
+      "Ring gear backlash, measure: dial gauge square to a ring gear tooth end, hold the pinion, measure at 4 places. Standard 0.09-0.11 mm, minimum 0.05 mm or more, variance 0.07 mm or less. To correct, shift the case axially by swapping shims: one side +0.05 mm, the other side −0.05 mm.",
+      "Bearing caps: align the marks, arrow facing outward, torque to 72.6-106.9 N·m.",
+      "Tooth contact: coat both faces of the ring gear teeth with marking compound, rotate back and forth several times and check the pattern at 4 places. Toe/flank contact: fit a thinner pinion spacer (moves pinion outward). Heel/face contact: fit a thicker spacer (moves pinion inward). After any pinion height change, readjust backlash. Wipe off the compound when the pattern is correct.",
+      "Fit the baffle plate. Apply new silicone sealant and install the rear cover within 10 min. Install the breather, oil-level and drain plugs to the Fig. 25 torques. Wait at least 30 min before filling with differential oil."
+     ],
+     "cautions": [
+      "The engine stand self-lock can fail if the differential is left tilted, and an unexpected rotation can cause injury. Do not leave it tilted, and grip the rotation handle firmly when turning it.",
+      "Old thread-locking compound left on the ring gear bolt threads can damage the gear case and ring gear. Clean it off completely before installing."
+     ],
+     "notes": "Use new parts at R positions and where the text calls for them: collapsible spacer, pinion spacer, companion flange washer, locknut, oil seals, roll pin, plug gaskets. Keep left/right side bearings, races and shims paired as identified at disassembly. Rear cover must go on within 10 min of applying sealant, and sealant must cure 30 min before filling with oil. The bearing cap kgf·m value prints as 7.41-10.91 in the text and 7.41-10.90 in Fig. 25."
+    },
+    "hash": "4325746ee0599afc"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/differential",
+    "sourceYears": "2008-2009",
+    "title": "Rear Differential Assembly",
+    "pageStart": 25,
+    "pageEnd": 52,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• The engine stand is equipped with a self-lock mechanism, however, if the rear differential is tilted, the self-lock mechanism could become inoperative. If the rear differential unexpectedly rotates, it could cause injury, therefore do not maintain the rear differential tilted. When turning the rear differential, grasp the rotation handle firmly.",
+      "page": 25
+     },
+     {
+      "kind": "note",
+      "text": "• Clean away the old silicone sealant before applying the new silicone sealant.\n• Install the rear cover within 10 min after applying the silicone sealant.\n• Allow the sealant to set at least 30 min or more after installation before filling the differential with differential oil.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble in the order indicated in Fig. 25 .",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Identifying Rear Differential Assembly Components (With Torque Specifications)",
+      "page": 26
+     },
+     {
+      "kind": "heading",
+      "text": "WASHER ASSEMBLY NOTE",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the side gear, thrust washer, pinion gear, and the pinion shaft to the gear case.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the dial gauge with the measuring probe of the dial gauge attached perpendicularly to the end of one of the pinion gear teeth.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: View Of Dial Gauge",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Fix either one of the side gears.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Move the pinion gear and measure the backlash at the pinion gear top.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• If it is not within the specification, adjust by choosing the proper washer.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Backlash of pinion gear and side gear",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "1 mm {0.004 in} or less",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "WASHER TABLE",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "Identification mark Part name Thickness (mm {in})",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "9 MA29 27 252 0.90 {0.0354}",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "95 MA29 27 253 0.95 {0.0374}",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "0 MA29 27 254 1.00 {0.0393}",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "05 MA29 27 256 1.05 {0.0413}",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "1 MA29 27 257 1.10 {0.0433}",
+      "page": 27
+     },
+     {
+      "kind": "heading",
+      "text": "ROLL PIN ASSEMBLY NOTE",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the differential gear case and pinion shaft pin holes.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tap the roll pin in using a pin punch.",
+      "page": 28
+     },
+     {
+      "kind": "heading",
+      "text": "RING GEAR ASSEMBLY NOTE",
+      "page": 28
+     },
+     {
+      "kind": "caution",
+      "text": "• The gear case and ring gear could be damaged if the ring gear is installed with old thread-locking compound remaining on the bolt threads. Before installing the ring gear, completely remove the old thread-locking compound from the bolt threads.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply a small amount of thread-locking compound to each of points A on the back of the ring gear, and bolt thread areas B (around the entire ring).",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Application thickness",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Back of ring gear points A:",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "3 3 Approx. 0.4 cm{0.4 cc, 0.024 cu in} (1 location approx. 0.04 cm{0.04 cc, 0.0024 cu in})",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Ring gear bolt thread points B:",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "3 3 Approx. 0.4 cm{0.4 cc, 0.024 cu in} (1 location approx. 0.04 cm{0.04 cc, 0.0024 cu in})",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Identifying Ring Gear Assembly",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the ring gear to the differential gear case and tighten the bolts in a criss-cross pattern.",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 68,
+      "text": "6-83.3 N.m",
+      "page": 29
+     },
+     {
+      "kind": "text",
+      "text": "{7.00-8.49 kgf.m, 50.6-61.4 ft.lbf}",
+      "page": 29
+     },
+     {
+      "kind": "heading",
+      "text": "SIDE BEARING ASSEMBLY NOTE",
+      "page": 29
+     },
+     {
+      "kind": "note",
+      "text": "• When assembling the side bearings, do not mix the left and right side bearings that were identified during disassembly.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the side bearing in using the SST and a press.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Pressing Side Bearing In Using SST & Press",
+      "page": 29
+     },
+     {
+      "kind": "heading",
+      "text": "OIL SEAL (SIDE GEAR) ASSEMBLY NOTE",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply differential oil to the lip of a new oil seal.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble the oil seal using the SSTs .",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Assembling Oil Seal Using SSTs",
+      "page": 30
+     },
+     {
+      "kind": "heading",
+      "text": "REAR BEARING OUTER RACE ASSEMBLY NOTE",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the rear bearing outer race into the differential carrier using the SST and a press.",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Pressing Rear Bearing Outer Race Into Differential Carrier Using SST & Press",
+      "page": 31
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT BEARING OUTER RACE ASSEMBLY NOTE",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the front bearing outer race into the differential carrier using the SST and a press.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Pressing Front Bearing Outer Race Into Differential Carrier Using SST & Press",
+      "page": 32
+     },
+     {
+      "kind": "heading",
+      "text": "SPACER ASSEMBLY NOTE",
+      "page": 32
+     },
+     {
+      "kind": "text",
+      "text": "Pinion Height Adjustment",
+      "page": 32
+     },
+     {
+      "kind": "note",
+      "text": "• Use the installed spacer when adjusting.\n• Install the spacer with the chamfer on the SST side.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the spacer, bearing inner race (rear side), and the SST (O-ring) to the SST (49 8531 565) as shown in Fig. 32 .",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Assembling Spacer, Bearing Inner Race (Rear Side) & SST (O-Ring) To SST (49 8531 565)",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert the set assembled in Step 1 from the rear side of the differential carrier.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Assemble the SST (49 8531 567) front bearing, companion flange, and a washer from the front side of the differential carrier.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Inserting Assembled Set In From Rear Side Of Differential Carrier",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tighten the locknut to the extent that the SST (49 8531 565) can be turned by hand.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Place the SST (49 N027 001) on top of the SST (49 8531 565).",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Place the SST on the surface plate and set the dial gauge to zero.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Placing SST On Surface Plate & Setting Dial Gauge To Zero",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Set the SSTs as shown in Fig. 35 .",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Place the measuring probe of the dial gauge at the point where the side bearing is installed in the differential carrier and measure at the lowest position. Measure the left and right sides.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Placing Measuring Probe Of Dial Gauge Where Side Bearing Is Installed In Differential",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "Carrier",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Measuring Pinion Height Adjustment Value",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Add the two (left and right) values obtained by the measurements taken in Step 8 and then divide the total by 2 . From this sum, subtract the sum of the number inscribed on the end of the drive pinion divided by 100 . (If there is no figure inscribed, use 0.) This is the pinion height adjustment value.",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "Differential pinion height",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "038 mm {0.0015 in} or less",
+      "page": 38
+     },
+     {
+      "kind": "note",
+      "text": "• When the values obtained by the measurements taken in Step 8, 9 are 0.06 mm {0.0024 in}, 0.04 mm {0.0016 in} and the tip surface of the drive pinion value is 2, the formula is ((0.06+0.04)/2)-(2/100)=0.03. Therefore, assemble a spacer 0.03 mm {0.0012} thicker than the currently assembled one. The thickness settings are in increments of 0.015 mm {0.0006}, so choose one closest in thickness and install.",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "SPACER TABLE",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "Identification mark Thickness (mm {in}) Identification mark Thickness (mm {in})",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "08 3.080 {0.1213} 29 3.290 {0.1295}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "09 3.095 {0.1220} 30 3.305 {0.1301}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "11 3.110 {0.1224} 32 3.320 {0.1307}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "12 3.125 {0.1230} 33 3.335 {0.1313}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "14 3.140 {0.1234} 35 3.350 {0.1319}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "15 3.155 {0.1242} 36 3.365 {0.1325}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "17 3.170 {0.1248} 38 3.380 {0.1331}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "18 3.185 {0.1254} 39 3.395 {0.1337}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "20 3.200 {0.1260} 41 3.410 {0.1343}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "21 3.215 {0.1266} 42 3.425 {0.1348}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "23 3.230 {0.1271} 44 3.440 {0.1354}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "24 3.245 {0.1278} 45 3.455 {0.1360}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "26 3.260 {0.1283} 47 3.470 {0.1366}",
+      "page": 38
+     },
+     {
+      "kind": "text",
+      "text": "27 3.275 {0.1289} - -",
+      "page": 38
+     },
+     {
+      "kind": "heading",
+      "text": "REAR BEARING ASSEMBLY NOTE",
+      "page": 38
+     },
+     {
+      "kind": "note",
+      "text": "• Install the spacer with the chamfer on the gear side.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the spacer selected in the pinion height adjustment to the drive pinion.",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Press the drive pinion into the rear bearing using the SSTs and a press.",
+      "page": 38
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Pressing Drive Pinion Into Rear Bearing Using SSTs & Press",
+      "page": 39
+     },
+     {
+      "kind": "heading",
+      "text": "DRIVE PINION COMPONENT ASSEMBLY NOTE",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "Drive Pinion Preload Adjustment",
+      "page": 39
+     },
+     {
+      "kind": "note",
+      "text": "• Perform preload adjustment with the oil seal uninstalled.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble the following parts to the drive pinion.",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• New collapsible spacer",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• Front bearing",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• New spacer",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• Companion flange",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• New washer",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "• New locknut",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the serrated part of the drive pinion by hand to seat the bearing.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Tighten the locknut temporarily tightened in Step 1 from the lower limit of the specified tightening torque using the SST , and obtain the specified preload. Record the tightening torque at this time.",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 39
+     },
+     {
+      "kind": "text",
+      "text": "150-380 N.m {15.3-38.7 kgf.m, 111-280 ft.lbf}",
+      "page": 40
+     },
+     {
+      "kind": "text",
+      "text": "Drive pinion preload",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "3-1.8 N.m {14-18 kgf.cm, 12-15 in.lbf}",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Tighten Locknut Using SST",
+      "page": 40
+     },
+     {
+      "kind": "text",
+      "text": "• If the specified preload cannot be obtained within the specified tightening torque, replace with a new collapsible spacer and adjust again.",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the locknut, washer, and companion flange.",
+      "page": 40
+     },
+     {
+      "kind": "heading",
+      "text": "OIL SEAL (COMPANION FLANGE) ASSEMBLY NOTE",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply differential oil to the lip of a new oil seal.",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble the oil seal using the SST .",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Assembling Oil Seal Using SST",
+      "page": 41
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT ASSEMBLY NOTE",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten a new locknut with the torque recorded at the drive pinion preload adjustment using the SST .",
+      "page": 41
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 40: Tightening Locknut Using SST",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the drive pinion preload is within the specification.",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, perform the preload adjustment again.",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "Drive pinion preload",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "3-1.8 N.m {14-18 kgf.cm, 12-15 in.lbf}",
+      "page": 42
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 41: Measuring Drive Pinion Preload",
+      "page": 43
+     },
+     {
+      "kind": "heading",
+      "text": "ADJUSTMENT SHIM ASSEMBLY NOTE",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Ring Gear Backlash Adjustment",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Stack the side bearing race and differential gear case component on the surface plate as shown in Fig. 42 and measure the height using a caliper and a ruler. This is value A.",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "Standard Height A",
+      "page": 43
+     },
+     {
+      "kind": "text",
+      "text": "151.4-152.6 mm {5.961-6.007 in}",
+      "page": 43
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 42: Measuring Height Using Caliper & Ruler",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the width of the section of the differential gear case component installed in the differential carrier. This is value B.",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "Standard width B",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "171 mm {6.73 in}",
+      "page": 44
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 43: Measuring Width Of Differential Gear Case Component In Differential Carrier",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "The combined thickness of the left and right adjustment shims is obtained by the following formula.",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "Shim thickness (mm {in}) =B-A+ (0.01-0.03 {0.0004-0.0118 in})",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "If the combined thickness of the previously assembled adjustment shims is equal to the calculated thickness, use the shims as they are.",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If the combined thickness of the previously assembled adjustment shims is not equal to the calculated thickness, or if the adjustment shims have to be replaced, select two appropriate adjustment shims from the table below.",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "ADJUSTMENT SHIM TABLE",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "Identification mark Thickness (mm {in}) Identification mark Thickness (mm {in})",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "550 5.50 {0.217} 605 6.05 {0.238}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "560 5.60 {0.220} 610 6.10 {0.240}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "565 5.65 {0.222} 615 6.15 {0.242}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "570 5.70 {0.224} 620 6.20 {0.244}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "575 5.75 {0.226} 625 6.25 {0.246}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "580 5.80 {0.228} 630 6.30 {0.248}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "585 5.85 {0.230} 635 6.35 {0.250}",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "590 5.90 {0.232} 640 6.40 {0.252}",
+      "page": 46
+     },
+     {
+      "kind": "text",
+      "text": "595 5.95 {0.234} 650 6.50 {0.256}",
+      "page": 46
+     },
+     {
+      "kind": "text",
+      "text": "600 6.00 {0.236} - -",
+      "page": 46
+     },
+     {
+      "kind": "note",
+      "text": "• If the adjustment shims are to be reused, assemble the left and right shims that were identified during disassembly.\n• When assembling the side bearing races, do not mix the left and right side bearings that were identified during disassembly.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Assemble the differential gear case component and the side bearing race to the differential carrier.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Tap the selected adjustment shim between the differential carrier and the side bearing race with a plastic hammer as shown in Fig. 44 .",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 44: Tapping Selected Adjustment Shim Between Differential Carrier & Side Bearing Race",
+      "page": 46
+     },
+     {
+      "kind": "text",
+      "text": "With Plastic Hammer",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Align the bearing cap alignment marks, assemble the bearing cap, and then temporarily tighten the bolts.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install the dial gauge with the measuring probe of the dial gauge attached perpendicularly to the end of one of the ring gear teeth.",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 45: Measuring Probe Of Dial Gauge Attached To End Of One Of Ring Gear Teeth",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Secure the drive pinion and measure the backlash of the ring gear.",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "Backlash of drive pinion and ring gear",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 0.09-0.11 mm {0.0035-0.0043 in}",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "Minimum value: 0.05 mm {0.0020 in} or more",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "Variance: 0.07 mm {0.0028 in} or less",
+      "page": 47
+     },
+     {
+      "kind": "note",
+      "text": "• Measure the backlash at 4 locations around the ring gear. Make sure all of the 4 locations are within specification, and the minimum value for the 4 locations is 0.05 mm {0.0020 in} or more and the variance is 0.07 mm {0.0028 in} or less",
+      "page": 47
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 46: Measuring Backlash At 4 Locations Around Ring Gear",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "If the backlash is not within the specification, adjust the gear case component by moving it in the axial direction.",
+      "page": 48
+     },
+     {
+      "kind": "note",
+      "text": "• When moving the gear case component in the axial direction, replace the adjustment shims. If the adjustment shim on the right side is replaced with one that is 0.05 mm {0.0020 in} thicker, replace the one on the left with one that is 0.05 mm {0.0020 in} thinner.",
+      "page": 48
+     },
+     {
+      "kind": "heading",
+      "text": "BEARING CAP ASSEMBLY NOTE",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the bearing cap alignment marks and assemble the bearing cap with the arrow facing outward.",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 72,
+      "text": "6-106.9 N.m {7.41-10.91 kgf.m, 53.5-78.84 ft.lbf}",
+      "page": 48
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 47: Aligning Bearing Cap Alignment Marks & Assembling Bearing Cap",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Perform the drive pinion and ring gear tooth contact inspection.",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "DRIVE PINION, RING GEAR TOOTH CONTACT INSPECTION",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply tooth marking compound evenly to both surfaces of the ring gear.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Rotate the ring gear back and forth for several times.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the tooth contact pattern in 4 locations around the ring gear, and verify that the tooth contact points exhibit the pattern shown in Fig. 48 .",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "• If the tooth contact points are normal, wipe off the marking compound.",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "• If the tooth contact points are not normal, adjust the pinion height, then adjust the backlash.",
+      "page": 49
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 48: Inspecting Tooth Contact Pattern In Locations Around Ring Gear",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "If the toe and flank contact points appear as shown in Fig. 49 after the drive pinion and ring gear teeth contact inspection, replace the spacer with a thinner one, and move the drive pinion outward.",
+      "page": 50
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 49: Identifying Toe Contact & Flank Contact Points",
+      "page": 51
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "If the heel and face contact points appear as shown in Fig. 50 after the drive pinion and ring gear teeth contact inspection, replace the spacer with a thicker one, and move the drive pinion inward.",
+      "page": 51
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 50: Identifying Heel & Face Contact Points",
+      "page": 52
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Identifying Rear Differential Assembly Components (With Torque Specifications)",
+      "page": 26
+     },
+     {
+      "label": "Fig. 26",
+      "caption": "View Of Dial Gauge",
+      "page": 27
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Identifying Ring Gear Assembly",
+      "page": 29
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Pressing Side Bearing In Using SST & Press",
+      "page": 29
+     },
+     {
+      "label": "Fig. 29",
+      "caption": "Assembling Oil Seal Using SSTs",
+      "page": 30
+     },
+     {
+      "label": "Fig. 30",
+      "caption": "Pressing Rear Bearing Outer Race Into Differential Carrier Using SST & Press",
+      "page": 31
+     },
+     {
+      "label": "Fig. 31",
+      "caption": "Pressing Front Bearing Outer Race Into Differential Carrier Using SST & Press",
+      "page": 32
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Assembling Spacer, Bearing Inner Race (Rear Side) & SST (O-Ring) To SST (49 8531 565)",
+      "page": 33
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Inserting Assembled Set In From Rear Side Of Differential Carrier",
+      "page": 34
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Placing SST On Surface Plate & Setting Dial Gauge To Zero",
+      "page": 35
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Placing Measuring Probe Of Dial Gauge Where Side Bearing Is Installed In Differential",
+      "page": 36
+     },
+     {
+      "label": "Fig. 36",
+      "caption": "Measuring Pinion Height Adjustment Value",
+      "page": 37
+     },
+     {
+      "label": "Fig. 37",
+      "caption": "Pressing Drive Pinion Into Rear Bearing Using SSTs & Press",
+      "page": 39
+     },
+     {
+      "label": "Fig. 38",
+      "caption": "Tighten Locknut Using SST",
+      "page": 40
+     },
+     {
+      "label": "Fig. 39",
+      "caption": "Assembling Oil Seal Using SST",
+      "page": 41
+     },
+     {
+      "label": "Fig. 40",
+      "caption": "Tightening Locknut Using SST",
+      "page": 42
+     },
+     {
+      "label": "Fig. 41",
+      "caption": "Measuring Drive Pinion Preload",
+      "page": 43
+     },
+     {
+      "label": "Fig. 42",
+      "caption": "Measuring Height Using Caliper & Ruler",
+      "page": 44
+     },
+     {
+      "label": "Fig. 43",
+      "caption": "Measuring Width Of Differential Gear Case Component In Differential Carrier",
+      "page": 45
+     },
+     {
+      "label": "Fig. 44",
+      "caption": "Tapping Selected Adjustment Shim Between Differential Carrier & Side Bearing Race",
+      "page": 46
+     },
+     {
+      "label": "Fig. 45",
+      "caption": "Measuring Probe Of Dial Gauge Attached To End Of One Of Ring Gear Teeth",
+      "page": 47
+     },
+     {
+      "label": "Fig. 46",
+      "caption": "Measuring Backlash At 4 Locations Around Ring Gear",
+      "page": 48
+     },
+     {
+      "label": "Fig. 47",
+      "caption": "Aligning Bearing Cap Alignment Marks & Assembling Bearing Cap",
+      "page": 49
+     },
+     {
+      "label": "Fig. 48",
+      "caption": "Inspecting Tooth Contact Pattern In Locations Around Ring Gear",
+      "page": 50
+     },
+     {
+      "label": "Fig. 49",
+      "caption": "Identifying Toe Contact & Flank Contact Points",
+      "page": 51
+     },
+     {
+      "label": "Fig. 50",
+      "caption": "Identifying Heel & Face Contact Points",
+      "page": 52
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "RING GEAR ASSEMBLY",
+      "nm": "6-83.3",
+      "nmMin": 6,
+      "nmMax": 83.3,
+      "source": "text",
+      "page": 29
+     },
+     {
+      "fastener": "Companion flange locknut (range; final = torque recorded at preload adjustment)",
+      "nm": "150-380",
+      "kgf": "15.3-38.7 kgf.m",
+      "ftlbf": "111-280 ft.lbf",
+      "nmMin": 150,
+      "nmMax": 380,
+      "source": "text",
+      "page": 40
+     },
+     {
+      "fastener": "DRIVE PINION COMPONENT ASSEMBLY",
+      "nm": "3-1.8",
+      "kgf": "14-18 kgf.cm",
+      "inlbf": "12-15 in.lbf",
+      "nmMin": 1.8,
+      "nmMax": 3,
+      "source": "text",
+      "page": 40
+     },
+     {
+      "fastener": "LOCKNUT ASSEMBLY",
+      "nm": "3-1.8",
+      "kgf": "14-18 kgf.cm",
+      "inlbf": "12-15 in.lbf",
+      "nmMin": 1.8,
+      "nmMax": 3,
+      "source": "text",
+      "page": 42
+     },
+     {
+      "fastener": "BEARING CAP ASSEMBLY",
+      "nm": "6-106.9",
+      "kgf": "7.41-10.91 kgf.m",
+      "ftlbf": "53.5-78.84 ft.lbf",
+      "nmMin": 6,
+      "nmMax": 106.9,
+      "source": "text",
+      "page": 48
+     },
+     {
+      "fastener": "Ring gear bolts",
+      "nm": "68.6-83.3",
+      "kgf": "7.00-8.49 kgf·m",
+      "ftlbf": "50.6-61.4 ft·lbf",
+      "nmMin": 68.6,
+      "nmMax": 83.3,
+      "source": "text",
+      "page": 29
+     },
+     {
+      "fastener": "Ring gear bolts (standard and LSD)",
+      "nm": "68.6-83.3",
+      "kgf": "7.00-8.49 kgf·m",
+      "ftlbf": "50.6-61.4 ft·lbf",
+      "nmMin": 68.6,
+      "nmMax": 83.3,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Companion flange locknut (25)",
+      "nm": "150-380",
+      "kgf": "15.3-38.7 kgf·m",
+      "ftlbf": "111-280 ft·lbf",
+      "nmMin": 150,
+      "nmMax": 380,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Bearing cap bolts",
+      "nm": "72.6-106.9",
+      "kgf": "7.41-10.91 kgf·m",
+      "ftlbf": "53.5-78.84 ft·lbf",
+      "nmMin": 72.6,
+      "nmMax": 106.9,
+      "source": "text",
+      "page": 48
+     },
+     {
+      "fastener": "Bearing cap bolts (28)",
+      "nm": "72.6-106.9",
+      "kgf": "7.41-10.90 kgf·m",
+      "ftlbf": "53.55-78.84 ft·lbf",
+      "nmMin": 72.6,
+      "nmMax": 106.9,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Breather plug (31)",
+      "nm": "7.9-11.7",
+      "kgf": "81-119 kgf·cm",
+      "inlbf": "70-103 in·lbf",
+      "nmMin": 7.9,
+      "nmMax": 11.7,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Baffle plate bolt (29, rear cover inner side)",
+      "nm": "8.9-12.7",
+      "kgf": "91-129 kgf·cm",
+      "inlbf": "79-112 in·lbf",
+      "nmMin": 8.9,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Oil-level plug (32)",
+      "nm": "39.2-53.9",
+      "kgf": "4.00-5.49 kgf·m",
+      "ftlbf": "29.0-39.7 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 53.9,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Drain plug (33)",
+      "nm": "39.2-53.9",
+      "kgf": "4.00-5.49 kgf·m",
+      "ftlbf": "29.0-39.7 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 53.9,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Rear cover bolts (30)",
+      "nm": "37.3-51.9",
+      "kgf": "3.81-5.29 kgf·m",
+      "ftlbf": "27.6-38.2 ft·lbf",
+      "nmMin": 37.3,
+      "nmMax": 51.9,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     },
+     {
+      "fastener": "Differential carrier stud bolts (rear cover studs on top and mounting studs at bottom of carrier)",
+      "nm": "39.2-57.8",
+      "kgf": "4.00-5.89 kgf·m",
+      "ftlbf": "29.0-42.6 ft·lbf",
+      "nmMin": 39.2,
+      "nmMax": 57.8,
+      "source": "figure",
+      "page": 26,
+      "figure": "Fig. 25"
+     }
+    ],
+    "summary": {
+     "overview": "Reassembly of the removed rear differential (standard or LSD) on the bench/engine stand. It covers gear case build-up, bearing and seal installation, pinion height, drive pinion preload, ring gear backlash and tooth contact checks, and rear cover installation. Assembly follows the order in Fig. 25.",
+     "removeFirst": [
+      "Rear differential removed from the vehicle and disassembled (per Rear Differential Disassembly), with L/R side bearings, races and adjustment shims identified",
+      "Rear differential mounted on an engine stand"
+     ],
+     "specialTools": [
+      "SST 49 UB71 525 (side bearing installer)",
+      "SST 49 U027 003 + 49 G030 797 (oil seal installer and handle; side gear and companion flange seals)",
+      "SST 49 G030 797 + 49 F027 004 (rear bearing outer race installer)",
+      "SST 49 G030 797 + 49 F027 005 (front bearing outer race installer)",
+      "SST 49 8531 565 (pinion height gauge body; includes 49 8531 567)",
+      "SST 49 H027 001 (with O-ring; pinion height gauge set)",
+      "SST 49 N027 001 (pinion height gauge block)",
+      "SST 49 0727 570 (dial gauge holder for pinion height)",
+      "SST 49 F401 331 + 49 F401 337A (drive pinion rear bearing press tools)",
+      "SST 49 S120 710 (companion flange holder)",
+      "Engine stand, hydraulic press, dial gauge with base, surface plate, caliper and ruler, preload torque wrench, pin punch, plastic hammer, tooth marking compound, thread-locking compound, silicone sealant"
+     ],
+     "steps": [
+      "Assemble in the Fig. 25 order: gear case, side gears, thrust washers, pinion gears, pinion shaft, washers, roll pin, ring gear, side bearings, differential gear case component, differential carrier, side gear oil seals, rear bearing outer race, front bearing outer race, spacer, drive pinion, rear bearing, drive pinion component, collapsible spacer, front bearing, spacer, companion flange oil seal, companion flange, washer, locknut, adjustment shims, side bearing races, bearing caps, baffle plate, rear cover, breather plug, oil-level plug, drain plug.",
+      "Standard diff washers: fit the side gears, thrust washers, pinion gears and pinion shaft in the gear case. Fix one side gear. Put the dial gauge probe square to a pinion gear tooth end and measure backlash at the pinion gear top. Spec is 0.1 mm {0.004 in} or less. If out of spec, select a washer: 9 = 0.90 mm, 95 = 0.95, 0 = 1.00, 05 = 1.05, 1 = 1.10 mm (MA29 27 252/253/254/256/257).",
+      "Roll pin: align the gear case and pinion shaft pin holes, then tap the roll pin in with a pin punch.",
+      "Ring gear: remove all old thread-locker from the bolt threads. Apply thread-locker to the back-of-ring-gear points A (approx. 0.4 cc total, about 0.04 cc each) and the bolt thread areas B (approx. 0.4 cc total, about 0.04 cc each). Install the ring gear and tighten the bolts in a criss-cross pattern to 68.6-83.3 N·m.",
+      "Side bearings: press on with SST 49 UB71 525 and a press. Do not mix the L/R bearings.",
+      "Side gear oil seals: use new seals, oil the lips with differential oil, and drive in with SSTs 49 U027 003 / 49 G030 797.",
+      "Press the rear bearing outer race (SSTs 49 G030 797 + 49 F027 004) and the front bearing outer race (SSTs 49 G030 797 + 49 F027 005) into the carrier.",
+      "Pinion height: mount the currently installed spacer (chamfer toward the SST), the rear bearing inner race and SST 49 H027 001 (O-ring) on SST 49 8531 565. Insert this set from the rear of the carrier.",
+      "Pinion height (continued): from the front, fit SST 49 8531 567, the front bearing, companion flange and washer. Tighten the locknut only until SST 49 8531 565 still turns by hand.",
+      "Pinion height (continued): place SST 49 N027 001 on 49 8531 565. Zero the dial gauge (SST 49 0727 570) on the surface plate. Set it as in Fig. 35 and measure at the lowest point of the left and right side bearing bores.",
+      "Pinion height value = (L + R)/2 − (number on the drive pinion end ÷ 100); use 0 if the pinion has no number. Spec is 0.038 mm {0.0015 in} or less. Example: ((0.06+0.04)/2) − (2/100) = 0.03 means use a spacer 0.03 mm thicker. Spacers come in 0.015 mm steps, 3.080-3.470 mm (marks 08-47); choose the closest.",
+      "Rear bearing: fit the selected spacer to the drive pinion with the chamfer toward the gear side. Press the pinion into the rear bearing with SSTs 49 F401 331 / 49 F401 337A.",
+      "Drive pinion preload (oil seal NOT installed): fit a new collapsible spacer, front bearing, new spacer, companion flange, new washer and new locknut. Turn the pinion by hand to seat the bearings.",
+      "Tighten the locknut with SST 49 S120 710, starting from the low end of 150-380 N·m, until preload is 1.3-1.8 N·m {14-18 kgf·cm, 12-15 in·lbf}. Record the torque used. If preload cannot be reached within the torque range, replace the collapsible spacer and redo.",
+      "Remove the locknut, washer and companion flange. Install a new companion flange oil seal with its lip oiled (SSTs 49 U027 003 / 49 G030 797).",
+      "Refit the companion flange and washer. Tighten a new locknut to the recorded torque with SST 49 S120 710. Recheck preload is 1.3-1.8 N·m; if not, redo the preload adjustment.",
+      "Backlash shim selection: stack the side bearing races and gear case component on the surface plate and measure height A (std 151.4-152.6 mm). Measure the carrier width B (std 171 mm). Total L+R shim thickness = B − A + (0.01-0.03 mm).",
+      "Reuse the original shims (keeping L/R as identified) if the total matches. Otherwise select two shims from the table: 5.50-6.50 mm, marks 550-650.",
+      "Install the gear case component and side bearing races in the carrier. Tap the shims in between the carrier and the races with a plastic hammer. Align the bearing cap marks, fit the caps and snug the bolts.",
+      "Ring gear backlash: hold the drive pinion, put the dial gauge square to a ring gear tooth end and measure at 4 locations. Standard is 0.09-0.11 mm, minimum 0.05 mm or more, variance 0.07 mm or less.",
+      "If backlash is out of spec, shift the gear case axially by swapping shims: make one side thicker and the other thinner by the same amount (e.g. right +0.05 mm, left −0.05 mm).",
+      "Bearing caps: align the marks with the arrow facing outward. Torque to 72.6-106.9 N·m.",
+      "Tooth contact: coat both faces of the ring gear teeth with marking compound and rock the ring gear back and forth several times. Check the pattern at 4 locations against Fig. 48. If normal, wipe off the compound.",
+      "If the contact is abnormal, re-adjust pinion height and then backlash. Toe/flank contact: use a thinner pinion spacer (move pinion outward). Heel/face contact: use a thicker spacer (move pinion inward).",
+      "Rear cover: clean off the old sealant, apply new silicone sealant and install the cover within 10 min. Fit the baffle plate, rear cover, breather plug, oil-level plug and drain plug to the Fig. 25 torques. Wait at least 30 min before filling with differential oil."
+     ],
+     "cautions": [
+      "Engine stand self-lock can become inoperative if the differential is left tilted. Do not leave it tilted, and grip the rotation handle firmly when turning it, or it may rotate unexpectedly and cause injury.",
+      "Completely remove old thread-locking compound from the ring gear bolt threads before installation, or the gear case and ring gear can be damaged."
+     ],
+     "notes": "Fig. 25 marks parts with R (replace) and SST. Use new locknut, washer, collapsible spacer, the spacer (21), both oil seals and other R-marked parts. Preload adjustment is done without the companion flange oil seal; the locknut is then retightened to the recorded torque. Keep L/R side bearings, races and shims as identified at disassembly. Lubricate seal lips with differential oil. Adjust in this order: pinion height, then preload, then backlash, then tooth contact. Pinion spacer is installed chamfer toward the gear (toward the SST during the height check)."
+    },
+    "hash": "d00a83d111d38e40"
+   }
+  }
+ }
+]

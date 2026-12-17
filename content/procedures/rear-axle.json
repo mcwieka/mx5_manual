@@ -1,0 +1,1539 @@
+[
+ {
+  "slug": "rear-axle-location-index",
+  "title": "Rear Axle Location Index",
+  "group": "rear-axle",
+  "system": "suspension-steering",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_axle",
+    "sourceYears": "2006-2007",
+    "title": "Rear Axle Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Rear Axle Assembly",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Rear Axle Assembly",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the rear axle components on the MX-5 Miata (NC). It shows an illustration of the rear suspension/axle assembly (Fig. 1) with callout 1 pointing to the wheel hub and rear knuckle. The section contains no procedure steps or torque specifications.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callout 1 = wheel hub, rear knuckle. For service, see the related procedures that follow, such as Wheel Hub Component Inspection."
+    },
+    "hash": "63955f5c3dde2504"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_axle",
+    "sourceYears": "2008-2009",
+    "title": "Rear Axle Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Rear Axle Assembly",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Rear Axle Assembly",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the rear axle components on the MX-5 Miata (NC). It shows an illustration of the rear suspension/axle assembly (Fig. 1) with callout 1 pointing to the wheel hub and rear knuckle. The section contains no procedure steps or torque specifications.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callout 1 = wheel hub, rear knuckle. For service, see the related procedures that follow, such as Wheel Hub Component Inspection."
+    },
+    "hash": "63955f5c3dde2504"
+   }
+  }
+ },
+ {
+  "slug": "wheel-hub-component-inspection",
+  "title": "Wheel Hub Component Inspection",
+  "group": "rear-axle",
+  "system": "suspension-steering",
+  "order": 1,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_axle",
+    "sourceYears": "2006-2007",
+    "title": "Wheel Hub Component Inspection",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "WHEEL BEARING LOOSENESS INSPECTION",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the magnetic vase and dial gauge as shown in Fig. 2 , and inspect the wheel bearing for axial looseness.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the wheel hub component.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Maximum rear wheel bearing play",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "05 mm {0.002 in}",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Installing Magnetic Vase & Dial Gauge & Inspecting Wheel Bearing For Axial Looseness",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Installing Magnetic Vase & Dial Gauge & Inspecting Wheel Bearing For Axial Looseness",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the rear wheel bearing (wheel hub component) for axial play using a magnetic base and dial gauge. Done when a worn rear wheel bearing is suspected; if play exceeds specification, the wheel hub component is replaced.",
+     "removeFirst": [],
+     "specialTools": [
+      "Magnetic base (\"magnetic vase\") with dial gauge"
+     ],
+     "steps": [
+      "Mount the magnetic base and dial gauge as shown in Fig. 2, with the gauge plunger on the hub face.",
+      "Push and pull the hub/disc axially (in and out along the axle line) and read the bearing play on the gauge.",
+      "Maximum rear wheel bearing play: 0.05 mm {0.002 in}. If play exceeds the maximum, replace the wheel hub component (see WHEEL HUB COMPONENT REMOVAL/INSTALLATION)."
+     ],
+     "cautions": [],
+     "notes": "The wheel bearing is not serviced separately. Excess play means replacing the whole wheel hub component. After replacement, inspect rear wheel alignment."
+    },
+    "hash": "17c7c9aa1deda846"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_axle",
+    "sourceYears": "2008-2009",
+    "title": "Wheel Hub Component Inspection",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "WHEEL BEARING LOOSENESS INSPECTION",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the magnetic vase and dial gauge as shown in Fig. 2 , and inspect the wheel bearing for axial looseness.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• If it exceeds the maximum specification, replace the wheel hub component.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Maximum rear wheel bearing play",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "05 mm {0.002 in}",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: View Of Magnetic Vase & Dial Gauge",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "View Of Magnetic Vase & Dial Gauge",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the rear wheel bearing (wheel hub component) for axial play using a magnetic base and dial gauge; replace the wheel hub component if play exceeds the maximum.",
+     "removeFirst": [],
+     "specialTools": [
+      "Magnetic base (\"magnetic vase\") with dial gauge"
+     ],
+     "steps": [
+      "Mount the magnetic base and dial gauge with the plunger against the hub/rotor face (see Fig. 2).",
+      "Push and pull the hub axially and read the wheel bearing axial play.",
+      "Maximum rear wheel bearing play: 0.05 mm {0.002 in}. If it exceeds this, replace the wheel hub component."
+     ],
+     "cautions": [],
+     "notes": "The bearing is not serviced separately: excessive play means replacing the wheel hub component. The procedure is shown with the brake rotor still installed (Fig. 2)."
+    },
+    "hash": "91002873ea0f6d04"
+   }
+  }
+ },
+ {
+  "slug": "wheel-hub-component-removal-installation",
+  "title": "Wheel Hub Component Removal/Installation",
+  "group": "rear-axle",
+  "system": "suspension-steering",
+  "order": 2,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/rear_axle",
+    "sourceYears": "2006-2007",
+    "title": "Wheel Hub Component Removal/Installation",
+    "pageStart": 2,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled by mistake while servicing the vehicle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 3 .",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "After installation, inspect rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Wheel Hub Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lock the disc plate by applying the brakes.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Knock the crimped portion of the locknut outward using a chisel and a hammer.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the locknut.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Knocking Out Crimped Portion Of Locknut Outward Using Chisel & Hammer",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE CALIPER COMPONENT REMOVAL NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Suspend the brake caliper component using a cable or equivalent.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Removing Brake Caliper Components",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DRIVE SHAFT REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Temporarily install a spare nut onto the end of the rear drive shaft.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tap the nut with a copper hammer to loosen the drive shaft from the wheel hub.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Separate the rear drive shaft from the wheel hub.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Separating Rear Drive Shaft From Wheel Hub",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB COMPONENT REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wind the SST and backing plate contact area with packing tape two times.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wheel hub component using the SSTs.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Removing Wheel Hub Component Using SST's",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If the bearing inner race remains on the wheel hub component, use a chisel to secure a sufficient space for installing the SST between wheel hub component and bearing inner race.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Removing Inner Race Remains On Wheel Hub Component",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the bearing inner race using the SST.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After removing the bearing, repair any backing plate deformation.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Removing Bearing Inner Race Using SST",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL BEARING REMOVAL NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wind the SST and backing plate contact area with packing tape two times.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wheel bearing from the rear knuckle using the SSTs.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "After removing the bearing, repair any backing plate deformation.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing Wheel Bearing From Rear Knuckle Using SST's",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "DUST COVER REMOVAL NOTE",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the dust cover only if there is an abnormality.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place an alignment mark on the dust cover and rear knuckle for proper installation.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Placing Alignment Mark On Dust Cover & Rear Knuckle",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the dust cover using a chisel.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Removing Dust Cover Using Chisel",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING REMOVAL NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the bushing from the rear knuckle using the SSTs.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing Bushing From Rear Knuckle Using SST's",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB BOLT REMOVAL NOTE",
+      "page": 13
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the wheel hub bolt only if there is an abnormality.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the wheel hub bolts from the wheel hub using a press.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Removing Wheel Hub Bolts From Wheel Hub Using Press",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB BOLT INSTALLATION NOTE",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press in new wheel hub bolts into the wheel hub using a press.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Pressing In New Wheel Hub Bolts Into Wheel Hub Using Press",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING INSTALLATION NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the new bushing into the rear knuckle using the SSTs.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Pressing In New Bushing Into Rear Knuckle Using SST's",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "DUST COVER INSTALLATION NOTE",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the new and old dust covers and place alignment marks on the new dust cover.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Align the marks on the new dust cover and rear knuckle.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Aligning Marks On New Dust Cover & Rear Knuckle",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Press the new dust cover onto the rear knuckle using the SSTs.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Pressing New Dust Cover Onto Rear Knuckle Using SST's",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL BEARING INSTALLATION NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install a new wheel bearing using the SSTs.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Installing New Wheel Bearing Using SST's",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB COMPONENT INSTALLATION NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the wheel hub component using the SSTs.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Installing Wheel Hub Components Using SST's",
+      "page": 20
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT INSTALLATION NOTE",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten a new locknut.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install a new locknut and indent as shown to crimp the locknut, using a chisel and hammer.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Installing New Locknut",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Wheel Hub Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Knocking Out Crimped Portion Of Locknut Outward Using Chisel & Hammer",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Removing Brake Caliper Components",
+      "page": 5
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Separating Rear Drive Shaft From Wheel Hub",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Removing Wheel Hub Component Using SST's",
+      "page": 7
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Removing Inner Race Remains On Wheel Hub Component",
+      "page": 8
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Removing Bearing Inner Race Using SST",
+      "page": 9
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Removing Wheel Bearing From Rear Knuckle Using SST's",
+      "page": 10
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Placing Alignment Mark On Dust Cover & Rear Knuckle",
+      "page": 11
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Removing Dust Cover Using Chisel",
+      "page": 12
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Removing Bushing From Rear Knuckle Using SST's",
+      "page": 13
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Removing Wheel Hub Bolts From Wheel Hub Using Press",
+      "page": 14
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Pressing In New Wheel Hub Bolts Into Wheel Hub Using Press",
+      "page": 15
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Pressing In New Bushing Into Rear Knuckle Using SST's",
+      "page": 16
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Aligning Marks On New Dust Cover & Rear Knuckle",
+      "page": 17
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Pressing New Dust Cover Onto Rear Knuckle Using SST's",
+      "page": 18
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Installing New Wheel Bearing Using SST's",
+      "page": 19
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Installing Wheel Hub Components Using SST's",
+      "page": 20
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Installing New Locknut",
+      "page": 21
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Locknut (callout 2)",
+      "nm": "235.0–275.0",
+      "kgf": "23.97–28.04 kgf·m",
+      "ftlbf": "173.4–202.8 ft·lbf",
+      "nmMin": 235,
+      "nmMax": 235,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Brake caliper component mounting bolts (two)",
+      "nm": "109.0–135.0",
+      "kgf": "11.12–13.76 kgf·m",
+      "ftlbf": "80.40–99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Shock absorber bolt (lower) (callout 9)",
+      "nm": "88.0–119.0",
+      "kgf": "8.98–12.13 kgf·m",
+      "ftlbf": "65.0–87.76 ft·lbf",
+      "nmMin": 88,
+      "nmMax": 88,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Fastener near callouts 6/12 (upper value, likely rear lateral link (upper) ball joint nut or trailing link (lower) bolt; assignment uncertain)",
+      "nm": "75.5–102.0",
+      "kgf": "7.70–10.40 kgf·m",
+      "ftlbf": "55.69–75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 75.5,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Bolt near callout 12 (lower value, likely rear trailing link (lower) bolt outer side; assignment uncertain)",
+      "nm": "73.5–93.5",
+      "kgf": "7.50–9.53 kgf·m",
+      "ftlbf": "54.3–68.9 ft·lbf",
+      "nmMin": 73.5,
+      "nmMax": 73.5,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Stabilizer control link nut (lower) (callout 7)",
+      "nm": "43.1–60.8",
+      "kgf": "4.40–6.19 kgf·m",
+      "ftlbf": "31.8–44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Fastener at knuckle connection point C (link joint, likely toe control link ball joint)",
+      "nm": "49.0–68.6",
+      "kgf": "5.00–6.99 kgf·m",
+      "ftlbf": "36.2–50.5 ft·lbf",
+      "nmMin": 49,
+      "nmMax": 49,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Nut at knuckle connection point D (lower link ball joint nut)",
+      "nm": "31.3–42.1",
+      "kgf": "3.20–4.29 kgf·m",
+      "ftlbf": "23.1–31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 31.3,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "ABS wheel-speed sensor harness bracket bolt",
+      "nm": "18.6–25.5",
+      "kgf": "1.90–2.60 kgf·m",
+      "ftlbf": "13.8–18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "ABS wheel-speed sensor bolt (callout 1)",
+      "nm": "7.8–10.8",
+      "kgf": "80–110 kgf·cm",
+      "inlbf": "69.1–95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 7.8,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the rear wheel hub, wheel bearing, dust cover, knuckle bushing and wheel hub bolts. The rear knuckle comes off the car and the parts are pressed out and in with SSTs. Use it to replace a rear wheel bearing, hub, knuckle bushing, dust cover or wheel studs. Rear wheel alignment must be inspected afterward.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove it and secure it out of the way before any other work",
+      "Locknut (drive shaft)",
+      "Parking brake cable",
+      "Brake caliper component (suspend it, do not disconnect the hose)",
+      "Disc plate",
+      "Suspension links, shock lower bolt and drive shaft, to free the rear knuckle component (see steps)"
+     ],
+     "specialTools": [
+      "SST 49 G033 102 (hub removal and bushing removal/installation)",
+      "SST 49 G033 105 (wheel hub component removal)",
+      "SST 49 F026 103 (support plates for hub and bearing removal)",
+      "SST 49 H027 002 (bearing inner race puller)",
+      "SST 49 G030 797 (bearing removal, bearing installation and hub installation)",
+      "SST 49 F027 007 (bearing removal and hub installation)",
+      "SST 49 8038 785A (bushing removal/installation)",
+      "SST 49 W010 107A (dust cover installation)",
+      "SST 49 H034 201 (dust cover and bearing installation support)",
+      "SST 49 F027 004 (wheel bearing installer)",
+      "SST 49 F027 009 (support for hub installation)",
+      "Ball joint separator SSTs for the upper lateral link, lower lateral link and upper trailing link ball joints (shown as SST in Fig. 3, part numbers not given)",
+      "Hydraulic press",
+      "Chisel, hammer, copper hammer and a spare nut"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it where the harness cannot be pulled.",
+      "Locknut: apply the brakes to lock the disc plate. Knock the crimped portion of the locknut outward with a chisel and hammer, then remove the locknut.",
+      "Disconnect the parking brake cable.",
+      "Remove the brake caliper component and suspend it with a cable or equivalent.",
+      "Remove the disc plate.",
+      "Separate the rear lateral link (upper) ball joint (SST).",
+      "Remove the stabilizer control link nut (lower).",
+      "Separate the rear lateral link (lower) ball joint (SST).",
+      "Remove the shock absorber bolt (lower).",
+      "Separate the toe control link ball joint.",
+      "Separate the rear trailing link (upper) ball joint (SST).",
+      "Remove the rear trailing link (lower) bolt (outer side).",
+      "Rear drive shaft: temporarily thread a spare nut onto the shaft end and tap it with a copper hammer to break the shaft loose. Separate the drive shaft from the wheel hub.",
+      "Remove the rear knuckle component.",
+      "Wheel hub: wrap the SST/backing plate contact area with packing tape twice. Press the hub out with SSTs 49 G033 102, 49 G033 105 and 49 F026 103.",
+      "If the bearing inner race stays on the hub, open a gap between hub and race with a chisel. Pull the race off with SST 49 H027 002. Repair any backing plate deformation.",
+      "Remove the retaining ring.",
+      "Wheel bearing: wrap the SST/backing plate contact area with packing tape twice. Press the bearing out of the knuckle with SSTs 49 G030 797, 49 F027 007 and 49 F026 103. Repair any backing plate deformation.",
+      "Dust cover (only if abnormal): mark the dust cover and knuckle, then remove the cover with a chisel.",
+      "Bushing: press it out of the knuckle with SSTs 49 G033 102 and 49 8038 785A.",
+      "Wheel hub bolts (only if abnormal): press them out of the hub with a press.",
+      "Install in the reverse order of removal, observing the notes below.",
+      "Hub bolts: press new bolts into the hub.",
+      "Bushing: press a new bushing into the knuckle with SSTs 49 G033 102 and 49 8038 785A.",
+      "Dust cover: lay the new cover against the old one and transfer the alignment mark. Align the mark with the knuckle mark and press the cover on with SSTs 49 W010 107A and 49 H034 201.",
+      "Wheel bearing: press in a new bearing with SSTs 49 G030 797, 49 F027 004 and 49 H034 201. Install a new retaining ring.",
+      "Wheel hub: press the hub in with SSTs 49 G030 797, 49 F027 007 and 49 F027 009.",
+      "Reinstall the knuckle, links, shock bolt, drive shaft, disc plate, caliper, parking brake cable and ABS sensor to the torques listed.",
+      "Locknut: tighten a new locknut to 235.0–275.0 N·m. Crimp it into the shaft groove with a chisel and hammer, to a depth of 0.5 mm {0.02 in} or more.",
+      "After installation, inspect rear wheel alignment."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) first and secure it. A pulled harness can open-circuit the wiring.",
+      "Wrap the SST/backing plate contact area with packing tape twice before pressing. Repair any backing plate deformation after bearing removal.",
+      "Suspend the brake caliper; do not let it hang by the brake hose."
+     ],
+     "notes": "Do not reuse these parts (marked R in Fig. 3): locknut, wheel bearing, retaining ring, dust cover, bushing, wheel hub bolts and parking brake cable clip. Remove the dust cover and wheel hub bolts only if abnormal. Locknut crimp depth must be 0.5 mm {0.02 in} or more. Rear wheel alignment inspection is required after installation. Fig. 3 torque values near callouts 6 and 12 and at points C and D could not be tied to a specific fastener with certainty; verify against the suspension section."
+    },
+    "hash": "7a28882d7bc035b5"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/rear_axle",
+    "sourceYears": "2008-2009",
+    "title": "Wheel Hub Component Removal/Installation",
+    "pageStart": 2,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled by mistake while servicing the vehicle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 3 .",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "After installation, inspect rear wheel alignment. (See REAR WHEEL ALIGNMENT .)",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Wheel Hub Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Lock the disc plate by applying the brakes.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Knock the crimped portion of the locknut outward using a chisel and a hammer.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the locknut.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Knocking Out Crimped Portion Of Locknut Outward Using Chisel & Hammer",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "BRAKE CALIPER COMPONENT REMOVAL NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Suspend the brake caliper component using a cable or equivalent.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: View Of Brake Caliper Components",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "REAR DRIVE SHAFT REMOVAL NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Temporarily install a spare nut onto the end of the rear drive shaft.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tap the nut with a copper hammer to loosen the drive shaft from the wheel hub.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Separate the rear drive shaft from the wheel hub.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Separating Rear Drive Shaft From Wheel Hub",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB COMPONENT REMOVAL NOTE",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wind the SST and backing plate contact area with packing tape two times.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wheel hub component using the SSTs.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Removing Wheel Hub Component Using SST's",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If the bearing inner race remains on the wheel hub component, use a chisel to secure a sufficient space for installing the SST between wheel hub component and bearing inner race.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Removing Inner Race Remains On Wheel Hub Component",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the bearing inner race using the SST.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After removing the bearing, repair any backing plate deformation.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Removing Bearing Inner Race Using SST",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL BEARING REMOVAL NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wind the SST and backing plate contact area with packing tape two times.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wheel bearing from the rear knuckle using the SSTs.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "After removing the bearing, repair any backing plate deformation.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Removing Wheel Bearing From Rear Knuckle Using SST's",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "DUST COVER REMOVAL NOTE",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the dust cover only if there is an abnormality.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place an alignment mark on the dust cover and rear knuckle for proper installation.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Placing Alignment Mark On Dust Cover & Rear Knuckle",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the dust cover using a chisel.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Removing Dust Cover Using Chisel",
+      "page": 12
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING REMOVAL NOTE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the bushing from the rear knuckle using the SSTs.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing Bushing From Rear Knuckle Using SST's",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB BOLT REMOVAL NOTE",
+      "page": 13
+     },
+     {
+      "kind": "note",
+      "text": "• Remove the wheel hub bolt only if there is an abnormality.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the wheel hub bolts from the wheel hub using a press.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Removing Wheel Hub Bolts From Wheel Hub Using Press",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB BOLT INSTALLATION NOTE",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press in new wheel hub bolts into the wheel hub using a press.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Pressing New Wheel Hub Bolts Into Wheel Hub Using Press",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING INSTALLATION NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the new bushing into the rear knuckle using the SSTs.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Pressing New Bushing Into Rear Knuckle Using SST's",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "DUST COVER INSTALLATION NOTE",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the new and old dust covers and place alignment marks on the new dust cover.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Align the marks on the new dust cover and rear knuckle.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Aligning Marks On New Dust Cover & Rear Knuckle",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Press the new dust cover onto the rear knuckle using the SSTs.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Pressing New Dust Cover Onto Rear Knuckle Using SST's",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL BEARING INSTALLATION NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install a new wheel bearing using the SSTs.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Installing New Wheel Bearing Using SST's",
+      "page": 19
+     },
+     {
+      "kind": "heading",
+      "text": "WHEEL HUB COMPONENT INSTALLATION NOTE",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the wheel hub component using the SSTs.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Installing Wheel Hub Components Using SST's",
+      "page": 20
+     },
+     {
+      "kind": "heading",
+      "text": "LOCKNUT INSTALLATION NOTE",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Tighten a new locknut.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install a new locknut and indent as shown to crimp the locknut, using a chisel and hammer.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Installing New Locknut",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Wheel Hub Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Knocking Out Crimped Portion Of Locknut Outward Using Chisel & Hammer",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "View Of Brake Caliper Components",
+      "page": 5
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Separating Rear Drive Shaft From Wheel Hub",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Removing Wheel Hub Component Using SST's",
+      "page": 7
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Removing Inner Race Remains On Wheel Hub Component",
+      "page": 8
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Removing Bearing Inner Race Using SST",
+      "page": 9
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Removing Wheel Bearing From Rear Knuckle Using SST's",
+      "page": 10
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Placing Alignment Mark On Dust Cover & Rear Knuckle",
+      "page": 11
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Removing Dust Cover Using Chisel",
+      "page": 12
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Removing Bushing From Rear Knuckle Using SST's",
+      "page": 13
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Removing Wheel Hub Bolts From Wheel Hub Using Press",
+      "page": 14
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Pressing New Wheel Hub Bolts Into Wheel Hub Using Press",
+      "page": 15
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Pressing New Bushing Into Rear Knuckle Using SST's",
+      "page": 16
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Aligning Marks On New Dust Cover & Rear Knuckle",
+      "page": 17
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Pressing New Dust Cover Onto Rear Knuckle Using SST's",
+      "page": 18
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Installing New Wheel Bearing Using SST's",
+      "page": 19
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Installing Wheel Hub Components Using SST's",
+      "page": 20
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Installing New Locknut",
+      "page": 21
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Rear Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Locknut (2)",
+      "nm": "235.0—275.0",
+      "kgf": "23.97—28.04 kgf·m",
+      "ftlbf": "173.4—202.8 ft·lbf",
+      "nmMin": 235,
+      "nmMax": 235,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Brake caliper component mounting bolt (4), first of two",
+      "nm": "109.0—135.0",
+      "kgf": "11.12—13.76 kgf·m",
+      "ftlbf": "80.40—99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Brake caliper component mounting bolt (4), second of two",
+      "nm": "109.0—135.0",
+      "kgf": "11.12—13.76 kgf·m",
+      "ftlbf": "80.40—99.57 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Shock absorber bolt (lower) (9)",
+      "nm": "88.0—119.0",
+      "kgf": "8.98—12.13 kgf·m",
+      "ftlbf": "65.0—87.76 ft·lbf",
+      "nmMin": 88,
+      "nmMax": 88,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Rear trailing link (lower) bolt (outer side) (12)",
+      "nm": "75.5—102.0",
+      "kgf": "7.70—10.40 kgf·m",
+      "ftlbf": "55.69—75.23 ft·lbf",
+      "nmMin": 75.5,
+      "nmMax": 75.5,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Upper knuckle ball joint nut at point F (likely rear lateral link (upper) ball joint (6) or rear trailing link (upper) ball joint (11); exact callout unclear)",
+      "nm": "73.5—93.5",
+      "kgf": "7.50—9.53 kgf·m",
+      "ftlbf": "54.3—68.9 ft·lbf",
+      "nmMin": 73.5,
+      "nmMax": 73.5,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Stabilizer control link nut (lower) (7)",
+      "nm": "43.1—60.8",
+      "kgf": "4.40—6.19 kgf·m",
+      "ftlbf": "31.8—44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Toe control link ball joint nut (10, point C)",
+      "nm": "49.0—68.6",
+      "kgf": "5.00—6.99 kgf·m",
+      "ftlbf": "36.2—50.5 ft·lbf",
+      "nmMin": 49,
+      "nmMax": 49,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Lower knuckle ball joint nut at point D (likely rear lateral link (lower) ball joint (8))",
+      "nm": "31.3—42.1",
+      "kgf": "3.20—4.29 kgf·m",
+      "ftlbf": "23.1—31.0 ft·lbf",
+      "nmMin": 31.3,
+      "nmMax": 31.3,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Bolt near ABS wheel-speed sensor on knuckle (upper bolt near callout 1; likely harness/hose bracket bolt)",
+      "nm": "18.6—25.5",
+      "kgf": "1.90—2.60 kgf·m",
+      "ftlbf": "13.8—18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "ABS wheel-speed sensor mounting bolt (1)",
+      "nm": "7.8—10.8",
+      "kgf": "80—110 kgf·cm",
+      "inlbf": "69.1—95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 7.8,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear wheel hub, wheel bearing, dust cover, knuckle bushing and wheel hub bolts by taking the rear knuckle off the car and servicing it in a press with SSTs. Use it when replacing a rear wheel bearing, hub, hub bolts, knuckle bushing or knuckle.",
+     "removeFirst": [
+      "Rear wheel",
+      "ABS wheel-speed sensor (axle side), secured out of the way so the harness cannot be pulled"
+     ],
+     "specialTools": [
+      "SST 49 G033 102 (hub removal and bushing removal/installation)",
+      "SST 49 G033 105 (hub removal)",
+      "SST 49 F026 103 (support plates, hub and bearing removal)",
+      "SST 49 H027 002 (bearing inner race removal from hub)",
+      "SST 49 G030 797 (bearing removal, bearing installation, hub installation)",
+      "SST 49 F027 007 (bearing removal, hub installation)",
+      "SST 49 8038 785A (bushing removal/installation)",
+      "SST 49 W010 107A (dust cover installation)",
+      "SST 49 H034 201 (dust cover and bearing installation)",
+      "SST 49 F027 004 (bearing installation)",
+      "SST 49 F027 009 (hub installation)",
+      "Ball joint separator SSTs marked 'SST' in Fig. 3 at items 6, 8 and 11 (part numbers not given in the excerpt)",
+      "Hydraulic press, chisel, copper hammer, packing tape, spare drive-shaft nut"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (1) and secure it away from the work area.",
+      "Locknut (2): apply the brakes to lock the disc plate. Knock the crimped part of the locknut outward with a chisel and hammer, then remove the nut.",
+      "Remove the parking brake cable (3).",
+      "Remove the brake caliper component (4) and hang it with wire. Do not let it hang on the brake hose.",
+      "Remove the disc plate (5).",
+      "Separate the following, in order: rear lateral link (upper) ball joint (6, SST), stabilizer control link nut (lower) (7), rear lateral link (lower) ball joint (8, SST), shock absorber bolt (lower) (9), toe control link ball joint (10) and rear trailing link (upper) ball joint (11, SST).",
+      "Remove the rear trailing link (lower) bolt (outer side) (12).",
+      "Rear drive shaft (13): thread a spare nut onto the shaft end and tap it with a copper hammer to free the shaft from the hub, then separate the shaft from the hub.",
+      "Remove the rear knuckle component (14).",
+      "Wheel hub (15): wrap the SST and backing plate contact area with packing tape twice. Press the hub out using SSTs 49 G033 102, 49 G033 105 and 49 F026 103.",
+      "If the bearing inner race stays on the hub, chisel a gap between the hub and the race. Pull the race off with SST 49 H027 002, then repair any backing plate deformation.",
+      "Remove the retaining ring (16).",
+      "Wheel bearing (17): tape the SST and backing plate contact area twice. Press the bearing out of the knuckle using SSTs 49 G030 797, 49 F027 007 and 49 F026 103, then repair any backing plate deformation.",
+      "Dust cover (18), only if abnormal: mark the cover and knuckle for alignment, then remove the cover with a chisel.",
+      "Press the bushing (19) out of the rear knuckle (20) using SSTs 49 G033 102 and 49 8038 785A.",
+      "Wheel hub bolts (21), only if abnormal: press the old bolts out of the hub.",
+      "Install in the reverse order of removal, using the installation notes below.",
+      "Hub bolts: press new wheel hub bolts into the hub.",
+      "Bushing: press a new bushing into the knuckle using SSTs 49 G033 102 and 49 8038 785A.",
+      "Dust cover: lay the new cover over the old one and transfer the alignment marks. Align the new cover with the knuckle mark and press it on using SSTs 49 W010 107A and 49 H034 201.",
+      "Wheel bearing: press in a new bearing using SSTs 49 G030 797, 49 F027 004 and 49 H034 201, then install a new retaining ring.",
+      "Wheel hub: press the hub in using SSTs 49 G030 797, 49 F027 007 and 49 F027 009.",
+      "Reinstall the knuckle, links, shock bolt, drive shaft, disc, caliper, parking brake cable and ABS sensor, tightening to the Fig. 3 torques.",
+      "Locknut: tighten a new locknut to 235.0–275.0 N·m. Crimp it into the shaft groove with a chisel and hammer to a depth of 0.5 mm {0.02 in} or more.",
+      "Inspect the rear wheel alignment."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it before starting. Pulling on the harness by mistake can cause an open circuit.",
+      "Suspend the brake caliper with wire or equivalent. Do not let it hang on the brake hose.",
+      "Wrap the SST and backing plate contact area with packing tape when pressing out the hub or bearing, and repair any backing plate deformation afterward."
+     ],
+     "notes": "Parts marked 'R' (replace) in Fig. 3: locknut, parking brake cable clip, retaining ring, wheel bearing, dust cover, bushing and wheel hub bolts. Use new parts for all of these. Remove the dust cover and hub bolts only if they are abnormal. Locknut crimp depth must be 0.5 mm {0.02 in} or more. Rear wheel alignment must be inspected after installation."
+    },
+    "hash": "9da7db40d55a00fd"
+   }
+  }
+ }
+]

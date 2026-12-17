@@ -1,0 +1,1859 @@
+[
+ {
+  "slug": "cooling-system-location-index",
+  "title": "Cooling System Location Index [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Cooling System Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Cooling System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Cooling System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only: Fig. 1 identifies where the LF engine cooling system components sit in the engine bay. It covers the cooling system cap (1), coolant reserve tank (2), radiator (3), thermostat (4), water pump (5) and cooling fan motor (6). There are no procedure steps or torque values in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Use this index to find the components, then go to each component's own removal/installation procedure."
+    },
+    "hash": "31048ba61a017f42"
+   }
+  }
+ },
+ {
+  "slug": "cooling-system-service-warnings",
+  "title": "Cooling System Service Warnings [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Cooling System Service Warnings [LF]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Never remove the cooling system cap or loosen the radiator drain plug while the engine is running, or when the engine and radiator are hot. Scalding engine coolant and steam may shoot out and cause serious injury. It may also damage the engine and cooling system.\n• Turn off the engine and wait until it is cool. Even then, be very careful when removing the cap. Wrap a thick cloth around it and slowly turn it counterclockwise to the first stop. Step back while the pressure escapes.\n• When you are sure all the pressure is gone, press down on the cap using the cloth, turn it, and remove it.",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "General safety warnings that apply to any cooling system service on the LF engine: how to safely open the cooling system cap or radiator drain plug without being scalded by hot pressurized coolant and steam. This section has no work steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [
+      "Never remove the cooling system cap or loosen the radiator drain plug while the engine is running or while the engine and radiator are hot. Scalding coolant and steam may shoot out and cause serious injury, and engine/cooling system damage is possible.",
+      "Turn off the engine and let it cool. Wrap a thick cloth around the cap and slowly turn it counterclockwise to the first stop, then step back while the pressure escapes.",
+      "Once all the pressure is gone, press down on the cap through the cloth, turn it, and remove it."
+     ]
+    },
+    "hash": "cd9bfdb6872ac601"
+   }
+  }
+ },
+ {
+  "slug": "engine-coolant-level-inspection",
+  "title": "Engine Coolant Level Inspection [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Engine Coolant Level Inspection [LF]",
+    "pageStart": 2,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Never remove the cooling system cap or loosen the radiator drain plug while the engine is running, or when the engine and radiator are hot. Scalding engine coolant and steam may shoot out and cause serious injury. It may also damage the engine and cooling system.\n• Turn off the engine and wait until it is cool. Even then, be very careful when removing the cap. Wrap a thick cloth around it and slowly turn it counterclockwise to the first stop. Step back while the pressure escapes.\n• When you are sure all the pressure is gone, press down on the cap using the cloth, turn it, and remove it.",
+      "page": 2
+     },
+     {
+      "kind": "note",
+      "text": "• If the \"FL22\" mark is shown on or near the cooling system cap, use FL22 type engine coolant.\n• FL22 type engine coolant is shipped as a diluted solution (55% coolant, 45% water). Use the solution as is when replacing coolant.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the engine coolant level in the coolant reserve tank is between the L and F marks.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "If the engine coolant level is below L mark, add engine coolant.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Proper Cooling System Cap",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Proper Cooling System Cap",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the engine coolant level in the coolant reserve tank on the LF (2.0L) engine and tops it up if it is low.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "With the engine off and cool, verify that the coolant level in the coolant reserve tank is between the L and F marks.",
+      "If the level is below the L mark, add engine coolant. Use FL22 type coolant if the FL22 mark is on or near the cooling system cap (see Fig. 2)."
+     ],
+     "cautions": [
+      "Never remove the cooling system cap or loosen the radiator drain plug while the engine is running or while the engine and radiator are hot. Scalding coolant and steam can cause serious injury and can damage the engine and cooling system.",
+      "Turn the engine off and let it cool. Wrap a thick cloth around the cap and turn it slowly counterclockwise to the first stop, then step back while the pressure escapes. When all the pressure is gone, press down on the cap through the cloth, turn it, and remove it."
+     ],
+     "notes": "FL22 coolant comes premixed (55% coolant, 45% water). Use it as supplied and do not dilute it further. Fig. 2 shows the FL22 mark on the cap."
+    },
+    "hash": "431bebc3625bd660"
+   }
+  }
+ },
+ {
+  "slug": "engine-coolant-protection-inspection",
+  "title": "Engine Coolant Protection Inspection [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Engine Coolant Protection Inspection [LF]",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the coolant temperature and specific gravity using a thermometer and a hydrometer.",
+      "page": 3
+     },
+     {
+      "kind": "caution",
+      "text": "• Use engine coolant at a concentration that meets the environmental conditions in which the vehicle is driven, otherwise engine damage could occur.\n• The engine has aluminum parts and must be protected by an ethylene-glycol-based coolant to prevent corrosion and freezing.\n• Do not use coolants containing Alcohol, Methanol, Borate or Silicate. These coolants could damage the cooling system.\n• Use only soft (demineralized) water in the coolant mixture. Water that contains minerals will cut down on the coolant's effectiveness.\n• Engine coolant damages paint. If engine coolant does get on a painted surface, rinse it off quickly.",
+      "page": 3
+     },
+     {
+      "kind": "note",
+      "text": "• If the \"FL22\" mark is shown on or near the cooling system cap, use FL22 type engine coolant.\n• FL22 type engine coolant is shipped as a diluted solution (55% coolant, 45% water). Use the solution as is when replacing coolant.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Proper Cooling System Cap",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Determine the coolant protection level by referring to the graph shown in Fig. 4.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• If the coolant protection level is not correct, add water or coolant.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Coolant Protection Level Graph",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Proper Cooling System Cap",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Coolant Protection Level Graph",
+      "page": 5
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the freeze/corrosion protection level of the LF engine's coolant by measuring coolant temperature and specific gravity, then reading the concentration off the coolant protection graph (Fig. 4). Use it when checking coolant condition or after topping up/mixing coolant.",
+     "removeFirst": [],
+     "specialTools": [
+      "Thermometer",
+      "Hydrometer"
+     ],
+     "steps": [
+      "Measure coolant temperature with a thermometer and specific gravity with a hydrometer.",
+      "Read the protection level (concentration) from the Fig. 4 graph of specific gravity vs. coolant temperature. Lines are given for 35%, 45% and 55%; the graph does not apply to FL22 type coolant. Example: at 20 °C {68 °F}, 55% ≈ 1.086, 45% ≈ 1.072, 35% ≈ 1.056.",
+      "If the protection level is not correct, add water or coolant to bring it into range."
+     ],
+     "cautions": [
+      "Use a coolant concentration suited to the conditions the vehicle is driven in, or engine damage can occur.",
+      "The engine has aluminum parts. Use only ethylene-glycol-based coolant to prevent corrosion and freezing.",
+      "Never use coolants containing alcohol, methanol, borate or silicate; they can damage the cooling system.",
+      "Mix only with soft (demineralized) water. Mineral water reduces coolant effectiveness.",
+      "Coolant damages paint. Rinse spills off painted surfaces quickly."
+     ],
+     "notes": "If the cooling system cap (or the area near it) carries the \"FL22\" mark, use FL22 type coolant. FL22 is supplied pre-diluted (55% coolant / 45% water) and is used as-is when replacing coolant. The Fig. 4 graph covers coolant other than FL22 type."
+    },
+    "hash": "7cffb229b0ee1519"
+   }
+  }
+ },
+ {
+  "slug": "engine-coolant-replacement",
+  "title": "Engine Coolant Replacement [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Engine Coolant Replacement [LF]",
+    "pageStart": 5,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Never remove the cooling system cap or loosen the radiator drain plug while the engine is running, or when the engine and radiator are hot. Scalding engine coolant and steam may shoot out and cause serious injury. It may also damage the engine and cooling system.\n• Turn off the engine and wait until it is cool. Even then, be very careful when removing the cap. Wrap a thick cloth around it and slowly turn it counterclockwise to the first stop. Step back while the pressure escapes.\n• When you are sure all the pressure is gone, press down on the cap using the cloth, turn it, and remove it.",
+      "page": 5
+     },
+     {
+      "kind": "caution",
+      "text": "• Use engine coolant at a concentration that meets the environmental conditions in which the vehicle is driven, otherwise engine damage could occur.\n• The engine has aluminum parts and must be protected by an ethylene-glycol-based coolant to prevent corrosion and freezing.\n• Do not use coolants containing Alcohol, Methanol, Borate or Silicate. These coolants could damage the cooling system.\n• Use only soft (demineralized) water in the coolant mixture. Water that contains minerals will cut down on the coolant's effectiveness.\n• Engine coolant damages paint. If engine coolant does get on a painted surface, rinse it off quickly.",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "• If the \"FL22\" mark is shown on or near the cooling system cap, use FL22 type engine coolant.\n• FL22 type engine coolant is shipped as a diluted solution (55% coolant, 45% water). Use the solution as is when replacing coolant.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Proper Cooling System Cap",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Engine coolant capacity (approx. quantity)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "5 L {7.9 US qt, 6.6 Imp qt}",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the cooling system cap.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Cooling System Cap & Reserve Tank",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the radiator drain plug and drain the engine coolant into a container.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Flush the cooling system with water until all traces of color are gone.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Let the system drain completely.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Tighten the radiator drain plug.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Tightening torque",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "8-1.5 N.m {8-15 kgf.cm, 7-13 in.lbf}",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Referring to ANTIFREEZE SOLUTION MIXTURE PERCENTAGE TABLE , select the correct volume percentage of the water and coolant.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Radiator Drain Plug",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ANTIFREEZE SOLUTION MIXTURE PERCENTAGE (EXCEPT FL22 TYPE ENGINE COOLANT)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Volume percentage (%) Engine coolant protection Gravity at 20°C {68°F} Water Coolant",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Above -16°C {3°F} 65 35 1.057",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Above -26°C {-15°F} 55 45 1.072",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Above -40°C {-40°F} 45 55 1.086",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Refill the coolant into the coolant reserve tank up to the F mark on the tank.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install the cooling system cap.",
+      "page": 9
+     },
+     {
+      "kind": "caution",
+      "text": "• If the water temperature gauge rises too high, stop the engine and decrease the water temperature to prevent overheating. Then, verify the malfunctioning part and repair or replace it.\n• If the engine coolant level in the coolant reserve tank is below the L mark during engine coolant air bleeding operation, stop the engine, and after the engine coolant temperature decreases, add engine coolant. Then, resume the engine coolant air bleeding operation.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Start the engine and warm up the engine by idling.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "After the engine warms up, perform the following steps. At this time, be careful of the coolant temperature to prevent overheating.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Run the engine at approx. 2,500 rpm for 5 min .",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Run the engine at approx. 3,000 rpm for 5s , then idle.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Repeat step 2 4-5 times.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Stop the engine, and inspect the coolant level after the coolant temperature decreases. If it is low, repeat steps 7 thru 10.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Inspect for engine coolant leakage. (See ENGINE COOLANT LEAKAGE INSPECTION [LF] .)",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Proper Cooling System Cap",
+      "page": 7
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Cooling System Cap & Reserve Tank",
+      "page": 8
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Radiator Drain Plug",
+      "page": 9
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Engine Coolant Leakage Inspection [LF]",
+      "slug": "engine-coolant-leakage-inspection"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "ENGINE COOLANT REPLACEMENT [LF]",
+      "nm": "8-1.5",
+      "kgf": "8-15 kgf.cm",
+      "inlbf": "7-13 in.lbf",
+      "nmMin": 1.5,
+      "nmMax": 8,
+      "source": "text",
+      "page": 8
+     },
+     {
+      "fastener": "Radiator drain plug",
+      "nm": "0.8-1.5",
+      "kgf": "8-15 kgf·cm",
+      "inlbf": "7-13 in·lbf",
+      "nmMin": 0.8,
+      "nmMax": 1.5,
+      "source": "text",
+      "page": 8
+     }
+    ],
+    "summary": {
+     "overview": "Drains, flushes and refills the LF engine cooling system with the correct coolant mixture, then bleeds air by running the engine and rechecks level and leaks. Done at scheduled coolant change or whenever the coolant is contaminated or the system has been opened.",
+     "removeFirst": [],
+     "specialTools": [
+      "Container for drained coolant",
+      "Hydrometer (to verify specific gravity, non-FL22 coolant)"
+     ],
+     "steps": [
+      "With the engine cold, remove the cooling system cap (on the coolant reserve tank) slowly, using a thick cloth.",
+      "Remove the radiator drain plug (lower corner of radiator) and drain the coolant into a container.",
+      "Flush the cooling system with water until all traces of color are gone, then let the system drain completely.",
+      "Tighten the radiator drain plug to 0.8-1.5 N·m {8-15 kgf·cm, 7-13 in·lbf}.",
+      "Choose the coolant mix. If the cap or nearby area has the FL22 mark, use FL22 premix (55% coolant / 45% water) as is. Otherwise use ethylene-glycol coolant with soft water: 35% coolant/65% water protects above -16°C {3°F} (SG 1.057 @20°C); 45/55 protects above -26°C {-15°F} (SG 1.072); 55/45 protects above -40°C {-40°F} (SG 1.086). Capacity is approx. 7.5 L {7.9 US qt, 6.6 Imp qt}.",
+      "Fill the coolant reserve tank up to the F mark and install the cooling system cap.",
+      "Start the engine and warm it up at idle.",
+      "Once warm, run at approx. 2,500 rpm for 5 min. Then run at approx. 3,000 rpm for 5 s and return to idle; repeat the 3,000 rpm burst 4-5 times. Watch coolant temperature throughout to avoid overheating.",
+      "Stop the engine and let the coolant cool. Check the level and, if low, repeat the fill and run cycle.",
+      "Perform ENGINE COOLANT LEAKAGE INSPECTION [LF]."
+     ],
+     "cautions": [
+      "Never remove the cooling system cap or loosen the radiator drain plug while the engine is running or hot; scalding coolant and steam can cause serious injury. With the engine cool, wrap the cap in a thick cloth and turn it counterclockwise to the first stop. Step back until pressure is released, then press down, turn and remove.",
+      "Use a coolant concentration suited to the climate, or engine damage can occur. Use only ethylene-glycol-based coolant, because the engine has aluminum parts.",
+      "Never use coolants containing alcohol, methanol, borate or silicate.",
+      "Use only soft (demineralized) water in the mix.",
+      "Coolant damages paint; rinse spills off immediately.",
+      "If the temperature gauge rises too high during air bleeding, stop the engine, let it cool, and find and repair the fault.",
+      "If the reserve tank level drops below the L mark during bleeding, stop the engine, let the coolant cool, top up, then resume bleeding."
+     ],
+     "notes": "Do not dilute FL22 coolant; it comes premixed 55% coolant / 45% water. Fig. 4 graph gives specific gravity against coolant temperature for 35/45/55% mixes of non-FL22 coolant, for checking concentration with a hydrometer."
+    },
+    "hash": "bf5efe130e81bcb7"
+   }
+  }
+ },
+ {
+  "slug": "engine-coolant-leakage-inspection",
+  "title": "Engine Coolant Leakage Inspection [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Engine Coolant Leakage Inspection [LF]",
+    "pageStart": 10,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Never remove the cooling system cap or loosen the radiator drain plug while the engine is running, or when the engine and radiator are hot. Scalding engine coolant and steam may shoot out and cause serious injury. It may also damage the engine and cooling system.\n• Turn off the engine and wait until it is cool. Even then, be very careful when removing the cap. Wrap a thick cloth around it and slowly turn it counterclockwise to the first stop. Step back while the pressure escapes.\n• When you are sure all the pressure is gone, press down on the cap using the cloth, turn it, and remove it.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the engine coolant level. (See ENGINE COOLANT LEVEL INSPECTION [LF] .)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the cooling system cap.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Clean the installation parts of the cooling system cap.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the SST and a radiator cap tester to the coolant reserve tank filler port.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Apply pressure using the radiator cap tester.",
+      "page": 10
+     },
+     {
+      "kind": "caution",
+      "text": "2\n• Applying more than 122.6 kPa {1.25 kgf/cm, 17.8 psi} can damage the hoses, fittings, and other components, and cause leakage.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Pressure",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "2 122.6 kPa {1.25 kgf/cm, 17.8 psi} [1 min]",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Applying Pressure Using Radiator Cap Tester",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "When pressurizing the cooling system, verify that the pressure is maintained.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• If the gauge needle drops, it may indicate water leakage. Repair or replace the applicable part.",
+      "page": 11
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Applying Pressure Using Radiator Cap Tester",
+      "page": 11
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Engine Coolant Level Inspection [LF]",
+      "slug": "engine-coolant-level-inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Pressure-tests the LF engine cooling system for leaks by pressurizing it through the coolant reserve tank filler port with a radiator cap tester and SST, and checking that the pressure holds.",
+     "removeFirst": [
+      "Engine coolant level inspection (ENGINE COOLANT LEVEL INSPECTION [LF])",
+      "Cooling system cap (engine cold)"
+     ],
+     "specialTools": [
+      "SST 49 9200 145 (cap tester adapter)",
+      "Radiator cap tester"
+     ],
+     "steps": [
+      "Inspect the engine coolant level (see ENGINE COOLANT LEVEL INSPECTION [LF]).",
+      "With the engine off and cool, remove the cooling system cap.",
+      "Clean the cap installation area (filler port sealing surfaces).",
+      "Install SST 49 9200 145 and the radiator cap tester on the coolant reserve tank filler port.",
+      "Pump the tester to 122.6 kPa {1.25 kgf/cm2, 17.8 psi} and hold for 1 min. Do not exceed this pressure.",
+      "Verify the pressure is maintained. If the gauge needle drops, there is a coolant leak; find it, then repair or replace the leaking part."
+     ],
+     "cautions": [
+      "Never remove the cooling system cap or loosen the radiator drain plug while the engine is running or while the engine and radiator are hot. Scalding coolant and steam can cause serious injury and can damage the engine.",
+      "After the engine has cooled, wrap the cap in a thick cloth and turn it slowly counterclockwise to the first stop. Step back while the pressure escapes. Once all pressure is gone, press down, turn and remove the cap.",
+      "Applying more than 122.6 kPa {1.25 kgf/cm2, 17.8 psi} can damage hoses, fittings and other components and cause leakage."
+     ],
+     "notes": "Test pressure is 122.6 kPa {1.25 kgf/cm2, 17.8 psi} held for 1 min. The tester connects at the coolant reserve tank filler port, not at the radiator."
+    },
+    "hash": "05dd287fdca3d986"
+   }
+  }
+ },
+ {
+  "slug": "cooling-system-cap-inspection",
+  "title": "Cooling System Cap Inspection [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Cooling System Cap Inspection [LF]",
+    "pageStart": 11,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Never remove the cooling system cap or loosen the radiator drain plug while the engine is running, or when the engine and radiator are hot. Scalding engine coolant and steam may shoot out and cause serious injury. It may also damage the engine and cooling system.\n• Turn off the engine and wait until it is cool. Even then, be very careful when removing the cap. Wrap a thick cloth around it and slowly turn it counterclockwise to the first stop. Step back while the pressure escapes.\n• When you're sure all the pressure is gone, press down on the cap using the cloth, turn it, and remove it.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Clean the cooling system cap and the sealed part.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect for cracks or roll up on the sealed part of the cooling system cap.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the cooling system cap.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Attach the cooling system cap to the SST and a radiator cap tester.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Hold the cooling system cap downward and apply pressure gradually. Verify that the pressure is held stable for 10s .",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• If the pressure is not held stable, replace the cooling system cap.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Cooling system cap valve opening pressure",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "2",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 93,
+      "text": "2-122.6 kPa {0.95-1.25 kgf/cm, 13.5-17.8 psi}",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Attaching Cooling System Cap To SST & Radiator Cap Tester",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Attaching Cooling System Cap To SST & Radiator Cap Tester",
+      "page": 12
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench test of the LF engine cooling system (pressure) cap: visual check of the seal and a pressure test with an SST adapter and radiator cap tester to confirm the cap holds pressure and opens within spec. Do it when diagnosing coolant loss, overheating or a suspect cap.",
+     "removeFirst": [
+      "Cooling system cap (remove only with engine off and cool)"
+     ],
+     "specialTools": [
+      "SST 49 9200 145 (radiator cap tester adapter)",
+      "Radiator cap tester"
+     ],
+     "steps": [
+      "With the engine cold, remove the cooling system cap and clean the cap and its sealing part.",
+      "Inspect the cap's sealing part for cracks or rolled-up rubber. Replace the cap if either is found.",
+      "Attach the cap to SST 49 9200 145 and fit the adapter to the radiator cap tester.",
+      "Hold the cap facing downward and pump pressure up gradually. Confirm the pressure holds steady for 10 s. Replace the cap if it does not hold.",
+      "Check the valve opening pressure: spec is 93.2-122.6 kPa {0.95-1.25 kgf/cm2, 13.5-17.8 psi}. Replace the cap if it is out of spec."
+     ],
+     "cautions": [
+      "Never remove the cooling system cap or loosen the radiator drain plug while the engine is running or while the engine and radiator are hot. Scalding coolant and steam can spray out and cause serious injury, and can also damage the engine and cooling system.",
+      "Shut the engine off and let it cool before opening. Wrap a thick cloth around the cap and turn it slowly counterclockwise to the first stop. Step back while the pressure escapes.",
+      "Once all pressure is gone, press down on the cap through the cloth, turn it and remove it."
+     ],
+     "notes": "Cooling system cap valve opening pressure: 93.2-122.6 kPa {0.95-1.25 kgf/cm2, 13.5-17.8 psi}. Pressure hold time: 10 s."
+    },
+    "hash": "6d96af6ba6025777"
+   }
+  }
+ },
+ {
+  "slug": "coolant-reserve-tank-removal-installation",
+  "title": "Coolant Reserve Tank Removal/Installation [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Coolant Reserve Tank Removal/Installation [LF]",
+    "pageStart": 12,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Never remove the cooling system cap or loosen the radiator drain plug while the engine is running, or when the engine and radiator are hot. Scalding engine coolant and steam may shoot out and cause serious injury. It may also damage the engine and cooling system.\n• Turn off the engine and wait until it is cool. Even then, be very careful when removing the cap. Wrap a thick cloth around it and slowly turn it counterclockwise to the first stop. Step back while the pressure escapes.\n• When you are sure all the pressure is gone, press down on the cap using the cloth, turn it, and remove it.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Drain the engine coolant until the coolant reserve tank becomes empty. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 10 .",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Add engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Inspect for engine coolant leakage. (See ENGINE COOLANT LEAKAGE INSPECTION [LF] .)",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Identifying Removal Order Of Coolant Reserve Tank (With Torque Specifications)",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "Identifying Removal Order Of Coolant Reserve Tank (With Torque Specifications)",
+      "page": 14
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Engine Coolant Leakage Inspection [LF]",
+      "slug": "engine-coolant-leakage-inspection"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Coolant reserve tank mounting nut (left/rear, near hoses A and B)",
+      "nm": "7.8-10.8",
+      "kgf": "79.6-110.1 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 13,
+      "figure": "Fig. 10"
+     },
+     {
+      "fastener": "Coolant reserve tank mounting nut (right/front side of tank)",
+      "nm": "7.8-10.8",
+      "kgf": "79.6-110.1 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 13,
+      "figure": "Fig. 10"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the coolant reserve tank on the LF engine, e.g. for tank replacement or for access when removing the radiator. The coolant is drained down until the tank is empty first, then refilled and leak-checked afterward.",
+     "removeFirst": [
+      "Drain the engine coolant until the coolant reserve tank is empty (see ENGINE COOLANT REPLACEMENT [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "With the engine cold, drain the engine coolant until the coolant reserve tank is empty (see ENGINE COOLANT REPLACEMENT [LF]).",
+      "Remove in the order shown in Fig. 10. First disconnect the hoses (callout 1), marked A and B, from the upper fittings of the tank.",
+      "Remove the tank mounting nuts and lift out the coolant reserve tank (callout 2).",
+      "Disconnect the lower hose (callout 3) from the bottom of the tank.",
+      "Install in the reverse order of removal. Match hoses A and B to their correct fittings. Tighten the tank mounting nuts to 7.8-10.8 N·m {79.6-110.1 kgf·cm, 69.1-95.5 in·lbf}.",
+      "Add engine coolant (see ENGINE COOLANT REPLACEMENT [LF]).",
+      "Inspect for engine coolant leakage (see ENGINE COOLANT LEAKAGE INSPECTION [LF])."
+     ],
+     "cautions": [
+      "Never remove the cooling system cap or loosen the radiator drain plug while the engine is running or while the engine and radiator are hot. Scalding coolant and steam can spray out, causing serious injury and possible engine or cooling system damage.",
+      "Turn off the engine and let it cool before opening the cap. Wrap the cap in a thick cloth and turn it slowly counterclockwise to the first stop. Step back while the pressure escapes.",
+      "Only when all pressure is gone, press down on the cap through the cloth, turn it, and remove it."
+     ],
+     "notes": "Hoses A and B at the top of the tank are matched to specific lines in Fig. 10; mark them before disconnecting so they are not swapped on reassembly. The torque in Fig. 10 is printed in N·m {kgf·cm, in·lbf}."
+    },
+    "hash": "952e393fbb11b777"
+   }
+  }
+ },
+ {
+  "slug": "radiator-removal-installation",
+  "title": "Radiator Removal/Installation [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Radiator Removal/Installation [LF]",
+    "pageStart": 14,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Never remove the cooling system cap or loosen the radiator drain plug while the engine is running, or when the engine and radiator are hot. Scalding engine coolant and steam may shoot out and cause serious injury. It may also damage the engine and cooling system.\n• Turn off the engine and wait until it is cool. Even then, be very careful when removing the cap. Wrap a thick cloth around it and slowly turn it counterclockwise to the first stop. Step back while the pressure escapes.\n• When you are sure all the pressure is gone, press down on the cap using the cloth, turn it, and remove it.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the splash shield and under cover.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the battery, battery tray, and battery duct. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the PCM and air cleaner insulator. (See PCM REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the coolant reserve tank. (See COOLANT RESERVE TANK REMOVAL/INSTALLATION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disconnect the ATF oil cooler hose. (AT)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove in the order indicated in the table.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install in the reverse order of removal.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Refill the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Inspect for engine coolant leakage. (See ENGINE COOLANT LEAKAGE INSPECTION [LF] .)",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Inspect the ATF level. (AT) (See AUTOMATIC TRANSMISSION FLUID (ATF) INSPECTION [SJ6A-EL] .)",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying Removal Order Of Radiator (With Torque Specifications)",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "P/S COOLING PIPE REMOVAL NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the P/S cooling pipe with the hoses still connected.",
+      "page": 15
+     },
+     {
+      "kind": "heading",
+      "text": "CONDENSER REMOVAL NOTE",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the condenser with the cooler pipes still connected.",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying Removal Order Of Radiator (With Torque Specifications)",
+      "page": 15
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "PCM Removal/Installation [LF]",
+      "slug": "pcm-removal-installation"
+     },
+     {
+      "text": "Coolant Reserve Tank Removal/Installation [LF]",
+      "slug": "coolant-reserve-tank-removal-installation"
+     },
+     {
+      "text": "Engine Coolant Leakage Inspection [LF]",
+      "slug": "engine-coolant-leakage-inspection"
+     },
+     {
+      "text": "Automatic Transmission Fluid (ATF) Inspection [SJ6A-El]"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Condenser mounting bolt (callout 7)",
+      "nm": "6.86-9.80",
+      "kgf": "70.0-99.9 kgf·cm",
+      "inlbf": "60.8-86.7 in·lbf",
+      "nmMin": 6.86,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 15,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Upper mount rubber bracket bolt (callout 8)",
+      "nm": "7.8-10.8",
+      "kgf": "79.6-110.1 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 15,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "P/S cooling pipe mounting bolt (callout 6)",
+      "nm": "7.8-10.8",
+      "kgf": "79.6-110.1 kgf·cm",
+      "inlbf": "69.1-95.5 in·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 15,
+      "figure": "Fig. 11"
+     },
+     {
+      "fastener": "Lower mount rubber bracket bolt (callout 9)",
+      "nm": "18.6-25.5",
+      "kgf": "1.9-2.6 kgf·m",
+      "ftlbf": "13.9-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 15,
+      "figure": "Fig. 11"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the radiator and cooling fan assembly on the LF (2.0L) engine, e.g. to replace a leaking or damaged radiator or the cooling fan. The P/S cooling pipe and A/C condenser are unbolted and moved aside with their lines still connected.",
+     "removeFirst": [
+      "Splash shield and under cover",
+      "Drain engine coolant (ENGINE COOLANT REPLACEMENT [LF])",
+      "Battery, battery tray and battery duct",
+      "Air cleaner (INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])",
+      "PCM and air cleaner insulator (PCM REMOVAL/INSTALLATION [LF])",
+      "Coolant reserve tank (COOLANT RESERVE TANK REMOVAL/INSTALLATION [LF])",
+      "ATF oil cooler hose (AT only) – disconnect"
+     ],
+     "specialTools": [],
+     "steps": [
+      "With the engine cold, remove the splash shield and under cover, then drain the engine coolant.",
+      "Remove the battery, battery tray and battery duct; remove the air cleaner; remove the PCM and air cleaner insulator; remove the coolant reserve tank.",
+      "AT: disconnect the ATF oil cooler hose.",
+      "Disconnect the cooling fan motor connector.",
+      "Remove the PCM duct.",
+      "Disconnect the radiator lower hose, radiator upper hose and coolant reserve tank hose.",
+      "Unbolt the P/S cooling pipe and remove it with its hoses still connected (bolt 7.8–10.8 N·m {79.6–110.1 kgf·cm, 69.1–95.5 in·lbf}).",
+      "Unbolt the condenser and move it aside with the cooler pipes still connected (bolts 6.86–9.80 N·m {70.0–99.9 kgf·cm, 60.8–86.7 in·lbf}).",
+      "Remove the upper mount rubber brackets (bolts 7.8–10.8 N·m {79.6–110.1 kgf·cm, 69.1–95.5 in·lbf}).",
+      "Remove the lower mount rubber brackets (bolts 18.6–25.5 N·m {1.9–2.6 kgf·m, 13.9–18.8 ft·lbf}).",
+      "Lift out the radiator and cooling fan component as an assembly, then separate the cooling fan component from the radiator.",
+      "Install in the reverse order of removal, torquing fasteners to the values listed.",
+      "Refill the engine coolant and inspect for coolant leakage.",
+      "AT: inspect the ATF level (AUTOMATIC TRANSMISSION FLUID (ATF) INSPECTION [SJ6A-EL])."
+     ],
+     "cautions": [
+      "Never remove the cooling system cap or loosen the radiator drain plug while the engine is running or while the engine and radiator are hot. Scalding coolant and steam can spray out and cause serious injury, and can damage the engine and cooling system.",
+      "Let the engine cool before opening the cap. Wrap a thick cloth around it and turn it slowly counterclockwise to the first stop, then step back while the pressure escapes. Only when all the pressure is gone, press down, turn and remove the cap."
+     ],
+     "notes": "Do not open the A/C refrigerant circuit or the P/S fluid circuit. Remove the condenser and the P/S cooling pipe with their lines and hoses still attached and support them out of the way. Figure torques are in N·m {kgf·cm, in·lbf}, except the lower mount bracket bolt, which is in N·m {kgf·m, ft·lbf}. On AT models, check the ATF level after reconnecting the oil cooler hose."
+    },
+    "hash": "87be93f5f042a153"
+   }
+  }
+ },
+ {
+  "slug": "thermostat-removal-installation",
+  "title": "Thermostat Removal/Installation [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Thermostat Removal/Installation [LF]",
+    "pageStart": 15,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Never remove the cooling system cap or loosen the radiator drain plug while the engine is running, or when the engine and radiator are hot. Scalding engine coolant and steam may shoot out and cause serious injury. It may also damage the engine and cooling system.\n• Turn off the engine and wait until it is cool. Even then, be very careful when removing the cap. Wrap a thick cloth around it and slowly turn it counterclockwise to the first stop. Step back while the pressure escapes.\n• When you are sure all the pressure is gone, press down on the cap using the cloth, turn it, and remove it.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the throttle body. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 12 .",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Refill the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Inspect for engine coolant leakage. (See ENGINE COOLANT LEAKAGE INSPECTION [LF] .)",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Identifying Removal Order Of Thermostat (With Torque Specifications)",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Identifying Removal Order Of Thermostat (With Torque Specifications)",
+      "page": 17
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Engine Coolant Leakage Inspection [LF]",
+      "slug": "engine-coolant-leakage-inspection"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Thermostat component mounting bolt (upper)",
+      "nm": "8.0-11.5",
+      "kgf": "82-117 kgf·cm",
+      "inlbf": "71-101 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 17,
+      "figure": "Fig. 12"
+     },
+     {
+      "fastener": "Thermostat component mounting bolt (lower)",
+      "nm": "8.0-11.5",
+      "kgf": "82-117 kgf·cm",
+      "inlbf": "71-101 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 17,
+      "figure": "Fig. 12"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the thermostat assembly (thermostat component and gasket) on the LF 2.0L engine, e.g. for thermostat replacement or a coolant leak at the thermostat housing.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Drain engine coolant (see ENGINE COOLANT REPLACEMENT [LF])",
+      "Throttle body (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Make sure the engine is cool. Remove the battery cover and disconnect the negative battery cable.",
+      "Drain the engine coolant.",
+      "Remove the throttle body for access.",
+      "Disconnect the bypass hose from the thermostat component.",
+      "Disconnect the lower radiator hose.",
+      "Remove the thermostat component bolts (2) and remove the thermostat component.",
+      "Remove the gasket and discard it. It is a replace-every-time part (marked R).",
+      "Install in the reverse order of removal. Use a new gasket and tighten the thermostat component bolts to 8.0-11.5 N·m {82-117 kgf·cm, 71-101 in·lbf}.",
+      "Refill the engine coolant (see ENGINE COOLANT REPLACEMENT [LF]).",
+      "Inspect for coolant leakage (see ENGINE COOLANT LEAKAGE INSPECTION [LF])."
+     ],
+     "cautions": [
+      "Never remove the cooling system cap or loosen the radiator drain plug while the engine is running or while the engine and radiator are hot. Scalding coolant and steam can cause serious injury and can damage the engine and cooling system.",
+      "With the engine off and cool, wrap a thick cloth around the cap and turn it slowly counterclockwise to the first stop, then step back while the pressure escapes. Once all pressure is gone, press down on the cap, turn it and remove it."
+     ],
+     "notes": "The thermostat gasket is a one-time-use part; always replace it. After refilling, bleed the system and check for leaks according to the referenced coolant procedures."
+    },
+    "hash": "4bb064151dea8965"
+   }
+  }
+ },
+ {
+  "slug": "thermostat-inspection",
+  "title": "Thermostat Inspection [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Thermostat Inspection [LF]",
+    "pageStart": 17,
+    "pageEnd": 18,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the thermostat for the following.",
+      "page": 18
+     },
+     {
+      "kind": "warning",
+      "text": "• During inspection, the thermostat and water are extremely hot and can cause severe burns. Do not touch the thermostat and water.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• The valve should not open under normal temperature.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Opening temperature and valve lift",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If there is malfunction, replace the thermostat.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Thermostat initial-opening temperature",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "80-84°C {176-183°F}",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Thermostat full-open temperature",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "97°C {207°F}",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Thermostat full-open lift",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "More than 8.0 mm {0.31 in}",
+      "page": 18
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the removed LF engine thermostat: verify the valve stays closed at normal temperature, then heat it to confirm initial-opening temperature, full-open temperature and full-open valve lift. Replace the thermostat if any value is out of spec.",
+     "removeFirst": [
+      "Thermostat (see THERMOSTAT REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Heat-proof container of water with heat source",
+      "Thermometer",
+      "Ruler or dial gauge to measure valve lift"
+     ],
+     "steps": [
+      "Confirm the thermostat valve is closed at normal (room) temperature.",
+      "Suspend the thermostat in water and heat it gradually while watching the thermometer.",
+      "Note the temperature at which the valve begins to open. Spec: 80-84°C {176-183°F}.",
+      "Continue heating and confirm the valve is fully open at 97°C {207°F}.",
+      "Measure the full-open valve lift. Spec: more than 8.0 mm {0.31 in}.",
+      "If any check fails, replace the thermostat."
+     ],
+     "cautions": [
+      "During the test the thermostat and water are extremely hot and can cause severe burns. Do not touch the thermostat or the water."
+     ],
+     "notes": "This is an inspection only, so no torques apply. The thermostat-to-housing bolt torque (8.0-11.5 N·m) belongs to the preceding Thermostat Removal/Installation procedure (Fig. 12). Use a new gasket when the thermostat is reinstalled."
+    },
+    "hash": "a37ce756f9923dd1"
+   }
+  }
+ },
+ {
+  "slug": "water-pump-removal-installation",
+  "title": "Water Pump Removal/Installation [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Water Pump Removal/Installation [LF]",
+    "pageStart": 18,
+    "pageEnd": 20,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Never remove the cooling system cap or loosen the radiator drain plug while the engine is running, or when the engine and radiator are hot. Scalding engine coolant and steam may shoot out and cause serious injury. It may also damage the engine and cooling system.\n• Turn off the engine and wait until it is cool. Even then, be very careful when removing the cap. Wrap a thick cloth around it and slowly turn it counterclockwise to the first stop. Step back while the pressure escapes.\n• When you are sure all the pressure is gone, press down on the cap using the cloth, turn it, and remove it.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Loosen the water pump pulley bolt and remove the drive belt. (See DRIVE BELT REPLACEMENT [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove in the order indicated in Fig. 13 .",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Refill the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Inspect for engine coolant leakage. (See ENGINE COOLANT LEAKAGE INSPECTION [LF] .)",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Identifying Removal Order Of Water Pump (With Torque Specifications)",
+      "page": 20
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Identifying Removal Order Of Water Pump (With Torque Specifications)",
+      "page": 20
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "Drive Belt Replacement [LF]",
+      "slug": "drive-belt-replacement"
+     },
+     {
+      "text": "Engine Coolant Leakage Inspection [LF]",
+      "slug": "engine-coolant-leakage-inspection"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Water pump pulley bolts",
+      "nm": "17-23",
+      "kgf": "1.8-2.3 kgf·m",
+      "ftlbf": "13-16 ft·lbf",
+      "nmMin": 17,
+      "nmMax": 23,
+      "source": "figure",
+      "page": 19,
+      "figure": "Fig. 13"
+     },
+     {
+      "fastener": "Water pump mounting bolts",
+      "nm": "8.0-11.5",
+      "kgf": "82-117 kgf·cm",
+      "inlbf": "71-101 in·lbf",
+      "nmMin": 8,
+      "nmMax": 11.5,
+      "source": "figure",
+      "page": 19,
+      "figure": "Fig. 13"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the engine water pump on the LF 2.0L engine, done for a leaking, noisy or failed pump or worn pump bearing.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Engine coolant drained (see ENGINE COOLANT REPLACEMENT [LF])",
+      "Air cleaner (see INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])",
+      "Drive belt, after loosening the water pump pulley bolts (see DRIVE BELT REPLACEMENT [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "With the engine cold, drain the engine coolant.",
+      "Remove the air cleaner.",
+      "Loosen the water pump pulley bolts while the belt is still tight, then remove the drive belt.",
+      "Remove the water pump pulley.",
+      "Remove the water pump bolts and the water pump.",
+      "Remove the O-ring and discard it.",
+      "Install in the reverse order of removal, using a new O-ring. Torque the water pump bolts to 8.0-11.5 N·m {82-117 kgf·cm, 71-101 in·lbf}.",
+      "Install the pulley and torque the pulley bolts to 17-23 N·m {1.8-2.3 kgf·m, 13-16 ft·lbf}. Reinstall the drive belt.",
+      "Refill the engine coolant (see ENGINE COOLANT REPLACEMENT [LF]).",
+      "Inspect for engine coolant leakage (see ENGINE COOLANT LEAKAGE INSPECTION [LF])."
+     ],
+     "cautions": [
+      "Never remove the cooling system cap or loosen the radiator drain plug while the engine is running or while the engine and radiator are hot. Scalding coolant and steam can spray out and cause serious injury or damage the engine.",
+      "Let the engine cool first. Wrap the cap in a thick cloth, turn it slowly counterclockwise to the first stop and step back while pressure escapes. Only when all pressure is gone, press the cap down, turn it and remove it."
+     ],
+     "notes": "The O-ring between the water pump and the engine is marked R (replace) in the figure; always use a new one. Loosen the pulley bolts before removing the belt, because belt tension holds the pulley still."
+    },
+    "hash": "f6e1aad520432fae"
+   }
+  }
+ },
+ {
+  "slug": "fan-motor-removal-installation",
+  "title": "Fan Motor Removal/Installation [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Fan Motor Removal/Installation [LF]",
+    "pageStart": 20,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Never remove the cooling system cap or loosen the radiator drain plug while the engine is running, or when the engine and radiator are hot. Scalding engine coolant and steam may shoot out and cause serious injury. It may also damage the engine and cooling system.\n• Turn off the engine and wait until it is cool. Even then, be very careful when removing the cap. Wrap a thick cloth around it and slowly turn it counterclockwise to the first stop. Step back while the pressure escapes.\n• When you are sure all the pressure is gone, press down on the cap using the cloth, turn it, and remove it.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the splash shield and under cover.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Drain the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the battery, battery tray, and battery duct. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the air cleaner. (See INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the PCM and air cleaner insulator. (See PCM REMOVAL/INSTALLATION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the coolant reserve tank. (See COOLANT RESERVE TANK REMOVAL/INSTALLATION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Disconnect the ATF oil cooler hose. (AT)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the radiator and cooling fan component. (See RADIATOR REMOVAL/INSTALLATION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove in the order indicated in the table.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Install in the reverse order of removal.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Refill the engine coolant. (See ENGINE COOLANT REPLACEMENT [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Inspect for engine coolant leakage. (See ENGINE COOLANT LEAKAGE INSPECTION [LF] .)",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Inspect the ATF level. (AT) (See AUTOMATIC TRANSMISSION FLUID (ATF) INSPECTION [SJ6A-EL] .)",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Identifying Removal Order Of Fan Motor (With Torque Specifications)",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Identifying Removal Order Of Fan Motor (With Torque Specifications)",
+      "page": 21
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Engine Coolant Replacement [LF]",
+      "slug": "engine-coolant-replacement"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Intake-Air System Removal/Installation [LF]",
+      "slug": "intake-air-system-removal-installation"
+     },
+     {
+      "text": "PCM Removal/Installation [LF]",
+      "slug": "pcm-removal-installation"
+     },
+     {
+      "text": "Coolant Reserve Tank Removal/Installation [LF]",
+      "slug": "coolant-reserve-tank-removal-installation"
+     },
+     {
+      "text": "Radiator Removal/Installation [LF]",
+      "slug": "radiator-removal-installation"
+     },
+     {
+      "text": "Engine Coolant Leakage Inspection [LF]",
+      "slug": "engine-coolant-leakage-inspection"
+     },
+     {
+      "text": "Automatic Transmission Fluid (ATF) Inspection [SJ6A-El]"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Cooling fan motor mounting bolt (motor to radiator cowling)",
+      "nm": "3.9-4.9",
+      "kgf": "40-49 kgf·cm",
+      "inlbf": "35-43 in·lbf",
+      "nmMin": 3.9,
+      "nmMax": 4.9,
+      "source": "figure",
+      "page": 21,
+      "figure": "Fig. 14"
+     },
+     {
+      "fastener": "Cooling fan retaining nut",
+      "nm": "2.9-3.9",
+      "kgf": "30-39 kgf·cm",
+      "inlbf": "26-34 in·lbf",
+      "nmMin": 2.9,
+      "nmMax": 3.9,
+      "source": "figure",
+      "page": 21,
+      "figure": "Fig. 14"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the electric cooling fan motor on the LF engine. The radiator and cooling fan assembly must come out first, then the fan, motor and cowling are separated on the bench.",
+     "removeFirst": [
+      "Splash shield and under cover",
+      "Drain engine coolant (ENGINE COOLANT REPLACEMENT [LF])",
+      "Battery, battery tray, and battery duct",
+      "Air cleaner (INTAKE-AIR SYSTEM REMOVAL/INSTALLATION [LF])",
+      "PCM and air cleaner insulator",
+      "Coolant reserve tank",
+      "ATF oil cooler hose (AT only, disconnect)",
+      "Radiator and cooling fan component (RADIATOR REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "With the engine cold, remove the splash shield and under cover, then drain the engine coolant.",
+      "Remove the battery, battery tray and battery duct, the air cleaner, the PCM and air cleaner insulator, and the coolant reserve tank.",
+      "AT: disconnect the ATF oil cooler hose.",
+      "Remove the radiator and cooling fan component as an assembly.",
+      "Disassemble in the Fig. 14 order: (1) cooling fan, by removing its retaining nut; (2) cooling fan motor, by removing its mounting bolts from the cowling; (3) radiator cowling.",
+      "Install in the reverse order of removal. Torque the cooling fan motor mounting bolts to 3.9-4.9 N·m {40-49 kgf·cm, 35-43 in·lbf} and the cooling fan nut to 2.9-3.9 N·m {30-39 kgf·cm, 26-34 in·lbf}.",
+      "Refill the engine coolant and inspect for coolant leakage.",
+      "AT: inspect the ATF level."
+     ],
+     "cautions": [
+      "Never remove the cooling system cap or loosen the radiator drain plug while the engine is running or while the engine and radiator are hot. Scalding coolant and steam can cause serious injury.",
+      "With the engine off and cool, wrap a thick cloth around the cap and turn it slowly counterclockwise to the first stop. Step back while the pressure escapes, then press down and remove the cap."
+     ],
+     "notes": "Fan fasteners use very low torque (kgf·cm / in·lbf); use an in·lbf torque wrench to avoid stripping. On AT models, check the ATF level after reconnecting the cooler hose."
+    },
+    "hash": "e60cdca18528da3d"
+   }
+  }
+ },
+ {
+  "slug": "fan-motor-inspection",
+  "title": "Fan Motor Inspection [LF]",
+  "group": "cooling-system",
+  "system": "cooling-lubrication",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/cooling_system",
+    "sourceYears": "2006-2007",
+    "title": "Fan Motor Inspection [LF]",
+    "pageStart": 21,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "PART INSPECTION",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install a tester and battery to the cooling fan motor connector (4 terminals) as shown in Fig. 15 .",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Identifying Cooling Fan Motor Connector",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "FAN MOTOR OPERATION TABLE",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Connection terminal Fan motor rotation speed Positive Negative",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "High A and C B and D",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Middle C B and D",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Low C B",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that fan motor operates smoothly at the standard current.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the applicable part.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Cooling fan motor current",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "High: 9.0-12.0 A",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Middle: 6.4-9.4 A",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Low: 4.8-7.8 A",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "Identifying Cooling Fan Motor Connector",
+      "page": 22
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the cooling fan motor: power it directly from a battery through an ammeter at each speed (high/middle/low) and confirm it runs smoothly within the specified current draw. Replace the motor if it fails.",
+     "removeFirst": [],
+     "specialTools": [
+      "Ammeter (tester) and a fully charged 12 V battery"
+     ],
+     "steps": [
+      "Verify the battery is fully charged.",
+      "Connect the battery and an ammeter in series to the cooling fan motor 4-terminal connector (ammeter between battery + and connector +, battery − directly to connector −), per Fig. 15. Connector layout viewed from terminal side: top row C, A; bottom row D, B.",
+      "High speed: positive to A and C, negative to B and D. Current should be 9.0-12.0 A.",
+      "Middle speed: positive to C, negative to B and D. Current should be 6.4-9.4 A.",
+      "Low speed: positive to C, negative to B. Current should be 4.8-7.8 A.",
+      "Verify the fan motor runs smoothly at each speed within the standard current. If there is any malfunction, replace the applicable part."
+     ],
+     "cautions": [],
+     "notes": "The Fig. 14 removal view (fan, fan motor, radiator cowling) on page 1 belongs to the preceding removal/installation procedure. Its torques are not part of this inspection."
+    },
+    "hash": "e99d2cb811da6066"
+   }
+  }
+ }
+]

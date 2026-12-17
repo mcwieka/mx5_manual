@@ -1,0 +1,1481 @@
+[
+ {
+  "slug": "tire-pressure-monitoring-system-tpms-wiring-diagram",
+  "title": "Tire Pressure Monitoring System (TPMS) Wiring Diagram",
+  "group": "suspension-troubleshooting",
+  "system": "suspension-steering",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/suspension_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Tire Pressure Monitoring System (TPMS) Wiring Diagram",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "WITH ADVANCED KEYLESS SYSTEM OR KEYLESS ENTRY SYSTEM",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Tire Pressure Monitoring System (TPMS) Wiring Diagram (With Advanced Keyless System Or",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Keyless Entry System)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "WITHOUT ADVANCED KEYLESS SYSTEM AND KEYLESS ENTRY SYSTEM",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Tire Pressure Monitoring System (TPMS) Wiring Diagram (Without Advanced Keyless System",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "And Keyless Entry System)",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Tire Pressure Monitoring System (TPMS) Wiring Diagram (With Advanced Keyless System Or",
+      "page": 1
+     },
+     {
+      "label": "Fig. 2",
+      "caption": "Tire Pressure Monitoring System (TPMS) Wiring Diagram (Without Advanced Keyless System",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference wiring diagrams for the Tire Pressure Monitoring System (TPMS), shown in two versions: vehicles with the advanced keyless or keyless entry system (Fig. 1) and vehicles without either system (Fig. 2). This section has no procedure steps. Use it to trace TPMS signal paths during diagnosis.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "With advanced keyless or keyless entry (Fig. 1): the four wheel units (No.1-No.4) send RF signals to the keyless receiver antenna. Keyless receiver terminals A and C connect to keyless CM terminals 3S and 3U, and receiver terminal E is ground. Keyless CM terminal 3R connects to instrument cluster terminal 2V, and keyless CM terminal 3C is ground.\n\nWithout keyless systems (Fig. 2): the four wheel units (No.1-No.4) send RF signals to the keyless receiver. Receiver terminal A is fed from the battery and terminal B through a switch. Receiver terminal D connects directly to instrument cluster terminal 2V, and receiver terminal E is ground.\n\nBoth versions: instrument cluster terminals 1J (CAN_H) and 1L (CAN_L) connect to the PCM (CAN driver) and to DLC-2. Cluster terminal 1A is ground."
+    },
+    "hash": "95fa553c54f09041"
+   }
+  }
+ },
+ {
+  "slug": "foreword",
+  "title": "Foreword",
+  "group": "suspension-troubleshooting",
+  "system": "suspension-steering",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/suspension_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Foreword",
+    "pageStart": 2,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "• Before performing the steps in Symptom Troubleshooting, perform the On-board Diagnostic Inspection. To check the DTC, follow the DTC Inspection steps. (See DTC TABLE .)",
+      "page": 2
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "DTC Table",
+      "slug": "dtc-table"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Foreword to the TPMS/suspension Symptom Troubleshooting section. It says that the On-board Diagnostic Inspection must be done before any symptom troubleshooting step. It contains no repair steps.",
+     "removeFirst": [
+      "Perform the On-board Diagnostic Inspection (check DTCs per the DTC Inspection steps, see DTC TABLE)"
+     ],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Check for and address DTCs through the DTC Inspection steps (DTC TABLE) before starting the Symptom Troubleshooting flow."
+    },
+    "hash": "c656a3c437f25504"
+   }
+  }
+ },
+ {
+  "slug": "precaution",
+  "title": "Precaution",
+  "group": "suspension-troubleshooting",
+  "system": "suspension-steering",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/suspension_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Precaution",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "INTERMITTENT CONCERN TROUBLESHOOTING",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Vibration Method",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• If malfunction occurs or becomes worse while driving on a rough road or when the engine is vibrating, perform the steps below.",
+      "page": 2
+     },
+     {
+      "kind": "note",
+      "text": "• There are several reasons why vehicle or engine vibration could cause an electrical malfunction. Some of the things to check for are:\n• Connectors not fully seated.\n• Wire harnesses not having full play.\n• Wires laying across brackets or moving parts.\n• Wires routed too close to hot parts.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• An improperly routed, improperly clamped, or loose harness can cause wiring to become pinched between parts.",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• The connector joints, points of vibration, and places where wire harnesses pass through the firewall, body panels and other panels are the major areas to be checked.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Inspection Method for Switch and/or Sensor Connectors or Wires",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect M-MDS or equivalent to DLC-2.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the ignition switch to the ON position (engine off).",
+      "page": 3
+     },
+     {
+      "kind": "note",
+      "text": "• If engine starts and runs, perform the following steps at idle.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Access PIDs for the switch you are inspecting.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Turn switch on manually.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Shake each connector or wire harness a bit vertically and horizontally while monitoring the PID.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• If PID value is unstable, check for poor connection.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Shaking Connector Or Wire Harness",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "Inspection Method for Sensors",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect M-MDS or equivalent to DLC-2.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the ignition switch to the ON position (engine off).",
+      "page": 3
+     },
+     {
+      "kind": "note",
+      "text": "• If engine starts and runs, perform the following steps at idle.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Access PIDs for the switch you are inspecting.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Vibrate the sensor slightly with your finger.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• If PID value is unstable or malfunction occurs, check for poor connection and/or poorly mounted sensor.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Connector Terminal Check Method",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Check the connection condition of each female terminal.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert male terminal; fit the female terminal side to female terminal and check to see whether the malfunction is in the female terminal or not.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Checking Connection Condition Of Female Terminal",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Shaking Connector Or Wire Harness",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Checking Connection Condition Of Female Terminal",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "General precautions for intermittent-concern troubleshooting of the TPMS (suspension section): methods to reproduce and locate intermittent electrical faults caused by vibration, loose connectors, poor terminal contact, or poorly mounted sensors, using M-MDS PID monitoring.",
+     "removeFirst": [
+      "Perform the On-board Diagnostic Inspection / DTC Inspection before symptom troubleshooting"
+     ],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) or equivalent, connected to DLC-2"
+     ],
+     "steps": [
+      "Vibration method: use when the fault appears or worsens on rough roads or with engine vibration. Check connector joints, vibration points, and places where harnesses pass through the firewall and body/other panels.",
+      "Look for: connectors not fully seated, harnesses without enough slack, wires lying across brackets or moving parts, wires routed too close to hot parts, and harnesses that are misrouted, poorly clamped or loose and could be pinched between parts.",
+      "Switch/sensor connectors or wires: connect M-MDS to DLC-2 and turn the ignition ON with the engine off. If the engine starts and runs, do the checks at idle.",
+      "Access the PIDs for the switch being checked and turn the switch on manually.",
+      "Shake each connector and harness lightly, both vertically and horizontally, while watching the PID. If the PID value is unstable, look for a poor connection.",
+      "Sensors: with M-MDS connected and the ignition ON (or engine at idle if it runs), access the relevant PIDs. Vibrate the sensor slightly with your finger. If the PID is unstable or the fault appears, check for a poor connection and/or a poorly mounted sensor.",
+      "Connector terminal check: check the connection condition of each female terminal.",
+      "Insert a male terminal into each female terminal to find out whether the fault is in the female terminal."
+     ],
+     "cautions": [],
+     "notes": "Use these methods to reproduce intermittent TPMS faults before replacing any parts."
+    },
+    "hash": "0ce86ad012a6289f"
+   }
+  }
+ },
+ {
+  "slug": "symptom-troubleshooting",
+  "title": "Symptom Troubleshooting",
+  "group": "suspension-troubleshooting",
+  "system": "suspension-steering",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/suspension_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Symptom Troubleshooting",
+    "pageStart": 4,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "SYMPTOM TROUBLESHOOTING CHART",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "No. Symptom",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "1 TPMS warning light illuminates continuously.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "TPMS warning light (low pressure warning) illuminates after engine start and turns off after driving",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "2 for a period of time.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "3 Flat tire warning light (flat tire warning) illuminates.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "4 Wheel unit ID registration cannot be performed (TPMS warning light flashes).",
+      "page": 5
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting index for the TPMS (tire pressure monitoring system). It lists the symptoms and points to the matching numbered diagnostic procedure (No.1 to No.4). It contains no work steps of its own.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Symptoms covered: No.1 TPMS warning light illuminates continuously. No.2 TPMS warning light (low pressure warning) illuminates after engine start and turns off after driving for a period of time. No.3 Flat tire warning light (flat tire warning) illuminates. No.4 Wheel unit ID registration cannot be performed (TPMS warning light flashes). Go to the matching numbered procedure for the diagnostic steps."
+    },
+    "hash": "f40882c273da8509"
+   }
+  }
+ },
+ {
+  "slug": "no-1-tpms-warning-light-illuminates-continuously",
+  "title": "NO.1 TPMS Warning Light Illuminates Continuously",
+  "group": "suspension-troubleshooting",
+  "system": "suspension-steering",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/suspension_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO.1 TPMS Warning Light Illuminates Continuously",
+    "pageStart": 5,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• The tire pressure cannot be measured accurately after driving for a long period due to the internal temperature and pressure. Stop the vehicle for approx. 1 hour and then perform the tire pressure measurement and adjustment.\n• Use a high accuracy digital gauge for measurement of the tire pressure.",
+      "page": 5
+     },
+     {
+      "kind": "note",
+      "text": "• If the DTC clearing procedure is implement, the TPMS warning light turns off.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "SYMPTOM TROUBLESHOOTING HINTS",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "1 TPMS warning light illuminates continuously",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "[TROUBLESHOOTING HINTS]",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Tire pressure is lower than the specification.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "INSPECT THE TIRERemove any foreign object. Replace the tire if Yes 1necessary, and then go to the next step.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any foreign object adhering to the tire?No Go to the next step.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "INSPECT THE TIRE PRESSUREAdjust the tire pressure to the specification when the Yes 2engine is cold, and then go tot the next step.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Is the tire pressure lower than the specification?No Go to the next step.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Troubleshooting completed. Explain to the customer DOES THE TPMS WARNINGYes 3 what has been repaired. LIGHT TURN OFF? No Go to the next step.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Troubleshooting completed. Explain to the customer Yes what has been repaired. DRIVE THE VEHICLE AT 25 Adjust the tire pressure to the specification, and then KM/H FOR 10 MIN. return to Step 1. 4",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Does the TPMS warning lightNo turn off?NOTE:",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If the TPMS warning light does not turn off after repeating this step, the tire may be flat.",
+      "page": 5
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting chart for a TPMS warning light that stays on continuously. The likely cause is tire pressure below specification. The chart walks through tire inspection, pressure adjustment and a drive test to confirm the light goes out.",
+     "removeFirst": [],
+     "specialTools": [
+      "High-accuracy digital tire pressure gauge"
+     ],
+     "steps": [
+      "Step 1: Inspect the tire for foreign objects. If any are found, remove them and replace the tire if necessary. Then go to Step 2.",
+      "Step 2: Check the tire pressure. If it is below specification, adjust it to specification with the engine (tires) cold. Go to Step 3.",
+      "Step 3: Check whether the TPMS warning light has turned off. If it has, troubleshooting is complete; explain the repair to the customer. If not, go to Step 4.",
+      "Step 4: Drive the vehicle at 25 km/h for 10 minutes. If the light turns off, troubleshooting is complete. If not, adjust the tire pressure to specification and return to Step 1.",
+      "If the light still does not turn off after repeating Step 4, suspect a flat or leaking tire."
+     ],
+     "cautions": [
+      "Tire pressure cannot be measured accurately after a long drive because of increased internal temperature and pressure. Let the vehicle sit for about 1 hour before measuring or adjusting.",
+      "Use a high-accuracy digital gauge to measure tire pressure."
+     ],
+     "notes": "Performing the DTC clearing procedure turns off the TPMS warning light. Confirm the actual tire condition rather than relying only on clearing the light."
+    },
+    "hash": "f4c156176b21b01a"
+   }
+  }
+ },
+ {
+  "slug": "no-2-tpms-warning-light-low-pressure-warning-illuminates-after-engine-start-and-turns-off",
+  "title": "NO. 2 TPMS Warning Light (Low Pressure Warning) Illuminates After Engine Start and Turns Off After Driving for Period of Time",
+  "group": "suspension-troubleshooting",
+  "system": "suspension-steering",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/suspension_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 2 TPMS Warning Light (Low Pressure Warning) Illuminates After Engine Start and Turns Off After Driving for Period of Time",
+    "pageStart": 6,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• The tire pressure cannot be measured accurately after driving for a long period due to increased internal temperature and pressure. Stop the vehicle for approx. 1 hour and then perform the tire pressure measurement and adjustment.\n• Use a high accuracy digital gauge for measurement of the tire pressure.",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "• The tire pressure decreases spontaneously by approx. 7 kPa {0.07 2 kgf/cm, 1.02 psi} per month even if the tire is normal.\n• The FFD (temperature and pressure) stored when the TPMS warning light is turned on or off can be verified by operating the M-MDS or equivalent.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "SYMPTOM TROUBLESHOOTING HINTS",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "TPMS warning light (low pressure warning) illuminates after engine start and turns off after 2 driving for a period of time.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "[TROUBLESHOOTING HINTS]",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• The tire pressure decreases (approaches value to illuminate TPMS warning light) when the internal temperature of the tire is low.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "INSPECT THE TIRERemove any foreign object. Replace the tire Yes 1if necessary, and then go to the next step.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any foreign object adhering to the tire?No Go to the next step.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "MEASURE THE TIRE PRESSURE WHEN THE ENGINE IS COLDAdjust the tire pressure to the specification, Yes and then go to the next step. 2",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Has the tire pressure decreased (approaches value to illuminate TPMS No Go to the next step. warning light)?",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Yes Troubleshooting completed.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "3 IS THE MALFUNCTION CORRECTED?Verify troubleshooting again and return to No Step 1 if the malfunction recurs.",
+      "page": 6
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for a TPMS low-pressure warning light that comes on after a cold start and goes out after driving for a while. Typical cause is tire pressure that is marginal when cold: it drops toward the warning threshold when the tire is cold and rises above it as the tire warms up.",
+     "removeFirst": [],
+     "specialTools": [
+      "High-accuracy digital tire pressure gauge",
+      "M-MDS or equivalent (to read FFD temperature/pressure stored when the light turned on/off)"
+     ],
+     "steps": [
+      "Step 1: Inspect the tire for adhering foreign objects (nails, screws, etc.). If found, remove the object, replace the tire if necessary, then go to Step 2. If none, go to Step 2.",
+      "Step 2: Measure tire pressure with the engine/vehicle cold. If the pressure has dropped toward the TPMS warning value, adjust it to specification, then go to Step 3. If not, go to Step 3.",
+      "Step 3: Verify the malfunction is corrected. If yes, troubleshooting is complete. If no, re-verify the troubleshooting and return to Step 1 if the malfunction recurs."
+     ],
+     "cautions": [
+      "Tire pressure cannot be measured accurately after a long drive because internal temperature and pressure are raised. Let the vehicle sit about 1 hour before measuring and adjusting.",
+      "Use a high-accuracy digital gauge to measure tire pressure."
+     ],
+     "notes": "Tires lose approx. 7 kPa {0.07 kgf/cm², 1.02 psi} per month naturally, even when normal. The FFD (temperature and pressure) recorded when the TPMS light turned on or off can be checked with the M-MDS or equivalent."
+    },
+    "hash": "cabcd52e09ceef66"
+   }
+  }
+ },
+ {
+  "slug": "no-3-flat-tire-warning-light-flat-tire-warning-illuminates",
+  "title": "NO. 3 Flat Tire Warning Light (Flat Tire Warning) Illuminates",
+  "group": "suspension-troubleshooting",
+  "system": "suspension-steering",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/suspension_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO. 3 Flat Tire Warning Light (Flat Tire Warning) Illuminates",
+    "pageStart": 7,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• When the DTC clear command of the M-MDS or equivalent is operated, the flat tire warning light can be turned off.\n• The FFD (temperature and pressure) stored when the flat tire warning light is turned on or off can be verified by operating the M-MDS or equivalent.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "SYMPTOM TROUBLESHOOTING HINTS",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "3 Flat tire warning light (flat tire warning) illuminates.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "[TROUBLESHOOTING HINTS]",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Flat tire",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "IDENTIFY THE FLAT TIREReplace the flat tire, and then go tot the Yes 1next step.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Can the flat tire be identified by a visual check or using a digital gauge?No Go to the next step.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "DOES THE FLAT TIRE WARNING LIGHT Yes Troubleshooting completed. TURN OFF?",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "2",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Adjust the tire pressure, and then drive theVerify troubleshooting again and return No vehicle at 25 km/h {15.5 mph} or more for 10to Step 1 if the malfunction recurs. min of more .",
+      "page": 7
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting for the TPMS flat tire warning light (flat tire warning) coming on. The likely cause is a flat or low tire. Find and fix the tire, then confirm the light goes out after a drive.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS or equivalent (to clear DTCs and view freeze frame data)",
+      "Digital tire pressure gauge"
+     ],
+     "steps": [
+      "Step 1: Find the flat tire by visual check or with a digital gauge. If found, replace the flat tire and go to Step 2. If not found, go to Step 2.",
+      "Step 2: Adjust all tire pressures to spec, then drive at 25 km/h {15.5 mph} or more for 10 min or more. If the flat tire warning light goes off, troubleshooting is complete.",
+      "If the light stays on, verify the troubleshooting again and return to Step 1 if the malfunction recurs."
+     ],
+     "cautions": [],
+     "notes": "Running the DTC clear command on the M-MDS (or equivalent) will turn off the flat tire warning light. The M-MDS also shows the freeze frame data (tire temperature and pressure) stored when the light turned on or off; use it to confirm the cause. Troubleshooting hint: flat tire."
+    },
+    "hash": "72f8c7f145497b76"
+   }
+  }
+ },
+ {
+  "slug": "no-4-wheel-unit-id-registration-cannot-be-performed-tpms-warning-light-flashes",
+  "title": "NO.4 Wheel Unit ID Registration Cannot Be Performed (TPMS Warning Light Flashes)",
+  "group": "suspension-troubleshooting",
+  "system": "suspension-steering",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/suspension_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO.4 Wheel Unit ID Registration Cannot Be Performed (TPMS Warning Light Flashes)",
+    "pageStart": 7,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Active the wheel unit ID registration mode using the M-MDS or equivalent, and perform the following steps if the TPMS warning light does not turn off after driving at 25 km/h {15.5 mph} or more for 10 min or more.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "SYMPTOM TROUBLESHOOTING HINTS",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "4 Wheel unit ID registration cannot be performed (TPMS warning light flashes).",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "[TROUBLESHOOTING HINTS]",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• New wheel unit malfunction (caused when installing to wheel)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Any malfunction on an old wheel unit which has not been replaced.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "CAN THE WHEEL UNIT ID REGISTERED?",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Connect the M-MDS or equivalent.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Display the wheel unit ID registration condition (ID and tire pressure table) using the M-MDS or equivalent.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Temporarily remove the battery and reinstall itTrouble shooting completed. (Adjust immediately.the tire pressure on four wheels, and Yes then return the vehicle to the",
+      "page": 8
+     },
+     {
+      "kind": "note",
+      "text": "customer.) 1\n• If the battery is removed, the tire pressure data for WU_1 to WU_4 stored in the instrument cluster is reset. 2\n• Pressure is 0 kPa {0 kgf/cm, 0 psi} when it is displayed again using the M- MDS or equivalent.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Set tire pressure for the four wheels separately. No Go to the next step.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Perform the wheel unit ID registration again.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Can the ID be registered?",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "VERIFY THE WHEEL UNIT ID REGISTRATION CONDITIONS (ID AND TIRE PRESSURE TABLE) USING THE M-MDS OR EQUIVALENT",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Replace with a new wheel unit, and",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Refer to [M-MDS display (example)] to specifyYes then go to Step 4. wheel unit for which the ID could not be registered. (See Display Of M-MDS 2(Example) .)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Is the wheel unit for which the ID could not be registered a new wheel unit?",
+      "page": 8
+     },
+     {
+      "kind": "caution",
+      "text": "No Go to the next step.\n• ID numbers of WU_1 to WU_4 are updated when wheel on all of four wheels are registered.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Replace the old wheel unit, and then go to the next step (any malfunction on an old wheel unit 3 which has not been replaced).",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "CAN THE WHEEL UNIT ID REGISTERED?Yes Troubleshooting completed.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Verify troubleshooting again and 4",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Perform the wheel unit ID registration using theNoreturn to Step 1 if the malfunction M-MDS or equivalent.recurs.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "DISPLAY OF M-MDS (EXAMPLE)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Registered ID: 0xAAAAAAAA, 0xBBBBBBBB, 0xCCCCCCCC, and 0xDDDDDDDD (AAAAAAAA, BBBBBBBB, CCCCCCCC, and DDDDDDDD mean arbitrary numbers.) Unregistered ID: 0x00000000",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Tire pressure: aaa kPa, bbb kPa, ccc kPa, ddd kPa (aaa, bbb, ccc, and ddd mean measurement value.)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "*The battery is removed, the stored tire pressure is reset to 0 kPa.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "THREE REGISTERED WHEEL UNITS AND A REPLACED WHEEL UNIT",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REPLACED WHEEL UNIT MALFUNCTIONS",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0x00000000 0x00000000 0x00000000 0x00000000",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa bbb kPa ccc kPa 0 kPa",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REGISTERED WHEEL UNIT MALFUNCTIONS",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0x00000000 0x00000000 0x00000000",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa bbb kPa 0 kPa 0 kPa",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa 0 kPa 0 kPa 0 kPa",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "WHEN TWO REGISTERED WHEEL UNIT MALFUNCTION",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0x00000000 0x00000000 0x00000000",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa 0 kPa 0 kPa 0 kPa",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa 0 kPa 0 kPa 0 kPa",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REPLACED WHEEL UNIT AND A REGISTERED WHEEL UNIT MALFUNCTION",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "WU_1 WU_2 WU_3 WU_4",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0x00000000 0x00000000 0x00000000 0x00000000",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa bbb kPa 0 kPa 0 kPa",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REPLACED WHEEL UNIT AND TWO REGISTERED WHEEL UNITS MALFUNCTIONS",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0x00000000 0x00000000 0x00000000 0x00000000",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa 0 kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "WHEN THREE REGISTERED WHEEL UNITS MALFUNCTION",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0x00000000 0x00000000 0x00000000",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa 0 kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "TWO REGISTERED WHEEL UNITS AND TWO REPLACED WHEEL UNITS",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REPLACED WHEEL UNIT MALFUNCTIONS",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0x00000000 0x00000000 0x00000000",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa bbb kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa 0 kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REGISTERED WHEEL UNIT MALFUNCTIONS",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0xFFFFFFFF 0x00000000 0x00000000",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa 0 kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa fff kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "WHEN TWO REPLACED WHEEL UNITS MALFUNCTION",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0x00000000 0x00000000 0x00000000 0x00000000",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa bbb kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "WHEN TWO REGISTERED WHEEL UNITS MALFUNCTION",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0xFFFFFFFF 0x00000000 0x00000000",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa fff kPa 0 kPa 0 kPa",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REPLACED WHEEL UNIT AND A REGISTERED WHEEL UNIT MALFUNCTION",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0x00000000 0x00000000 0x00000000",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa 0 kPa 0 kPa 0 kPa",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa 0 kPa 0 kPa 0 kPa",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "WHEN TWO REPLACED WHEEL UNITS AND A REGISTERED WHEEL UNIT MALFUNCTION",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0x00000000 0x00000000 0x00000000 0x00000000",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa 0 kPa 0 kPa 0 kPa",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REPLACED WHEEL UNIT AND TWO REGISTERED WHEEL UNITS MALFUNCTION",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0x00000000 0x00000000 0x00000000",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa 0 kPa 0 kPa 0 kPa",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "A REGISTERED WHEEL UNIT AND THREE REPLACED WHEEL UNITS",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REGISTERED WHEEL UNIT MALFUNCTIONS",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0xFFFFFFFF 0xGGGGGGGG 0x00000000",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa fff kPa ggg kPa 0 kPa",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REPLACED WHEEL UNIT MALFUNCTIONS",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0xFFFFFFFF 0x00000000 0x00000000",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa 0 kPa 0 kPa 0 kPa",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa fff kPa 0 kPa 0 kPa",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "WHEN A REPLACED WHEEL UNIT AND A REGISTERED WHEEL UNIT MALFUNCTION",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0xFFFFFFFF 0x00000000 0x00000000",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa fff kPa 0 kPa 0 kPa",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "WHEN TWO REPLACED WHEEL UNITS MALFUNCTION",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0x00000000 0x00000000 0x00000000",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa 0 kPa 0 kPa 0 kPa",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa 0 kPa 0 kPa 0 kPa",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "WHEN TWO REPLACED WHEEL UNITS AND A REGISTERED WHEEL UNIT MALFUNCTION",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0xEEEEEEEE 0x00000000 0x00000000 0x00000000",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) eee kPa 0 kPa 0 kPa 0 kPa",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "WHEN THREE REPLACED WHEEL UNITS MALFUNCTION",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "- WU_1 WU_2 WU_3 WU_4",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Stored) 0xAAAAAAAA 0xBBBBBBBB 0xCCCCCCCC 0xDDDDDDDD",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "ID Number (Candidate) 0x00000000 0x00000000 0x00000000 0x00000000",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Stored) aaa kPa 0 kPa 0 kPa 0 kPa",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Tire Pressure (Candidate) 0 kPa 0 kPa 0 kPa 0 kPa",
+      "page": 12
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Display Of M-MDS 2(Example)"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom-troubleshooting chart for when wheel unit (TPMS sensor) ID registration cannot be completed and the TPMS warning light flashes. Likely causes are a new wheel unit damaged during installation on the wheel, or a malfunctioning original wheel unit that was not replaced. The section is a 4-step diagnostic chart plus example M-MDS ID/tire-pressure tables used to identify which wheel unit failed to register.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS or equivalent scan tool (wheel unit ID registration mode and ID/tire pressure table display)",
+      "Tire pressure gauge"
+     ],
+     "steps": [],
+     "cautions": [
+      "Activate wheel unit ID registration mode with the M-MDS or equivalent and run this chart only if the TPMS warning light stays on after driving at 25 km/h {15.5 mph} or more for 10 min or more.",
+      "WU_1 to WU_4 ID numbers are updated only after the wheel units on all four wheels have registered."
+     ],
+     "notes": "Diagnostic flow: (1) Connect the M-MDS and display the ID and tire pressure table. Briefly disconnect the battery and reconnect it immediately; this resets the stored WU_1 to WU_4 pressures to 0 kPa {0 kgf/cm2, 0 psi}. Set the tire pressure on each of the four wheels separately and retry ID registration. If it registers, the job is done: adjust all four tire pressures and return the vehicle. (2) If it does not register, compare the M-MDS table with the example displays. An unregistered ID reads 0x00000000 and a unit that did not report shows 0 kPa. Use this to find the wheel unit that failed to register. If that unit is a new one, replace it with another new wheel unit and go to step 4. (3) If it is an old, unreplaced unit, replace it. (4) Perform ID registration again with the M-MDS. If it still fails, re-verify the troubleshooting and start again at step 1."
+    },
+    "hash": "448b87a59d070264"
+   }
+  }
+ }
+]

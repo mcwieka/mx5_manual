@@ -1,0 +1,4367 @@
+[
+ {
+  "slug": "glass-windows-mirrors-location-index",
+  "title": "Glass/Windows/Mirrors Location Index",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Glass/Windows/Mirrors Location Index",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Glass/Windows/Mirrors Location",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Glass/Windows/Mirrors Location",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the MX-5 (NC) glass, window and mirror components, showing where each part sits on the vehicle and which service procedure covers it. No procedure steps or torques in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Index items (Fig. 1): 1 Windshield (removal, installation); 2 Rearview mirror base (removal, installation); 3 Rearview mirror (removal/installation); 4 Door glass (removal/installation, adjustment); 5 Power outer mirror (removal/installation, disassembly/assembly, inspection); 6 Power window regulator (removal/installation, disassembly/assembly, power window motor inspection); 7 Power window main switch (removal/installation, inspection); 8 Door quarter glass (removal/installation); 9 Power outer mirror switch (removal/installation, inspection); 10 Rear window defroster filament (inspection, repair); 11 Rear window glass (removal and installation for the detachable hardtop; removal/installation for the power retractable hardtop)."
+    },
+    "hash": "aea584772f64a4cb"
+   }
+  }
+ },
+ {
+  "slug": "door-glass-removal-installation",
+  "title": "Door Glass Removal/Installation",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Door Glass Removal/Installation",
+    "pageStart": 3,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Position the door glass so that the distance between the top of the front door glass and top of the front beltline molding is 110 mm {4.33 in}.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery cover.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable.(See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the door trim. (See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the door unit. (See DOOR UNIT REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Distance Between Top Of Front Door Glass & Top Of Front Belt Line Molding",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the glass stopper.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Glass Stopper And Bolt With Torque Specifications",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the nuts attaching door glass to regulator.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Lift the door glass up, then remove it while tilting it in the direction of the arrow.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Install in the reverse order of removal.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Adjust the door glass. (See DOOR GLASS ADJUSTMENT.)",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Lifting Door Glass Up With Torque Specifications",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Distance Between Top Of Front Door Glass & Top Of Front Belt Line Molding",
+      "page": 3
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Glass Stopper And Bolt With Torque Specifications",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Lifting Door Glass Up With Torque Specifications",
+      "page": 4
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Door Trim Removal/Installation",
+      "slug": "door-trim-removal-installation"
+     },
+     {
+      "text": "Door Unit Removal/Installation",
+      "slug": "door-unit-removal-installation"
+     },
+     {
+      "text": "Door Glass Adjustment",
+      "slug": "door-glass-adjustment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Glass stopper bolt",
+      "nm": "8.8-12.7",
+      "kgf": "0.9-1.2 kgf·m",
+      "ftlbf": "6.4-9.3 ft·lbf",
+      "nmMin": 8.8,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     },
+     {
+      "fastener": "Door glass-to-regulator nut",
+      "nm": "8.8-12.7",
+      "kgf": "0.9-1.2 kgf·m",
+      "ftlbf": "6.4-9.3 ft·lbf",
+      "nmMin": 8.8,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 4,
+      "figure": "Fig. 4"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the front door glass from the power window regulator, e.g. for glass replacement or regulator service. Glass must be adjusted after installation.",
+     "removeFirst": [
+      "Position door glass 110 mm {4.33 in} below top of front beltline molding (before disconnecting battery)",
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Door trim (see DOOR TRIM REMOVAL/INSTALLATION)",
+      "Door unit (see DOOR UNIT REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "With power still connected, run the door glass to where the top of the glass is 110 mm {4.33 in} above the top of the front beltline molding.",
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the door trim, then the door unit.",
+      "Remove the glass stopper bolts and glass stoppers.",
+      "Remove the nuts attaching the door glass to the regulator.",
+      "Lift the door glass up and remove it, tilting it in the direction of the arrow (Fig. 4).",
+      "Install in the reverse order of removal: glass-to-regulator nuts 8.8-12.7 N·m, glass stopper bolts 8.8-12.7 N·m.",
+      "Adjust the door glass (see DOOR GLASS ADJUSTMENT)."
+     ],
+     "cautions": [],
+     "notes": "Set the 110 mm glass position before disconnecting the battery, since the power window will not operate afterward. Door glass adjustment is required after installation (align glass rear edge to beltline molding rear edge, standard 1 mm from door panel rear edge)."
+    },
+    "hash": "6e87937d612d6660"
+   }
+  }
+ },
+ {
+  "slug": "door-glass-adjustment",
+  "title": "Door Glass Adjustment",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Door Glass Adjustment",
+    "pageStart": 4,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Fully close the door glass.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the door trim.(See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the door unit.(See DOOR UNIT REMOVAL/INSTALLATION .)",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Connect the power window regulator connector.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Loosen the glass stopper installation bolts.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Loosen the power window regulator and door glass tightening nuts.",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Align the door glass with the rear edge of the front beltline molding.",
+      "page": 4
+     },
+     {
+      "kind": "note",
+      "text": "• The standard position for the rear edge of the front beltline molding is 1 mm from the rear edge of the door panel. If the standard position for the rear edge of the front beltline molding has deviated, align the rear edge of the door glass to the standard position for the rear edge position of the front beltline molding.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying Glass Stopper, Power Window Regulator With Bolt And Nut",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Lightly tighten the power window regulator and door glass tightening nuts.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Door Glass With Clearance",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Adjust the clearance between the upper edge of the door glass and the door glass guide.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "DOOR GLASS CLEARANCE SPECIFICATIONS",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Clearance Standard Minimum Maximum",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "a 1.0 mm {0.04 in} 0 mm {0 in} 1.5 mm {0.06 in}",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Door Glass, Door Glass Guide With Clearance",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Adjust the door glass position.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Door Glass Position",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Tighten the power window regulator and door glass tightening nuts.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Power Window Regulator & Door Glass Tightening Nuts With Torque",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Specifications",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Tighten the bolts while pressing the glass stopper in the direction of the arrows.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Verify that the door glass opens and closes smoothly.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Install the door unit.(See DOOR UNIT REMOVAL/INSTALLATION .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Install the door trim.(See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Close the door with the convertible top, detachable hardtop, or power retractable hardtop closed and verify that the door glass opens and closes smoothly.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Identifying Glass Stopper With Bolt With Torque Specifications",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying Glass Stopper, Power Window Regulator With Bolt And Nut",
+      "page": 4
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Door Glass With Clearance",
+      "page": 5
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Door Glass, Door Glass Guide With Clearance",
+      "page": 5
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Door Glass Position",
+      "page": 6
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Power Window Regulator & Door Glass Tightening Nuts With Torque",
+      "page": 6
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Identifying Glass Stopper With Bolt With Torque Specifications",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Door Trim Removal/Installation",
+      "slug": "door-trim-removal-installation"
+     },
+     {
+      "text": "Door Unit Removal/Installation",
+      "slug": "door-unit-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Power window regulator and door glass tightening nuts",
+      "nm": "8.8-12.7",
+      "kgf": "0.9-1.2 kgf·m",
+      "ftlbf": "6.4-9.3 ft·lbf",
+      "nmMin": 8.8,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 6,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Glass stopper installation bolts",
+      "nm": "8.8-12.7",
+      "kgf": "0.9-1.2 kgf·m",
+      "ftlbf": "6.4-9.3 ft·lbf",
+      "nmMin": 8.8,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 7,
+      "figure": "Fig. 10"
+     }
+    ],
+    "summary": {
+     "overview": "Adjusts the front door glass fore/aft position, its clearance to the door glass guide, and its height/position so the window seals and runs smoothly. Needed after door glass or regulator replacement, or when the glass misaligns, binds, or seals poorly.",
+     "removeFirst": [
+      "Fully close the door glass",
+      "Door trim (see DOOR TRIM REMOVAL/INSTALLATION)",
+      "Door unit (see DOOR UNIT REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Fully close the door glass, then remove the door trim and the door unit.",
+      "Reconnect the power window regulator connector so the window can be run during adjustment.",
+      "Loosen the glass stopper installation bolts (2).",
+      "Loosen the power window regulator and door glass tightening nuts.",
+      "Align the rear edge of the door glass with the rear edge of the front beltline molding. The molding's standard position is 1 mm {0.04 in} from the rear edge of the door panel. If the molding has moved, align the glass to the molding's standard position, not to where it sits now.",
+      "Lightly snug the power window regulator and door glass tightening nuts.",
+      "Adjust the clearance 'a' between the upper edge of the door glass and the door glass guide (at the door quarter glass): standard 1.0 mm {0.04 in}, minimum 0 mm, maximum 1.5 mm {0.06 in}.",
+      "Adjust the door glass position per Fig. 8: 347-349 mm {13.66-13.74 in} height, measured 210 mm {8.26 in} from the rear edge of the glass.",
+      "Tighten the power window regulator and door glass tightening nuts to 8.8-12.7 N·m {0.9-1.2 kgf·m, 6.4-9.3 ft·lbf}.",
+      "Press each glass stopper in the direction of the arrows (Fig. 10) and tighten its bolts to 8.8-12.7 N·m {0.9-1.2 kgf·m, 6.4-9.3 ft·lbf}.",
+      "Run the window and verify the glass opens and closes smoothly.",
+      "Install the door unit and the door trim.",
+      "With the convertible top, detachable hardtop, or power retractable hardtop closed, close the door and verify again that the glass opens and closes smoothly."
+     ],
+     "cautions": [],
+     "notes": "Reference beltline molding standard: 1 mm from the door panel's rear edge. Glass-to-guide clearance 'a': 1.0 mm standard (0-1.5 mm). The final check must be done with the top or hardtop closed and the door shut."
+    },
+    "hash": "e8eb719bbceaf9e7"
+   }
+  }
+ },
+ {
+  "slug": "door-quarter-glass-removal-installation",
+  "title": "Door Quarter Glass Removal/Installation",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Door Quarter Glass Removal/Installation",
+    "pageStart": 7,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Position the door glass so that the distance between the top of the front door glass and top of the front beltline molding is 110 mm {4.33 in}.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery cover.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable.(See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the door trim.(See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the door unit.(See DOOR UNIT REMOVAL/INSTALLATION .)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the door glass.(See DOOR GLASS REMOVAL/INSTALLATION.)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the power window regulator.(See POWER WINDOW REGULATOR REMOVAL/INSTALLATION.)",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the nut and bolt, then remove the door glass guide.(See DOOR GLASS GUIDE INSTALLATION NOTE.)",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Identifying Distance Between Top Of Front Door Glass & Top Of Front Belt Line Molding",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Identifying Door Glass Guide With Bolt And Nut With Torque Specifications",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the nuts, then remove the door quarter glass.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Install in the reverse order of removal.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Identifying Door Quarter Glass Remove/Install Components With Torque Specifications",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "DOOR GLASS GUIDE INSTALLATION NOTE",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Adjust the adjustment bolt as shown in the figure.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Identifying Door Glass Guide With Adjustment Bolt",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Identifying Distance Between Top Of Front Door Glass & Top Of Front Belt Line Molding",
+      "page": 7
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Identifying Door Glass Guide With Bolt And Nut With Torque Specifications",
+      "page": 8
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Identifying Door Quarter Glass Remove/Install Components With Torque Specifications",
+      "page": 8
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Identifying Door Glass Guide With Adjustment Bolt",
+      "page": 8
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Door Trim Removal/Installation",
+      "slug": "door-trim-removal-installation"
+     },
+     {
+      "text": "Door Unit Removal/Installation",
+      "slug": "door-unit-removal-installation"
+     },
+     {
+      "text": "Door Glass Removal/Installation",
+      "slug": "door-glass-removal-installation"
+     },
+     {
+      "text": "Power Window Regulator Removal/Installation",
+      "slug": "power-window-regulator-removal-installation"
+     },
+     {
+      "text": "Door Glass Guide Installation Note"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Door glass guide bolt",
+      "nm": "7.8-10.8",
+      "kgf": "0.8-1.1 kgf·m",
+      "ftlbf": "5.7-7.9 ft·lbf",
+      "nmMin": 7.8,
+      "nmMax": 10.8,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 12"
+     },
+     {
+      "fastener": "Door glass guide nut",
+      "nm": "18.6-25.5",
+      "kgf": "1.9-2.6 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 12"
+     },
+     {
+      "fastener": "Bolt at door glass guide (door quarter glass assembly, Fig. 13)",
+      "nm": "4.2-6.2",
+      "kgf": "0.4-0.6 kgf·m",
+      "ftlbf": "3.1-4.5 ft·lbf",
+      "nmMin": 4.2,
+      "nmMax": 6.2,
+      "source": "figure",
+      "page": 8,
+      "figure": "Fig. 13"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the fixed door quarter glass, which mounts to the door glass guide inside the door. The door glass, power window regulator and door glass guide must come out first.",
+     "removeFirst": [
+      "Position the door glass 110 mm {4.33 in} below the top of the front beltline molding",
+      "Battery cover",
+      "Negative battery cable",
+      "Door trim",
+      "Door unit",
+      "Door glass",
+      "Power window regulator",
+      "Door glass guide"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Position the door glass so the top of the front door glass is 110 mm {4.33 in} below the top of the front beltline molding (Fig. 11).",
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the door trim, door unit, door glass and power window regulator (see their respective procedures).",
+      "Remove the door glass guide nut and bolt, then remove the door glass guide with the quarter glass attached.",
+      "Remove the nuts (with washers) and remove the door quarter glass from the door glass guide.",
+      "Install in the reverse order of removal. Refit the washers on the quarter glass studs. Torque the guide-side bolt to 4.2-6.2 N·m (Fig. 13).",
+      "Door glass guide installation: set the adjustment bolt so it protrudes 9.5-10.5 mm {0.37-0.41 in} as shown in Fig. 14. Install the guide, then torque the guide bolt to 7.8-10.8 N·m and the guide nut to 18.6-25.5 N·m."
+     ],
+     "cautions": [],
+     "notes": "Fig. 13 shows washers on both sides of the quarter glass at the mounting points; refit them in their original positions. The torque for the quarter glass retaining nuts is not specified in the figure."
+    },
+    "hash": "a52aeea579fca795"
+   }
+  }
+ },
+ {
+  "slug": "power-window-regulator-removal-installation",
+  "title": "Power Window Regulator Removal/Installation",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Window Regulator Removal/Installation",
+    "pageStart": 9,
+    "pageEnd": 9,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable.(See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the door trim.(See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the door unit.(See DOOR UNIT REMOVAL/INSTALLATION .)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the door glass.(See DOOR GLASS REMOVAL/INSTALLATION..)",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the nuts.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Identifying Regulator Nuts With Torque Specifications",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the power window regulator.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Identifying Power Window Regulator",
+      "page": 9
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 15",
+      "caption": "Identifying Regulator Nuts With Torque Specifications",
+      "page": 9
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Identifying Power Window Regulator",
+      "page": 9
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Door Trim Removal/Installation",
+      "slug": "door-trim-removal-installation"
+     },
+     {
+      "text": "Door Unit Removal/Installation",
+      "slug": "door-unit-removal-installation"
+     },
+     {
+      "text": "Door Glass Removal/Installation.",
+      "slug": "door-glass-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Power window regulator nut (upper, Fig. 15)",
+      "nm": "18.6-25.5",
+      "kgf": "1.9-2.6 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Power window regulator nut (middle, Fig. 15)",
+      "nm": "8.8-12.7",
+      "kgf": "0.9-1.2 kgf·m",
+      "ftlbf": "6.5-9.3 ft·lbf",
+      "nmMin": 8.8,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 15"
+     },
+     {
+      "fastener": "Power window regulator nut (lower, Fig. 15)",
+      "nm": "18.6-25.5",
+      "kgf": "1.9-2.6 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 15"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the power window regulator from the door after the door trim, door unit and door glass are out. Needed when replacing a failed regulator or for access inside the door.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Door trim (see DOOR TRIM REMOVAL/INSTALLATION)",
+      "Door unit (see DOOR UNIT REMOVAL/INSTALLATION)",
+      "Door glass (see DOOR GLASS REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the door trim, door unit and door glass.",
+      "Remove the three regulator mounting nuts (Fig. 15).",
+      "Remove the power window regulator from the door.",
+      "Install in the reverse order of removal. Torque the two outer regulator nuts to 18.6-25.5 N·m {1.9-2.6 kgf·m, 13.7-18.8 ft·lbf} and the middle nut to 8.8-12.7 N·m {0.9-1.2 kgf·m, 6.5-9.3 ft·lbf}."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before working on the power window circuit."
+     ],
+     "notes": "Fig. 15 shows three nuts: the two outer nuts (upper and lower) take 18.6-25.5 N·m and the middle nut takes the lower 8.8-12.7 N·m. Confirm which nut is which against the figure on the car."
+    },
+    "hash": "9673c179180fca2b"
+   }
+  }
+ },
+ {
+  "slug": "power-window-regulator-disassembly-assembly",
+  "title": "Power Window Regulator Disassembly/Assembly",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Window Regulator Disassembly/Assembly",
+    "pageStart": 9,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Power Window Regulator Disassembly/Assembly Table",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "1 Cover (See Cover Disassembly Note)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "2 Power window motor",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "3 Frame",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• When installing the power window motor, be careful that the cable does not become unwounded from the drum.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Power Window Regulator Disassembly/Assembly View",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "COVER DISASSEMBLY NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Carefully bend away the crimp of the cover using long nose pliers.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Crimping Cover Using Long Nose Pliers",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Identifying Power Window Motor Connector",
+      "page": 11
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Power Window Regulator Disassembly/Assembly View",
+      "page": 10
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Crimping Cover Using Long Nose Pliers",
+      "page": 10
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Identifying Power Window Motor Connector",
+      "page": 11
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Separates the removed power window regulator into its cover, power window motor and frame (cable/drum assembly) so the motor or regulator can be replaced, then reassembles it.",
+     "removeFirst": [
+      "Power window regulator (see POWER WINDOW REGULATOR REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Long nose pliers (to bend open the cover crimp)"
+     ],
+     "steps": [
+      "Disassemble in this order: 1) Cover, 2) Power window motor, 3) Frame.",
+      "Cover: carefully bend away the cover's crimp with long nose pliers, then lift the cover off the drum.",
+      "Lift out the power window motor, then separate the frame (cable and drum assembly).",
+      "Assemble in the reverse order of disassembly. When installing the power window motor, keep the cable wound on the drum.",
+      "Re-crimp the cover to secure it."
+     ],
+     "cautions": [
+      "When installing the power window motor, make sure the cable does not unwind from the drum."
+     ],
+     "notes": "Bend the cover crimp open carefully so the cover can be re-crimped on assembly. The manual gives no torque specs for this disassembly."
+    },
+    "hash": "960c405e0b325553"
+   }
+  }
+ },
+ {
+  "slug": "power-window-motor-inspection",
+  "title": "Power Window Motor Inspection",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Window Motor Inspection",
+    "pageStart": 11,
+    "pageEnd": 11,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply battery positive voltage to the power window motor terminals, and inspect the power window motor operation.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• If the power window motor does not operate as indicated in the table, replace it.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "POWER WINDOW MOTOR OPERATION REFERENCE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Terminal Operation G A",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Open Ground B+",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Close B+ Ground",
+      "page": 11
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the power window motor: apply battery voltage across the motor connector terminals G and A in both polarities and confirm the motor runs in the open and close directions. Use it to confirm or rule out a faulty motor when a window does not move.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Identify motor connector terminals G and A (Fig. 19).",
+      "Open: terminal G to ground, terminal A to battery positive (B+). Confirm the motor runs in the open direction.",
+      "Close: terminal G to B+, terminal A to ground. Confirm the motor runs in the close direction.",
+      "If the motor does not operate as specified in either direction, replace the power window motor."
+     ],
+     "cautions": [],
+     "notes": "Operation reference: Open = G ground / A B+; Close = G B+ / A ground. Fig. 19 shows the motor circuit (motor in series with an internal protective element between G and A) and the connector terminal layout."
+    },
+    "hash": "70fe455600d4f001"
+   }
+  }
+ },
+ {
+  "slug": "power-window-main-switch-removal-installation",
+  "title": "Power Window Main Switch Removal/Installation",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Window Main Switch Removal/Installation",
+    "pageStart": 11,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable.(See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the console.(See CONSOLE REMOVAL/INSTALLATION .)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Depress the tab and remove the power window main switch.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Locating Tab And Power Window Main Switch",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 20",
+      "caption": "Locating Tab And Power Window Main Switch",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Removal/Installation",
+      "slug": "console-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the power window main switch from the center console. Do this when replacing the switch or when you need access to it.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Console (see CONSOLE REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the console.",
+      "Depress the tab on the switch body (Fig. 20) and remove the power window main switch.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "The switch is held by a retaining tab, not by fasteners. No torque values are given."
+    },
+    "hash": "ebe8bb31e9c5c019"
+   }
+  }
+ },
+ {
+  "slug": "power-window-main-switch-inspection",
+  "title": "Power Window Main Switch Inspection",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Window Main Switch Inspection",
+    "pageStart": 12,
+    "pageEnd": 14,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DRIVER'S SIDE",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the voltage at each terminal (other than terminal J).",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified in the Terminal Voltage Table, inspect the parts under \"Inspection item (s)\" and related wiring harnesses.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the battery cover.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the negative battery cable.(See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Inspect the power window main switch connector for continuity at terminal J.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "If the system does not work properly even though the inspection items or related wiring harnesses do not have any malfunction, replace the power window main switch.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Identifying Power Window Main Switch Connector Terminals",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "POWER WINDOW MAIN SWITCH INSPECTION CHART",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "SignalConnectedMeasuredVoltage Terminal Inspection item (s) nametocondition(V)/Continuity",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "While door glass B+ BPoweris opening • Power window motor (See OpenwindowPOWER WINDOW output motor While door glassMOTOR INSPECTION..)",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less is closing • Related wiring harnesses",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "While door glass• Power window motor (See Power1.0 or less Closeis opening POWER WINDOW G window outputWhile door glassMOTOR INSPECTION..) motorB+ is closing • Related wiring harnesses",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "PowerP/WINDIgnition switch at• P/WIND 20A fuse I B+ supply20A fuseON • Related wiring harnesses",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: InspectContinuity J GND Body ground• GND for continuity todetected ground",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "PASSENGER'S SIDE",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the continuity between the power window main switch terminals is as indicated in the table.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Power Window Main Switch Circuit Diagram",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If not as indicated in the table, replace the power window main switch.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply battery positive voltage to terminal I, and connect the ground to terminal J, and then verify that the light emitting diode illuminates.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the power window main switch.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Power Window Main Switch Continuity Table",
+      "page": 14
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 21",
+      "caption": "Identifying Power Window Main Switch Connector Terminals",
+      "page": 12
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Power Window Main Switch Circuit Diagram",
+      "page": 13
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Power Window Main Switch Continuity Table",
+      "page": 14
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "OpenwindowPOWER WINDOW output motor While door glassMOTOR INSPECTION."
+     },
+     {
+      "text": "Power1.0 or less Closeis opening POWER WINDOW G window outputWhile door glassMOTOR INSPECTION."
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical inspection of the power window main switch (soft-top models): terminal voltage/continuity checks for the driver's side switch at the harness connector, and bench continuity and LED checks for the passenger's side switch.",
+     "removeFirst": [
+      "Power window main switch (pried out of its location, see Fig. 20) for connector access/bench testing"
+     ],
+     "specialTools": [
+      "Digital multimeter (voltage/continuity)",
+      "Jumper leads with fused battery positive supply (passenger's side LED test)"
+     ],
+     "steps": [
+      "DRIVER'S SIDE: With the connector connected, measure the voltage at each terminal except J. Use the inspection chart below.",
+      "Terminal B (open output, to power window motor): B+ while the glass is opening, 1.0 V or less while it is closing.",
+      "Terminal G (close output, to power window motor): 1.0 V or less while the glass is opening, B+ while it is closing.",
+      "Terminal I (power supply, P/WIND 20A fuse): B+ with the ignition ON.",
+      "If any value is out of spec, inspect the listed items: the power window motor (see POWER WINDOW MOTOR INSPECTION), the P/WIND 20A fuse and the related wiring harnesses.",
+      "Remove the battery cover and disconnect the negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF]).",
+      "Check terminal J (GND) of the harness-side connector for continuity to body ground under any condition. Continuity must be present.",
+      "If the system still does not work properly although the inspection items and harnesses are OK, replace the power window main switch.",
+      "PASSENGER'S SIDE: Check continuity between switch terminals A, D, I and J in each switch position (Close / OFF / Open) against the continuity table in Fig. 23. If not as specified, replace the switch.",
+      "Apply battery positive voltage to terminal I and ground terminal J, then verify the switch LED illuminates. If not, replace the power window main switch."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before doing continuity checks at the harness connector."
+     ],
+     "notes": "Connector terminal layout (harness side, Fig. 21): top row I, G, *, *, A; bottom row J, *, *, D, B. The continuity table in Fig. 23 shows the passenger's-side switch connections for Close, OFF and Open. Reconnecting the battery may require the power window system initialization. Power retractable hardtop models use a different procedure with different terminals (1A–2C)."
+    },
+    "hash": "d651b9cd11a8f2e6"
+   }
+  }
+ },
+ {
+  "slug": "power-window-main-switch-inspection-power-retractable-hardtop",
+  "title": "Power Window Main Switch Inspection [Power Retractable Hardtop]",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Window Main Switch Inspection [Power Retractable Hardtop]",
+    "pageStart": 14,
+    "pageEnd": 18,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "WITH EXTERIOR OPEN FUNCTION",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the voltage at each terminal (other than terminals 1G, 1H, 2B and 2C).",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified in the Terminal Voltage Table, inspect the parts under \"inspection item(s)\" and related wiring harnesses.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the power window main switch connector for continuity at terminal 1G.",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "If the system does not work properly even though the inspection items or related wiring harnesses do not have any malfunction, replace the power window main switch.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "POWER WINDOW MAIN SWITCH INSPECTION CHART (WITH EXTERIOR OPEN FUNCTION)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "MeasuredVoltage Terminal Signal name Connected to Inspection item (s) condition(V)/Continuity",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• P/W 20 A fuse P/W 20 AUnder any 1A Power supply B+• Related wiring fusecondition harnesses",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Ignition switch is B+ • Inspect IG KEY1 20 A at ON position IG KEY1 20fuse 1B IG 1 Ignition switch is A fuse• Related wiring at LOCK1.0 or less harnesses position",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "While door glass",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less • Power window motor 1D Close outputis opening (See POWER PowerWINDOW MOTOR window motor INSPECTION..)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "While door glass B+• Related wiring is closing harnesses",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Power window motor While door glass B+ (See POWER is opening PowerWINDOW MOTOR 1F Open output window motorINSPECTION..) While door glass",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less• Related wiring is closing harnesses",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: Continuity 1G GND Body groundInspect for• GND detected continuity to ground",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: Keyless CommunicatiInspect forContinuity 1H control• Keyless control module oncontinuity todetected module keyless control modul",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Power window motor While door glass",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less (See POWER is opening PowerWINDOW MOTOR 1I Close output window motorINSPECTION..) While door glass B+• Related wiring is closing harnesses",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Power window motor While door glass B+ (See POWER is opening PowerWINDOW MOTOR 1J Open output window motorINSPECTION..) While door glass",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less• Related wiring is closing harnesses",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Under any Power condition: retractable CommunicatiInspect forContinuity• Power retractable hard 2C hardtop oncontinuity todetected top control module control power retractable module hardtop",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Under any Power condition: retractable CommunicatiInspect forContinuity• Power retractable hard 2B hardtop oncontinuity todetected top control module control power retractable module hardtop",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Power Window Main Switch Circuit Diagram (With Exterior Open Function)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "WITHOUT EXTERIOR OPEN FUNCTION",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the voltage at each terminal (other than terminals A, H and G).",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified in the Terminal Voltage Table, inspect the parts under \"inspection item(s)\" and related wiring harnesses.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the power window main switch connector for continuity at terminal G.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "If the system does not work properly even though the inspection items or related wiring harnesses do not have any malfunction, replace the power window main switch.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "POWER WINDOW MAIN SWITCH INSPECTION CHART (WITHOUT EXTERIOR OPEN FUNCTION)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "ConnectedMeasuredVoltage Terminal Signal name Inspection item (s) tocondition(V)/Continuity",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Ignition switch is B+ • Inspect IG KEY1 20 A IG KEY1 20at ON position B IG 1 fuse A fuseIgnition switch is",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less• Related wiring harnesses at LOCK position",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "While door glass• Power window motor",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less Poweris opening (See POWER D Close outputwindowWINDOW MOTOR motorWhile door glassINSPECTION..) B+ is closing",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Related wiring harnesses",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "While door glass• Power window motor B+ Poweris opening (See POWER F Open outputwindowWINDOW MOTOR motorWhile door glassINSPECTION..)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less is closing",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Related wiring harnesses",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: InspectContinuity G GND Body ground• GND for continuity todetected ground",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "While door glass• Power window motor",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less Poweris opening (See POWER I Close outputwindowWINDOW MOTOR motorWhile door glassINSPECTION..) B+ is closing",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Related wiring harnesses",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "While door glass• Power window motor B+ Poweris opening (See POWER J Open outputwindowWINDOW MOTOR motorWhile door glassINSPECTION..)",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less is closing",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Related wiring harnesses",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Under any Powercondition: Inspect CommunicatiContinuity• Power retractable hard A retractablefor continuity to ondetected top control module hardtoppower retractable hardtop",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Under any Powercondition: Inspect CommunicatiContinuity• Power retractable hard H retractablefor continuity to ondetected top control module hardtoppower retractable hardtop",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Power Window Main Switch Circuit Diagram (Without Exterior Open Function)",
+      "page": 18
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 24",
+      "caption": "Power Window Main Switch Circuit Diagram (With Exterior Open Function)",
+      "page": 16
+     },
+     {
+      "label": "Fig. 25",
+      "caption": "Power Window Main Switch Circuit Diagram (Without Exterior Open Function)",
+      "page": 18
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "POWER PowerWINDOW MOTOR window motor INSPECTION."
+     },
+     {
+      "text": "POWER is opening PowerWINDOW MOTOR 1F Open output window motorINSPECTION."
+     },
+     {
+      "text": "POWER is opening PowerWINDOW MOTOR 1I Close output window motorINSPECTION."
+     },
+     {
+      "text": "POWER is opening PowerWINDOW MOTOR 1J Open output window motorINSPECTION."
+     },
+     {
+      "text": "POWER D Close outputwindowWINDOW MOTOR motorWhile door glassINSPECTION."
+     },
+     {
+      "text": "POWER F Open outputwindowWINDOW MOTOR motorWhile door glassINSPECTION."
+     },
+     {
+      "text": "POWER I Close outputwindowWINDOW MOTOR motorWhile door glassINSPECTION."
+     },
+     {
+      "text": "POWER J Open outputwindowWINDOW MOTOR motorWhile door glassINSPECTION."
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical inspection of the driver's power window main switch on Power Retractable Hard Top (PRHT) models. Terminal voltages and ground/communication continuity are checked against the inspection charts to tell a bad switch from a fault in the motor, fuses, modules or wiring. There are two versions of the procedure: with and without the exterior open function.",
+     "removeFirst": [],
+     "specialTools": [
+      "Digital multimeter (voltage and continuity)"
+     ],
+     "steps": [
+      "WITH EXTERIOR OPEN FUNCTION (two connectors, terminals 1x and 2x): back-probe the connected switch and measure voltage at every terminal except 1G, 1H, 2B and 2C.",
+      "1A (power supply, P/W 20 A fuse): B+ under any condition.",
+      "1B (IG1, IG KEY1 20 A fuse): B+ with ignition ON; 1.0 V or less at LOCK.",
+      "1D and 1I (close outputs to the power window motors): 1.0 V or less while the glass is opening; B+ while it is closing.",
+      "1F and 1J (open outputs to the power window motors): B+ while the glass is opening; 1.0 V or less while it is closing.",
+      "If any reading is out of spec, inspect the listed items (fuse, power window motor per POWER WINDOW MOTOR INSPECTION, related wiring harnesses).",
+      "Disconnect the negative battery cable.",
+      "Check continuity of terminal 1G to body ground; continuity must be present.",
+      "Communication lines (continuity check): 1H to the keyless control module; 2B and 2C to the power retractable hardtop control module. Continuity must be present.",
+      "WITHOUT EXTERIOR OPEN FUNCTION (single connector, terminals A–J): measure voltage at every terminal except A, H and G.",
+      "B (IG1, IG KEY1 20 A fuse): B+ with ignition ON; 1.0 V or less at LOCK.",
+      "D and I (close outputs): 1.0 V or less while the glass is opening; B+ while it is closing.",
+      "F and J (open outputs): B+ while the glass is opening; 1.0 V or less while it is closing.",
+      "Disconnect the negative battery cable.",
+      "Check continuity of terminal G to body ground; continuity must be present.",
+      "Check continuity of terminals A and H to the power retractable hardtop control module; continuity must be present.",
+      "If the system still does not work properly but all inspection items and wiring check good, replace the power window main switch."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before doing the continuity checks (ground and communication terminals)."
+     ],
+     "notes": "Use the variant that matches the car: exterior open function (connectors 1A–1J plus 2B/2C, Fig. 24) or without it (connector A–J, Fig. 25). The circuit diagrams show internal close/open relays for each window controlled by the P/W CM (power window control module). This section has no torque specifications."
+    },
+    "hash": "00841c798120962a"
+   }
+  }
+ },
+ {
+  "slug": "windshield-removal",
+  "title": "Windshield Removal",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Windshield Removal",
+    "pageStart": 18,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable.(See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wiper arm and blade (See WIPER ARM AND BLADE REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Cowl grille (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Side cowl grille (See SIDE COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Windshield garnish (See WINDSHIELD GARNISH REMOVAL .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Rearview mirror (See REARVIEW MIRROR REMOVAL/INSTALLATION.)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Front header trim (See FRONT HEADER TRIM REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Map light (See MAP LIGHT REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "A-pillar trim (See A-PILLAR TRIM REMOVAL/INSTALLATION .)",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Apply protective tape along the edge of the body.",
+      "page": 18
+     },
+     {
+      "kind": "note",
+      "text": "• Overlap and adhere the protective tape to the corners to prevent damage.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the windshield molding by pulling it outward.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Identifying Protective Tape",
+      "page": 19
+     },
+     {
+      "kind": "note",
+      "text": "• If the windshield molding is difficult to remove, warm the windshield molding using a hot air blower.\n• The windshield molding is a replacement part.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "NOT REUSING WINDSHIELD",
+      "page": 19
+     },
+     {
+      "kind": "note",
+      "text": "• For the areas of the sealant that are difficult to cut, use the SST (piano wire) and follow the procedure under \"Reusing Windshield\".",
+      "page": 19
+     },
+     {
+      "kind": "warning",
+      "text": "• Using the SST (piano wire) with bare hands can cause injury. Always wear gloves when using the SST (piano wire).",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Cut out the sealant all around the glass using a sealant remover.",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the windshield.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Cutting Glass Sealant",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "REUSING WINDSHIELD",
+      "page": 20
+     },
+     {
+      "kind": "warning",
+      "text": "• Using the SST (piano wire) with bare hands can cause injury. Always wear gloves when using the SST (piano wire).",
+      "page": 20
+     },
+     {
+      "kind": "note",
+      "text": "• Before removing the windshield from the body, mark the position of the windshield by affixing tape to the windshield and body panel.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Avoiding the pin on the inside of the vehicle, insert the SST (piano wire) which has been cut to sufficient length.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Identifying Pin Position",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Wind each end of the SST (piano wire) around a bar.",
+      "page": 20
+     },
+     {
+      "kind": "note",
+      "text": "• Use a long sawing action to spread the work over the whole length of the SST (piano wire) to prevent it from breaking due to localized heating.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Identifying SST",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Secure one end of the SST (piano wire), and while pulling the other end, cut the sealant around the windshield.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Pinch the pin from the inside of the vehicle and detach it.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the windshield.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "If the pin is damaged, remove the pin.",
+      "page": 21
+     },
+     {
+      "kind": "note",
+      "text": "• Before removing the pin from the windshield glass, place an alignment mark on the windshield.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Cutting Sealant Around Window Glass",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "WINDSHIELD INSTALLATION",
+      "page": 21
+     },
+     {
+      "kind": "warning",
+      "text": "• Using a razor with bare hands can cause injury. Always wear gloves when using a razor.",
+      "page": 21
+     },
+     {
+      "kind": "caution",
+      "text": "• If a door is opened or closed when all the window glass is closed, the resulting change in air pressure could cause the sealant to crack preventing the proper installation of the glass. Keep the door glass opened until the windshield installation is completed.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the sealant along the perimeter of the glass using a cutting a razor. (When reusing the glass)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Clean and degrease an approx. 50 mm {2.0 in} wide strip along the perimeter of the windshield.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the glass for cracks. If it is cracked, chamfer it using sandpaper.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Align the marks made before removal and install the pin to the windshield referring to the figure. (when reusing the glass, and the pin was removed)",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Positions For Installing Pin To Windshield",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the windshield molding.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Use glass primer on the glass, then allow it to dry for approx. 30 min.",
+      "page": 22
+     },
+     {
+      "kind": "caution",
+      "text": "• To prevent weakening of the primer adhesion, keep the bonding surface free of dirt, moisture, and grease. Do not touch the surface with your hand.",
+      "page": 22
+     },
+     {
+      "kind": "note",
+      "text": "• Make sure to apply primer to the hollowed marks in the ceramic coating.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Identifying Windshield Molding",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Identifying Hollowed Mark With Sections For Applying Primer",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Cut away the old sealant using a razor or scraper so that 1-2 mm {0.04-0.07 in} thickness of sealant remains along the perimeter of the frame.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "If the sealant has come off completely in any one place, apply some primer after degreasing, and allow it approx. 30 min to dry. Then apply 2 mm {0.07 in} thickness of new sealant.",
+      "page": 23
+     },
+     {
+      "kind": "caution",
+      "text": "• To prevent weakening of the primer adhesion, keep the bonding surface free of dirt, moisture, and grease. Do not touch the surface with your hand.",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Cutting Old Sealant Using Razor Or Scraper",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Clean and degrease along the perimeter of the bonding area on the body.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Apply body primer on the body as shown in the figure, then allow it to dry for approx. 30 min.",
+      "page": 23
+     },
+     {
+      "kind": "caution",
+      "text": "• To prevent weakening of the primer adhesion, keep the bonding surface free of dirt, moisture, and grease. Do not touch the surface with your hand.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Identifying Sections For Applying Primer",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Apply sealant to the area of the glass surface as shown in the figure.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Insert the windshield locator pins to the body and install the windshield.",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Applying Sealant To Glass Surface",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Verify that the clearance of the A-pillar is within the range shown in the figure, and press along the perimeter of the glass.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Install the following parts:",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "A-pillar trim (See A-PILLAR TRIM REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Map light (See MAP LIGHT REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Front header trim (See FRONT HEADER TRIM REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rearview mirror (See REARVIEW MIRROR REMOVAL/INSTALLATION..)",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Windshield garnish (See WINDSHIELD GARNISH INSTALLATION .)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Cowl grille (See COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Side cowl grille (See SIDE COWL GRILLE REMOVAL/INSTALLATION .)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Wiper arm and blade (See WIPER ARM AND BLADE REMOVAL/INSTALLATION .)",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Identifying Clearance Of A-Pillar",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Allow the sealant to harden completely.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "Sealant hardening time: 24 h",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 26",
+      "caption": "Identifying Protective Tape",
+      "page": 19
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Cutting Glass Sealant",
+      "page": 20
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Identifying Pin Position",
+      "page": 20
+     },
+     {
+      "label": "Fig. 29",
+      "caption": "Identifying SST",
+      "page": 21
+     },
+     {
+      "label": "Fig. 30",
+      "caption": "Cutting Sealant Around Window Glass",
+      "page": 21
+     },
+     {
+      "label": "Fig. 31",
+      "caption": "Positions For Installing Pin To Windshield",
+      "page": 22
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Identifying Windshield Molding",
+      "page": 22
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Identifying Hollowed Mark With Sections For Applying Primer",
+      "page": 23
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Cutting Old Sealant Using Razor Or Scraper",
+      "page": 23
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Identifying Sections For Applying Primer",
+      "page": 24
+     },
+     {
+      "label": "Fig. 36",
+      "caption": "Applying Sealant To Glass Surface",
+      "page": 24
+     },
+     {
+      "label": "Fig. 37",
+      "caption": "Identifying Clearance Of A-Pillar",
+      "page": 25
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Wiper Arm and Blade Removal/Installation",
+      "slug": "wiper-arm-and-blade-removal-installation"
+     },
+     {
+      "text": "Cowl Grille Removal/Installation",
+      "slug": "cowl-grille-removal-installation"
+     },
+     {
+      "text": "Side Cowl Grille Removal/Installation",
+      "slug": "side-cowl-grille-removal-installation"
+     },
+     {
+      "text": "Windshield Garnish Removal",
+      "slug": "windshield-garnish-removal"
+     },
+     {
+      "text": "Rearview Mirror Removal/Installation",
+      "slug": "rearview-mirror-removal-installation"
+     },
+     {
+      "text": "Front Header Trim Removal/Installation",
+      "slug": "front-header-trim-removal-installation"
+     },
+     {
+      "text": "Map Light Removal/Installation",
+      "slug": "map-light-removal-installation"
+     },
+     {
+      "text": "A-Pillar Trim Removal/Installation",
+      "slug": "a-pillar-trim-removal-installation"
+     },
+     {
+      "text": "Rearview Mirror Removal/Installation.",
+      "slug": "rearview-mirror-removal-installation"
+     },
+     {
+      "text": "Windshield Garnish Installation",
+      "slug": "windshield-garnish-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes the bonded windshield from the body by cutting through the urethane sealant. There are two methods: cutting with a sealant remover when the glass will be scrapped, or cutting with piano wire (SST) when the glass will be reused.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see Battery Removal/Installation [LF])",
+      "Wiper arm and blade",
+      "Cowl grille",
+      "Side cowl grille",
+      "Windshield garnish",
+      "Rearview mirror",
+      "Front header trim",
+      "Map light",
+      "A-pillar trim"
+     ],
+     "specialTools": [
+      "SST 49 0305 870A (piano wire), cut to a sufficient length",
+      "Sealant remover (cutting knife)",
+      "Two bars or handles to wind the piano wire ends around",
+      "Hot air blower (if the molding is stuck)",
+      "Protective tape"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the wiper arms and blades, cowl grille, side cowl grille, windshield garnish, rearview mirror, front header trim, map light and A-pillar trims.",
+      "Apply protective tape along the body edge around the glass. Overlap the tape at the corners to prevent damage.",
+      "Pull the windshield molding outward to remove it. If it is stiff, warm it with a hot air blower. The molding is a replacement part, so discard it.",
+      "NOT REUSING the glass: cut the sealant all around the glass with a sealant remover, then remove the windshield. Where the sealant is hard to reach, use the piano wire as in the reusing method.",
+      "REUSING the glass: before removal, mark the glass position with tape across the windshield and body panel.",
+      "Thread the SST piano wire (49 0305 870A) through the sealant from inside the vehicle, avoiding the locator pin at the upper edge of the glass.",
+      "Wind each end of the wire around a bar. Secure one end and pull the other to saw through the sealant all the way around the glass. Use long strokes over the whole length of the wire so local heat does not break it.",
+      "Pinch the locator pin from inside the vehicle to detach it, then lift out the windshield.",
+      "If the pin is damaged, put an alignment mark on the windshield first, then remove the pin from the glass."
+     ],
+     "cautions": [
+      "Always wear gloves when handling the SST piano wire; bare hands can be injured.",
+      "Keep protective tape on the body edges and corners so the paint is not damaged while cutting."
+     ],
+     "notes": "The windshield molding cannot be reused; replace it. Mark the glass-to-body position and the pin position before removal, since both marks are used to align the glass and the pin during installation."
+    },
+    "hash": "9247e418e80dcb78"
+   }
+  }
+ },
+ {
+  "slug": "rear-window-glass-removal-detachable-hardtop",
+  "title": "Rear Window Glass Removal [Detachable Hardtop]",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Rear Window Glass Removal [Detachable Hardtop]",
+    "pageStart": 25,
+    "pageEnd": 28,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the negative battery cable.(See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the detachable hardtop.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the B-pillar garnish.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the side lock.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the B-pillar upper trim. (See B-PILLAR UPPER TRIM REMOVAL [DETACHABLE HARDTOP] .)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the rear trim. (See REAR TRIM REMOVAL [DETACHABLE HARDTOP] .)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the rear deck lock. (See DETACHABLE HARDTOP ADJUSTMENT .)",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Cut the rear window molding lip using a razor.",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Identifying Lip With Section A-A",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Apply protective tape along the edge of the body.",
+      "page": 26
+     },
+     {
+      "kind": "note",
+      "text": "• Overlap and adhere the protective tape to the corners to prevent damage.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Identifying Protective Tape On Edge Of Body",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Insert the SST (piano wire), which has been cut to sufficient length from inside the vehicle.",
+      "page": 26
+     },
+     {
+      "kind": "warning",
+      "text": "• Using the SST (piano wire) with bare hands can cause injury. Always wear gloves when using the SST (piano wire).",
+      "page": 26
+     },
+     {
+      "kind": "note",
+      "text": "• Before removing the rear window glass from the body, mark the position of the glass by affixing tape to the glass and body panel.",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 40: Identifying SST (Piano Wire)",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Wind each end of the SST (piano wire) around a bar.",
+      "page": 27
+     },
+     {
+      "kind": "note",
+      "text": "• Use a long sawing action to spread the work over the whole length of the SST (piano wire) to prevent it from breaking due to localized heating.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 13,
+      "text": "Secure one end of the SST (piano wire), and while pulling the other end, cut the sealant around the rear window glass.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 41: Cutting Sealant Around Window Glass",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 14,
+      "text": "Cut the pins out.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 15,
+      "text": "Remove the rear window glass.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 16,
+      "text": "Mark the seating positions of the pins and remove the pins from the rear window glass.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "Remove the rear window molding from the rear window glass.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 42: Identifying Cutting Line And Pin",
+      "page": 28
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 38",
+      "caption": "Identifying Lip With Section A-A",
+      "page": 26
+     },
+     {
+      "label": "Fig. 39",
+      "caption": "Identifying Protective Tape On Edge Of Body",
+      "page": 26
+     },
+     {
+      "label": "Fig. 40",
+      "caption": "Identifying SST (Piano Wire)",
+      "page": 27
+     },
+     {
+      "label": "Fig. 41",
+      "caption": "Cutting Sealant Around Window Glass",
+      "page": 27
+     },
+     {
+      "label": "Fig. 42",
+      "caption": "Identifying Cutting Line And Pin",
+      "page": 28
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "B-Pillar Upper Trim Removal [Detachable Hardtop]",
+      "slug": "b-pillar-upper-trim-removal-detachable-hardtop"
+     },
+     {
+      "text": "Rear Trim Removal [Detachable Hardtop]",
+      "slug": "rear-trim-removal-detachable-hardtop"
+     },
+     {
+      "text": "Detachable Hardtop Adjustment",
+      "slug": "detachable-hardtop-adjustment"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes the bonded rear window glass from the detachable hardtop by cutting the urethane sealant with piano wire, then removing the locating pins and molding from the glass. Needed when replacing or resealing the hardtop rear window.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (See BATTERY REMOVAL/INSTALLATION [LF])",
+      "Detachable hardtop",
+      "B-pillar garnish",
+      "Side lock",
+      "B-pillar upper trim (See B-PILLAR UPPER TRIM REMOVAL [DETACHABLE HARDTOP])",
+      "Rear trim (See REAR TRIM REMOVAL [DETACHABLE HARDTOP])",
+      "Rear deck lock (See DETACHABLE HARDTOP ADJUSTMENT)"
+     ],
+     "specialTools": [
+      "SST 49 0305 870A (piano wire)",
+      "Two bars to wind the wire ends around",
+      "Razor",
+      "Protective tape",
+      "Gloves"
+     ],
+     "steps": [
+      "Disconnect the negative battery cable after removing the battery cover. Then remove the detachable hardtop, B-pillar garnish, side lock, B-pillar upper trim, rear trim and rear deck lock.",
+      "Cut the rear window molding lip with a razor.",
+      "Apply protective tape along the body edge around the glass. Overlap the tape at the corners.",
+      "Before cutting, mark the glass position with tape across the glass and body panel.",
+      "Cut the piano wire (SST 49 0305 870A) to a sufficient length and feed it through from inside the vehicle.",
+      "Wind each end of the wire around a bar.",
+      "Hold one end fixed and pull the other to cut the sealant all the way around the glass. Use long sawing strokes along the full wire length.",
+      "Cut the pins out along the cutting line.",
+      "Remove the rear window glass.",
+      "Mark the pin seating positions, then remove the pins from the glass.",
+      "Remove the rear window molding from the glass."
+     ],
+     "cautions": [
+      "Always wear gloves when handling the piano wire; bare hands can be injured.",
+      "Use long sawing strokes so heat does not build up in one spot and break the wire."
+     ],
+     "notes": "The pins are marked 'R' in Fig. 42 and must be replaced. Mark the glass position and the pin seating positions before removal so they can be reinstalled in the same place."
+    },
+    "hash": "b898e60a5a56b433"
+   }
+  }
+ },
+ {
+  "slug": "rear-window-glass-installation-detachable-hardtop",
+  "title": "Rear Window Glass Installation [Detachable Hardtop]",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Rear Window Glass Installation [Detachable Hardtop]",
+    "pageStart": 28,
+    "pageEnd": 30,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Proper installation of the rear window glass may be difficult if sealant is cracked or the glass is pushed out by air pressure when a door is opened/closed with all the window glass closed. Leave all the windows open until the rear window glass is installed completely.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Cut away the old sealant using a razor so that a 1-2 mm {0.04-0.07 in} thickness of sealant remains along the perimeter of the frame.",
+      "page": 28
+     },
+     {
+      "kind": "warning",
+      "text": "• Using a razor with bare hands can cause injury. Always wear gloves when using a razor.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "If the sealant has come off completely in any one place, apply some primer after degreasing, and allow it to dry for approx. 30 min. Then apply a 2 mm {0.08 in} thickness of sealant.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Clean and degrease the perimeter approx. 50 mm {1.97 in} from the glass end and the bonding area on the body.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Apply glass primer on the rear window glass, and body primer as shown in the figure. Allow it to dry for approx. 30 min.",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 43: Cutting Sealant Using Razor",
+      "page": 29
+     },
+     {
+      "kind": "caution",
+      "text": "• Keep the area free of dirt and grease, and do not touch the surface. Otherwise, the primer may not properly bond to the surface of the glass and body, which may cause leakage.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 44: Identifying Primer Application Area With Specifications",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Apply sealant to the area of the glass surface as shown in the figure.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Insert the positioning pins into the body, then install the rear window.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 45: Identifying Sealant Applying Area On Glass Surface",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Press the rear window pins to engage the tabs to the body.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 46: Identifying Rear Window Pin",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Press completely along the perimeter of the glass so that the measurement of the molding lip gap is within the specification.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Connect the filament connector.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Install the following parts:",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Rear deck lock cover (See DETACHABLE HARDTOP ADJUSTMENT .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Rear trim (See REAR TRIM INSTALLATION [DETACHABLE HARDTOP] .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "B-pillar upper trim (See B-PILLAR UPPER TRIM INSTALLATION [DETACHABLE HARDTOP] .)",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Side lock",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "B-pillar garnish",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Detachable hardtop",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Allow the sealant to harden completely.",
+      "page": 30
+     },
+     {
+      "kind": "text",
+      "text": "Sealant hardening time: 24 h",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 47: Identifying Molding Lip Gap",
+      "page": 30
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 43",
+      "caption": "Cutting Sealant Using Razor",
+      "page": 29
+     },
+     {
+      "label": "Fig. 44",
+      "caption": "Identifying Primer Application Area With Specifications",
+      "page": 29
+     },
+     {
+      "label": "Fig. 45",
+      "caption": "Identifying Sealant Applying Area On Glass Surface",
+      "page": 29
+     },
+     {
+      "label": "Fig. 46",
+      "caption": "Identifying Rear Window Pin",
+      "page": 30
+     },
+     {
+      "label": "Fig. 47",
+      "caption": "Identifying Molding Lip Gap",
+      "page": 30
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Detachable Hardtop Adjustment",
+      "slug": "detachable-hardtop-adjustment"
+     },
+     {
+      "text": "Rear Trim Installation [Detachable Hardtop]",
+      "slug": "rear-trim-installation-detachable-hardtop"
+     },
+     {
+      "text": "B-Pillar Upper Trim Installation [Detachable Hardtop]",
+      "slug": "b-pillar-upper-trim-installation-detachable-hardtop"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Installs the bonded rear window glass in the detachable hardtop after the old glass has been cut out: trim the old urethane bead, prime glass and body, lay fresh sealant, seat the glass on its positioning pins, then refit trim and let the sealant cure.",
+     "removeFirst": [
+      "Rear window glass (REAR WINDOW GLASS REMOVAL [DETACHABLE HARDTOP]), with the hardtop and its trim (B-pillar garnish, side lock, B-pillar upper trim, rear trim, rear deck lock cover) already off",
+      "Open all vehicle windows"
+     ],
+     "specialTools": [
+      "Razor/cutting knife (use with gloves)",
+      "Degreaser",
+      "Glass primer and body primer",
+      "Urethane windshield sealant and applicator gun"
+     ],
+     "steps": [
+      "Leave all windows open until the rear window glass is fully installed.",
+      "Wearing gloves, cut away the old sealant on the body frame with a razor, leaving a 1-2 mm {0.04-0.07 in} layer around the whole perimeter.",
+      "Where the old sealant has come off completely, degrease the spot, apply primer and let it dry about 30 min. Then apply sealant 2 mm {0.08 in} thick there.",
+      "Clean and degrease the glass about 50 mm {1.97 in} in from the glass edge all the way around. Clean and degrease the bonding area on the body.",
+      "Apply glass primer to the rear window glass and body primer to the body flange as shown in Fig. 44. Possible primer application widths: Sec. A-A 37 mm {1.46 in}, Sec. B-B 38 mm {1.50 in}, Sec. C-C 31 mm {1.22 in}. Let the primer dry about 30 min and do not touch the primed surfaces.",
+      "Apply the sealant bead to the glass surface as shown in Fig. 45: an 8 mm {0.31 in} wide area located 11 mm {0.43 in} from the glass edge.",
+      "Insert the glass positioning pins into the body, then set the rear window in place.",
+      "Press on the rear window pins so their tabs engage the body.",
+      "Press firmly along the entire glass perimeter until the molding lip gap is within specification (Fig. 47, Sec. A-A).",
+      "Connect the defroster filament connector.",
+      "Install, in this order: rear deck lock cover (see DETACHABLE HARDTOP ADJUSTMENT), rear trim, B-pillar upper trim, side lock, B-pillar garnish, then the detachable hardtop.",
+      "Allow the sealant to harden completely: 24 h."
+     ],
+     "cautions": [
+      "Keep all windows open until installation is complete. Opening or closing a door with the windows shut can crack the sealant or push the glass out with air pressure.",
+      "Always wear gloves when using a razor. Bare-hand use can cause injury.",
+      "Keep the primed areas free of dirt and grease and do not touch them. Otherwise the primer will not bond and the glass may leak."
+     ],
+     "notes": "The molding lip gap specification value is not legible in the Fig. 47 printout; check the original manual for the figure. Sealant cure time is 24 h before the hardtop is put into normal service. No torque values apply to this procedure."
+    },
+    "hash": "5800adb92a719ae0"
+   }
+  }
+ },
+ {
+  "slug": "rear-window-glass-removal-installation-power-retractable-hardtop",
+  "title": "Rear Window Glass Removal/Installation [Power Retractable Hardtop]",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Rear Window Glass Removal/Installation [Power Retractable Hardtop]",
+    "pageStart": 30,
+    "pageEnd": 35,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the following parts:",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Console (See CONSOLE PANEL REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Quarter trim (See QUARTER TRIM REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Scuff plate (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Tire house trim (See TIRE HOUSE TRIM REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Aeroboard (See AEROBOARD REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Front seat back bar garnish (See SEAT BACK BAR GARNISH REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Back trim (See BACK TRIM REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Seat belt upper anchor installation bolt (See SEAT BELT REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Power retractable hardtop link bracket (See POWER RETRACTABLE HARDTOP LINK BRACKET REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Rear side trim (See REAR SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Cab-side weatherstrip (See CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY .)",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Power retractable hardtop (See POWER RETRACTABLE HARDTOP REMOVAL/INSTALLATION .)",
+      "page": 31
+     },
+     {
+      "kind": "note",
+      "text": "• The number of shims varies depending on the location of the rear window glass installation nut. Adjustment will be easier by verifying the number of shims to be used before removing the rear window glass.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Disconnect the filament connector.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "If the rear window glass or the middle roof panel is to be reused, remove it using the following procedure.",
+      "page": 31
+     },
+     {
+      "kind": "note",
+      "text": "• If the rear window glass or middle roof panel is to be used, positioning and adjustment during installation will be easier by placing marks for the installation before removal.\n• Placing marks is not necessary if the rear window glass or middle roof panel is to be replaced with a new one because there will be no marked positions.",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Affix masking tape to the position shown in the figure.",
+      "page": 31
+     },
+     {
+      "kind": "note",
+      "text": "• Mark the roof link and rear window glass at 4 locations as shown in the figure.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 48: Identifying Masking Tape",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply positioning marks to the masking tape.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Apply a positioning mark to the exterior circumference of the nuts.",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 49: Identifying Marks",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Move the power retractable hardtop in the open direction as shown in the figure until it is separated from the middle roof panel.",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 50: Moving Power Retractable Hardtop",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the cap.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the nuts and washers.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Remove the shims.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the rear window glass.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Remove the rear window defroster.",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 12,
+      "text": "Install in the reverse order of removal.",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "(See REAR WINDOW GLASS INSTALLATION NOTE..)",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 51: Identifying Rear Window Defroster Remove/Install Components With Torque Specifications",
+      "page": 33
+     },
+     {
+      "kind": "heading",
+      "text": "REAR WINDOW DEFROSTER INSTALLATION NOTE",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the connector from the roof motor bracket.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the wiring harness from clip A.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove clip B, then remove clip C while pulling it in the direction shown by the arrow avoiding the tab.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 52: Identifying Wiring Harness Clips",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the wiring harness from the roof link lock groove.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 53: Identifying Harness, Groove And Roof Link Lock",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove clip D while pulling it in the direction shown by the arrow avoiding the tab.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 54: Removing Clip D",
+      "page": 35
+     },
+     {
+      "kind": "heading",
+      "text": "REAR WINDOW GLASS INSTALLATION NOTE",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "Rear window glass or middle roof panel is newly replaced",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Adjust the rear window glass and middle roof panel gap and height difference so that it is within the specification. (See POWER RETRACTABLE HARDTOP ADJUSTMENT .)",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "Rear window glass or middle roof panel is reused",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the shim according to the number verified prior to removal.",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Align the alignment marks applied before the rear window glass removal, install the rear window glass, and then remove the masking tape.",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Refer to POWER RETRACTABLE HARDTOP ADJUSTMENT and verify that the gap and height difference between the rear window glass and middle roof panel are within the specifications. Adjust the power retractable hardtop if necessary. (See POWER RETRACTABLE HARDTOP ADJUSTMENT .)",
+      "page": 35
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 48",
+      "caption": "Identifying Masking Tape",
+      "page": 32
+     },
+     {
+      "label": "Fig. 49",
+      "caption": "Identifying Marks",
+      "page": 32
+     },
+     {
+      "label": "Fig. 50",
+      "caption": "Moving Power Retractable Hardtop",
+      "page": 33
+     },
+     {
+      "label": "Fig. 51",
+      "caption": "Identifying Rear Window Defroster Remove/Install Components With Torque Specifications",
+      "page": 33
+     },
+     {
+      "label": "Fig. 52",
+      "caption": "Identifying Wiring Harness Clips",
+      "page": 34
+     },
+     {
+      "label": "Fig. 53",
+      "caption": "Identifying Harness, Groove And Roof Link Lock",
+      "page": 34
+     },
+     {
+      "label": "Fig. 54",
+      "caption": "Removing Clip D",
+      "page": 35
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Console Panel Removal/Installation",
+      "slug": "console-panel-removal-installation"
+     },
+     {
+      "text": "Quarter Trim Removal/Installation",
+      "slug": "quarter-trim-removal-installation"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Tire House Trim Removal/Installation",
+      "slug": "tire-house-trim-removal-installation"
+     },
+     {
+      "text": "Aeroboard Removal/Installation",
+      "slug": "aeroboard-removal-installation"
+     },
+     {
+      "text": "Seat Back Bar Garnish Removal/Installation",
+      "slug": "seat-back-bar-garnish-removal-installation"
+     },
+     {
+      "text": "Back Trim Removal/Installation",
+      "slug": "back-trim-removal-installation"
+     },
+     {
+      "text": "Seat Belt Removal/Installation"
+     },
+     {
+      "text": "Power Retractable Hardtop Link Bracket Removal/Installation",
+      "slug": "power-retractable-hardtop-link-bracket-removal-installation"
+     },
+     {
+      "text": "Rear Side Trim Removal/Installation",
+      "slug": "rear-side-trim-removal-installation"
+     },
+     {
+      "text": "Convertible Top Disassembly/Assembly",
+      "slug": "convertible-top-disassembly-assembly"
+     },
+     {
+      "text": "Power Retractable Hardtop Removal/Installation",
+      "slug": "power-retractable-hardtop-removal-installation"
+     },
+     {
+      "text": "Rear Window Glass Installation Note."
+     },
+     {
+      "text": "Power Retractable Hardtop Adjustment",
+      "slug": "power-retractable-hardtop-adjustment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Rear window glass installation nut",
+      "nm": "8.8-12.7",
+      "kgf": "90-129 kgf·cm",
+      "inlbf": "78-112 in·lbf",
+      "nmMin": 8.8,
+      "nmMax": 12.7,
+      "source": "figure",
+      "page": 33,
+      "figure": "Fig. 51"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the rear window glass (with its defroster harness) from the power retractable hardtop roof links. Used when replacing or reusing the rear glass or middle roof panel. Shim count and alignment marks are recorded first so the glass-to-middle-roof-panel fit can be restored.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Console",
+      "Quarter trim",
+      "Scuff plate",
+      "Tire house trim",
+      "Aeroboard",
+      "Front seat back bar garnish",
+      "Back trim",
+      "Seat belt upper anchor installation bolt",
+      "Power retractable hardtop link bracket",
+      "Rear side trim",
+      "Cab-side weatherstrip (see CONVERTIBLE TOP DISASSEMBLY/ASSEMBLY)",
+      "Power retractable hardtop (see POWER RETRACTABLE HARDTOP REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the trim and hardware listed under removeFirst, in that order. Before removing the glass, check and record the number of shims at each rear window glass installation nut, because the count varies by location.",
+      "Disconnect the rear window filament (defroster) connector.",
+      "If the rear glass or middle roof panel will be reused, apply masking tape at the 4 locations shown on the roof link and rear window glass (Fig. 48). Put positioning marks across the tape, then mark the outer circumference of the nuts (Fig. 49). Marks are not needed if either part is being replaced with new.",
+      "Move the power retractable hardtop in the open direction until the rear window glass separates from the middle roof panel (Fig. 50).",
+      "Remove the caps.",
+      "Remove the nuts and washers.",
+      "Remove the shims and keep them identified by location.",
+      "Remove the rear window glass.",
+      "Remove the rear window defroster harness, in this order: unclip the connector from the roof motor bracket; release the harness from clip A; remove clip B; remove clip C by pulling in the arrow direction while avoiding the tab; lift the harness out of the roof link lock groove; remove clip D by pulling in the arrow direction while avoiding the tab.",
+      "Install in the reverse order of removal. Tighten the rear window glass nuts to 8.8–12.7 N·m {90–129 kgf·cm, 78–112 in·lbf}.",
+      "If the glass or middle roof panel is new: adjust the gap and height difference between the rear window glass and the middle roof panel to specification (see POWER RETRACTABLE HARDTOP ADJUSTMENT).",
+      "If the glass or middle roof panel is reused: reinstall the same number of shims as recorded at each location. Align the marks, install the glass and remove the masking tape. Then verify the gap and height difference to the middle roof panel per POWER RETRACTABLE HARDTOP ADJUSTMENT and adjust the hardtop if needed."
+     ],
+     "cautions": [
+      "Disconnect the negative battery cable before starting work.",
+      "When removing clips C and D, pull in the indicated direction and avoid the tab so the clips and harness are not damaged."
+     ],
+     "notes": "The shim count differs at each nut location, so record it before removal; this makes adjustment much easier. Alignment marks on the masking tape and nuts are only useful when reusing the glass or middle roof panel. Always confirm the rear glass to middle roof panel gap and flush against POWER RETRACTABLE HARDTOP ADJUSTMENT after installation."
+    },
+    "hash": "9f90c9a2a2fc90f9"
+   }
+  }
+ },
+ {
+  "slug": "rear-window-defroster-filament-inspection",
+  "title": "Rear Window Defroster Filament Inspection",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 14,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Rear Window Defroster Filament Inspection",
+    "pageStart": 35,
+    "pageEnd": 36,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch to the ON position.",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Turn the rear window defroster switch on.",
+      "page": 35
+     },
+     {
+      "kind": "caution",
+      "text": "• Directly touching the rear window defroster filament with the lead of the voltmeter could damage it. Wrap aluminum foil around the end of the lead and test the rear window defroster filament by touching it with the foil.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 55: Touching Rear Window Defroster Filament With Lead Of Voltmeter",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Connect the positive lead of the tester to the positive side of each rear window defroster filament and the negative lead to ground.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Gradually slide the positive lead from the positive side to the negative side and verify that the voltage decreases accordingly.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage changes rapidly, the rear window defroster filament has a malfunction. Repair the rear window defroster filament.",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "VOLTAGE (REFERENCE)",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "Measured part Voltage (Reference)",
+      "page": 36
+     },
+     {
+      "kind": "text",
+      "text": "(1) to (2) Approx. 12 V to 0 V",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 56: Checking Voltage Drop In Filament",
+      "page": 36
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 55",
+      "caption": "Touching Rear Window Defroster Filament With Lead Of Voltmeter",
+      "page": 36
+     },
+     {
+      "label": "Fig. 56",
+      "caption": "Checking Voltage Drop In Filament",
+      "page": 36
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks each rear window defroster filament for breaks or high resistance by measuring voltage along the filament with the defroster on. A sudden voltage change pinpoints a damaged section that needs repair.",
+     "removeFirst": [],
+     "specialTools": [
+      "Voltmeter/tester",
+      "Aluminum foil (wrapped around voltmeter lead tip)"
+     ],
+     "steps": [
+      "Turn the ignition switch to ON.",
+      "Turn the rear window defroster switch on.",
+      "Wrap aluminum foil around the end of the voltmeter positive lead.",
+      "Connect the positive lead to the positive side (1) of each filament and the negative lead to ground.",
+      "Gradually slide the positive lead (foil pressed on the filament) from the positive side (1) toward the negative side (2). Verify that the voltage drops steadily, from approx. 12 V to 0 V (reference).",
+      "If the voltage changes rapidly at any point, that filament is faulty there. Repair it (see REAR WINDOW DEFROSTER FILAMENT REPAIR)."
+     ],
+     "cautions": [
+      "Do not touch the filament directly with the voltmeter lead, as this can damage it. Wrap aluminum foil around the lead tip and touch the filament with the foil."
+     ],
+     "notes": "Reference voltage from the positive side (1) to the negative side (2) is approx. 12 V to 0 V, decreasing gradually. Test every filament line."
+    },
+    "hash": "3202aab70f7dbb90"
+   }
+  }
+ },
+ {
+  "slug": "rear-window-defroster-filament-repair",
+  "title": "Rear Window Defroster Filament Repair",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 15,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Rear Window Defroster Filament Repair",
+    "pageStart": 36,
+    "pageEnd": 37,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Clean the rear window defroster filament using isopropyl alcohol.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Attach tape to both sides of the rear window defroster filament.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Using a small brush or marking pen, apply silver paint.",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "After 2-3 min, carefully remove the tape without damaging the applied area.",
+      "page": 36
+     },
+     {
+      "kind": "caution",
+      "text": "• Do not operate the rear window defroster until the paint is completely dry. It may be cause other malfunctions if it is used before paint is dry.",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 57: Identifying Tape On Rear Window Defroster Filament",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Dry the repaired part using the following procedure.",
+      "page": 37
+     },
+     {
+      "kind": "text",
+      "text": "• When the room temperature is 25 °C {77 °F} , leave as it is for 24 h.",
+      "page": 37
+     },
+     {
+      "kind": "text",
+      "text": "• When a hot air blower is used, dry with the temperature of 150 °C {302 °F} for 30 min.",
+      "page": 37
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 57",
+      "caption": "Identifying Tape On Rear Window Defroster Filament",
+      "page": 37
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Repairs a broken rear window defroster grid line (filament) by applying conductive silver paint over the break, then drying it. Done when the filament voltage-drop check shows a break (voltage changes abruptly along a line).",
+     "removeFirst": [],
+     "specialTools": [
+      "Isopropyl alcohol",
+      "Masking tape",
+      "Silver (conductive) paint with small brush or marking pen",
+      "Hot air blower (optional, for accelerated drying)"
+     ],
+     "steps": [
+      "Clean the broken rear window defroster filament with isopropyl alcohol.",
+      "Attach tape on both sides of the filament (above and below the line) to mask off the section to be repaired.",
+      "Apply silver paint over the break with a small brush or marking pen.",
+      "After 2-3 min, carefully remove the tape without damaging the painted area.",
+      "Dry the repair: at room temperature of 25 °C {77 °F}, leave for 24 h; or with a hot air blower at 150 °C {302 °F} for 30 min.",
+      "Recheck the filament voltage drop (approx. 12 V at positive side decreasing gradually to 0 V at negative side)."
+     ],
+     "cautions": [
+      "Do not operate the rear window defroster until the paint is completely dry; using it before the paint dries may cause other malfunctions."
+     ],
+     "notes": "Locate the break first using the filament voltage-drop inspection (voltmeter lead wrapped in aluminum foil, slide from positive to negative side; a rapid voltage change marks the break)."
+    },
+    "hash": "a4fa52d8bd60d0f1"
+   }
+  }
+ },
+ {
+  "slug": "power-outer-mirror-removal-installation",
+  "title": "Power Outer Mirror Removal/Installation",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 16,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Outer Mirror Removal/Installation",
+    "pageStart": 37,
+    "pageEnd": 39,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable.(See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the door trim.(See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the door speaker.(See DOOR SPEAKER REMOVAL/INSTALLATION .)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the door unit.(See DOOR UNIT REMOVAL/INSTALLATION .)",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove clips.",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 58: Identifying Clip",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Rotate the power outer mirror in the direction shown by the arrow.",
+      "page": 38
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 59: Rotating Power Outer Mirror",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Remove the bolt.",
+      "page": 38
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 60: Identifying Mirror Bolt With Torque Specifications",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Rotate the power outer mirror in the direction shown by the arrow.",
+      "page": 38
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 61: Rotating Power Outer Mirror",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 10,
+      "text": "Remove the bolt and the power outer mirror.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 11,
+      "text": "Install in the reverse order of removal.",
+      "page": 39
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 62: Identifying Power Outer Mirror And Bolt With Torque Specifications",
+      "page": 39
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 58",
+      "caption": "Identifying Clip",
+      "page": 37
+     },
+     {
+      "label": "Fig. 59",
+      "caption": "Rotating Power Outer Mirror",
+      "page": 38
+     },
+     {
+      "label": "Fig. 60",
+      "caption": "Identifying Mirror Bolt With Torque Specifications",
+      "page": 38
+     },
+     {
+      "label": "Fig. 61",
+      "caption": "Rotating Power Outer Mirror",
+      "page": 38
+     },
+     {
+      "label": "Fig. 62",
+      "caption": "Identifying Power Outer Mirror And Bolt With Torque Specifications",
+      "page": 39
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Door Trim Removal/Installation",
+      "slug": "door-trim-removal-installation"
+     },
+     {
+      "text": "Door Speaker Removal/Installation",
+      "slug": "door-speaker-removal-installation"
+     },
+     {
+      "text": "Door Unit Removal/Installation",
+      "slug": "door-unit-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Power outer mirror bolt (first bolt, accessed with mirror rotated per Fig. 59)",
+      "nm": "4.2-6.1",
+      "kgf": "0.4-0.6 kgf·m",
+      "ftlbf": "3.0-4.4 ft·lbf",
+      "nmMin": 4.2,
+      "nmMax": 6.1,
+      "source": "figure",
+      "page": 38,
+      "figure": "Fig. 60"
+     },
+     {
+      "fastener": "Power outer mirror bolt (second bolt, removed with mirror)",
+      "nm": "4.2-6.1",
+      "kgf": "0.4-0.6 kgf·m",
+      "ftlbf": "3.0-4.4 ft·lbf",
+      "nmMin": 4.2,
+      "nmMax": 6.1,
+      "source": "figure",
+      "page": 39,
+      "figure": "Fig. 62"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the power outer (door) mirror from the door. Needed for mirror replacement or for access to the mirror mounting area.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Door trim (see DOOR TRIM REMOVAL/INSTALLATION)",
+      "Door speaker (see DOOR SPEAKER REMOVAL/INSTALLATION)",
+      "Door unit (see DOOR UNIT REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the door trim, door speaker and door unit.",
+      "Remove the clips securing the mirror harness inside the door (Fig. 58).",
+      "Rotate the power outer mirror in the direction of the arrow in Fig. 59 (forward/upward) to expose the first bolt.",
+      "Remove the bolt (Fig. 60).",
+      "Rotate the mirror back in the direction of the arrow in Fig. 61 to expose the second bolt.",
+      "Remove the remaining bolt and the power outer mirror, feeding the harness out through the door.",
+      "Install in the reverse order of removal. Tighten both mirror bolts to 4.2-6.1 N·m {0.4-0.6 kgf·m, 3.0-4.4 ft·lbf}, refit the harness clips, then reinstall the door unit, speaker, door trim and battery cable."
+     ],
+     "cautions": [],
+     "notes": "The mirror is held by two bolts. You have to rotate the mirror housing to reach each one, so rotate it between removing the first and second bolt. Watch the bolts, as the torque is low."
+    },
+    "hash": "89764347d0373ca7"
+   }
+  }
+ },
+ {
+  "slug": "power-outer-mirror-disassembly-assembly",
+  "title": "Power Outer Mirror Disassembly/Assembly",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 17,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Outer Mirror Disassembly/Assembly",
+    "pageStart": 39,
+    "pageEnd": 41,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the outer mirror glass.(See OUTER MIRROR GLASS DISASSEMBLY NOTE.)(See OUTER MIRROR GLASS ASSEMBLY NOTE.)",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 39
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 63: Identifying Outer Mirror Glass",
+      "page": 39
+     },
+     {
+      "kind": "heading",
+      "text": "OUTER MIRROR GLASS DISASSEMBLY NOTE",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press area A of the outer mirror glass so that area B moves outward.",
+      "page": 39
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 64: Identifying Area A And B",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Detach pin A while lifting up the inside of the outer mirror glass holder.",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Pull out the outer mirror glass holder and detach pins B.",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the outer mirror glass holder and the outer mirror glass as a single unit.",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 65: Identifying Outer Mirror Glass Holder & Pins",
+      "page": 40
+     },
+     {
+      "kind": "heading",
+      "text": "OUTER MIRROR GLASS ASSEMBLY NOTE",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press area A of the mirror glass into the base to attach pin A.",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Press areas B of the outer mirror glass into the base to attach pins B.",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 66: Identifying Outer Mirror Glass Holder & Pins",
+      "page": 41
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 63",
+      "caption": "Identifying Outer Mirror Glass",
+      "page": 39
+     },
+     {
+      "label": "Fig. 64",
+      "caption": "Identifying Area A And B",
+      "page": 40
+     },
+     {
+      "label": "Fig. 65",
+      "caption": "Identifying Outer Mirror Glass Holder & Pins",
+      "page": 40
+     },
+     {
+      "label": "Fig. 66",
+      "caption": "Identifying Outer Mirror Glass Holder & Pins",
+      "page": 41
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Outer Mirror Glass Disassembly Note"
+     },
+     {
+      "text": "Outer Mirror Glass Assembly Note"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and reinstalls the outer mirror glass (with its holder) from the power outer mirror base. Use it to replace a broken mirror glass or to reach the mirror adjustment base and motors.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Disassembly: Press area A of the outer mirror glass so that area B moves outward (Fig. 64).",
+      "Lift up the inside of the outer mirror glass holder and detach pin A.",
+      "Pull out the outer mirror glass holder and detach pins B.",
+      "Remove the outer mirror glass holder and the outer mirror glass together as a single unit.",
+      "Assembly (reverse of disassembly): Press area A of the mirror glass into the base to engage pin A.",
+      "Press areas B of the outer mirror glass into the base to engage both pins B."
+     ],
+     "cautions": [],
+     "notes": "The glass and its holder come off as one unit; do not try to separate the glass from the holder. The base has one pin A and two pins B. Pin A sits on the center pivot and the pins B sit on the adjustment pushrods (Figs. 65/66). Check that all three pins are fully seated after assembly. This procedure has no torque values. The 4.2–6.1 N·m mirror mounting bolt belongs to the removal/installation procedure."
+    },
+    "hash": "9ba11103532aa3a9"
+   }
+  }
+ },
+ {
+  "slug": "power-outer-mirror-inspection",
+  "title": "Power Outer Mirror Inspection",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 18,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Outer Mirror Inspection",
+    "pageStart": 41,
+    "pageEnd": 41,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply battery positive voltage and connect the ground to the corresponding power outer mirror terminals, and then inspect the operation of the power outer mirror.",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the power outer mirror.",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "POWER OUTER MIRROR OPERATION REFERENCE",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "Terminal Operation B+ GND",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "Up B D",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "Down D B",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "Left F D",
+      "page": 41
+     },
+     {
+      "kind": "text",
+      "text": "Right D F",
+      "page": 41
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 67: Identifying Power Outer Mirror Connector Terminals",
+      "page": 41
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 67",
+      "caption": "Identifying Power Outer Mirror Connector Terminals",
+      "page": 41
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the power outer mirror adjustment motors: battery voltage and ground are applied directly to the mirror connector terminals to confirm the glass moves up, down, left and right. Use it when a mirror will not adjust.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the power outer mirror connector and identify terminals B, D and F on the mirror side (Fig. 67). D is common to both motors, B feeds the up/down motor and F feeds the left/right motor.",
+      "Up: B+ to terminal B, ground to terminal D.",
+      "Down: B+ to terminal D, ground to terminal B.",
+      "Left: B+ to terminal F, ground to terminal D.",
+      "Right: B+ to terminal D, ground to terminal F.",
+      "If the mirror does not move as specified in any direction, replace the power outer mirror."
+     ],
+     "cautions": [],
+     "notes": "Fig. 66, at the top of the excerpt, belongs to the preceding mirror glass procedure and is not part of this inspection."
+    },
+    "hash": "942e35944210bddc"
+   }
+  }
+ },
+ {
+  "slug": "power-outer-mirror-switch-removal-installation",
+  "title": "Power Outer Mirror Switch Removal/Installation",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 19,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Outer Mirror Switch Removal/Installation",
+    "pageStart": 42,
+    "pageEnd": 42,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable.(See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the handle pull.(See DOOR TRIM DISASSEMBLY/ASSEMBLY .)",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the armrest.(See DOOR TRIM DISASSEMBLY/ASSEMBLY .)",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the door trim.(See DOOR TRIM REMOVAL/INSTALLATION .)",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the switch panel from the door trim by depressing the tab.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the screws and the power outer mirror switch.",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 42
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 68: Power Outer Mirror Switch Remove/Install Components",
+      "page": 42
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 68",
+      "caption": "Power Outer Mirror Switch Remove/Install Components",
+      "page": 42
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Door Trim Disassembly/Assembly",
+      "slug": "door-trim-disassembly-assembly"
+     },
+     {
+      "text": "Door Trim Removal/Installation",
+      "slug": "door-trim-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the power outer mirror switch, which is mounted in the switch panel on the driver's door trim. Used when replacing a faulty switch (e.g. after a failed continuity inspection).",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Handle pull (see DOOR TRIM DISASSEMBLY/ASSEMBLY)",
+      "Armrest (see DOOR TRIM DISASSEMBLY/ASSEMBLY)",
+      "Door trim (see DOOR TRIM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the handle pull and armrest, then remove the door trim.",
+      "Depress the tab and remove the switch panel from the door trim.",
+      "Remove the screws (3 shown in Fig. 68) and separate the power outer mirror switch from the switch panel.",
+      "Install in the reverse order of removal."
+     ],
+     "cautions": [],
+     "notes": "No torque specifications are given for this procedure. Fig. 68 shows the switch held to the underside of the switch panel by three screws and the panel retained in the trim by a tab."
+    },
+    "hash": "3f22f0cb89909fa8"
+   }
+  }
+ },
+ {
+  "slug": "power-outer-mirror-switch-inspection",
+  "title": "Power Outer Mirror Switch Inspection",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 20,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Power Outer Mirror Switch Inspection",
+    "pageStart": 42,
+    "pageEnd": 43,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for continuity between the power outer mirror switch terminals using an ohmmeter.",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, replace the power outer mirror switch.",
+      "page": 42
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 69: Power Outer Mirror Switch Continuity Table",
+      "page": 43
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 70: Power Outer Mirror Switch Circuit Diagram",
+      "page": 43
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 69",
+      "caption": "Power Outer Mirror Switch Continuity Table",
+      "page": 43
+     },
+     {
+      "label": "Fig. 70",
+      "caption": "Power Outer Mirror Switch Circuit Diagram",
+      "page": 43
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the power outer mirror switch by measuring continuity between its terminals with an ohmmeter in each switch position (LH/RH select; Up/Down/Left/Right). Replace the switch if continuity does not match the specified table.",
+     "removeFirst": [
+      "Power outer mirror switch, for terminal access (see POWER OUTER MIRROR SWITCH REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Ohmmeter"
+     ],
+     "steps": [
+      "Using an ohmmeter, check continuity between the switch terminals (connector B, C, D, E, F, G, H) in each position per Fig. 69.",
+      "LH selected: Up = D–H and G–F; Down = D–G and H–F; Left = E–H and G–F; Right = E–G and H–F.",
+      "RH selected: Up = C–H and G–F; Down = C–G and H–F; Left = B–H and G–F; Right = B–G and H–F.",
+      "If any reading is not as specified, replace the power outer mirror switch."
+     ],
+     "cautions": [],
+     "notes": "Continuity pairs were read from the Fig. 69 continuity table; confirm against the figure if a reading is marginal. Terminal identification for the switch connector is shown in Fig. 70. H and G act as the common terminals. F connects to G for Up/Left and to H for Down/Right. D/E are the LH mirror motor terminals and C/B are the RH mirror motor terminals."
+    },
+    "hash": "4f64a23d62fb4f88"
+   }
+  }
+ },
+ {
+  "slug": "base-removal",
+  "title": "Base Removal",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 21,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Base Removal",
+    "pageStart": 43,
+    "pageEnd": 44,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the rearview mirror.",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Wind each end of a wire around a bar.",
+      "page": 43
+     },
+     {
+      "kind": "warning",
+      "text": "• Using the SST (piano wire) with bare hands can cause injury. Always wear gloves when using the SST (piano wire).",
+      "page": 43
+     },
+     {
+      "kind": "note",
+      "text": "• Use a long sawing action to spread the work over the whole length of the SST (piano wire) to prevent it from breaking. Do not pull too hard to prevent damage to windshield.",
+      "page": 43
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 71: Identifying SST",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Saw through the sealant to remove the base.",
+      "page": 44
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 71",
+      "caption": "Identifying SST",
+      "page": 44
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes the rearview mirror base (mounting button) that is bonded to the inside of the windshield, by sawing through the sealant with piano wire. Needed when replacing the base or windshield, or when the base has to be re-bonded.",
+     "removeFirst": [
+      "Rearview mirror"
+     ],
+     "specialTools": [
+      "SST 49 0305 870A (piano wire)",
+      "Two bars/handles to wind the wire ends around",
+      "Gloves"
+     ],
+     "steps": [
+      "Remove the rearview mirror.",
+      "Wind each end of the SST piano wire (49 0305 870A) around a bar to make handles.",
+      "Saw through the sealant between the base and the windshield to free the base. Use long sawing strokes along the full length of the wire and do not pull too hard."
+     ],
+     "cautions": [
+      "Always wear gloves when using the SST piano wire. It can cut bare hands.",
+      "Use long sawing strokes along the whole length of the piano wire so it does not break. Do not pull too hard, or the windshield can be damaged."
+     ],
+     "notes": "Before installing the base, cut away all of the old sealant with a razor while wearing gloves. Then clean and degrease the ceramic coating on the glass and the base. This is covered in the Base Installation procedure that follows."
+    },
+    "hash": "a0c4dfb8c21f73dc"
+   }
+  }
+ },
+ {
+  "slug": "base-installation",
+  "title": "Base Installation",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 22,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Base Installation",
+    "pageStart": 44,
+    "pageEnd": 45,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Cut away all of the original sealant using a razor.",
+      "page": 44
+     },
+     {
+      "kind": "warning",
+      "text": "• Using a razor with bare hands can cause injury. Always wear gloves when using a razor.",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Clean and degrease the ceramic coating on the glass and the base.",
+      "page": 44
+     },
+     {
+      "kind": "caution",
+      "text": "• Keep the area free of dirt and grease, and do not touch the surface. Otherwise, the primer may not properly bond to the surface of the glass.",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Apply primer to the bonding area of the glass and the base.",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Use only glass primer on the glass, and body primer on the base. Allow the primer to dry for approx. 30 min.",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Apply 3.0 mm {0.12 in} layer of sealant to the base.",
+      "page": 44
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 72: Identifying Sealant Applying Area With Specification",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Center the base in the ceramic coating and press it onto the glass.",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Use isopropyl alcohol to remove any excess repair sealant.",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "Hardening time of sealant",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "SEALANT HARDENING TIME",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "Temperature Surface hardening time Time required until vehicle can be put into service",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "5 °C {41 °F} Approx. 1.5 h Approx. 12 h",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "20 °C {68 °F} Approx. 1 h Approx. 4 h",
+      "page": 45
+     },
+     {
+      "kind": "text",
+      "text": "35 °C {95 °F} Approx. 10 min. Approx. 2 h",
+      "page": 45
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 73: Identifying Ceramic Coating And Base",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install the rearview mirror.",
+      "page": 45
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 72",
+      "caption": "Identifying Sealant Applying Area With Specification",
+      "page": 45
+     },
+     {
+      "label": "Fig. 73",
+      "caption": "Identifying Ceramic Coating And Base",
+      "page": 45
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Re-bonding the rearview mirror base to the windshield after the old base has been cut off (e.g., base detached or windshield replaced). Covers cleaning, priming, sealant application, positioning and cure times before the mirror is reinstalled.",
+     "removeFirst": [
+      "Rearview mirror",
+      "Rearview mirror base (cut off through the sealant with piano wire SST)"
+     ],
+     "specialTools": [
+      "Razor (with gloves)",
+      "Glass primer and body primer",
+      "Repair sealant (cartridge)",
+      "Isopropyl alcohol"
+     ],
+     "steps": [
+      "Cut away all of the original sealant from the glass and base using a razor. Wear gloves.",
+      "Clean and degrease the ceramic coating on the glass and the base. Do not touch the cleaned surfaces afterward.",
+      "Apply primer to the bonding areas: glass primer only on the glass, body primer only on the base. Let the primer dry approx. 30 min.",
+      "Apply a 3.0 mm {0.12 in} sealant layer to the base. Per Fig. 72, lay a ring of sealant plus a center dab from the cartridge.",
+      "Center the base within the ceramic coating and press it onto the glass. Fig. 73 shows an approx. 5 mm {0.2 in} margin between the base and the edge of the ceramic coating.",
+      "Wipe off excess sealant with isopropyl alcohol.",
+      "Let the sealant cure. At 5 °C {41 °F}: surface hard approx. 1.5 h, ready for service approx. 12 h. At 20 °C {68 °F}: approx. 1 h / approx. 4 h. At 35 °C {95 °F}: approx. 10 min / approx. 2 h.",
+      "Install the rearview mirror."
+     ],
+     "cautions": [
+      "Using a razor with bare hands can cause injury. Always wear gloves.",
+      "Keep the bonding area free of dirt and grease and do not touch it, or the primer may not bond properly to the glass."
+     ],
+     "notes": "Do not mix up the primers: glass primer goes on the glass, body primer on the base. Do not put the vehicle into service before the sealant cure time for the ambient temperature has passed."
+    },
+    "hash": "2139ffc08991a933"
+   }
+  }
+ },
+ {
+  "slug": "rearview-mirror-removal-installation",
+  "title": "Rearview Mirror Removal/Installation",
+  "group": "windows-and-mirrors",
+  "system": "body-interior",
+  "order": 23,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/windows_mirrors",
+    "sourceYears": "2006-2007",
+    "title": "Rearview Mirror Removal/Installation",
+    "pageStart": 45,
+    "pageEnd": 46,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Insert a flathead screwdriver between the rearview mirror and base.",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Press the base pin downward and remove the rearview mirror.",
+      "page": 45
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 74: Removing/Installing Rearview Mirror",
+      "page": 46
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 74",
+      "caption": "Removing/Installing Rearview Mirror",
+      "page": 46
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Removes the interior rearview mirror from its windshield-mounted base (e.g., for mirror replacement, windshield work, or base repair) and reinstalls it.",
+     "removeFirst": [],
+     "specialTools": [
+      "Flathead screwdriver"
+     ],
+     "steps": [
+      "Insert a flathead screwdriver between the rearview mirror and the base.",
+      "Press the base pin downward with the screwdriver and slide the rearview mirror off the base (direction shown by arrow in Fig. 74).",
+      "Installation: no separate steps are given in the manual; Fig. 74 is captioned for both removal and installation. The mirror slides onto the base in the reverse direction of removal."
+     ],
+     "cautions": [],
+     "notes": "The base stays bonded to the windshield. If the base has come off the glass, re-bond it per the preceding base repair procedure before installing the mirror: 3.0 mm sealant bead, base centered in the ceramic coating. Allow the sealant to harden before putting the vehicle into service: approx. 12 h at 5 °C, 4 h at 20 °C, 2 h at 35 °C."
+    },
+    "hash": "bb7031e332b426f3"
+   }
+  }
+ }
+]

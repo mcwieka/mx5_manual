@@ -1,0 +1,4686 @@
+[
+ {
+  "slug": "front-suspension-location-index",
+  "title": "Front Suspension Location Index",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Suspension Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Front Suspension Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Front Suspension Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the NC MX-5 front suspension. It contains no procedure steps. Fig. 1 shows where the main front suspension components sit: front shock absorber and coil spring, front shock absorber, front upper arm, front lower arm, front stabilizer, stabilizer control link, front crossmember, transverse member and front suspension tower bar.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 Front shock absorber and coil spring; 2 Front shock absorber; 3 Front upper arm; 4 Front lower arm; 5 Front stabilizer; 6 Stabilizer control link; 7 Front crossmember; 8 Transverse member; 9 Front suspension tower bar. This index lists no torque values."
+    },
+    "hash": "381090ffceb21a4b"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Suspension Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Front Suspension Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Front Suspension Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the NC MX-5 front suspension. It contains no procedure steps. Fig. 1 shows where the main front suspension components sit: front shock absorber and coil spring, front shock absorber, front upper arm, front lower arm, front stabilizer, stabilizer control link, front crossmember, transverse member and front suspension tower bar.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 callouts: 1 Front shock absorber and coil spring; 2 Front shock absorber; 3 Front upper arm; 4 Front lower arm; 5 Front stabilizer; 6 Stabilizer control link; 7 Front crossmember; 8 Transverse member; 9 Front suspension tower bar. This index lists no torque values."
+    },
+    "hash": "381090ffceb21a4b"
+   }
+  }
+ },
+ {
+  "slug": "front-shock-absorber-and-coil-spring-removal-installation",
+  "title": "Front Shock Absorber and Coil Spring Removal/Installation",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 1,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Shock Absorber and Coil Spring Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled while servicing the vehicle.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front suspension tower bar. (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in the table.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Inspect the front wheel alignment, and adjust it if necessary. (See FRONT WHEEL ALIGNMENT .)",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Front Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Front Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Brake hose bracket bolt",
+      "nm": "18.5-25.5",
+      "kgf": "1.89-2.60 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.5,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Front upper arm mounting bolt (pivot B, upper callout)",
+      "nm": "84.0-98.0",
+      "kgf": "8.57-9.99 kgf·m",
+      "ftlbf": "62.0-72.2 ft·lbf",
+      "nmMin": 84,
+      "nmMax": 98,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Front upper arm mounting bolt (second pivot, lower-left callout)",
+      "nm": "84.0-98.0",
+      "kgf": "8.57-9.99 kgf·m",
+      "ftlbf": "62.0-72.2 ft·lbf",
+      "nmMin": 84,
+      "nmMax": 98,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Front shock absorber lower mounting nut",
+      "nm": "78.2-103.4",
+      "kgf": "7.89-10.54 kgf·m",
+      "ftlbf": "57.68-76.26 ft·lbf",
+      "nmMin": 78.2,
+      "nmMax": 103.4,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Fastener at knuckle near points D/E (likely front upper arm ball joint nut; callout not explicitly labeled)",
+      "nm": "56-72",
+      "kgf": "5.8-7.3 kgf·m",
+      "ftlbf": "42-53 ft·lbf",
+      "nmMin": 56,
+      "nmMax": 72,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes the front shock absorber and coil spring assembly together with the front upper arm, then separates the strut from the upper arm. This is required for shock/spring replacement or disassembly, and for upper arm service. Front wheel alignment must be checked afterwards.",
+     "removeFirst": [
+      "Front suspension tower bar (see FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION)",
+      "ABS wheel-speed sensor (axle side): remove it and secure it out of the way"
+     ],
+     "specialTools": [
+      "SST for separating the front upper arm ball joint (shown in Fig. 2; part number not given in this excerpt)"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it where it cannot be pulled.",
+      "Remove the front suspension tower bar.",
+      "Remove the brake hose bracket (callout 1).",
+      "Disconnect the front upper arm ball joint (callout 2) from the knuckle using the SST.",
+      "Remove the lower shock absorber bolt/nut and the two front upper arm mounting bolts. Lift out the front shock absorber, coil spring and front upper arm as one assembly (callout 3).",
+      "Separate the front shock absorber and coil spring (callout 4) from the front upper arm.",
+      "Install in the reverse order of removal. Torque the fasteners to the Fig. 2 values: brake hose bracket bolt 18.5-25.5 N·m; upper arm mounting bolts 84.0-98.0 N·m; shock lower mounting nut 78.2-103.4 N·m; 56-72 N·m fastener at the knuckle (see torque table).",
+      "Inspect the front wheel alignment and adjust it if necessary."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it before starting. Pulling the harness by mistake can cause an open circuit."
+     ],
+     "notes": "Front wheel alignment must be inspected and adjusted after installation. The figure gives no torque for the upper strut mount nuts at the tower."
+    },
+    "hash": "631b5bc166b09461"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Shock Absorber and Coil Spring Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled while servicing the vehicle.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front suspension tower bar. (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in the table.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Inspect the front wheel alignment, and adjust it if necessary. (See FRONT WHEEL ALIGNMENT .)",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Front Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Front Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Brake hose bracket bolt",
+      "nm": "18.5-25.5",
+      "kgf": "1.89-2.60 kgf·m",
+      "ftlbf": "13.7-18.8 ft·lbf",
+      "nmMin": 18.5,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Front upper arm mounting bolt (pivot B, upper callout)",
+      "nm": "84.0-98.0",
+      "kgf": "8.57-9.99 kgf·m",
+      "ftlbf": "62.0-72.2 ft·lbf",
+      "nmMin": 84,
+      "nmMax": 98,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Front upper arm mounting bolt (second pivot, lower-left callout)",
+      "nm": "84.0-98.0",
+      "kgf": "8.57-9.99 kgf·m",
+      "ftlbf": "62.0-72.2 ft·lbf",
+      "nmMin": 84,
+      "nmMax": 98,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Front shock absorber lower mounting nut",
+      "nm": "78.2-103.4",
+      "kgf": "7.89-10.54 kgf·m",
+      "ftlbf": "57.68-76.26 ft·lbf",
+      "nmMin": 78.2,
+      "nmMax": 103.4,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Fastener at knuckle near points D/E (likely front upper arm ball joint nut; callout not explicitly labeled)",
+      "nm": "56-72",
+      "kgf": "5.8-7.3 kgf·m",
+      "ftlbf": "42-53 ft·lbf",
+      "nmMin": 56,
+      "nmMax": 72,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removes the front shock absorber and coil spring assembly together with the front upper arm, then separates the strut from the upper arm. This is required for shock/spring replacement or disassembly, and for upper arm service. Front wheel alignment must be checked afterwards.",
+     "removeFirst": [
+      "Front suspension tower bar (see FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION)",
+      "ABS wheel-speed sensor (axle side): remove it and secure it out of the way"
+     ],
+     "specialTools": [
+      "SST for separating the front upper arm ball joint (shown in Fig. 2; part number not given in this excerpt)"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it where it cannot be pulled.",
+      "Remove the front suspension tower bar.",
+      "Remove the brake hose bracket (callout 1).",
+      "Disconnect the front upper arm ball joint (callout 2) from the knuckle using the SST.",
+      "Remove the lower shock absorber bolt/nut and the two front upper arm mounting bolts. Lift out the front shock absorber, coil spring and front upper arm as one assembly (callout 3).",
+      "Separate the front shock absorber and coil spring (callout 4) from the front upper arm.",
+      "Install in the reverse order of removal. Torque the fasteners to the Fig. 2 values: brake hose bracket bolt 18.5-25.5 N·m; upper arm mounting bolts 84.0-98.0 N·m; shock lower mounting nut 78.2-103.4 N·m; 56-72 N·m fastener at the knuckle (see torque table).",
+      "Inspect the front wheel alignment and adjust it if necessary."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it before starting. Pulling the harness by mistake can cause an open circuit."
+     ],
+     "notes": "Front wheel alignment must be inspected and adjusted after installation. The figure gives no torque for the upper strut mount nuts at the tower."
+    },
+    "hash": "631b5bc166b09461"
+   }
+  }
+ },
+ {
+  "slug": "front-shock-absorber-and-coil-spring-disassembly-assembly",
+  "title": "Front Shock Absorber and Coil Spring Disassembly/Assembly",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Shock Absorber and Coil Spring Disassembly/Assembly",
+    "pageStart": 2,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Removing/installing the shock absorber and coil spring is dangerous. The shock absorber and coil spring could fly off and cause serious injury or death, and damage the vehicle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front shock absorber and coil spring. (See FRONT SHOCK ABSORBER AND COIL SPRING REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 3 .",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Front Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "PISTON ROD NUT REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "warning",
+      "text": "• Before removing the piston rod nut, secure the shock absorber and spring in the SSTs. Otherwise, the shock absorber and spring could fly off under tremendous pressure and cause serious injury or death, or damage to vehicle parts.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Protect the coil spring from scratches using a piece of cloth and install the SSTs .",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Compress the coil spring using the SSTs and remove the piston rod nut.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Compressing Coil Spring Using SST's & Removing Piston Rod Nut",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "COIL SPRING INSTALLATION NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Protect the coil spring from scratches using a piece of cloth and install the SSTs .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Compress the coil spring using the SSTs .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the shock absorber so that the lower end of the coil spring is seated on the step of the lower spring seat.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Compressing Coil Spring Using SSTs",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "UPPER SPRING SEAT INSTALLATION NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the mark on the upper spring seat with the dust boot projection.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Aligning Mark On Upper Spring Seat With Dust Boot Projection",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the upper spring seat so that the upper spring seat stud is at a 27°-33° angle to the shock absorber installation shaft (lower side).",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Upper Spring Seat Stud Angle",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Front Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Compressing Coil Spring Using SST's & Removing Piston Rod Nut",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Compressing Coil Spring Using SSTs",
+      "page": 5
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Aligning Mark On Upper Spring Seat With Dust Boot Projection",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Upper Spring Seat Stud Angle",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Shock Absorber and Coil Spring Removal/Installation",
+      "slug": "front-shock-absorber-and-coil-spring-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Piston rod nut",
+      "nm": "38.1—46.1",
+      "kgf": "3.89—4.70 kgf·m",
+      "ftlbf": "28.2—34.0 ft·lbf",
+      "nmMin": 38.1,
+      "nmMax": 38.1,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     }
+    ],
+    "summary": {
+     "overview": "Bench disassembly and reassembly of the front shock absorber and coil spring assembly (strut) after it is removed from the vehicle, e.g. to replace the shock absorber, coil spring, upper spring seat, bushings, dust boot or bound stopper.",
+     "removeFirst": [
+      "Front shock absorber and coil spring (see FRONT SHOCK ABSORBER AND COIL SPRING REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "SST 49 T034 1A0 (coil spring compressor)"
+     ],
+     "steps": [
+      "Wrap the coil spring with cloth to protect it from scratches and mount the assembly in SST 49 T034 1A0.",
+      "Compress the coil spring with the SST until spring load is off the upper spring seat, then remove the piston rod nut.",
+      "Remove in order (Fig. 3): piston rod nut, retainer, bushing, upper spring seat, dust boot, spacer, bushing, stopper casing and bound stopper (separate into bound stopper and stopper casing if needed), coil spring, front shock absorber.",
+      "Assemble in the reverse order of removal.",
+      "Coil spring installation: protect the spring with cloth, install it in the SST and compress it. Install the shock absorber so the lower end of the coil spring is seated on the step of the lower spring seat.",
+      "Upper spring seat installation: align the mark on the upper spring seat with the dust boot projection (within -3° to 3°, Fig. 7).",
+      "Position the upper spring seat so the upper spring seat stud is at 27°-33° to the shock absorber lower installation shaft (Fig. 7).",
+      "Install a new piston rod nut and tighten to 38.1-46.1 N·m {3.89-4.70 kgf·m, 28.2-34.0 ft·lbf} with the spring held in the SST. Then slowly release the spring compressor."
+     ],
+     "cautions": [
+      "Removing/installing the shock absorber and coil spring is dangerous. The shock absorber and coil spring can fly off and cause serious injury or death, and damage the vehicle.",
+      "Before removing the piston rod nut, secure the shock absorber and spring in the SSTs. Otherwise they can fly off under tremendous pressure."
+     ],
+     "notes": "The piston rod nut is marked 'R' in Fig. 3, which means it must be replaced (one-time use). Getting the upper spring seat stud angle (27°-33°) and mark alignment right is needed for correct fitment to the body. Check front wheel alignment after the assembly is reinstalled on the vehicle."
+    },
+    "hash": "75878dd9c6e249c1"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Shock Absorber and Coil Spring Disassembly/Assembly",
+    "pageStart": 2,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Removing/installing the shock absorber and coil spring is dangerous. The shock absorber and coil spring could fly off and cause serious injury or death, and damage the vehicle.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front shock absorber and coil spring. (See FRONT SHOCK ABSORBER AND COIL SPRING REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove in the order indicated in Fig. 3 .",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Front Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "PISTON ROD NUT REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "warning",
+      "text": "• Before removing the piston rod nut, secure the shock absorber and spring in the SSTs. Otherwise, the shock absorber and spring could fly off under tremendous pressure and cause serious injury or death, or damage to vehicle parts.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Protect the coil spring from scratches using a piece of cloth and install the SSTs .",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Compress the coil spring using the SSTs and remove the piston rod nut.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Compressing Coil Spring Using SST's & Removing Piston Rod Nut",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "COIL SPRING INSTALLATION NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Protect the coil spring from scratches using a piece of cloth and install the SSTs .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Compress the coil spring using the SSTs .",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the shock absorber so that the lower end of the coil spring is seated on the step of the lower spring seat.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Compressing Coil Spring Using SSTs",
+      "page": 5
+     },
+     {
+      "kind": "heading",
+      "text": "UPPER SPRING SEAT INSTALLATION NOTE",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the mark on the upper spring seat with the dust boot projection.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Aligning Mark On Upper Spring Seat With Dust Boot Projection",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the upper spring seat so that the upper spring seat stud is at a 27°-33° angle to the shock absorber installation shaft (lower side).",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Upper Spring Seat Stud Angle",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Front Shock Absorber & Coil Spring Components (With Torque Specifications)",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Compressing Coil Spring Using SST's & Removing Piston Rod Nut",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Compressing Coil Spring Using SSTs",
+      "page": 5
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Aligning Mark On Upper Spring Seat With Dust Boot Projection",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Upper Spring Seat Stud Angle",
+      "page": 7
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Shock Absorber and Coil Spring Removal/Installation",
+      "slug": "front-shock-absorber-and-coil-spring-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Piston rod nut",
+      "nm": "38.1—46.1",
+      "kgf": "3.89—4.70 kgf·m",
+      "ftlbf": "28.2—34.0 ft·lbf",
+      "nmMin": 38.1,
+      "nmMax": 38.1,
+      "source": "figure",
+      "page": 3,
+      "figure": "Fig. 3"
+     }
+    ],
+    "summary": {
+     "overview": "Bench disassembly and reassembly of the front shock absorber and coil spring assembly (strut) after it is removed from the vehicle, e.g. to replace the shock absorber, coil spring, upper spring seat, bushings, dust boot or bound stopper.",
+     "removeFirst": [
+      "Front shock absorber and coil spring (see FRONT SHOCK ABSORBER AND COIL SPRING REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "SST 49 T034 1A0 (coil spring compressor)"
+     ],
+     "steps": [
+      "Wrap the coil spring with cloth to protect it from scratches and mount the assembly in SST 49 T034 1A0.",
+      "Compress the coil spring with the SST until spring load is off the upper spring seat, then remove the piston rod nut.",
+      "Remove in order (Fig. 3): piston rod nut, retainer, bushing, upper spring seat, dust boot, spacer, bushing, stopper casing and bound stopper (separate into bound stopper and stopper casing if needed), coil spring, front shock absorber.",
+      "Assemble in the reverse order of removal.",
+      "Coil spring installation: protect the spring with cloth, install it in the SST and compress it. Install the shock absorber so the lower end of the coil spring is seated on the step of the lower spring seat.",
+      "Upper spring seat installation: align the mark on the upper spring seat with the dust boot projection (within -3° to 3°, Fig. 7).",
+      "Position the upper spring seat so the upper spring seat stud is at 27°-33° to the shock absorber lower installation shaft (Fig. 7).",
+      "Install a new piston rod nut and tighten to 38.1-46.1 N·m {3.89-4.70 kgf·m, 28.2-34.0 ft·lbf} with the spring held in the SST. Then slowly release the spring compressor."
+     ],
+     "cautions": [
+      "Removing/installing the shock absorber and coil spring is dangerous. The shock absorber and coil spring can fly off and cause serious injury or death, and damage the vehicle.",
+      "Before removing the piston rod nut, secure the shock absorber and spring in the SSTs. Otherwise they can fly off under tremendous pressure."
+     ],
+     "notes": "The piston rod nut is marked 'R' in Fig. 3, which means it must be replaced (one-time use). Getting the upper spring seat stud angle (27°-33°) and mark alignment right is needed for correct fitment to the body. Check front wheel alignment after the assembly is reinstalled on the vehicle."
+    },
+    "hash": "75878dd9c6e249c1"
+   }
+  }
+ },
+ {
+  "slug": "front-shock-absorber-inspection",
+  "title": "Front Shock Absorber Inspection",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 3,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Shock Absorber Inspection",
+    "pageStart": 7,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front shock absorber.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect for damage and oil leakage.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Compress and extend the shock absorber piston rod at least three times at a steady speed. From the fourth compression stroke, verify that the operational force does not change and that there is no unusual noise.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the shock absorber.",
+      "page": 7
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of a removed front shock absorber for damage, oil leakage and abnormal damping operation, to decide whether it must be replaced.",
+     "removeFirst": [
+      "Front shock absorber (remove from vehicle)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the front shock absorber.",
+      "Inspect the shock absorber for damage and oil leakage.",
+      "Compress and extend the piston rod at least three times at a steady speed.",
+      "From the fourth compression stroke on, verify that the operating force does not change and that there is no unusual noise.",
+      "If any malfunction is found, replace the shock absorber."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given in this procedure. Shock absorbers are gas-pressurized; if one is being scrapped, follow the separate Front Shock Absorber Disposal procedure (drill a vent hole while wearing eye protection)."
+    },
+    "hash": "8090d07261d2f545"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Shock Absorber Inspection",
+    "pageStart": 7,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front shock absorber.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect for damage and oil leakage.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Compress and extend the shock absorber piston rod at least three times at a steady speed. From the fourth compression stroke, verify that the operational force does not change and that there is no unusual noise.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, replace the shock absorber.",
+      "page": 7
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of a removed front shock absorber for damage, oil leakage and abnormal damping operation, to decide whether it must be replaced.",
+     "removeFirst": [
+      "Front shock absorber (remove from vehicle)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the front shock absorber.",
+      "Inspect the shock absorber for damage and oil leakage.",
+      "Compress and extend the piston rod at least three times at a steady speed.",
+      "From the fourth compression stroke on, verify that the operating force does not change and that there is no unusual noise.",
+      "If any malfunction is found, replace the shock absorber."
+     ],
+     "cautions": [],
+     "notes": "No torque values are given in this procedure. Shock absorbers are gas-pressurized; if one is being scrapped, follow the separate Front Shock Absorber Disposal procedure (drill a vent hole while wearing eye protection)."
+    },
+    "hash": "8090d07261d2f545"
+   }
+  }
+ },
+ {
+  "slug": "front-shock-absorber-disposal",
+  "title": "Front Shock Absorber Disposal",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 4,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Shock Absorber Disposal",
+    "pageStart": 7,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Whenever drilling into a shock absorber, wear protective eye wear. The gas in the shock absorber is pressurized, and could spray metal chips into the eyes and face when drilling.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Clamp the shock absorber on a flat surface.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Drill a 2-3 mm {0.08-0.12 in} hole at a point 25 mm {0.98 in} from the bottom of the tube, so that the gas can escape.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the hole downwards.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "The oil can be collected by moving the piston rod several times up and down and cutting the tube at the end.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Dispose of waste oil according to local waste disposal law.",
+      "page": 7
+     },
+     {
+      "kind": "note",
+      "text": "• Shock absorber gas contains nitrogen gas.\n• Shock absorber oil contains mineral oil.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Drilling Hole From Bottom Of Tube",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Drilling Hole From Bottom Of Tube",
+      "page": 8
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Safe disposal of a removed front shock absorber: the pressurized nitrogen gas is vented by drilling the tube, then the mineral oil is drained and collected for proper disposal.",
+     "removeFirst": [
+      "Front shock absorber (removed from vehicle)"
+     ],
+     "specialTools": [
+      "Drill with 2-3 mm {0.08-0.12 in} bit",
+      "Protective eyewear"
+     ],
+     "steps": [
+      "Wear protective eyewear. Clamp the shock absorber on a flat surface.",
+      "Drill a 2-3 mm {0.08-0.12 in} hole 25 mm {0.98 in} from the bottom of the tube so the gas can escape (Fig. 8).",
+      "Turn the hole downwards.",
+      "Collect the oil by stroking the piston rod up and down several times and cutting the tube at the end.",
+      "Dispose of the waste oil according to local waste disposal law."
+     ],
+     "cautions": [
+      "Always wear protective eyewear when drilling a shock absorber. The gas is pressurized and can spray metal chips into the eyes and face."
+     ],
+     "notes": "Shock absorber gas is nitrogen. Shock absorber oil is mineral oil."
+    },
+    "hash": "288c31f1da7b855c"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Shock Absorber Disposal",
+    "pageStart": 7,
+    "pageEnd": 8,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Whenever drilling into a shock absorber, wear protective eye wear. The gas in the shock absorber is pressurized, and could spray metal chips into the eyes and face when drilling.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Clamp the shock absorber on a flat surface.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Drill a 2-3 mm {0.08-0.12 in} hole at a point 25 mm {0.98 in} from the bottom of the tube, so that the gas can escape.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Turn the hole downwards.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "The oil can be collected by moving the piston rod several times up and down and cutting the tube at the end.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Dispose of waste oil according to local waste disposal law.",
+      "page": 7
+     },
+     {
+      "kind": "note",
+      "text": "• Shock absorber gas contains nitrogen gas.\n• Shock absorber oil contains mineral oil.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Drilling Hole From Bottom Of Tube",
+      "page": 8
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Drilling Hole From Bottom Of Tube",
+      "page": 8
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Safe disposal of a removed front shock absorber: the pressurized nitrogen gas is vented by drilling the tube, then the mineral oil is drained and collected for proper disposal.",
+     "removeFirst": [
+      "Front shock absorber (removed from vehicle)"
+     ],
+     "specialTools": [
+      "Drill with 2-3 mm {0.08-0.12 in} bit",
+      "Protective eyewear"
+     ],
+     "steps": [
+      "Wear protective eyewear. Clamp the shock absorber on a flat surface.",
+      "Drill a 2-3 mm {0.08-0.12 in} hole 25 mm {0.98 in} from the bottom of the tube so the gas can escape (Fig. 8).",
+      "Turn the hole downwards.",
+      "Collect the oil by stroking the piston rod up and down several times and cutting the tube at the end.",
+      "Dispose of the waste oil according to local waste disposal law."
+     ],
+     "cautions": [
+      "Always wear protective eyewear when drilling a shock absorber. The gas is pressurized and can spray metal chips into the eyes and face."
+     ],
+     "notes": "Shock absorber gas is nitrogen. Shock absorber oil is mineral oil."
+    },
+    "hash": "288c31f1da7b855c"
+   }
+  }
+ },
+ {
+  "slug": "front-lower-arm-removal-installation",
+  "title": "Front Lower Arm Removal/Installation",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 5,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Lower Arm Removal/Installation",
+    "pageStart": 8,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled while servicing the vehicle.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 9 .",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Front Lower Arm Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "CALIPER AND MOUNTING SUPPORT REMOVAL NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the caliper and mounting support from the steering knuckle and suspend it with a cable in a location out of the way.",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT LOWER ARM BALL JOINT REMOVAL NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the front lower arm ball joint from the steering knuckle using the SST .",
+      "page": 9
+     },
+     {
+      "kind": "note",
+      "text": "• When removing the front lower arm ball joint, the steering knuckle bushing may also come off. If it comes off, replace the steering knuckle.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Disconnecting Front Lower Arm Ball Joint From Steering Knuckle Using SST",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT UPPER ARM BALL JOINT REMOVAL NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Loosen the bolts on the vehicle side.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the upper arm ball joint using the SST .",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Disconnecting Front Upper Arm Ball Joint Using SST",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (REAR SIDE) REMOVAL NOTE",
+      "page": 11
+     },
+     {
+      "kind": "caution",
+      "text": "• Be careful not to damage the front lower arm. If it is damaged, replace it.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Mark the front upper arm as shown in Fig. 12 .",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Identifying Mark On Front Upper Arm",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the bushing using the SSTs .",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing Bushing Using SST's",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (FRONT SIDE) REMOVAL NOTE",
+      "page": 13
+     },
+     {
+      "kind": "caution",
+      "text": "• Be careful not to damage the front lower arm. If it is damaged, replace it.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Cut off the stopper plate rubber using a razor.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Cutting Off Stopper Plate Rubber Using Razor",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Cut off 5-6 mm {0.20-0.23 in} from each side of the knob end of the bushing using a hacksaw.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Cutting Off From Each Side Of Knob End Of Bushing Using Hacksaw",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the bushing using the SSTs .",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Removing Bushing Using SST's",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (SHOCK ABSORBER LOWER SIDE CONNECTING PART) REMOVAL NOTE",
+      "page": 16
+     },
+     {
+      "kind": "caution",
+      "text": "• Be careful not to damage the front lower arm. If it is damaged, replace it.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the bushing using the SSTs .",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Removing Bushing Using SSTs",
+      "page": 17
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (SHOCK ABSORBER LOWER SIDE CONNECTING PART) INSTALLATION NOTE",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Compress the bushing using the SSTs .",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Compressing Bushing Using SSTs",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (FRONT SIDE) INSTALLATION NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the bushing in using the SSTs .",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Pressing Bushing In Using SSTs",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert the stopper plate rubber into the inner pipe of the bushing (front side).",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Inserting Stopper Plate Rubber Into Inner Pipe Of Bushing (Front Side)",
+      "page": 20
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (REAR SIDE) INSTALLATION NOTE",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the marks placed during removal and install the bushing.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Aligning Match Marks",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Press the bushing in using the SSTs .",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Pressing Bushing In Using SSTs",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "CLIP INSTALLATION NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wipe the grease off the ball joint stud.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Fill the inside of the new dust boot with grease.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the dust boot to the ball joint.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the clip using the SST .",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the clip is installed securely to the groove.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Installing Dust Boot To Ball Joint",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Wipe off any excess grease.",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT LOWER ARM INSTALLATION NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the front lower arm rear side bushing part horizontally.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the front lower arm front side bushing part.",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Front Lower Arm Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Disconnecting Front Lower Arm Ball Joint From Steering Knuckle Using SST",
+      "page": 10
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Disconnecting Front Upper Arm Ball Joint Using SST",
+      "page": 11
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Identifying Mark On Front Upper Arm",
+      "page": 12
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Removing Bushing Using SST's",
+      "page": 13
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Cutting Off Stopper Plate Rubber Using Razor",
+      "page": 14
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Cutting Off From Each Side Of Knob End Of Bushing Using Hacksaw",
+      "page": 15
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Removing Bushing Using SST's",
+      "page": 16
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Removing Bushing Using SSTs",
+      "page": 17
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Compressing Bushing Using SSTs",
+      "page": 18
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Pressing Bushing In Using SSTs",
+      "page": 19
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Inserting Stopper Plate Rubber Into Inner Pipe Of Bushing (Front Side)",
+      "page": 20
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Aligning Match Marks",
+      "page": 21
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Pressing Bushing In Using SSTs",
+      "page": 22
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Installing Dust Boot To Ball Joint",
+      "page": 22
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Caliper mounting support bolt (callout 1)",
+      "nm": "78.4—101.9",
+      "kgf": "8.00—10.39 kgf·m",
+      "ftlbf": "57.83—75.15 ft·lbf",
+      "nmMin": 78.4,
+      "nmMax": 78.4,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Front upper arm ball joint nut at top of steering knuckle (callout 4 position; label inferred)",
+      "nm": "56—72",
+      "kgf": "5.8—7.3 kgf·m",
+      "ftlbf": "42—53 ft·lbf",
+      "nmMin": 56,
+      "nmMax": 56,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Tie-rod end nut at knuckle, with cotter pin near ref. A (label inferred from position)",
+      "nm": "47.0—59.0",
+      "kgf": "4.80—6.01 kgf·m",
+      "ftlbf": "34.7—43.5 ft·lbf",
+      "nmMin": 47,
+      "nmMax": 47,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Front lower arm ball joint nut at bottom of knuckle (label inferred from position)",
+      "nm": "109.0—141.0",
+      "kgf": "11.12—14.37 kgf·m",
+      "ftlbf": "80.5—103.9 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Stabilizer control link nut, front lower arm side (callout 6)",
+      "nm": "43.1—60.8",
+      "kgf": "4.40—6.19 kgf·m",
+      "ftlbf": "31.8—44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Nut at lower arm near refs. B/C, likely shock absorber lower mounting at bushing 12 (uncertain)",
+      "nm": "78.2—103.4",
+      "kgf": "7.89—10.54 kgf·m",
+      "ftlbf": "57.68—76.26 ft·lbf",
+      "nmMin": 78.2,
+      "nmMax": 78.2,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Front lower arm mounting nut, vehicle side, left of figure (likely front bushing pivot)",
+      "nm": "117.7—137.3",
+      "kgf": "12.01—14.00 kgf·m",
+      "ftlbf": "86.9—101.2 ft·lbf",
+      "nmMin": 117.7,
+      "nmMax": 117.7,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Front lower arm mounting nut, vehicle side, centre of figure near refs. D/G (likely rear bushing pivot)",
+      "nm": "117.7—137.3",
+      "kgf": "12.01—14.00 kgf·m",
+      "ftlbf": "86.9—101.2 ft·lbf",
+      "nmMin": 117.7,
+      "nmMax": 117.7,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     }
+    ],
+    "summary": {
+     "overview": "Removes the front lower arm from the vehicle and, when required, replaces its three bushings (rear, front, and shock absorber lower connecting part) and the ball joint dust boot and clip. To get the arm out, the caliper, ball joints, tie-rod end and hub/knuckle are disconnected first.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove and secure it out of the way",
+      "Caliper and mounting support",
+      "Front lower arm ball joint (disconnect from knuckle)",
+      "Tie-rod end",
+      "Front upper arm ball joint",
+      "Front hub and steering knuckle component",
+      "Stabilizer control link nut (front lower arm side)"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, lower and upper ball joint separation)",
+      "SST 49 U034 204 (bushing remover/installer; used on rear and shock-lower bushings)",
+      "SST 49 S010 301 (support; rear bushing removal/installation)",
+      "SST 49 D034 202 (front bushing removal)",
+      "SST 49 W017 101 (support block; front bushing removal)",
+      "SST 49 S032 333 (shock-absorber-lower-side bushing removal/compression and front bushing installation)",
+      "SST 49 W027 003 (front bushing installation)",
+      "SST 49 T034 202A (ball joint dust boot clip installer)",
+      "Press, razor knife, hacksaw"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it where the harness cannot be pulled.",
+      "Remove the caliper and mounting support from the knuckle. Hang it with a cable out of the way; do not let it hang on the brake hose.",
+      "Disconnect the front lower arm ball joint from the steering knuckle using SST 49 T028 3A0. If the knuckle bushing comes out with it, replace the steering knuckle.",
+      "Disconnect the tie-rod end from the knuckle.",
+      "Loosen the upper arm bolts on the vehicle side, then disconnect the front upper arm ball joint using SST 49 T028 3A0.",
+      "Remove the front hub and steering knuckle component.",
+      "Remove the stabilizer control link nut (lower arm side), then remove the front lower arm.",
+      "On the bench, remove the clip and dust boot (both replaced, marked R).",
+      "Rear bushing removal: match-mark the bushing to the arm (Fig. 12). Press the bushing out with SSTs 49 U034 204 and 49 S010 301.",
+      "Front bushing removal: cut off the stopper plate rubber with a razor. Hacksaw 5-6 mm {0.20-0.23 in} off each side of the bushing knob end. Press the bushing out with SSTs 49 D034 202 and 49 W017 101.",
+      "Shock absorber lower side connecting part bushing removal: press it out with SSTs 49 S032 333 and 49 U034 204.",
+      "Install in the reverse order of removal, using new bushings, dust boot and clip.",
+      "Shock-lower-side bushing installation: press the new bushing in using SSTs 49 S032 333 and 49 U034 204.",
+      "Front bushing installation: press the new bushing in using SST 49 W027 003. Insert the stopper plate rubber into the bushing inner pipe.",
+      "Rear bushing installation: align the marks made at removal, set at 20°±3° per Fig. 21. Press it in with SSTs 49 U034 204 and 49 S010 301.",
+      "Dust boot and clip: wipe the grease off the ball joint stud and fill the new dust boot with grease. Fit the boot, install the clip with SST 49 T034 202A, and confirm the clip is seated in its groove. Wipe off excess grease.",
+      "Lower arm installation: install the rear side bushing part horizontally first, then the front side bushing part.",
+      "Reconnect the stabilizer control link, knuckle/hub, upper and lower ball joints, tie-rod end and caliper. Torque all fasteners to the Fig. 9 values. Reinstall the ABS sensor."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) before starting; a pulled harness can open-circuit.",
+      "Do not damage the front lower arm when removing any bushing; replace the arm if damaged.",
+      "If the steering knuckle bushing comes off while separating the lower ball joint, replace the steering knuckle."
+     ],
+     "notes": "Clip, dust boot and all three bushings are marked R (replace) in Fig. 9. The rear bushing removal step says to mark the 'front upper arm', but the figure shows the lower arm bushing; mark the lower arm bushing to the arm. The excerpt does not say whether the vehicle should be at ride height when final-tightening the bushing fasteners. It gives no alignment instruction; checking front wheel alignment after lower arm or bushing replacement is good practice. Fig. 9 torque labels for the tie-rod end, ball joint, shock lower and lower arm pivot fasteners are inferred from callout position, not stated in the text."
+    },
+    "hash": "88be4c5a83dc0945"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Lower Arm Removal/Installation",
+    "pageStart": 8,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled while servicing the vehicle.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 9 .",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Front Lower Arm Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "CALIPER AND MOUNTING SUPPORT REMOVAL NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the caliper and mounting support from the steering knuckle and suspend it with a cable in a location out of the way.",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT LOWER ARM BALL JOINT REMOVAL NOTE",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the front lower arm ball joint from the steering knuckle using the SST .",
+      "page": 9
+     },
+     {
+      "kind": "note",
+      "text": "• When removing the front lower arm ball joint, the steering knuckle bushing may also come off. If it comes off, replace the steering knuckle.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Disconnecting Front Lower Arm Ball Joint From Steering Knuckle Using SST",
+      "page": 10
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT UPPER ARM BALL JOINT REMOVAL NOTE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Loosen the bolts on the vehicle side.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the upper arm ball joint using the SST .",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Disconnecting Front Upper Arm Ball Joint Using SST",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (REAR SIDE) REMOVAL NOTE",
+      "page": 11
+     },
+     {
+      "kind": "caution",
+      "text": "• Be careful not to damage the front lower arm. If it is damaged, replace it.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Mark the front upper arm as shown in Fig. 12 .",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Identifying Mark On Front Upper Arm",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the bushing using the SSTs .",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing Bushing Using SST's",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (FRONT SIDE) REMOVAL NOTE",
+      "page": 13
+     },
+     {
+      "kind": "caution",
+      "text": "• Be careful not to damage the front lower arm. If it is damaged, replace it.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Cut off the stopper plate rubber using a razor.",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Cutting Off Stopper Plate Rubber Using Razor",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Cut off 5-6 mm {0.20-0.23 in} from each side of the knob end of the bushing using a hacksaw.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Cutting Off From Each Side Of Knob End Of Bushing Using Hacksaw",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the bushing using the SSTs .",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Removing Bushing Using SST's",
+      "page": 16
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (SHOCK ABSORBER LOWER SIDE CONNECTING PART) REMOVAL NOTE",
+      "page": 16
+     },
+     {
+      "kind": "caution",
+      "text": "• Be careful not to damage the front lower arm. If it is damaged, replace it.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the bushing using the SSTs .",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Removing Bushing Using SSTs",
+      "page": 17
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (SHOCK ABSORBER LOWER SIDE CONNECTING PART) INSTALLATION NOTE",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Compress the bushing using the SSTs .",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Compressing Bushing Using SSTs",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (FRONT SIDE) INSTALLATION NOTE",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the bushing in using the SSTs .",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Pressing Bushing In Using SSTs",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert the stopper plate rubber into the inner pipe of the bushing (front side).",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Inserting Stopper Plate Rubber Into Inner Pipe Of Bushing (Front Side)",
+      "page": 20
+     },
+     {
+      "kind": "heading",
+      "text": "BUSHING (REAR SIDE) INSTALLATION NOTE",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align the marks placed during removal and install the bushing.",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Aligning Match Marks",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Press the bushing in using the SSTs .",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Pressing Bushing In Using SSTs",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "CLIP INSTALLATION NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Wipe the grease off the ball joint stud.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Fill the inside of the new dust boot with grease.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the dust boot to the ball joint.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the clip using the SST .",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the clip is installed securely to the groove.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Installing Dust Boot To Ball Joint",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Wipe off any excess grease.",
+      "page": 22
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT LOWER ARM INSTALLATION NOTE",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the front lower arm rear side bushing part horizontally.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the front lower arm front side bushing part.",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Front Lower Arm Components (With Torque Specifications)",
+      "page": 9
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Disconnecting Front Lower Arm Ball Joint From Steering Knuckle Using SST",
+      "page": 10
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Disconnecting Front Upper Arm Ball Joint Using SST",
+      "page": 11
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Identifying Mark On Front Upper Arm",
+      "page": 12
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Removing Bushing Using SST's",
+      "page": 13
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Cutting Off Stopper Plate Rubber Using Razor",
+      "page": 14
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Cutting Off From Each Side Of Knob End Of Bushing Using Hacksaw",
+      "page": 15
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Removing Bushing Using SST's",
+      "page": 16
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Removing Bushing Using SSTs",
+      "page": 17
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Compressing Bushing Using SSTs",
+      "page": 18
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Pressing Bushing In Using SSTs",
+      "page": 19
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Inserting Stopper Plate Rubber Into Inner Pipe Of Bushing (Front Side)",
+      "page": 20
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Aligning Match Marks",
+      "page": 21
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Pressing Bushing In Using SSTs",
+      "page": 22
+     },
+     {
+      "label": "Fig. 23",
+      "caption": "Installing Dust Boot To Ball Joint",
+      "page": 22
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Caliper mounting support bolt (callout 1)",
+      "nm": "78.4—101.9",
+      "kgf": "8.00—10.39 kgf·m",
+      "ftlbf": "57.83—75.15 ft·lbf",
+      "nmMin": 78.4,
+      "nmMax": 78.4,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Front upper arm ball joint nut at top of steering knuckle (callout 4 position; label inferred)",
+      "nm": "56—72",
+      "kgf": "5.8—7.3 kgf·m",
+      "ftlbf": "42—53 ft·lbf",
+      "nmMin": 56,
+      "nmMax": 56,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Tie-rod end nut at knuckle, with cotter pin near ref. A (label inferred from position)",
+      "nm": "47.0—59.0",
+      "kgf": "4.80—6.01 kgf·m",
+      "ftlbf": "34.7—43.5 ft·lbf",
+      "nmMin": 47,
+      "nmMax": 47,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Front lower arm ball joint nut at bottom of knuckle (label inferred from position)",
+      "nm": "109.0—141.0",
+      "kgf": "11.12—14.37 kgf·m",
+      "ftlbf": "80.5—103.9 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Stabilizer control link nut, front lower arm side (callout 6)",
+      "nm": "43.1—60.8",
+      "kgf": "4.40—6.19 kgf·m",
+      "ftlbf": "31.8—44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 43.1,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Nut at lower arm near refs. B/C, likely shock absorber lower mounting at bushing 12 (uncertain)",
+      "nm": "78.2—103.4",
+      "kgf": "7.89—10.54 kgf·m",
+      "ftlbf": "57.68—76.26 ft·lbf",
+      "nmMin": 78.2,
+      "nmMax": 78.2,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Front lower arm mounting nut, vehicle side, left of figure (likely front bushing pivot)",
+      "nm": "117.7—137.3",
+      "kgf": "12.01—14.00 kgf·m",
+      "ftlbf": "86.9—101.2 ft·lbf",
+      "nmMin": 117.7,
+      "nmMax": 117.7,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     },
+     {
+      "fastener": "Front lower arm mounting nut, vehicle side, centre of figure near refs. D/G (likely rear bushing pivot)",
+      "nm": "117.7—137.3",
+      "kgf": "12.01—14.00 kgf·m",
+      "ftlbf": "86.9—101.2 ft·lbf",
+      "nmMin": 117.7,
+      "nmMax": 117.7,
+      "source": "figure",
+      "page": 9,
+      "figure": "Fig. 9"
+     }
+    ],
+    "summary": {
+     "overview": "Removes the front lower arm from the vehicle and, when required, replaces its three bushings (rear, front, and shock absorber lower connecting part) and the ball joint dust boot and clip. To get the arm out, the caliper, ball joints, tie-rod end and hub/knuckle are disconnected first.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove and secure it out of the way",
+      "Caliper and mounting support",
+      "Front lower arm ball joint (disconnect from knuckle)",
+      "Tie-rod end",
+      "Front upper arm ball joint",
+      "Front hub and steering knuckle component",
+      "Stabilizer control link nut (front lower arm side)"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, lower and upper ball joint separation)",
+      "SST 49 U034 204 (bushing remover/installer; used on rear and shock-lower bushings)",
+      "SST 49 S010 301 (support; rear bushing removal/installation)",
+      "SST 49 D034 202 (front bushing removal)",
+      "SST 49 W017 101 (support block; front bushing removal)",
+      "SST 49 S032 333 (shock-absorber-lower-side bushing removal/compression and front bushing installation)",
+      "SST 49 W027 003 (front bushing installation)",
+      "SST 49 T034 202A (ball joint dust boot clip installer)",
+      "Press, razor knife, hacksaw"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it where the harness cannot be pulled.",
+      "Remove the caliper and mounting support from the knuckle. Hang it with a cable out of the way; do not let it hang on the brake hose.",
+      "Disconnect the front lower arm ball joint from the steering knuckle using SST 49 T028 3A0. If the knuckle bushing comes out with it, replace the steering knuckle.",
+      "Disconnect the tie-rod end from the knuckle.",
+      "Loosen the upper arm bolts on the vehicle side, then disconnect the front upper arm ball joint using SST 49 T028 3A0.",
+      "Remove the front hub and steering knuckle component.",
+      "Remove the stabilizer control link nut (lower arm side), then remove the front lower arm.",
+      "On the bench, remove the clip and dust boot (both replaced, marked R).",
+      "Rear bushing removal: match-mark the bushing to the arm (Fig. 12). Press the bushing out with SSTs 49 U034 204 and 49 S010 301.",
+      "Front bushing removal: cut off the stopper plate rubber with a razor. Hacksaw 5-6 mm {0.20-0.23 in} off each side of the bushing knob end. Press the bushing out with SSTs 49 D034 202 and 49 W017 101.",
+      "Shock absorber lower side connecting part bushing removal: press it out with SSTs 49 S032 333 and 49 U034 204.",
+      "Install in the reverse order of removal, using new bushings, dust boot and clip.",
+      "Shock-lower-side bushing installation: press the new bushing in using SSTs 49 S032 333 and 49 U034 204.",
+      "Front bushing installation: press the new bushing in using SST 49 W027 003. Insert the stopper plate rubber into the bushing inner pipe.",
+      "Rear bushing installation: align the marks made at removal, set at 20°±3° per Fig. 21. Press it in with SSTs 49 U034 204 and 49 S010 301.",
+      "Dust boot and clip: wipe the grease off the ball joint stud and fill the new dust boot with grease. Fit the boot, install the clip with SST 49 T034 202A, and confirm the clip is seated in its groove. Wipe off excess grease.",
+      "Lower arm installation: install the rear side bushing part horizontally first, then the front side bushing part.",
+      "Reconnect the stabilizer control link, knuckle/hub, upper and lower ball joints, tie-rod end and caliper. Torque all fasteners to the Fig. 9 values. Reinstall the ABS sensor."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) before starting; a pulled harness can open-circuit.",
+      "Do not damage the front lower arm when removing any bushing; replace the arm if damaged.",
+      "If the steering knuckle bushing comes off while separating the lower ball joint, replace the steering knuckle."
+     ],
+     "notes": "Clip, dust boot and all three bushings are marked R (replace) in Fig. 9. The rear bushing removal step says to mark the 'front upper arm', but the figure shows the lower arm bushing; mark the lower arm bushing to the arm. The excerpt does not say whether the vehicle should be at ride height when final-tightening the bushing fasteners. It gives no alignment instruction; checking front wheel alignment after lower arm or bushing replacement is good practice. Fig. 9 torque labels for the tie-rod end, ball joint, shock lower and lower arm pivot fasteners are inferred from callout position, not stated in the text."
+    },
+    "hash": "88be4c5a83dc0945"
+   }
+  }
+ },
+ {
+  "slug": "front-lower-arm-inspection",
+  "title": "Front Lower Arm Inspection",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 6,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Lower Arm Inspection",
+    "pageStart": 22,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front lower arm from the vehicle. (See FRONT LOWER ARM",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the front lower arm for bending or damage. If there is any malfunction, replace it.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for excessive play. If there is any malfunction, replace the front lower arm.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times .",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Front lower arm ball joint rotational torque",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4-2.9 N.m {5-29 kgf.cm, 4-25 in.lbf}",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the front lower arm. (See FRONT LOWER ARM REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Measuring Ball-Joint Rotational Torque",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 24",
+      "caption": "Measuring Ball-Joint Rotational Torque",
+      "page": 23
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Lower Arm Removal/Installation",
+      "slug": "front-lower-arm-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "FRONT LOWER ARM INSPECTION",
+      "nm": "4-2.9",
+      "kgf": "5-29 kgf.cm",
+      "inlbf": "4-25 in.lbf",
+      "nmMin": 2.9,
+      "nmMax": 4,
+      "source": "text",
+      "page": 23
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the front lower arm after removal: check the arm for bending or damage, check the ball joint for excessive play, and measure ball joint rotational (preload) torque. Replace the whole lower arm if anything is out of spec.",
+     "removeFirst": [
+      "Front lower arm (see FRONT LOWER ARM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench and torque wrench (for ball-joint rotational torque)"
+     ],
+     "steps": [
+      "Remove the front lower arm from the vehicle (see FRONT LOWER ARM REMOVAL/INSTALLATION).",
+      "Inspect the arm for bending or damage. Replace it if any is found.",
+      "Check the ball joint for excessive play. Replace the front lower arm if there is any.",
+      "Rotate the ball joint stud 5 times to seat it.",
+      "Measure ball-joint rotational torque with an Allen wrench in the stud and a torque wrench. Spec: 0.4-2.9 N·m {5-29 kgf·cm, 4-25 in·lbf}.",
+      "If the reading is out of spec, replace the front lower arm. The ball joint is not serviced separately."
+     ],
+     "cautions": [],
+     "notes": "The ball joint is integral with the lower arm, so any play, damage or out-of-spec rotational torque means replacing the complete arm. The 0.4-2.9 N·m figure is a measured rotational torque, not a tightening torque."
+    },
+    "hash": "37e2eaff6959fe1e"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Lower Arm Inspection",
+    "pageStart": 22,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front lower arm from the vehicle. (See FRONT LOWER ARM",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the front lower arm for bending or damage. If there is any malfunction, replace it.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for excessive play. If there is any malfunction, replace the front lower arm.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times .",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Front lower arm ball joint rotational torque",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "4-2.9 N.m {5-29 kgf.cm, 4-25 in.lbf}",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the front lower arm. (See FRONT LOWER ARM REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Measuring Ball-Joint Rotational Torque",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 24",
+      "caption": "Measuring Ball-Joint Rotational Torque",
+      "page": 23
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Lower Arm Removal/Installation",
+      "slug": "front-lower-arm-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "FRONT LOWER ARM INSPECTION",
+      "nm": "4-2.9",
+      "kgf": "5-29 kgf.cm",
+      "inlbf": "4-25 in.lbf",
+      "nmMin": 2.9,
+      "nmMax": 4,
+      "source": "text",
+      "page": 23
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the front lower arm after removal: check the arm for bending or damage, check the ball joint for excessive play, and measure ball joint rotational (preload) torque. Replace the whole lower arm if anything is out of spec.",
+     "removeFirst": [
+      "Front lower arm (see FRONT LOWER ARM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench and torque wrench (for ball-joint rotational torque)"
+     ],
+     "steps": [
+      "Remove the front lower arm from the vehicle (see FRONT LOWER ARM REMOVAL/INSTALLATION).",
+      "Inspect the arm for bending or damage. Replace it if any is found.",
+      "Check the ball joint for excessive play. Replace the front lower arm if there is any.",
+      "Rotate the ball joint stud 5 times to seat it.",
+      "Measure ball-joint rotational torque with an Allen wrench in the stud and a torque wrench. Spec: 0.4-2.9 N·m {5-29 kgf·cm, 4-25 in·lbf}.",
+      "If the reading is out of spec, replace the front lower arm. The ball joint is not serviced separately."
+     ],
+     "cautions": [],
+     "notes": "The ball joint is integral with the lower arm, so any play, damage or out-of-spec rotational torque means replacing the complete arm. The 0.4-2.9 N·m figure is a measured rotational torque, not a tightening torque."
+    },
+    "hash": "37e2eaff6959fe1e"
+   }
+  }
+ },
+ {
+  "slug": "front-upper-arm-inspection",
+  "title": "Front Upper Arm Inspection",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 7,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Upper Arm Inspection",
+    "pageStart": 23,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front upper arm from the vehicle. (See FRONT UPPER ARM REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the front upper arm for bending or damage. If there is any malfunction, replace it.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for excessive play, and if there is any malfunction, replace the front upper arm.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times .",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Front upper arm ball joint rotational torque",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "3-2.2 N.m {4-22 kgf.cm, 3-19 in.lbf}",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the front upper arm. (See FRONT UPPER ARM REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 24
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Upper Arm Removal/Installation",
+      "slug": "front-upper-arm-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "FRONT UPPER ARM INSPECTION",
+      "nm": "3-2.2",
+      "kgf": "4-22 kgf.cm",
+      "inlbf": "3-19 in.lbf",
+      "nmMin": 2.2,
+      "nmMax": 3,
+      "source": "text",
+      "page": 24
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the front upper arm: check for bending/damage, ball joint play, and measure ball joint rotational torque to decide whether the upper arm must be replaced.",
+     "removeFirst": [
+      "Front upper arm (see FRONT UPPER ARM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench and torque wrench (low-range, for ball joint rotational torque)"
+     ],
+     "steps": [
+      "Remove the front upper arm from the vehicle (see FRONT UPPER ARM REMOVAL/INSTALLATION).",
+      "Inspect the upper arm for bending or damage; replace if any malfunction.",
+      "Inspect the ball joint for excessive play; if any, replace the front upper arm.",
+      "Rotate the ball joint 5 times.",
+      "Measure ball joint rotational torque with an Allen wrench and torque wrench: spec 0.3-2.2 N·m {4-22 kgf·cm, 3-19 in·lbf}.",
+      "If out of specification, replace the front upper arm (ball joint is not serviced separately)."
+     ],
+     "cautions": [],
+     "notes": "Ball joint rotational torque is an inspection value, not a fastener tightening torque. The ball joint is integral with the arm; any ball joint fault means replacing the complete front upper arm."
+    },
+    "hash": "16816a3419df8711"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Upper Arm Inspection",
+    "pageStart": 23,
+    "pageEnd": 24,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front upper arm from the vehicle. (See FRONT UPPER ARM REMOVAL/INSTALLATION .)",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the front upper arm for bending or damage. If there is any malfunction, replace it.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the ball joint for excessive play, and if there is any malfunction, replace the front upper arm.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Rotate the ball joint 5 times .",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Front upper arm ball joint rotational torque",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "3-2.2 N.m {4-22 kgf.cm, 3-19 in.lbf}",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the front upper arm. (See FRONT UPPER ARM REMOVAL/INSTALLATION .)",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 24
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 25",
+      "caption": "Measuring Ball-Joint Rotational Torque Using Allen Wrench & Torque Wrench",
+      "page": 24
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Upper Arm Removal/Installation",
+      "slug": "front-upper-arm-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "FRONT UPPER ARM INSPECTION",
+      "nm": "3-2.2",
+      "kgf": "4-22 kgf.cm",
+      "inlbf": "3-19 in.lbf",
+      "nmMin": 2.2,
+      "nmMax": 3,
+      "source": "text",
+      "page": 24
+     }
+    ],
+    "summary": {
+     "overview": "Bench inspection of the front upper arm: check for bending/damage, ball joint play, and measure ball joint rotational torque to decide whether the upper arm must be replaced.",
+     "removeFirst": [
+      "Front upper arm (see FRONT UPPER ARM REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench and torque wrench (low-range, for ball joint rotational torque)"
+     ],
+     "steps": [
+      "Remove the front upper arm from the vehicle (see FRONT UPPER ARM REMOVAL/INSTALLATION).",
+      "Inspect the upper arm for bending or damage; replace if any malfunction.",
+      "Inspect the ball joint for excessive play; if any, replace the front upper arm.",
+      "Rotate the ball joint 5 times.",
+      "Measure ball joint rotational torque with an Allen wrench and torque wrench: spec 0.3-2.2 N·m {4-22 kgf·cm, 3-19 in·lbf}.",
+      "If out of specification, replace the front upper arm (ball joint is not serviced separately)."
+     ],
+     "cautions": [],
+     "notes": "Ball joint rotational torque is an inspection value, not a fastener tightening torque. The ball joint is integral with the arm; any ball joint fault means replacing the complete front upper arm."
+    },
+    "hash": "16816a3419df8711"
+   }
+  }
+ },
+ {
+  "slug": "front-upper-arm-removal-installation",
+  "title": "Front Upper Arm Removal/Installation",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 8,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Upper Arm Removal/Installation",
+    "pageStart": 24,
+    "pageEnd": 26,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled while servicing the vehicle.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 26 .",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the front wheel alignment and adjust it if necessary. (See FRONT WHEEL ALIGNMENT .)",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Identifying Front Upper Arm Components (With Torque Specifications)",
+      "page": 25
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT UPPER ARM BALL JOINT REMOVAL NOTE",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front upper arm ball joint from the steering knuckle using the SST .",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Removing Front Upper Arm Ball Joint From Steering Knuckle Using SST",
+      "page": 26
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT SHOCK ABSORBER, COIL SPRING AND FRONT UPPER ARM REMOVAL NOTE",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Loosen the shock absorber upper nuts.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the front shock absorber lower bolt and nut.",
+      "page": 26
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT UPPER ARM REMOVAL NOTE",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front upper arm bolts.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Push down the front lower arm, and then remove the front upper arm from the gap between the shock absorber lower end and the front lower arm.",
+      "page": 26
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 26",
+      "caption": "Identifying Front Upper Arm Components (With Torque Specifications)",
+      "page": 25
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Removing Front Upper Arm Ball Joint From Steering Knuckle Using SST",
+      "page": 26
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Brake hose bracket bolt",
+      "nm": "18.5–25.5",
+      "kgf": "1.89–2.60 kgf·m",
+      "ftlbf": "13.7–18.8 ft·lbf",
+      "nmMin": 18.5,
+      "nmMax": 18.5,
+      "source": "figure",
+      "page": 25,
+      "figure": "Fig. 26"
+     },
+     {
+      "fastener": "Front upper arm mounting bolts (B, frame side; same value shown at both pivot bolts)",
+      "nm": "84.0–98.0",
+      "kgf": "8.57–9.99 kgf·m",
+      "ftlbf": "62.0–72.2 ft·lbf",
+      "nmMin": 84,
+      "nmMax": 84,
+      "source": "figure",
+      "page": 25,
+      "figure": "Fig. 26"
+     },
+     {
+      "fastener": "Front shock absorber lower bolt nut (E)",
+      "nm": "78.2–103.4",
+      "kgf": "7.89–10.54 kgf·m (as printed)",
+      "ftlbf": "57.68–76.26 ft·lbf",
+      "nmMin": 78.2,
+      "nmMax": 78.2,
+      "source": "figure",
+      "page": 25,
+      "figure": "Fig. 26"
+     },
+     {
+      "fastener": "Nut at steering knuckle (leader points near knuckle/D area; likely front upper arm ball joint nut, verify against the figure)",
+      "nm": "56–72",
+      "kgf": "5.8–7.3 kgf·m",
+      "ftlbf": "42–53 ft·lbf",
+      "nmMin": 56,
+      "nmMax": 56,
+      "source": "figure",
+      "page": 25,
+      "figure": "Fig. 26"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the front upper control arm (e.g. when the upper arm ball joint rotational torque is out of spec, since the ball joint is serviced with the arm). The upper arm comes out together with the shock absorber/coil spring assembly. Front wheel alignment must be checked afterward.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side), secured out of the way",
+      "Brake hose bracket"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, separates the upper arm ball joint from the steering knuckle)"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it where it cannot be pulled.",
+      "Remove the brake hose bracket bolt and bracket (18.5–25.5 N·m on install).",
+      "Loosen the front upper arm ball joint nut and separate the ball joint from the steering knuckle with SST 49 T028 3A0.",
+      "Loosen the shock absorber upper nuts, then remove the front shock absorber lower bolt and nut.",
+      "Remove the front shock absorber, coil spring and front upper arm together as an assembly.",
+      "Remove the front upper arm bolts. Push down the front lower arm and remove the upper arm through the gap between the shock absorber lower end and the lower arm.",
+      "Install in the reverse order of removal. Torque values: upper arm bolts 84.0–98.0 N·m, shock lower nut 78.2–103.4 N·m, brake hose bracket bolt 18.5–25.5 N·m, and the 56–72 N·m nut at the knuckle.",
+      "Inspect the front wheel alignment and adjust if necessary."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) before starting and secure it. If the harness is pulled by mistake it can open-circuit."
+     ],
+     "notes": "The upper arm ball joint is not serviced separately. If its rotational torque (0.3–2.2 N·m {4–22 kgf·cm, 3–19 in·lbf}, checked with an Allen wrench and torque wrench) is out of spec, replace the whole upper arm. Wheel removal is implied but not listed in the excerpt. A front wheel alignment check is required after installation."
+    },
+    "hash": "66fbf87bc6a41272"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Upper Arm Removal/Installation",
+    "pageStart": 24,
+    "pageEnd": 26,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled while servicing the vehicle.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 26 .",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect the front wheel alignment and adjust it if necessary. (See FRONT WHEEL ALIGNMENT .)",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Identifying Front Upper Arm Components (With Torque Specifications)",
+      "page": 25
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT UPPER ARM BALL JOINT REMOVAL NOTE",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front upper arm ball joint from the steering knuckle using the SST .",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Removing Front Upper Arm Ball Joint From Steering Knuckle Using SST",
+      "page": 26
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT SHOCK ABSORBER, COIL SPRING AND FRONT UPPER ARM REMOVAL NOTE",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Loosen the shock absorber upper nuts.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the front shock absorber lower bolt and nut.",
+      "page": 26
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT UPPER ARM REMOVAL NOTE",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front upper arm bolts.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Push down the front lower arm, and then remove the front upper arm from the gap between the shock absorber lower end and the front lower arm.",
+      "page": 26
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 26",
+      "caption": "Identifying Front Upper Arm Components (With Torque Specifications)",
+      "page": 25
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Removing Front Upper Arm Ball Joint From Steering Knuckle Using SST",
+      "page": 26
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Brake hose bracket bolt",
+      "nm": "18.5–25.5",
+      "kgf": "1.89–2.60 kgf·m",
+      "ftlbf": "13.7–18.8 ft·lbf",
+      "nmMin": 18.5,
+      "nmMax": 18.5,
+      "source": "figure",
+      "page": 25,
+      "figure": "Fig. 26"
+     },
+     {
+      "fastener": "Front upper arm mounting bolts (B, frame side; same value shown at both pivot bolts)",
+      "nm": "84.0–98.0",
+      "kgf": "8.57–9.99 kgf·m",
+      "ftlbf": "62.0–72.2 ft·lbf",
+      "nmMin": 84,
+      "nmMax": 84,
+      "source": "figure",
+      "page": 25,
+      "figure": "Fig. 26"
+     },
+     {
+      "fastener": "Front shock absorber lower bolt nut (E)",
+      "nm": "78.2–103.4",
+      "kgf": "7.89–10.54 kgf·m (as printed)",
+      "ftlbf": "57.68–76.26 ft·lbf",
+      "nmMin": 78.2,
+      "nmMax": 78.2,
+      "source": "figure",
+      "page": 25,
+      "figure": "Fig. 26"
+     },
+     {
+      "fastener": "Nut at steering knuckle (leader points near knuckle/D area; likely front upper arm ball joint nut, verify against the figure)",
+      "nm": "56–72",
+      "kgf": "5.8–7.3 kgf·m",
+      "ftlbf": "42–53 ft·lbf",
+      "nmMin": 56,
+      "nmMax": 56,
+      "source": "figure",
+      "page": 25,
+      "figure": "Fig. 26"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the front upper control arm (e.g. when the upper arm ball joint rotational torque is out of spec, since the ball joint is serviced with the arm). The upper arm comes out together with the shock absorber/coil spring assembly. Front wheel alignment must be checked afterward.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side), secured out of the way",
+      "Brake hose bracket"
+     ],
+     "specialTools": [
+      "SST 49 T028 3A0 (ball joint puller, separates the upper arm ball joint from the steering knuckle)"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it where it cannot be pulled.",
+      "Remove the brake hose bracket bolt and bracket (18.5–25.5 N·m on install).",
+      "Loosen the front upper arm ball joint nut and separate the ball joint from the steering knuckle with SST 49 T028 3A0.",
+      "Loosen the shock absorber upper nuts, then remove the front shock absorber lower bolt and nut.",
+      "Remove the front shock absorber, coil spring and front upper arm together as an assembly.",
+      "Remove the front upper arm bolts. Push down the front lower arm and remove the upper arm through the gap between the shock absorber lower end and the lower arm.",
+      "Install in the reverse order of removal. Torque values: upper arm bolts 84.0–98.0 N·m, shock lower nut 78.2–103.4 N·m, brake hose bracket bolt 18.5–25.5 N·m, and the 56–72 N·m nut at the knuckle.",
+      "Inspect the front wheel alignment and adjust if necessary."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) before starting and secure it. If the harness is pulled by mistake it can open-circuit."
+     ],
+     "notes": "The upper arm ball joint is not serviced separately. If its rotational torque (0.3–2.2 N·m {4–22 kgf·cm, 3–19 in·lbf}, checked with an Allen wrench and torque wrench) is out of spec, replace the whole upper arm. Wheel removal is implied but not listed in the excerpt. A front wheel alignment check is required after installation."
+    },
+    "hash": "66fbf87bc6a41272"
+   }
+  }
+ },
+ {
+  "slug": "front-stabilizer-removal-installation",
+  "title": "Front Stabilizer Removal/Installation",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 9,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Stabilizer Removal/Installation",
+    "pageStart": 26,
+    "pageEnd": 28,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled while servicing the vehicle.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Identifying Front Stabilizer Components (With Torque Specifications)",
+      "page": 27
+     },
+     {
+      "kind": "heading",
+      "text": "STABILIZER BRACKET INSTALLATION NOTE",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply rubber grease to the inner side of the stabilizer bushing.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Align the outer side of the stabilizer slide stopper with the stabilizer bushing.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Aligning Outer Side Of Stabilizer Slide Stopper With Stabilizer Bushing",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the stabilizer bracket.",
+      "page": 28
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 28",
+      "caption": "Identifying Front Stabilizer Components (With Torque Specifications)",
+      "page": 27
+     },
+     {
+      "label": "Fig. 29",
+      "caption": "Aligning Outer Side Of Stabilizer Slide Stopper With Stabilizer Bushing",
+      "page": 28
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Stabilizer control link nut (link to lower arm / stabilizer, points marked A)",
+      "nm": "43.1-60.8",
+      "kgf": "4.40-6.19 kgf·m",
+      "ftlbf": "31.8-44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 60.8,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 28"
+     },
+     {
+      "fastener": "Stabilizer bracket nut",
+      "nm": "34.7-50.0",
+      "kgf": "3.54-5.09 kgf·m",
+      "ftlbf": "25.6-36.8 ft·lbf",
+      "nmMin": 34.7,
+      "nmMax": 50,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 28"
+     },
+     {
+      "fastener": "Radiator mount bracket bolt (conversions printed in figure appear to be a misprint)",
+      "nm": "18.6-25.5",
+      "kgf": "3.54-5.09 kgf·m",
+      "ftlbf": "25.6-36.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 28"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the front stabilizer (anti-roll bar), its control links, brackets and bushings, e.g. for replacing the bar, the bushings or the control links.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove it and secure it where it cannot be pulled"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it out of the way so the harness cannot be pulled.",
+      "Remove in this order: (1) radiator mount bracket, (2) stabilizer control link, (3) stabilizer bracket, (4) stabilizer bushing, (5) front stabilizer.",
+      "Install in the reverse order of removal.",
+      "Stabilizer bracket installation: apply rubber grease to the inner side of the stabilizer bushing. Align the outer side of the bushing with the stabilizer slide stopper (stop flange), then install the stabilizer bracket. Stabilizer bracket nut: 34.7-50.0 N·m.",
+      "Install the stabilizer control links. The right-side link carries a marking, so do not swap the links side to side. Control link nut: 43.1-60.8 N·m.",
+      "Install the radiator mount bracket. Bolt: 18.6-25.5 N·m.",
+      "Reinstall the ABS wheel-speed sensor."
+     ],
+     "cautions": [
+      "If the ABS wheel-speed sensor is not removed first, an accidentally pulled harness can open-circuit. Remove the sensor (axle side) and secure it before starting."
+     ],
+     "notes": "The stabilizer bar has a marking near the right-hand bushing (Fig. 29) for orientation: it goes on the vehicle right, with the bushing set inboard against the stop flange. In Fig. 28 the radiator mount bracket bolt value (18.6-25.5 N·m) is printed with the same kgf·m/ft·lbf conversions as the bracket nut, which do not match; use the N·m value. The figure shows a single control link torque; the link's ball-stud nuts at both ends are presumably tightened to it. The figure does not say so explicitly."
+    },
+    "hash": "faa909d3e8cebc96"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Stabilizer Removal/Installation",
+    "pageStart": 26,
+    "pageEnd": 28,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled while servicing the vehicle.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Identifying Front Stabilizer Components (With Torque Specifications)",
+      "page": 27
+     },
+     {
+      "kind": "heading",
+      "text": "STABILIZER BRACKET INSTALLATION NOTE",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply rubber grease to the inner side of the stabilizer bushing.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Align the outer side of the stabilizer slide stopper with the stabilizer bushing.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Aligning Outer Side Of Stabilizer Slide Stopper With Stabilizer Bushing",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the stabilizer bracket.",
+      "page": 28
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 28",
+      "caption": "Identifying Front Stabilizer Components (With Torque Specifications)",
+      "page": 27
+     },
+     {
+      "label": "Fig. 29",
+      "caption": "Aligning Outer Side Of Stabilizer Slide Stopper With Stabilizer Bushing",
+      "page": 28
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Stabilizer control link nut (link to lower arm / stabilizer, points marked A)",
+      "nm": "43.1-60.8",
+      "kgf": "4.40-6.19 kgf·m",
+      "ftlbf": "31.8-44.8 ft·lbf",
+      "nmMin": 43.1,
+      "nmMax": 60.8,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 28"
+     },
+     {
+      "fastener": "Stabilizer bracket nut",
+      "nm": "34.7-50.0",
+      "kgf": "3.54-5.09 kgf·m",
+      "ftlbf": "25.6-36.8 ft·lbf",
+      "nmMin": 34.7,
+      "nmMax": 50,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 28"
+     },
+     {
+      "fastener": "Radiator mount bracket bolt (conversions printed in figure appear to be a misprint)",
+      "nm": "18.6-25.5",
+      "kgf": "3.54-5.09 kgf·m",
+      "ftlbf": "25.6-36.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 27,
+      "figure": "Fig. 28"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the front stabilizer (anti-roll bar), its control links, brackets and bushings, e.g. for replacing the bar, the bushings or the control links.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove it and secure it where it cannot be pulled"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it out of the way so the harness cannot be pulled.",
+      "Remove in this order: (1) radiator mount bracket, (2) stabilizer control link, (3) stabilizer bracket, (4) stabilizer bushing, (5) front stabilizer.",
+      "Install in the reverse order of removal.",
+      "Stabilizer bracket installation: apply rubber grease to the inner side of the stabilizer bushing. Align the outer side of the bushing with the stabilizer slide stopper (stop flange), then install the stabilizer bracket. Stabilizer bracket nut: 34.7-50.0 N·m.",
+      "Install the stabilizer control links. The right-side link carries a marking, so do not swap the links side to side. Control link nut: 43.1-60.8 N·m.",
+      "Install the radiator mount bracket. Bolt: 18.6-25.5 N·m.",
+      "Reinstall the ABS wheel-speed sensor."
+     ],
+     "cautions": [
+      "If the ABS wheel-speed sensor is not removed first, an accidentally pulled harness can open-circuit. Remove the sensor (axle side) and secure it before starting."
+     ],
+     "notes": "The stabilizer bar has a marking near the right-hand bushing (Fig. 29) for orientation: it goes on the vehicle right, with the bushing set inboard against the stop flange. In Fig. 28 the radiator mount bracket bolt value (18.6-25.5 N·m) is printed with the same kgf·m/ft·lbf conversions as the bracket nut, which do not match; use the N·m value. The figure shows a single control link torque; the link's ball-stud nuts at both ends are presumably tightened to it. The figure does not say so explicitly."
+    },
+    "hash": "faa909d3e8cebc96"
+   }
+  }
+ },
+ {
+  "slug": "front-stabilizer-control-link-inspection",
+  "title": "Front Stabilizer Control Link Inspection",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 10,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Stabilizer Control Link Inspection",
+    "pageStart": 28,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the stabilizer control link from the vehicle. (See FRONT STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the stabilizer control link for bending or damage. If there is any malfunction, replace it.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Rotate the ball joint stud 10 times , and then rock it side to side 10 times .",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Stabilizer control link ball joint rotational torque",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "2-2.0 N.m {3-20 kgf.cm, 2-17 in.lbf}",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the stabilizer control link. (See FRONT STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Measuring Ball-Joint Rotational Torque",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 30",
+      "caption": "Measuring Ball-Joint Rotational Torque",
+      "page": 29
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Stabilizer Removal/Installation",
+      "slug": "front-stabilizer-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "FRONT STABILIZER CONTROL LINK INSPECTION",
+      "nm": "2-2.0",
+      "kgf": "3-20 kgf.cm",
+      "inlbf": "2-17 in.lbf",
+      "nmMin": 2,
+      "nmMax": 2,
+      "source": "text",
+      "page": 28
+     }
+    ],
+    "summary": {
+     "overview": "Checks the front stabilizer control link for damage and measures its ball-joint rotational torque to decide whether the link must be replaced.",
+     "removeFirst": [
+      "Stabilizer control link (see FRONT STABILIZER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench",
+      "Low-range torque wrench capable of reading 0.2-2.0 N·m (2-17 in·lbf)"
+     ],
+     "steps": [
+      "Remove the stabilizer control link from the vehicle (see FRONT STABILIZER REMOVAL/INSTALLATION).",
+      "Inspect the link for bending or damage; replace it if there is any malfunction.",
+      "Rotate the ball joint stud 10 times, then rock it side to side 10 times.",
+      "Hold the stud with an Allen wrench and measure the ball-joint rotational torque with a torque wrench. Specification: 0.2-2.0 N·m {3-20 kgf·cm, 2-17 in·lbf}.",
+      "If the reading is out of spec, replace the stabilizer control link (see FRONT STABILIZER REMOVAL/INSTALLATION)."
+     ],
+     "cautions": [],
+     "notes": "The 0.2-2.0 N·m figure is a ball-joint rotational (turning) torque check, not a fastener tightening torque. Use the stabilizer removal/installation procedure for the link nut torques when refitting."
+    },
+    "hash": "30f63e3f1b0dbfc3"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Stabilizer Control Link Inspection",
+    "pageStart": 28,
+    "pageEnd": 29,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the stabilizer control link from the vehicle. (See FRONT STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the stabilizer control link for bending or damage. If there is any malfunction, replace it.",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Rotate the ball joint stud 10 times , and then rock it side to side 10 times .",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the ball-joint rotational torque using an Allen wrench and a torque wrench.",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "Stabilizer control link ball joint rotational torque",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "2-2.0 N.m {3-20 kgf.cm, 2-17 in.lbf}",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the stabilizer control link. (See FRONT STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 28
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Measuring Ball-Joint Rotational Torque",
+      "page": 29
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 30",
+      "caption": "Measuring Ball-Joint Rotational Torque",
+      "page": 29
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Stabilizer Removal/Installation",
+      "slug": "front-stabilizer-removal-installation"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "FRONT STABILIZER CONTROL LINK INSPECTION",
+      "nm": "2-2.0",
+      "kgf": "3-20 kgf.cm",
+      "inlbf": "2-17 in.lbf",
+      "nmMin": 2,
+      "nmMax": 2,
+      "source": "text",
+      "page": 28
+     }
+    ],
+    "summary": {
+     "overview": "Checks the front stabilizer control link for damage and measures its ball-joint rotational torque to decide whether the link must be replaced.",
+     "removeFirst": [
+      "Stabilizer control link (see FRONT STABILIZER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Allen wrench",
+      "Low-range torque wrench capable of reading 0.2-2.0 N·m (2-17 in·lbf)"
+     ],
+     "steps": [
+      "Remove the stabilizer control link from the vehicle (see FRONT STABILIZER REMOVAL/INSTALLATION).",
+      "Inspect the link for bending or damage; replace it if there is any malfunction.",
+      "Rotate the ball joint stud 10 times, then rock it side to side 10 times.",
+      "Hold the stud with an Allen wrench and measure the ball-joint rotational torque with a torque wrench. Specification: 0.2-2.0 N·m {3-20 kgf·cm, 2-17 in·lbf}.",
+      "If the reading is out of spec, replace the stabilizer control link (see FRONT STABILIZER REMOVAL/INSTALLATION)."
+     ],
+     "cautions": [],
+     "notes": "The 0.2-2.0 N·m figure is a ball-joint rotational (turning) torque check, not a fastener tightening torque. Use the stabilizer removal/installation procedure for the link nut torques when refitting."
+    },
+    "hash": "30f63e3f1b0dbfc3"
+   }
+  }
+ },
+ {
+  "slug": "front-crossmember-removal-installation",
+  "title": "Front Crossmember Removal/Installation",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 11,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Crossmember Removal/Installation",
+    "pageStart": 29,
+    "pageEnd": 33,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled while servicing the vehicle.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front suspension tower bar. (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the front stabilizer (See FRONT STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the transverse members (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the steering gear and linkage, and suspend it using a cable.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 31 .",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Inspect the front wheel alignment. (See FRONT WHEEL ALIGNMENT .)",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Identifying Front Crossmember Components (With Torque Specifications)",
+      "page": 30
+     },
+     {
+      "kind": "heading",
+      "text": "AXLE AND HUB COMPONENT REMOVAL NOTE",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Loosen the front upper arm inner bolts.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the axle and hub component.",
+      "page": 30
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT CROSSMEMBER COMPONENT REMOVAL NOTE",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Secure the chain to install the SST to the position shown in Fig. 32 using the bolts (M10 x 1.5 , length 30 mm {1.18 in} ).",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Identifying Chain Bolt Location",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Suspend the engine.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Suspending Engine",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Support the front crossmember using a jack.",
+      "page": 32
+     },
+     {
+      "kind": "warning",
+      "text": "• Verify that the crossmember component is securely supported by a jack. If the crossmember component falls, it could cause serious injury or death, or damage to the vehicle.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Lower the front crossmember component slightly.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the engine mounting rubber, pipes and hoses installed to the front crossmember.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the front crossmember component.",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Supporting Front Crossmember Using Jack",
+      "page": 33
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 31",
+      "caption": "Identifying Front Crossmember Components (With Torque Specifications)",
+      "page": 30
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Identifying Chain Bolt Location",
+      "page": 31
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Suspending Engine",
+      "page": 32
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Supporting Front Crossmember Using Jack",
+      "page": 33
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Front Stabilizer Removal/Installation",
+      "slug": "front-stabilizer-removal-installation"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Front crossmember mounting bolt (upper/front-left location in Fig. 31)",
+      "nm": "127.0–157.0",
+      "kgf": "13.00–16.00 kgf·m",
+      "ftlbf": "93.7–115.7 ft·lbf",
+      "nmMin": 127,
+      "nmMax": 127,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Front crossmember mounting bolt (lower location, installed from below, in Fig. 31)",
+      "nm": "127.0–157.0",
+      "kgf": "13.00–16.00 kgf·m",
+      "ftlbf": "93.7–115.7 ft·lbf",
+      "nmMin": 127,
+      "nmMax": 127,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Front upper arm inner bolts (callout 10, front and rear)",
+      "nm": "84.0–98.0",
+      "kgf": "8.57–9.99 kgf·m",
+      "ftlbf": "62.0–72.2 ft·lbf",
+      "nmMin": 84,
+      "nmMax": 84,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Nut at front-left lower end of crossmember (position only; fastener not labeled)",
+      "nm": "74.5–105.0",
+      "kgf": "7.60–10.70 kgf·m",
+      "ftlbf": "54.95–77.44 ft·lbf",
+      "nmMin": 74.5,
+      "nmMax": 74.5,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Front lower arm inner bolt nuts (callout 11)",
+      "nm": "117.3–137.3",
+      "kgf": "12.01–14.00 kgf·m",
+      "ftlbf": "86.9–101.2 ft·lbf",
+      "nmMin": 117.3,
+      "nmMax": 117.3,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Shock absorber lower bolt/nut (callout 5)",
+      "nm": "78.2–103.4",
+      "kgf": "7.89–10.54 kgf·m",
+      "ftlbf": "57.68–76.26 ft·lbf",
+      "nmMin": 78.2,
+      "nmMax": 78.2,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Brake hose bracket bolt (callout 1)",
+      "nm": "18.6–25.5",
+      "kgf": "1.90–2.60 kgf·m",
+      "ftlbf": "13.8–18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Bolt at upper rear of knuckle near upper ball joint (A) (likely caliper mounting support bolt; not explicitly labeled)",
+      "nm": "78.4–101.9",
+      "kgf": "8.00–10.39 kgf·m",
+      "ftlbf": "57.83–75.13 ft·lbf",
+      "nmMin": 78.4,
+      "nmMax": 78.4,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Nut on knuckle arm (likely tie-rod end nut, callout 4; not explicitly labeled)",
+      "nm": "56–72",
+      "kgf": "5.8–7.3 kgf·m",
+      "ftlbf": "42–53 ft·lbf",
+      "nmMin": 56,
+      "nmMax": 56,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Nut at bottom of knuckle (likely front lower arm ball joint nut, B/callout 6)",
+      "nm": "109.0–141.0",
+      "kgf": "11.12–14.37 kgf·m",
+      "ftlbf": "80.4–103.9 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Disc plate screw (callout 3)",
+      "nm": "9.8–14.7",
+      "kgf": "1100–149 kgf·cm (as printed; likely 100–149)",
+      "inlbf": "87–130 in·lbf",
+      "nmMin": 9.8,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the front crossmember together with the front suspension arms (front crossmember component). The engine is held from above with an engine support SST while the crossmember is lowered on a jack. Needed for crossmember replacement or for access to crossmember-mounted parts.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove and secure out of the way",
+      "Front suspension tower bar",
+      "Front stabilizer",
+      "Transverse members",
+      "Steering gear and linkage: remove and suspend with a cable"
+     ],
+     "specialTools": [
+      "SST 49 E017 5A0 (engine support)",
+      "SST for tie-rod end separation (number not given in the Fig. 31 callout)",
+      "Jack to support the crossmember",
+      "Chain and bolts M10 x 1.5, 30 mm {1.18 in} long, for hanging the engine from the SST"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it where the harness cannot be pulled.",
+      "Remove the front suspension tower bar, front stabilizer and transverse members.",
+      "Remove the steering gear and linkage and hang it with a cable.",
+      "Remove the brake hose.",
+      "Remove the caliper and mounting support.",
+      "Remove the disc plate.",
+      "Separate the tie-rod end using the SST.",
+      "Remove the shock absorber lower bolt.",
+      "Separate the front lower arm ball joint.",
+      "Separate the front upper arm ball joint.",
+      "Loosen the front upper arm inner bolts, then remove the axle and hub component.",
+      "To remove the front crossmember component: bolt the chain to the engine at the point shown in Fig. 32 using M10 x 1.5, 30 mm bolts. Suspend the engine with SST 49 E017 5A0.",
+      "Support the front crossmember securely with a jack.",
+      "Lower the crossmember component slightly.",
+      "Remove the engine mounting rubber, pipes and hoses attached to the crossmember.",
+      "Lower and remove the front crossmember component.",
+      "Remove the front upper arms and front lower arms from the crossmember.",
+      "Install in the reverse order of removal, tightening to the Fig. 31 torques.",
+      "Inspect and adjust the front wheel alignment."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it before starting. If the harness is pulled by mistake it can open-circuit.",
+      "WARNING: Make sure the crossmember component is securely supported on the jack. If it falls it can cause serious injury or death, or damage the vehicle.",
+      "The engine must be supported by the SST before the crossmember is lowered."
+     ],
+     "notes": "Front wheel alignment inspection is required after installation. Fasteners for the knuckle-area torques in Fig. 31 (78.4–101.9, 56–72, 109.0–141.0 N·m) are assigned by position only, because the figure does not label each fastener explicitly. Confirm against the knuckle/ball-joint procedures. The disc plate screw kgf·cm value is printed as '1100–149', which is likely a misprint for 100–149."
+    },
+    "hash": "ae4c42bee1afcba4"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Crossmember Removal/Installation",
+    "pageStart": 29,
+    "pageEnd": 33,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Performing the following procedures without first removing the ABS wheel-speed sensor may possibly cause an open circuit in the wiring harness if it is pulled by mistake. Before performing the following procedures, remove the ABS wheel-speed sensor (axle side) and fix it to an appropriate place where the sensor will not be pulled while servicing the vehicle.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the front suspension tower bar. (See FRONT SUSPENSION TOWER BAR REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the front stabilizer (See FRONT STABILIZER REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the transverse members (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the steering gear and linkage, and suspend it using a cable.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove in the order indicated in Fig. 31 .",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install in the reverse order of removal.",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Inspect the front wheel alignment. (See FRONT WHEEL ALIGNMENT .)",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Identifying Front Crossmember Components (With Torque Specifications)",
+      "page": 30
+     },
+     {
+      "kind": "heading",
+      "text": "AXLE AND HUB COMPONENT REMOVAL NOTE",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Loosen the front upper arm inner bolts.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the axle and hub component.",
+      "page": 30
+     },
+     {
+      "kind": "heading",
+      "text": "FRONT CROSSMEMBER COMPONENT REMOVAL NOTE",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Secure the chain to install the SST to the position shown in Fig. 32 using the bolts (M10 x 1.5 , length 30 mm {1.18 in} ).",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Identifying Chain Bolt Location",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Suspend the engine.",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Suspending Engine",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Support the front crossmember using a jack.",
+      "page": 32
+     },
+     {
+      "kind": "warning",
+      "text": "• Verify that the crossmember component is securely supported by a jack. If the crossmember component falls, it could cause serious injury or death, or damage to the vehicle.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Lower the front crossmember component slightly.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the engine mounting rubber, pipes and hoses installed to the front crossmember.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the front crossmember component.",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Supporting Front Crossmember Using Jack",
+      "page": 33
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 31",
+      "caption": "Identifying Front Crossmember Components (With Torque Specifications)",
+      "page": 30
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Identifying Chain Bolt Location",
+      "page": 31
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Suspending Engine",
+      "page": 32
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Supporting Front Crossmember Using Jack",
+      "page": 33
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Front Suspension Tower Bar Removal/Installation",
+      "slug": "front-suspension-tower-bar-removal-installation"
+     },
+     {
+      "text": "Front Stabilizer Removal/Installation",
+      "slug": "front-stabilizer-removal-installation"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Front Wheel Alignment"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Front crossmember mounting bolt (upper/front-left location in Fig. 31)",
+      "nm": "127.0–157.0",
+      "kgf": "13.00–16.00 kgf·m",
+      "ftlbf": "93.7–115.7 ft·lbf",
+      "nmMin": 127,
+      "nmMax": 127,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Front crossmember mounting bolt (lower location, installed from below, in Fig. 31)",
+      "nm": "127.0–157.0",
+      "kgf": "13.00–16.00 kgf·m",
+      "ftlbf": "93.7–115.7 ft·lbf",
+      "nmMin": 127,
+      "nmMax": 127,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Front upper arm inner bolts (callout 10, front and rear)",
+      "nm": "84.0–98.0",
+      "kgf": "8.57–9.99 kgf·m",
+      "ftlbf": "62.0–72.2 ft·lbf",
+      "nmMin": 84,
+      "nmMax": 84,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Nut at front-left lower end of crossmember (position only; fastener not labeled)",
+      "nm": "74.5–105.0",
+      "kgf": "7.60–10.70 kgf·m",
+      "ftlbf": "54.95–77.44 ft·lbf",
+      "nmMin": 74.5,
+      "nmMax": 74.5,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Front lower arm inner bolt nuts (callout 11)",
+      "nm": "117.3–137.3",
+      "kgf": "12.01–14.00 kgf·m",
+      "ftlbf": "86.9–101.2 ft·lbf",
+      "nmMin": 117.3,
+      "nmMax": 117.3,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Shock absorber lower bolt/nut (callout 5)",
+      "nm": "78.2–103.4",
+      "kgf": "7.89–10.54 kgf·m",
+      "ftlbf": "57.68–76.26 ft·lbf",
+      "nmMin": 78.2,
+      "nmMax": 78.2,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Brake hose bracket bolt (callout 1)",
+      "nm": "18.6–25.5",
+      "kgf": "1.90–2.60 kgf·m",
+      "ftlbf": "13.8–18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 18.6,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Bolt at upper rear of knuckle near upper ball joint (A) (likely caliper mounting support bolt; not explicitly labeled)",
+      "nm": "78.4–101.9",
+      "kgf": "8.00–10.39 kgf·m",
+      "ftlbf": "57.83–75.13 ft·lbf",
+      "nmMin": 78.4,
+      "nmMax": 78.4,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Nut on knuckle arm (likely tie-rod end nut, callout 4; not explicitly labeled)",
+      "nm": "56–72",
+      "kgf": "5.8–7.3 kgf·m",
+      "ftlbf": "42–53 ft·lbf",
+      "nmMin": 56,
+      "nmMax": 56,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Nut at bottom of knuckle (likely front lower arm ball joint nut, B/callout 6)",
+      "nm": "109.0–141.0",
+      "kgf": "11.12–14.37 kgf·m",
+      "ftlbf": "80.4–103.9 ft·lbf",
+      "nmMin": 109,
+      "nmMax": 109,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     },
+     {
+      "fastener": "Disc plate screw (callout 3)",
+      "nm": "9.8–14.7",
+      "kgf": "1100–149 kgf·cm (as printed; likely 100–149)",
+      "inlbf": "87–130 in·lbf",
+      "nmMin": 9.8,
+      "nmMax": 9.8,
+      "source": "figure",
+      "page": 30,
+      "figure": "Fig. 31"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the front crossmember together with the front suspension arms (front crossmember component). The engine is held from above with an engine support SST while the crossmember is lowered on a jack. Needed for crossmember replacement or for access to crossmember-mounted parts.",
+     "removeFirst": [
+      "ABS wheel-speed sensor (axle side): remove and secure out of the way",
+      "Front suspension tower bar",
+      "Front stabilizer",
+      "Transverse members",
+      "Steering gear and linkage: remove and suspend with a cable"
+     ],
+     "specialTools": [
+      "SST 49 E017 5A0 (engine support)",
+      "SST for tie-rod end separation (number not given in the Fig. 31 callout)",
+      "Jack to support the crossmember",
+      "Chain and bolts M10 x 1.5, 30 mm {1.18 in} long, for hanging the engine from the SST"
+     ],
+     "steps": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it where the harness cannot be pulled.",
+      "Remove the front suspension tower bar, front stabilizer and transverse members.",
+      "Remove the steering gear and linkage and hang it with a cable.",
+      "Remove the brake hose.",
+      "Remove the caliper and mounting support.",
+      "Remove the disc plate.",
+      "Separate the tie-rod end using the SST.",
+      "Remove the shock absorber lower bolt.",
+      "Separate the front lower arm ball joint.",
+      "Separate the front upper arm ball joint.",
+      "Loosen the front upper arm inner bolts, then remove the axle and hub component.",
+      "To remove the front crossmember component: bolt the chain to the engine at the point shown in Fig. 32 using M10 x 1.5, 30 mm bolts. Suspend the engine with SST 49 E017 5A0.",
+      "Support the front crossmember securely with a jack.",
+      "Lower the crossmember component slightly.",
+      "Remove the engine mounting rubber, pipes and hoses attached to the crossmember.",
+      "Lower and remove the front crossmember component.",
+      "Remove the front upper arms and front lower arms from the crossmember.",
+      "Install in the reverse order of removal, tightening to the Fig. 31 torques.",
+      "Inspect and adjust the front wheel alignment."
+     ],
+     "cautions": [
+      "Remove the ABS wheel-speed sensor (axle side) and secure it before starting. If the harness is pulled by mistake it can open-circuit.",
+      "WARNING: Make sure the crossmember component is securely supported on the jack. If it falls it can cause serious injury or death, or damage the vehicle.",
+      "The engine must be supported by the SST before the crossmember is lowered."
+     ],
+     "notes": "Front wheel alignment inspection is required after installation. Fasteners for the knuckle-area torques in Fig. 31 (78.4–101.9, 56–72, 109.0–141.0 N·m) are assigned by position only, because the figure does not label each fastener explicitly. Confirm against the knuckle/ball-joint procedures. The disc plate screw kgf·cm value is printed as '1100–149', which is likely a misprint for 100–149."
+    },
+    "hash": "ae4c42bee1afcba4"
+   }
+  }
+ },
+ {
+  "slug": "transverse-member-removal-installation",
+  "title": "Transverse Member Removal/Installation",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 12,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Transverse Member Removal/Installation",
+    "pageStart": 33,
+    "pageEnd": 36,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 35 .",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Identifying Transverse Member And Under Cover (With Torque Specifications)",
+      "page": 34
+     },
+     {
+      "kind": "heading",
+      "text": "TRANSVERSE MEMBER REMOVAL NOTE",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Support the crossmember using a jack.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the transverse member.",
+      "page": 34
+     },
+     {
+      "kind": "heading",
+      "text": "UNDER COVER INSTALLATION NOTE",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align projection A with the transverse member opening to temporarily support the under cover.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Aligning Projection A With Transverse Member",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the bolts in the order of A, B and C.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Tightening Transverse Member Bolts In Sequence",
+      "page": 36
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 35",
+      "caption": "Identifying Transverse Member And Under Cover (With Torque Specifications)",
+      "page": 34
+     },
+     {
+      "label": "Fig. 36",
+      "caption": "Aligning Projection A With Transverse Member",
+      "page": 35
+     },
+     {
+      "label": "Fig. 37",
+      "caption": "Tightening Transverse Member Bolts In Sequence",
+      "page": 36
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Under cover bolts",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 34,
+      "figure": "Fig. 35"
+     },
+     {
+      "fastener": "Transverse member bolts (outboard mounting, short bolts)",
+      "nm": "78.9-104.3",
+      "kgf": "8.1-10.6 kgf·m",
+      "ftlbf": "58.2-76.9 ft·lbf",
+      "nmMin": 78.9,
+      "nmMax": 104.3,
+      "source": "figure",
+      "page": 34,
+      "figure": "Fig. 35"
+     },
+     {
+      "fastener": "Transverse member long bolts",
+      "nm": "127.0-157.0",
+      "kgf": "13.00-16.00 kgf·m",
+      "ftlbf": "93.7-115.7 ft·lbf",
+      "nmMin": 127,
+      "nmMax": 157,
+      "source": "figure",
+      "page": 34,
+      "figure": "Fig. 35"
+     },
+     {
+      "fastener": "Transverse member bolts (medium torque, per Fig. 35 location)",
+      "nm": "98.0-127.5",
+      "kgf": "10.00-13.00 kgf·m",
+      "ftlbf": "72.29-94.03 ft·lbf",
+      "nmMin": 98,
+      "nmMax": 127.5,
+      "source": "figure",
+      "page": 34,
+      "figure": "Fig. 35"
+     },
+     {
+      "fastener": "Small bolt on transverse member near projection A (exact fastener not identified in legend)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 34,
+      "figure": "Fig. 35"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the front under cover and the transverse member, the brace bolted under the front crossmember. Do this when the brace is in the way of other work or needs replacing. The crossmember must be held up with a jack while the transverse member is off.",
+     "removeFirst": [],
+     "specialTools": [
+      "Jack (to support the front crossmember)"
+     ],
+     "steps": [
+      "Remove the under cover (Fig. 35 callout 1).",
+      "Support the front crossmember with a jack.",
+      "Remove the transverse member (callout 2).",
+      "Install in the reverse order of removal.",
+      "Fit the transverse member and tighten its bolts in the sequence A, B, C (bottom view, Fig. 37): A = front-left corner, B = front-right corner, C = the three rear bolts (left, center, right). Torques: 78.9-104.3 N·m, 98.0-127.5 N·m or 127.0-157.0 N·m according to bolt location in Fig. 35.",
+      "Fit the under cover by aligning its projection A with the transverse member opening so the member temporarily supports the cover. Then tighten the under cover bolts to 18.6-25.5 N·m.",
+      "Remove the jack."
+     ],
+     "cautions": [
+      "Support the front crossmember with a jack before removing the transverse member."
+     ],
+     "notes": "The transverse member uses three torque grades (78.9-104.3, 98.0-127.5 and 127.0-157.0 N·m); the long bolts take the highest value. Check each bolt's location against Fig. 35 before torquing. Follow the A-B-C tightening order."
+    },
+    "hash": "192cd584580de1cc"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Transverse Member Removal/Installation",
+    "pageStart": 33,
+    "pageEnd": 36,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 35 .",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Identifying Transverse Member And Under Cover (With Torque Specifications)",
+      "page": 34
+     },
+     {
+      "kind": "heading",
+      "text": "TRANSVERSE MEMBER REMOVAL NOTE",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Support the crossmember using a jack.",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the transverse member.",
+      "page": 34
+     },
+     {
+      "kind": "heading",
+      "text": "UNDER COVER INSTALLATION NOTE",
+      "page": 34
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Align projection A with the transverse member opening to temporarily support the under cover.",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Aligning Projection A With Transverse Member",
+      "page": 35
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the bolts in the order of A, B and C.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Tightening Transverse Member Bolts In Sequence",
+      "page": 36
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 35",
+      "caption": "Identifying Transverse Member And Under Cover (With Torque Specifications)",
+      "page": 34
+     },
+     {
+      "label": "Fig. 36",
+      "caption": "Aligning Projection A With Transverse Member",
+      "page": 35
+     },
+     {
+      "label": "Fig. 37",
+      "caption": "Tightening Transverse Member Bolts In Sequence",
+      "page": 36
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Under cover bolts",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 34,
+      "figure": "Fig. 35"
+     },
+     {
+      "fastener": "Transverse member bolts (outboard mounting, short bolts)",
+      "nm": "78.9-104.3",
+      "kgf": "8.1-10.6 kgf·m",
+      "ftlbf": "58.2-76.9 ft·lbf",
+      "nmMin": 78.9,
+      "nmMax": 104.3,
+      "source": "figure",
+      "page": 34,
+      "figure": "Fig. 35"
+     },
+     {
+      "fastener": "Transverse member long bolts",
+      "nm": "127.0-157.0",
+      "kgf": "13.00-16.00 kgf·m",
+      "ftlbf": "93.7-115.7 ft·lbf",
+      "nmMin": 127,
+      "nmMax": 157,
+      "source": "figure",
+      "page": 34,
+      "figure": "Fig. 35"
+     },
+     {
+      "fastener": "Transverse member bolts (medium torque, per Fig. 35 location)",
+      "nm": "98.0-127.5",
+      "kgf": "10.00-13.00 kgf·m",
+      "ftlbf": "72.29-94.03 ft·lbf",
+      "nmMin": 98,
+      "nmMax": 127.5,
+      "source": "figure",
+      "page": 34,
+      "figure": "Fig. 35"
+     },
+     {
+      "fastener": "Small bolt on transverse member near projection A (exact fastener not identified in legend)",
+      "nm": "18.6-25.5",
+      "kgf": "1.90-2.60 kgf·m",
+      "ftlbf": "13.8-18.8 ft·lbf",
+      "nmMin": 18.6,
+      "nmMax": 25.5,
+      "source": "figure",
+      "page": 34,
+      "figure": "Fig. 35"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and reinstalls the front under cover and the transverse member, the brace bolted under the front crossmember. Do this when the brace is in the way of other work or needs replacing. The crossmember must be held up with a jack while the transverse member is off.",
+     "removeFirst": [],
+     "specialTools": [
+      "Jack (to support the front crossmember)"
+     ],
+     "steps": [
+      "Remove the under cover (Fig. 35 callout 1).",
+      "Support the front crossmember with a jack.",
+      "Remove the transverse member (callout 2).",
+      "Install in the reverse order of removal.",
+      "Fit the transverse member and tighten its bolts in the sequence A, B, C (bottom view, Fig. 37): A = front-left corner, B = front-right corner, C = the three rear bolts (left, center, right). Torques: 78.9-104.3 N·m, 98.0-127.5 N·m or 127.0-157.0 N·m according to bolt location in Fig. 35.",
+      "Fit the under cover by aligning its projection A with the transverse member opening so the member temporarily supports the cover. Then tighten the under cover bolts to 18.6-25.5 N·m.",
+      "Remove the jack."
+     ],
+     "cautions": [
+      "Support the front crossmember with a jack before removing the transverse member."
+     ],
+     "notes": "The transverse member uses three torque grades (78.9-104.3, 98.0-127.5 and 127.0-157.0 N·m); the long bolts take the highest value. Check each bolt's location against Fig. 35 before torquing. Follow the A-B-C tightening order."
+    },
+    "hash": "192cd584580de1cc"
+   }
+  }
+ },
+ {
+  "slug": "front-suspension-tower-bar-removal-installation",
+  "title": "Front Suspension Tower Bar Removal/Installation",
+  "group": "front-suspension",
+  "system": "suspension-steering",
+  "order": 13,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/front_suspension",
+    "sourceYears": "2006-2007",
+    "title": "Front Suspension Tower Bar Removal/Installation",
+    "pageStart": 36,
+    "pageEnd": 38,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 38 .",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Identifying Front Suspension Tower Bar Components (With Torque Specifications)",
+      "page": 37
+     },
+     {
+      "kind": "heading",
+      "text": "PLATE INSTALLATION NOTE",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the plates with the identification marks facing upward.",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Identifying Plate Identification Marks",
+      "page": 38
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 38",
+      "caption": "Identifying Front Suspension Tower Bar Components (With Torque Specifications)",
+      "page": 37
+     },
+     {
+      "label": "Fig. 39",
+      "caption": "Identifying Plate Identification Marks",
+      "page": 38
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Tower bar joint (1) to right side tower bar (2) nuts",
+      "nm": "15.9-27.5",
+      "kgf": "1.63-2.80 kgf·m",
+      "ftlbf": "11.8-20.2 ft·lbf",
+      "nmMin": 15.9,
+      "nmMax": 27.5,
+      "source": "figure",
+      "page": 37,
+      "figure": "Fig. 38"
+     },
+     {
+      "fastener": "Tower bar joint (1) to left side tower bar (3) nuts",
+      "nm": "15.9-27.5",
+      "kgf": "1.63-2.80 kgf·m",
+      "ftlbf": "11.8-20.2 ft·lbf",
+      "nmMin": 15.9,
+      "nmMax": 27.5,
+      "source": "figure",
+      "page": 37,
+      "figure": "Fig. 38"
+     },
+     {
+      "fastener": "Tower bar (2)/(3) to suspension tower/plate end nuts",
+      "nm": "15.9-27.5",
+      "kgf": "1.63-2.80 kgf·m",
+      "ftlbf": "11.8-20.2 ft·lbf",
+      "nmMin": 15.9,
+      "nmMax": 27.5,
+      "source": "figure",
+      "page": 37,
+      "figure": "Fig. 38"
+     },
+     {
+      "fastener": "Plate (4) nuts on suspension tower studs",
+      "nm": "46.1-62.8",
+      "kgf": "4.71-6.40 kgf·m",
+      "ftlbf": "34.1-46.3 ft·lbf",
+      "nmMin": 46.1,
+      "nmMax": 62.8,
+      "source": "figure",
+      "page": 37,
+      "figure": "Fig. 38"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the front suspension tower (strut) bar assembly: the center joint, the right and left tower bar halves, and the plates that mount on the front suspension tower studs.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the front suspension tower bar (joint).",
+      "Remove the front suspension tower bar (right side).",
+      "Remove the front suspension tower bar (left side).",
+      "Remove the plates from the suspension tower studs.",
+      "Install in the reverse order of removal.",
+      "Install the LH and RH plates with the identification marks ('LH' / 'RH') facing upward (Fig. 39). Tighten the plate nuts to 46.1–62.8 N·m.",
+      "Install the left and right tower bars and the joint. Tighten the tower bar end nuts and the joint nuts to 15.9–27.5 N·m."
+     ],
+     "cautions": [],
+     "notes": "The plates are side-specific and are marked LH and RH. The figure shows the plate nuts at 46.1–62.8 N·m; these appear to be on the suspension tower studs. All other tower bar nuts are 15.9–27.5 N·m."
+    },
+    "hash": "de0a589fe66986d9"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/front_suspension",
+    "sourceYears": "2008-2009",
+    "title": "Front Suspension Tower Bar Removal/Installation",
+    "pageStart": 36,
+    "pageEnd": 38,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove in the order indicated in Fig. 38 .",
+      "page": 36
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install in the reverse order of removal.",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Identifying Front Suspension Tower Bar Components (With Torque Specifications)",
+      "page": 37
+     },
+     {
+      "kind": "heading",
+      "text": "PLATE INSTALLATION NOTE",
+      "page": 37
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the plates with the identification marks facing upward.",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Identifying Plate Identification Marks",
+      "page": 38
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 38",
+      "caption": "Identifying Front Suspension Tower Bar Components (With Torque Specifications)",
+      "page": 37
+     },
+     {
+      "label": "Fig. 39",
+      "caption": "Identifying Plate Identification Marks",
+      "page": 38
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Tower bar joint (1) to right side tower bar (2) nuts",
+      "nm": "15.9-27.5",
+      "kgf": "1.63-2.80 kgf·m",
+      "ftlbf": "11.8-20.2 ft·lbf",
+      "nmMin": 15.9,
+      "nmMax": 27.5,
+      "source": "figure",
+      "page": 37,
+      "figure": "Fig. 38"
+     },
+     {
+      "fastener": "Tower bar joint (1) to left side tower bar (3) nuts",
+      "nm": "15.9-27.5",
+      "kgf": "1.63-2.80 kgf·m",
+      "ftlbf": "11.8-20.2 ft·lbf",
+      "nmMin": 15.9,
+      "nmMax": 27.5,
+      "source": "figure",
+      "page": 37,
+      "figure": "Fig. 38"
+     },
+     {
+      "fastener": "Tower bar (2)/(3) to suspension tower/plate end nuts",
+      "nm": "15.9-27.5",
+      "kgf": "1.63-2.80 kgf·m",
+      "ftlbf": "11.8-20.2 ft·lbf",
+      "nmMin": 15.9,
+      "nmMax": 27.5,
+      "source": "figure",
+      "page": 37,
+      "figure": "Fig. 38"
+     },
+     {
+      "fastener": "Plate (4) nuts on suspension tower studs",
+      "nm": "46.1-62.8",
+      "kgf": "4.71-6.40 kgf·m",
+      "ftlbf": "34.1-46.3 ft·lbf",
+      "nmMin": 46.1,
+      "nmMax": 62.8,
+      "source": "figure",
+      "page": 37,
+      "figure": "Fig. 38"
+     }
+    ],
+    "summary": {
+     "overview": "Removes and installs the front suspension tower (strut) bar assembly: the center joint, the right and left tower bar halves, and the plates that mount on the front suspension tower studs.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the front suspension tower bar (joint).",
+      "Remove the front suspension tower bar (right side).",
+      "Remove the front suspension tower bar (left side).",
+      "Remove the plates from the suspension tower studs.",
+      "Install in the reverse order of removal.",
+      "Install the LH and RH plates with the identification marks ('LH' / 'RH') facing upward (Fig. 39). Tighten the plate nuts to 46.1–62.8 N·m.",
+      "Install the left and right tower bars and the joint. Tighten the tower bar end nuts and the joint nuts to 15.9–27.5 N·m."
+     ],
+     "cautions": [],
+     "notes": "The plates are side-specific and are marked LH and RH. The figure shows the plate nuts at 46.1–62.8 N·m; these appear to be on the suspension tower studs. All other tower bar nuts are 15.9–27.5 N·m."
+    },
+    "hash": "de0a589fe66986d9"
+   }
+  }
+ }
+]

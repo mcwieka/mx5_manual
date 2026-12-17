@@ -1,0 +1,2168 @@
+[
+ {
+  "slug": "starting-system-location-index",
+  "title": "Starting System Location Index [LF]",
+  "group": "starting-system",
+  "system": "electrical",
+  "order": 0,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/starting_system",
+    "sourceYears": "2006-2007",
+    "title": "Starting System Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Starting System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Starting System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the LF engine starting system components. Fig. 1 shows the starter (1) mounted on the engine and the starter interlock switch (2, MT models only) on the driver's side under the dash. It is a reference figure only and has no procedure steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 legend: 1 = Starter, 2 = Starter interlock switch (MT). For removal, see STARTER REMOVAL/INSTALLATION [LF]."
+    },
+    "hash": "baeb5d08eb8901dc"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/starting_system",
+    "sourceYears": "2008-2009",
+    "title": "Starting System Location Index [LF]",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Starting System Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Starting System Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the LF engine starting system components. Fig. 1 shows the starter (1) mounted on the engine and the starter interlock switch (2, MT models only) on the driver's side under the dash. It is a reference figure only and has no procedure steps.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 legend: 1 = Starter, 2 = Starter interlock switch (MT). For removal, see STARTER REMOVAL/INSTALLATION [LF]."
+    },
+    "hash": "baeb5d08eb8901dc"
+   }
+  }
+ },
+ {
+  "slug": "starter-removal-installation",
+  "title": "Starter Removal/Installation [LF]",
+  "group": "starting-system",
+  "system": "electrical",
+  "order": 1,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/starting_system",
+    "sourceYears": "2006-2007",
+    "title": "Starter Removal/Installation [LF]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Remove and install all parts when the engine is cold, otherwise they can cause severe burns or serious injury.\n• When the battery cables are connected, touching the vehicle body with starter terminal B will generate sparks. This can cause personal injury, fire, and damage to the electrical components. Always disconnect the negative battery cable before performing the following operation.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the side cover. (LH)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the under cover. (MT) (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the clutch release cylinder with the pipes still connected. Position the clutch release cylinder so that it is out of the way. (MT) (See TRANSMISSION REMOVAL/INSTALLATION [M15M-D] .) (See TRANSMISSION REMOVAL/INSTALLATION [P66M-D] .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Removal Order Of Starter (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Removal Order Of Starter (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Transmission Removal/Installation [M15M-D]"
+     },
+     {
+      "text": "Transmission Removal/Installation [P66M-D]"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Terminal B cable nut (callout 1)",
+      "nm": "9.8-11.7",
+      "kgf": "100-119 kgf·cm",
+      "inlbf": "86.8-103.5 in·lbf",
+      "nmMin": 9.8,
+      "nmMax": 11.7,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Starter mounting bolt (upper)",
+      "nm": "38-51",
+      "kgf": "3.9-5.2 kgf·m",
+      "ftlbf": "29-37 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 51,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Starter mounting bolt (lower)",
+      "nm": "38-51",
+      "kgf": "3.9-5.2 kgf·m",
+      "ftlbf": "29-37 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 51,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Wiring harness bracket nut (callout 3)",
+      "nm": "21.6-30.4",
+      "kgf": "2.21-3.09 kgf·m",
+      "ftlbf": "16.0-22.4 ft·lbf",
+      "nmMin": 21.6,
+      "nmMax": 30.4,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the starter motor on the LF (2.0L) engine, for replacing the starter or gaining access to it. The starter is reached from underneath, and on MT cars the clutch release cylinder must be moved aside.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Side cover (LH)",
+      "Under cover (MT) (see TRANSVERSE MEMBER REMOVAL/INSTALLATION)",
+      "Clutch release cylinder, pipes still connected, positioned out of the way (MT) (see TRANSMISSION REMOVAL/INSTALLATION [M15M-D] / [P66M-D])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Make sure the engine is cold.",
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Remove the LH side cover.",
+      "MT: remove the under cover.",
+      "MT: unbolt the clutch release cylinder, leaving the pipes connected, and move it out of the way.",
+      "Disconnect the terminal B cable nut at the starter.",
+      "Disconnect the terminal S connector.",
+      "Remove the wiring harness and bracket.",
+      "Remove the two starter mounting bolts and remove the starter.",
+      "Install in reverse order. Torques: starter mounting bolts 38-51 N·m; harness bracket nut 21.6-30.4 N·m; terminal B nut 9.8-11.7 N·m.",
+      "If the starter insulator is peeling or damaged, peel the old insulator off completely with a scraper and attach a new one (see STARTER INSTALLATION NOTE)."
+     ],
+     "cautions": [
+      "Remove and install all parts only with the engine cold, to avoid severe burns.",
+      "Disconnect the negative battery cable before starting work. With the battery connected, touching starter terminal B to the body will spark, risking injury, fire and electrical damage."
+     ],
+     "notes": "STARTER INSTALLATION NOTE: if the insulator on the starter is peeling or damaged, fit a new insulator. The first step is to scrape the old insulator off completely; the rest of the attachment procedure continues beyond this excerpt. The clutch release cylinder step and the under cover apply to MT vehicles only."
+    },
+    "hash": "076b392089ddeca3"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/starting_system",
+    "sourceYears": "2008-2009",
+    "title": "Starter Removal/Installation [LF]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "warning",
+      "text": "• Remove and install all parts when the engine is cold, otherwise they can cause severe burns or serious injury.\n• When the battery cables are connected, touching the vehicle body with starter terminal B will generate sparks. This can cause personal injury, fire, and damage to the electrical components. Always disconnect the negative battery cable before performing the following operation.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the side cover. (LH)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the under cover. (MT) (See TRANSVERSE MEMBER REMOVAL/INSTALLATION .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the clutch release cylinder with the pipes still connected. Position the clutch release cylinder so that it is out of the way. (MT) (See TRANSMISSION REMOVAL/INSTALLATION [M15M-D] .) (See TRANSMISSION REMOVAL/INSTALLATION [P66M-D] .)",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: View Of Starter Removal Order & Components (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "View Of Starter Removal Order & Components (With Torque Specifications)",
+      "page": 2
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Transverse Member Removal/Installation",
+      "slug": "transverse-member-removal-installation"
+     },
+     {
+      "text": "Transmission Removal/Installation [M15M-D]"
+     },
+     {
+      "text": "Transmission Removal/Installation [P66M-D]"
+     }
+    ],
+    "torque": [
+     {
+      "fastener": "Terminal B cable nut",
+      "nm": "9.8-11.7",
+      "kgf": "100-119 kgf·cm",
+      "inlbf": "86.8-103.5 in·lbf",
+      "nmMin": 9.8,
+      "nmMax": 11.7,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Starter mounting bolts (upper and lower)",
+      "nm": "38-51",
+      "kgf": "3.9-5.2 kgf·m",
+      "ftlbf": "29-37 ft·lbf",
+      "nmMin": 38,
+      "nmMax": 51,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     },
+     {
+      "fastener": "Wiring harness bracket nut (lower left of figure, near callout 3; position-based identification)",
+      "nm": "21.6-30.4",
+      "kgf": "2.21-3.09 kgf·m",
+      "ftlbf": "16.0-22.4 ft·lbf",
+      "nmMin": 21.6,
+      "nmMax": 30.4,
+      "source": "figure",
+      "page": 2,
+      "figure": "Fig. 2"
+     }
+    ],
+    "summary": {
+     "overview": "Removal and installation of the starter motor on the LF (2.0L) engine. Needed when replacing or servicing the starter.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Side cover (LH)",
+      "Under cover (MT) (see TRANSVERSE MEMBER REMOVAL/INSTALLATION)",
+      "Clutch release cylinder, pipes still connected, positioned out of the way (MT) (see TRANSMISSION REMOVAL/INSTALLATION [M15M-D] / [P66M-D])"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Make sure the engine is cold, then remove the battery cover and disconnect the negative battery cable.",
+      "Remove the LH side cover.",
+      "MT: remove the under cover. Unbolt the clutch release cylinder without disconnecting the pipes and move it out of the way.",
+      "Remove the terminal B cable nut and cable (nut 9.8-11.7 N·m on install).",
+      "Disconnect the terminal S connector.",
+      "Remove the wiring harness and bracket (nut 21.6-30.4 N·m on install).",
+      "Remove the starter mounting bolts and the starter (38-51 N·m on install).",
+      "Install in the reverse order of removal. If the starter insulator is peeling or damaged, replace it as described in the STARTER INSTALLATION NOTE."
+     ],
+     "cautions": [
+      "Work only on a cold engine; hot parts can cause severe burns or serious injury.",
+      "Disconnect the negative battery cable first. With the battery connected, starter terminal B can spark against the body and cause injury, fire, or electrical damage."
+     ],
+     "notes": "The clutch release cylinder and under cover steps apply to MT only. The 21.6-30.4 N·m value in Fig. 2 is printed near the wiring harness/bracket at the lower left of the figure; its exact fastener is inferred from position."
+    },
+    "hash": "255521ef6849b129"
+   }
+  }
+ },
+ {
+  "slug": "starter-installation-note",
+  "title": "Starter Installation Note",
+  "group": "starting-system",
+  "system": "electrical",
+  "order": 2,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/starting_system",
+    "sourceYears": "2006-2007",
+    "title": "Starter Installation Note",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• If there is peeling on or damage to the insulator, attach a new insulator using the following procedure:",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Peel off the insulator from the starter completely using a scraper.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Starter Insulator",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Degrease the insulator attachment area.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Insulator Attachment Area",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Attach a new insulator to the starter.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying New Starter Insulator",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Starter Insulator",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Insulator Attachment Area",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying New Starter Insulator",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Installation note for the starter heat insulator: if the insulator on the starter is peeling or damaged, remove it completely and bond a new one on before installing the starter.",
+     "removeFirst": [
+      "Starter (see STARTER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Scraper",
+      "Degreaser"
+     ],
+     "steps": [
+      "Check the insulator on the starter's front (pinion-housing) end for peeling or damage (Fig. 3). Replace it only if it is peeling or damaged.",
+      "Peel the old insulator off the starter completely using a scraper.",
+      "Degrease the insulator attachment area (hatched area in Fig. 4).",
+      "Attach a new insulator to the starter so it covers the attachment area as shown in Fig. 5.",
+      "Install the starter per STARTER REMOVAL/INSTALLATION."
+     ],
+     "cautions": [],
+     "notes": "Remove all of the old insulator before fitting the new one, and make sure the attachment area is fully degreased so the new insulator bonds properly. Starter mounting and terminal torques are in the preceding STARTER REMOVAL/INSTALLATION procedure (Fig. 2) and are not part of this note."
+    },
+    "hash": "3f710a67bb2a40bb"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/starting_system",
+    "sourceYears": "2008-2009",
+    "title": "Starter Installation Note",
+    "pageStart": 2,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• If there is peeling on or damage to the insulator, attach a new insulator using the following procedure:",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Peel off the insulator from the starter completely using a scraper.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Starter Insulator",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Degrease the insulator attachment area.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Identifying Insulator Attachment Area",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Attach a new insulator to the starter.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Identifying New Starter Insulator",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Starter Insulator",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Identifying Insulator Attachment Area",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Identifying New Starter Insulator",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Installation note for the starter heat insulator: if the insulator on the starter is peeling or damaged, remove it completely and bond a new one on before installing the starter.",
+     "removeFirst": [
+      "Starter (see STARTER REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [
+      "Scraper",
+      "Degreaser"
+     ],
+     "steps": [
+      "Check the insulator on the starter's front (pinion-housing) end for peeling or damage (Fig. 3). Replace it only if it is peeling or damaged.",
+      "Peel the old insulator off the starter completely using a scraper.",
+      "Degrease the insulator attachment area (hatched area in Fig. 4).",
+      "Attach a new insulator to the starter so it covers the attachment area as shown in Fig. 5.",
+      "Install the starter per STARTER REMOVAL/INSTALLATION."
+     ],
+     "cautions": [],
+     "notes": "Remove all of the old insulator before fitting the new one, and make sure the attachment area is fully degreased so the new insulator bonds properly. Starter mounting and terminal torques are in the preceding STARTER REMOVAL/INSTALLATION procedure (Fig. 2) and are not part of this note."
+    },
+    "hash": "3f710a67bb2a40bb"
+   }
+  }
+ },
+ {
+  "slug": "starter-inspection",
+  "title": "Starter Inspection [LF]",
+  "group": "starting-system",
+  "system": "electrical",
+  "order": 3,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/starting_system",
+    "sourceYears": "2006-2007",
+    "title": "Starter Inspection [LF]",
+    "pageStart": 5,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ON-VEHICLE INSPECTION",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "The starter is normal if it rotates smoothly and without any noise when the engine is cranked.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If the starter does not operate, inspect the following:",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the starter, and inspect the starter unit.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the related wiring harnesses, the ignition switch, and the transmission range switch (AT).",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "NO-LOAD TEST",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the starter, battery and a tester as shown in Fig. 6 .",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Operate the starter and verify that it rotates smoothly.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If the starter does not rotate smoothly, inspect the starter unit.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the voltage and current while the starter is operating.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the starter.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Starter no load test voltage",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "11 V",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Starter no load test current",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "90 A or less",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: No-Load Test - Circuit Diagram",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "MAGNETIC SWITCH OPERATION INSPECTION",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Pull-out Test",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "• Depending on the battery charge condition, the starter motor pinion may rotate while in an extended state. This is due to current flowing to the starter motor through the pull-in coil to turn the starter motor, and does not indicate an abnormality.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the starter motor pinion is extended while battery positive voltage is connected to terminal S and the starter body is grounded.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If the starter motor pinion is not extended, repair or replace the starter.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Energizing Starter S Terminal",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Return test",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the motor wire from terminal M.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect battery positive voltage to terminal M and ground the starter body.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Connecting Battery Positive Voltage To Terminal M And Ground Starter Body",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Pull out the drive pinion with a screwdriver. Verify that it returns to its original position when released.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If it does not return, repair or replace the starter.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "PINION GAP INSPECTION",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull out the drive pinion with the battery positive voltage connected to terminal S and the starter body grounded.",
+      "page": 8
+     },
+     {
+      "kind": "caution",
+      "text": "• Applying power for more than 10 s can damage the starter. Do not apply power for more than 10s.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Energizing Starter S Terminal",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the pinion gap while the drive pinion is extended.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, adjust with an adjustment washer (between drive housing front cover and magnetic switch).",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Starter pinion gap",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "5-2.0 mm {0.02-0.07 in}",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Measuring Pinion Gap While Drive Pinion Is Extended",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "STARTER INNER PARTS INSPECTION",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Armature",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that there is no continuity between the commutator and the core at each segment using a tester.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the armature.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Verifying If There Is No Continuity Between Commutator & Core",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that there is no continuity between the commutator and the shaft using a tester.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the armature.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Verifying There Is No Continuity Between Commutator & Shaft",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Place the armature on V-blocks, and measure the runout using a dial indicator.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Starter armature runout",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "1 mm {0.004 in} max.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Measuring Armature Runout Using Dial Indicator",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the commutator diameter.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the minimum specification, replace the armature.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Starter commutator diameter",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 29.4 mm {1.16 in}",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 28.8 mm {1.13 in}",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Measuring Commutator Diameter",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the segment groove depth of the commutator.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the minimum specification, undercut the grooves to the standard depth.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Segment groove depth of starter commutator",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 0.5 mm {0.02 in}",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 0.2 mm {0.008 in}",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Measuring Segment Groove Depth Of Commutator",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Magnetic Switch",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for continuity between terminals S and M using a tester.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no continuity, replace the magnetic switch.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Verifying If There Is Continuity Between Terminals S & M",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect for continuity between terminal S and the body using a tester.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no continuity, replace the magnetic switch.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Verifying If There Is Continuity Between Terminal S & Body",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that there is no continuity between terminals M and B using a tester.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the magnetic switch.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Verifying If There Is No Continuity Between Terminals M & B",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Brush And Brush Holder",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that there is no continuity between each insulated brush and plate using a tester.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the brush holder.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Verifying If There Is No Continuity Between Insulated Brush & Plate",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the brush length.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If any brush is worn almost to or beyond the minimum specification, replace all of the brushes.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Starter brush length",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 12.3 mm {0.48 in}",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 5.5 mm {0.22 in}",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Measuring Brush Length",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Measure the brush spring force using a spring balance.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the minimum specification, replace the brush and brush holder component.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Starter brush spring force",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 15.0-20.4 N {1.53-2.08 kgf, 3.38-4.58 lbf}",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 2.75 N {0.28 kgf, 0.62 lbf}",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Measuring Brush Spring Force Using Spring Balance",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "No-Load Test - Circuit Diagram",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Energizing Starter S Terminal",
+      "page": 7
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Connecting Battery Positive Voltage To Terminal M And Ground Starter Body",
+      "page": 8
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Energizing Starter S Terminal",
+      "page": 9
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Measuring Pinion Gap While Drive Pinion Is Extended",
+      "page": 10
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Verifying If There Is No Continuity Between Commutator & Core",
+      "page": 11
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Verifying There Is No Continuity Between Commutator & Shaft",
+      "page": 12
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Measuring Armature Runout Using Dial Indicator",
+      "page": 13
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Measuring Commutator Diameter",
+      "page": 14
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Measuring Segment Groove Depth Of Commutator",
+      "page": 15
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Verifying If There Is Continuity Between Terminals S & M",
+      "page": 16
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Verifying If There Is Continuity Between Terminal S & Body",
+      "page": 17
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Verifying If There Is No Continuity Between Terminals M & B",
+      "page": 18
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Verifying If There Is No Continuity Between Insulated Brush & Plate",
+      "page": 19
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Measuring Brush Length",
+      "page": 20
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Measuring Brush Spring Force Using Spring Balance",
+      "page": 21
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench and on-vehicle checks for the LF engine starter: on-vehicle cranking check, no-load test, magnetic switch pull-out and return tests, pinion gap check, and inspection of the armature, magnetic switch, brushes and brush holder. Use it when the starter does not crank, cranks poorly or is noisy.",
+     "removeFirst": [
+      "Starter (for no-load, magnetic switch, pinion gap and inner parts tests); the starter must be disassembled to inspect the inner parts"
+     ],
+     "specialTools": [
+      "Tester (ammeter and voltmeter) for no-load test",
+      "Ohmmeter/continuity tester",
+      "V-blocks and dial indicator",
+      "Vernier caliper",
+      "Spring balance",
+      "Fully charged battery and jumper leads"
+     ],
+     "steps": [
+      "On-vehicle: confirm the battery is fully charged. Crank the engine; the starter is OK if it turns smoothly and quietly. If it does not operate, remove and inspect the starter, and check the related wiring harnesses, the ignition switch and the transmission range switch (AT).",
+      "No-load test: with a fully charged battery, connect the starter, battery, ammeter and voltmeter as in Fig. 6. Operate the starter and confirm it turns smoothly; if not, inspect the starter unit. Measure while it runs: spec 11 V, 90 A or less. Replace the starter if out of spec.",
+      "Pull-out test: apply battery positive to terminal S and ground the starter body. The pinion must extend; if not, repair or replace the starter.",
+      "Return test: disconnect the motor wire from terminal M. Apply battery positive to terminal M and ground the body. Pull the drive pinion out with a screwdriver and release it; it must return to its original position. If not, repair or replace the starter.",
+      "Pinion gap: with battery positive on terminal S and the body grounded, extend the pinion. Measure the gap: 0.5-2.0 mm {0.02-0.07 in}. Adjust with the adjustment washer between the drive housing front cover and the magnetic switch. Apply power for no more than 10 s.",
+      "Armature: there must be no continuity between the commutator and the core at each segment, and none between the commutator and the shaft. Replace the armature if there is continuity.",
+      "Armature runout: set the armature on V-blocks and check with a dial indicator; max 0.1 mm {0.004 in}.",
+      "Commutator diameter: standard 29.4 mm {1.16 in}, minimum 28.8 mm {1.13 in}. Replace the armature if below minimum.",
+      "Commutator segment groove depth: standard 0.5 mm {0.02 in}, minimum 0.2 mm {0.008 in}. If below minimum, undercut the grooves to standard depth.",
+      "Magnetic switch: there must be continuity S-M and continuity S-body; if either is missing, replace the switch. There must be no continuity M-B; if there is, replace the switch.",
+      "Brush holder: there must be no continuity between each insulated brush and the plate; if there is, replace the brush holder.",
+      "Brush length: standard 12.3 mm {0.48 in}, minimum 5.5 mm {0.22 in}. If any brush is near or below minimum, replace all brushes.",
+      "Brush spring force (spring balance): standard 15.0-20.4 N {1.53-2.08 kgf, 3.38-4.58 lbf}, minimum 2.75 N {0.28 kgf, 0.62 lbf}. If below minimum, replace the brush and brush holder component."
+     ],
+     "cautions": [
+      "Do not energize the starter for more than 10 s during the pinion gap test, or the starter can be damaged."
+     ],
+     "notes": "During the pull-out test the pinion may rotate while extended, depending on battery charge. This is caused by current flowing through the pull-in coil and is normal. Start every test with a fully charged battery."
+    },
+    "hash": "da6bb70090b7eaaf"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/starting_system",
+    "sourceYears": "2008-2009",
+    "title": "Starter Inspection [LF]",
+    "pageStart": 5,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ON-VEHICLE INSPECTION",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "The starter is normal if it rotates smoothly and without any noise when the engine is cranked.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If the starter does not operate, inspect the following:",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the starter, and inspect the starter unit.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the related wiring harnesses, the ignition switch, and the transmission range switch (AT).",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "NO-LOAD TEST",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the battery is fully charged.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the starter, battery and a tester as shown in Fig. 6 .",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Operate the starter and verify that it rotates smoothly.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If the starter does not rotate smoothly, inspect the starter unit.",
+      "page": 5
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the voltage and current while the starter is operating.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the specification, replace the starter.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Starter no load test voltage",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "11 V",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Starter no load test current",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "90 A or less",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: No - Load Test - Circuit Diagram",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "MAGNETIC SWITCH OPERATION INSPECTION",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Pull-out Test",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "• Depending on the battery charge condition, the starter motor pinion may rotate while in an extended state. This is due to current flowing to the starter motor through the pull-in coil to turn the starter motor, and does not indicate an abnormality.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that the starter motor pinion is extended while battery positive voltage is connected to terminal S and the starter body is grounded.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If the starter motor pinion is not extended, repair or replace the starter.",
+      "page": 6
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Energizing Starter S Terminal",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Return test",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the motor wire from terminal M.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect battery positive voltage to terminal M and ground the starter body.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Connecting Battery Positive Voltage To Terminal M & Ground Starter Body",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Pull out the drive pinion with a screwdriver. Verify that it returns to its original position when released.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If it does not return, repair or replace the starter.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "PINION GAP INSPECTION",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Pull out the drive pinion with the battery positive voltage connected to terminal S and the starter body grounded.",
+      "page": 8
+     },
+     {
+      "kind": "caution",
+      "text": "• Applying power for more than 10 s can damage the starter. Do not apply power for more than 10s.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Energizing Starter S Terminal",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the pinion gap while the drive pinion is extended.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• If not as specified, adjust with an adjustment washer (between drive housing front cover and magnetic switch).",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Starter pinion gap",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "5-2.0 mm {0.02-0.07 in}",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Measuring Pinion Gap While Drive Pinion Is Extended",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "STARTER INNER PARTS INSPECTION",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Armature",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that there is no continuity between the commutator and the core at each segment using a tester.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the armature.",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Inspecting Continuity Between Commutator & Core",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that there is no continuity between the commutator and the shaft using a tester.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the armature.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Inspecting Continuity Between Commutator & Shaft",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Place the armature on V-blocks, and measure the runout using a dial indicator.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Starter armature runout",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "1 mm {0.004 in} max.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Measuring Armature Runout Using Dial Indicator",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the commutator diameter.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the minimum specification, replace the armature.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Starter commutator diameter",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 29.4 mm {1.16 in}",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 28.8 mm {1.13 in}",
+      "page": 13
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Measuring Commutator Diameter",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Measure the segment groove depth of the commutator.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the minimum specification, undercut the grooves to the standard depth.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Segment groove depth of starter commutator",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 0.5 mm {0.02 in}",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 0.2 mm {0.008 in}",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Measuring Segment Groove Depth Of Commutator",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Magnetic Switch",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect for continuity between terminals S and M using a tester.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no continuity, replace the magnetic switch.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Verifying If There Is Continuity Between Terminals S & M",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect for continuity between terminal S and the body using a tester.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no continuity, replace the magnetic switch.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Verifying If There Is Continuity Between Terminal S & Body",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that there is no continuity between terminals M and B using a tester.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the magnetic switch.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Verifying If There Is No Continuity Between Terminals M & B",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Brush And Brush Holder",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Verify that there is no continuity between each insulated brush and plate using a tester.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the brush holder.",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Verifying If There Is No Continuity Between Insulated Brush & Plate",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the brush length.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If any brush is worn almost to or beyond the minimum specification, replace all of the brushes.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Starter brush length",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 12.3 mm {0.48 in}",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 5.5 mm {0.22 in}",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Measuring Brush Length",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Measure the brush spring force using a spring balance.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If not within the minimum specification, replace the brush and brush holder component.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Starter brush spring force",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Standard: 15.0-20.4 N {1.53-2.08 kgf, 3.38-4.58 lbf}",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Minimum: 2.75 N {0.28 kgf, 0.62 lbf}",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Measuring Brush Spring Force Using Spring Balance",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "No - Load Test - Circuit Diagram",
+      "page": 6
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Energizing Starter S Terminal",
+      "page": 7
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Connecting Battery Positive Voltage To Terminal M & Ground Starter Body",
+      "page": 8
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Energizing Starter S Terminal",
+      "page": 9
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Measuring Pinion Gap While Drive Pinion Is Extended",
+      "page": 10
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Inspecting Continuity Between Commutator & Core",
+      "page": 11
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Inspecting Continuity Between Commutator & Shaft",
+      "page": 12
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Measuring Armature Runout Using Dial Indicator",
+      "page": 13
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Measuring Commutator Diameter",
+      "page": 14
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Measuring Segment Groove Depth Of Commutator",
+      "page": 15
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Verifying If There Is Continuity Between Terminals S & M",
+      "page": 16
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Verifying If There Is Continuity Between Terminal S & Body",
+      "page": 17
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Verifying If There Is No Continuity Between Terminals M & B",
+      "page": 18
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Verifying If There Is No Continuity Between Insulated Brush & Plate",
+      "page": 19
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Measuring Brush Length",
+      "page": 20
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Measuring Brush Spring Force Using Spring Balance",
+      "page": 21
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "On-vehicle and bench inspection of the LF (2.0L) starter: cranking check, no-load test, magnetic switch pull-out/return tests, pinion gap check, and inspection of armature, magnetic switch, brushes and brush holder.",
+     "removeFirst": [
+      "Starter (for bench tests and inner parts inspection; inner parts checks require starter disassembly)"
+     ],
+     "specialTools": [
+      "Voltmeter and ammeter (tester) for no-load test",
+      "Ohmmeter/continuity tester",
+      "V-blocks and dial indicator",
+      "Vernier caliper",
+      "Spring balance",
+      "Fully charged 12 V battery and jumper leads"
+     ],
+     "steps": [
+      "On-vehicle: confirm battery fully charged. Crank engine; starter is OK if it turns smoothly without noise. If it does not operate, remove and inspect starter unit, and check related wiring harnesses, ignition switch and transmission range switch (AT).",
+      "No-load test: with fully charged battery, connect starter, battery, ammeter (series) and voltmeter (parallel) per Fig. 6. Operate starter and verify smooth rotation (if not, inspect starter unit). Measure while running: spec 11 V, 90 A or less. Replace starter if out of spec.",
+      "Pull-out test: apply battery positive to terminal S, ground starter body; pinion must extend. If not, repair or replace starter.",
+      "Return test: disconnect motor wire from terminal M, apply battery positive to terminal M and ground body. Pull drive pinion out with a screwdriver and release; it must return to original position. If not, repair or replace starter.",
+      "Pinion gap: with battery positive on terminal S and body grounded (max 10 s), pinion extended, measure pinion gap: 0.5-2.0 mm {0.02-0.07 in}. Adjust with adjustment washer between drive housing front cover and magnetic switch if out of spec.",
+      "Armature: no continuity between commutator and core at each segment, and no continuity between commutator and shaft; replace armature if continuity.",
+      "Armature runout on V-blocks with dial indicator: 0.1 mm {0.004 in} max.",
+      "Commutator diameter: standard 29.4 mm {1.16 in}, minimum 28.8 mm {1.13 in}; replace armature if below minimum.",
+      "Commutator segment groove depth: standard 0.5 mm {0.02 in}, minimum 0.2 mm {0.008 in}; undercut grooves to standard depth if below minimum.",
+      "Magnetic switch: continuity required between S and M, and between S and switch body (replace switch if no continuity); no continuity allowed between M and B (replace switch if continuity).",
+      "Brush holder: no continuity between each insulated brush and plate; replace brush holder if continuity.",
+      "Brush length: standard 12.3 mm {0.48 in}, minimum 5.5 mm {0.22 in}; if any brush is near or below minimum, replace all brushes.",
+      "Brush spring force with spring balance: standard 15.0-20.4 N {1.53-2.08 kgf, 3.38-4.58 lbf}, minimum 2.75 N {0.28 kgf, 0.62 lbf}; replace brush and brush holder component if below minimum."
+     ],
+     "cautions": [
+      "Do not energize the starter for more than 10 s during bench tests (pinion gap test); longer can damage the starter."
+     ],
+     "notes": "During the pull-out test the pinion may rotate while extended depending on battery charge (current through pull-in coil) — this is normal. Battery must be fully charged for on-vehicle and no-load tests."
+    },
+    "hash": "04b7f7eddb18292f"
+   }
+  }
+ },
+ {
+  "slug": "starter-disassembly-assembly",
+  "title": "Starter Disassembly/Assembly [LF]",
+  "group": "starting-system",
+  "system": "electrical",
+  "order": 4,
+  "status": "differs",
+  "diffKind": "captions",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/starting_system",
+    "sourceYears": "2006-2007",
+    "title": "Starter Disassembly/Assembly [LF]",
+    "pageStart": 21,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 22 .",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Identifying Disassemble Order Of Starter (With Torque Specifications)",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 22",
+      "caption": "Identifying Disassemble Order Of Starter (With Torque Specifications)",
+      "page": 22
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Through bolt (long bolt through rear housing into front cover)",
+      "nm": "5.0–7.1",
+      "kgf": "51–72 kgf·cm",
+      "inlbf": "45–62 in·lbf",
+      "nmMin": 5,
+      "nmMax": 5,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 22"
+     },
+     {
+      "fastener": "Rear housing small screw (short screw at rear housing, callout 2 area; likely brush holder retaining screw)",
+      "nm": "2.4–4.4",
+      "kgf": "25–44 kgf·cm",
+      "inlbf": "22–38 in·lbf",
+      "nmMin": 2.4,
+      "nmMax": 2.4,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 22"
+     },
+     {
+      "fastener": "Front cover bolt (bolt at front cover, callout 7 area; likely magnetic switch mounting bolt)",
+      "nm": "4.1–7.6",
+      "kgf": "42–77 kgf·cm",
+      "inlbf": "37–66 in·lbf",
+      "nmMin": 4.1,
+      "nmMax": 4.1,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 22"
+     }
+    ],
+    "summary": {
+     "overview": "Teardown and reassembly of the LF-engine starter motor into its main components (magnetic switch, brushes, armature, yoke, planetary gear set, drive pinion, etc.) for inspection or parts replacement.",
+     "removeFirst": [
+      "Starter (removed from vehicle)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the magnetic switch.",
+      "Remove the rear housing (through bolts and rear housing screws).",
+      "Remove the brush and brush holder.",
+      "Remove the armature.",
+      "Remove the yoke.",
+      "Remove the planetary gears.",
+      "Remove the front cover.",
+      "Remove the lever.",
+      "Remove the drive pinion.",
+      "Remove the internal gear.",
+      "Remove the gear shaft.",
+      "Assemble in the reverse order of disassembly. Through bolts 5.0–7.1 N·m {51–72 kgf·cm, 45–62 in·lbf}. Rear housing small screws 2.4–4.4 N·m {25–44 kgf·cm, 22–38 in·lbf}. Front cover bolt 4.1–7.6 N·m {42–77 kgf·cm, 37–66 in·lbf}."
+     ],
+     "cautions": [],
+     "notes": "Fig. 22 torque values are in N·m {kgf·cm, in·lbf}. Fig. 22 also shows small parts that the legend does not number: the switch gasket/plate, lever pivot pieces, the retaining ring and collar on the drive pinion, the seal/plate, and bearings. Note their positions during teardown. Brush spring force is checked with a spring balance (Fig. 21, preceding inspection procedure)."
+    },
+    "hash": "42023f510efd0208"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/starting_system",
+    "sourceYears": "2008-2009",
+    "title": "Starter Disassembly/Assembly [LF]",
+    "pageStart": 21,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 22 .",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Identifying Disassemble Order Of Starter & Components (With Torque Specifications)",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 22",
+      "caption": "Identifying Disassemble Order Of Starter & Components (With Torque Specifications)",
+      "page": 22
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Front cover bolt (left side, near callout 7)",
+      "nm": "4.1-7.6",
+      "kgf": "42-77 kgf·cm",
+      "inlbf": "37-66 in·lbf",
+      "nmMin": 4.1,
+      "nmMax": 7.6,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 22"
+     },
+     {
+      "fastener": "Through bolt (long bolt through rear housing)",
+      "nm": "5.0-7.1",
+      "kgf": "51-72 kgf·cm",
+      "inlbf": "45-62 in·lbf",
+      "nmMin": 5,
+      "nmMax": 7.1,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 22"
+     },
+     {
+      "fastener": "Rear housing screw (brush holder screw, near callout 2)",
+      "nm": "2.4-4.4",
+      "kgf": "25-44 kgf·cm",
+      "inlbf": "22-38 in·lbf",
+      "nmMin": 2.4,
+      "nmMax": 4.4,
+      "source": "figure",
+      "page": 22,
+      "figure": "Fig. 22"
+     }
+    ],
+    "summary": {
+     "overview": "Bench disassembly and reassembly of the LF engine starter motor into its main components, for inspection or replacement of internal parts. The starter must be off the vehicle.",
+     "removeFirst": [
+      "Starter (removed from the vehicle)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disassemble in the order shown in Fig. 22: (1) magnetic switch, (2) rear housing (remove through bolts and rear housing screw), (3) brush and brush holder, (4) armature, (5) yoke, (6) planetary gears, (7) front cover, (8) lever, (9) drive pinion, (10) internal gear, (11) gear shaft.",
+      "Assemble in the reverse order of disassembly.",
+      "Tighten the front cover area bolt to 4.1–7.6 N·m {42–77 kgf·cm, 37–66 in·lbf}.",
+      "Tighten the through bolts to 5.0–7.1 N·m {51–72 kgf·cm, 45–62 in·lbf}.",
+      "Tighten the rear housing screw to 2.4–4.4 N·m {25–44 kgf·cm, 22–38 in·lbf}."
+     ],
+     "cautions": [],
+     "notes": "Figure torque units are N·m {kgf·cm, in·lbf}. The manual gives no further assembly notes for this procedure."
+    },
+    "hash": "c7c9e7dd5402c37d"
+   }
+  }
+ },
+ {
+  "slug": "starter-interlock-switch-inspection-mt",
+  "title": "Starter Interlock Switch Inspection [MT]",
+  "group": "starting-system",
+  "system": "electrical",
+  "order": 5,
+  "status": "identical",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/starting_system",
+    "sourceYears": "2006-2007",
+    "title": "Starter Interlock Switch Inspection [MT]",
+    "pageStart": 22,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Do not reuse the starter interlock switch if it is removed from the vehicle even once. Replace with a new starter interlock switch when installing.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the starter interlock switch connector.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that the continuity is as indicated in Fig. 23 using a tester.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• If the continuity is not as indicated in Fig. 23 , replace the starter interlock switch.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Starter Interlock Switch Continuity Check Table",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Identifying Starter Interlock Switch Connector Terminals",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 23",
+      "caption": "Starter Interlock Switch Continuity Check Table",
+      "page": 23
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Identifying Starter Interlock Switch Connector Terminals",
+      "page": 23
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Continuity check of the clutch-pedal starter interlock switch on manual-transmission cars, used when the engine won't crank (or cranks without the clutch depressed). The switch should have continuity between terminals A and B only when the clutch pedal is depressed.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Tester (ohmmeter/continuity tester)"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the starter interlock switch connector.",
+      "Check switch-side terminals A and B with a tester (Fig. 24). Clutch pedal depressed: continuity between A and B. Clutch pedal not depressed: no continuity.",
+      "If continuity is not as specified, replace the starter interlock switch with a new one.",
+      "Reconnect the connector and the negative battery cable, then refit the battery cover."
+     ],
+     "cautions": [
+      "Never reuse a starter interlock switch once it has been removed from the vehicle, even once. Always install a new switch."
+     ],
+     "notes": "On the connector (Fig. 24), terminal B is on the left and terminal A is on the right. The inspection is done with the switch still installed, so only disconnect the connector. Removing the switch commits you to a new part."
+    },
+    "hash": "06d5e7efe9be635f"
+   },
+   "2008-2009": {
+    "manualId": "2008-2009/starting_system",
+    "sourceYears": "2008-2009",
+    "title": "Starter Interlock Switch Inspection [MT]",
+    "pageStart": 22,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Do not reuse the starter interlock switch if it is removed from the vehicle even once. Replace with a new starter interlock switch when installing.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the battery cover.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the starter interlock switch connector.",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify that the continuity is as indicated in Fig. 23 using a tester.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• If the continuity is not as indicated in Fig. 23 , replace the starter interlock switch.",
+      "page": 22
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Starter Interlock Switch Continuity Check Table",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Identifying Starter Interlock Switch Connector Terminals",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 23",
+      "caption": "Starter Interlock Switch Continuity Check Table",
+      "page": 23
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Identifying Starter Interlock Switch Connector Terminals",
+      "page": 23
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Continuity check of the clutch-pedal starter interlock switch on manual-transmission cars, used when the engine won't crank (or cranks without the clutch depressed). The switch should have continuity between terminals A and B only when the clutch pedal is depressed.",
+     "removeFirst": [
+      "Battery cover",
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])"
+     ],
+     "specialTools": [
+      "Tester (ohmmeter/continuity tester)"
+     ],
+     "steps": [
+      "Remove the battery cover and disconnect the negative battery cable.",
+      "Disconnect the starter interlock switch connector.",
+      "Check switch-side terminals A and B with a tester (Fig. 24). Clutch pedal depressed: continuity between A and B. Clutch pedal not depressed: no continuity.",
+      "If continuity is not as specified, replace the starter interlock switch with a new one.",
+      "Reconnect the connector and the negative battery cable, then refit the battery cover."
+     ],
+     "cautions": [
+      "Never reuse a starter interlock switch once it has been removed from the vehicle, even once. Always install a new switch."
+     ],
+     "notes": "On the connector (Fig. 24), terminal B is on the left and terminal A is on the right. The inspection is done with the switch still installed, so only disconnect the connector. Removing the switch commits you to a new part."
+    },
+    "hash": "06d5e7efe9be635f"
+   }
+  }
+ }
+]

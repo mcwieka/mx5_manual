@@ -1,0 +1,1548 @@
+[
+ {
+  "slug": "power-window-system-wiring-diagram-power-window-system",
+  "title": "Power Window System Wiring Diagram [Power Window System]",
+  "group": "power-window-troubleshooting",
+  "system": "electrical",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_window_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Power Window System Wiring Diagram [Power Window System]",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP MODEL (WITH EXTERIOR OPEN FUNCTION)",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Power Window System Wiring Diagram - Power Retractable Hardtop Model (With Exterior",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Open Function)",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "POWER RETRACTABLE HARDTOP MODEL (WITHOUT EXTERIOR OPEN FUNCTION)",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Power Window System Wiring Diagram - Power Retractable Hardtop Model (Without Exterior",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "Open Function)",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "SOFT-TOP MODEL",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Power Window System Wiring Diagram - Soft-Top Model",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Power Window System Wiring Diagram - Power Retractable Hardtop Model (With Exterior",
+      "page": 1
+     },
+     {
+      "label": "Fig. 2",
+      "caption": "Power Window System Wiring Diagram - Power Retractable Hardtop Model (Without Exterior",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Power Window System Wiring Diagram - Soft-Top Model",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Reference wiring diagrams for the power window system, used during symptom troubleshooting. Three versions are shown: Fig. 1, Power Retractable Hardtop (PRHT) model with exterior open function (P/W CM, keyless CM link, open/close relays per window, B+ and IG1 feeds). Fig. 2, PRHT model without exterior open function (IG1 feed only). Fig. 3, soft-top model (B+ feed, P/W CM with auto-open and a single open relay on the driver side). No repair steps are included.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "PRHT models: the P/W CM communicates with the power retractable hardtop CM through terminals 1C/1E (2C/2B on Fig. 1, A/H on Fig. 2). On the exterior-open version, the keyless CM is connected at terminal 4S to P/W CM terminal 1H. Each window motor is driven by its own close relay and open relay. Soft-top model: the driver window switch has AUTO OPEN through the P/W CM and its open relay. The passenger window is switched directly. Terminal letters differ between versions, so use the diagram that matches the vehicle."
+    },
+    "hash": "1af3bd0318dd059d"
+   }
+  }
+ },
+ {
+  "slug": "foreword-power-window-system",
+  "title": "Foreword [Power Window System]",
+  "group": "power-window-troubleshooting",
+  "system": "electrical",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_window_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Foreword [Power Window System]",
+    "pageStart": 3,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "TROUBLESHOOTING PROCEDURE",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Foreword (Power Window System) Troubleshooting Procedure",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Slightly shake the wiring harness and connectors while performing the inspection to discover whether poor contact points are the cause of any intermittent malfunctions.",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Foreword (Power Window System) Troubleshooting Procedure",
+      "page": 4
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic workflow (flowchart, Fig. 4) for power window system complaints: confirm the customer's concern with the Power Window System Troubleshooting Questionnaire, try to duplicate the symptom, then either follow the matching diagnostic procedure in the Symptom Troubleshooting Chart or carry out the preliminary inspection, then repair. This is a diagnostic chart, not a repair procedure.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Flowchart logic: Customer arrives -> confirm concern using the Power Window System Troubleshooting Questionnaire -> can the symptom be duplicated? If NO, carry out the preliminary inspection. If YES, confirm the symptom on-vehicle -> is the same symptom in the Symptom Troubleshooting Chart? If YES, follow that diagnostic procedure; if NO, carry out the preliminary inspection -> repair the problem -> complete. Lightly shake the wiring harness and connectors while inspecting to find poor contacts causing intermittent faults."
+    },
+    "hash": "332834f509fa6832"
+   }
+  }
+ },
+ {
+  "slug": "power-window-system-troubleshooting-questionnaire-power-window-system",
+  "title": "Power Window System Troubleshooting Questionnaire [Power Window System]",
+  "group": "power-window-troubleshooting",
+  "system": "electrical",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_window_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Power Window System Troubleshooting Questionnaire [Power Window System]",
+    "pageStart": 4,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Power Window System Troubleshooting Questionnaire (Power Window System)",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Power Window System Troubleshooting Questionnaire (Power Window System)",
+      "page": 5
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Customer interview form (Fig. 5) used at the start of power window diagnosis to record when the malfunction first occurred, weather/outside temperature, driving and road conditions, whether the symptom can be duplicated and how often, and which listed symptom applies: (No.1) auto open function on driver's and passenger's side power windows inoperative; (No.2) driver's side power window inoperative; (No.3) passenger's side power window inoperative; (No.4) all power windows inoperative; (No.5) abnormal noise while door glass is opening or closing; or Other (described). It also has space for the conditions under which the malfunction occurs and under which the system returns to normal. This is a form, not a repair procedure.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Use the completed questionnaire with the Foreword troubleshooting flow: confirm the concern, try to duplicate the symptom, then follow the matching Symptom Troubleshooting Chart procedure (No.1-No.5). If the symptom cannot be duplicated or is not in the chart, carry out the preliminary inspection. Gently shake harnesses and connectors during inspection to find intermittent poor contacts."
+    },
+    "hash": "2488e37301a1f5d8"
+   }
+  }
+ },
+ {
+  "slug": "symptom-troubleshooting-chart-power-window-system",
+  "title": "Symptom Troubleshooting Chart [Power Window System]",
+  "group": "power-window-troubleshooting",
+  "system": "electrical",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_window_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Symptom Troubleshooting Chart [Power Window System]",
+    "pageStart": 5,
+    "pageEnd": 6,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "SYMPTOM TROUBLESHOOTING CHART[POWER WINDOW SYSTEM]",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "No. Malfunction symptom",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "1 NO.1 THE AUTO OPEN FUNCTION ON THE DRIVER'S AND PASSENGER'S SIDE POWER WINDOW IS INOPERATIVE[POWER WINDOW SYSTEM]",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "2 NO.2 THE DRIVER'S SIDE POWER WINDOW IS INOPERATIVE[POWER WINDOW SYSTEM]",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "3 NO.3 THE PASSENGER'S SIDE POWER WINDOW IS INOPERATIVE[POWER WINDOW SYSTEM]",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "4 NO.4 ALL POWER WINDOWS ARE INOPERATIVE[POWER WINDOW SYSTEM]",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "5 NO.5 ABNORMAL NOISE WHILE THE DOOR GLASS IS OPENIGN OR CLOSING [POWER WINDOW SYSTEM]",
+      "page": 6
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Index chart that maps power window malfunction symptoms to their diagnostic procedures. It lists five symptoms: No.1 auto open function inoperative on driver's and passenger's side windows; No.2 driver's side window inoperative; No.3 passenger's side window inoperative; No.4 all power windows inoperative; No.5 abnormal noise while the door glass is opening or closing. Use it after filling out the troubleshooting questionnaire to choose the matching diagnostic flow.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "The chart is only a lookup table. Each symptom number links to its own diagnostic procedure. The Power Window System Preliminary Inspection (manual and auto open/close function checks) follows immediately after this chart."
+    },
+    "hash": "acc0bbf9f25c139f"
+   }
+  }
+ },
+ {
+  "slug": "power-window-system-preliminary-inspection-power-window-system",
+  "title": "Power Window System Preliminary Inspection [Power Window System]",
+  "group": "power-window-troubleshooting",
+  "system": "electrical",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_window_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "Power Window System Preliminary Inspection [Power Window System]",
+    "pageStart": 6,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "MANUAL OPEN/CLOSE FUNCTION INSPECTION",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "MANUAL OPEN/CLOSE FUNCTION INSPECTION CHART",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "1 • Turn the ignition switch to theYes Go to the next step.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "ON position.No • Inspect the following items:",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Operate the driver-side power• Power window main switch window using the manualpower supply fuse open/close function on the power",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power window main switch window main switch. ground wiring harness",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Does the driver-side power",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power window main switch window operate properly? power supply wiring harness",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness between power window main switch and driver-side power window motor",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power window main switch (driver-side power window control is malfunctioning)",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Driver-side power window motor",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Repair or replace the malfunctioning part, then go to the next step.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "2 • Operate the passenger-side powerYes • Manual open/close function is window using the power windownormal.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "main switch.• Perform the auto open/close",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Does the passenger-side powerfunction inspection. window operate properly?No",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the following items:",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness between power window main switch and passenger-side power window motor",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Power window main switch (passenger-side power window control is malfunctioning)",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Passenger-side power window motor",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Repair or replace the malfunctioning part, then go to the next step.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "AUTO OPEN FUNCTION INSPECTION",
+      "page": 7
+     },
+     {
+      "kind": "note",
+      "text": "• The soft-top models do not have passenger's side power window auto open function.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "AUTO OPEN FUNCTION INSPECTION CHART",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "1 • Turn the ignition switch to the ONYes Go to the next step. position.No",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Go to NO.1 THE AUTO OPEN",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Operate the driver-side andFUNCTION ON THE DRIVER'S passenger-side power windowAND PASSENGER'S SIDE using the auto open function onPOWER WINDOW IS the driver-side and passenger-sideINOPERATIVE[POWER power window main switch.WINDOW SYSTEM].",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Do each power window operate properly?",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "2 • Operate the power window mainYes • Auto open function is normal. switch to the close position while No • Replace the power window main the power window is opening. switch (power window control unit",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power window operation is malfunctioning.) stop?",
+      "page": 7
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart section (no repair steps) for initial checks of the power window system. It has two checks. The manual open/close check operates the driver-side and passenger-side windows from the power window main switch with the ignition ON. The auto open check operates auto-open on each window, then confirms that pressing the switch to close stops the window mid-travel. If either check fails, the chart points to the items to inspect or to symptom chart NO.1.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Chart content summary:\n\nManual check, Step 1: Ignition ON. Operate the driver-side window with the manual function on the main switch.\n- If it does not work, inspect: the main switch power supply fuse, main switch ground harness, main switch power supply harness, and the harness between the main switch and driver-side motor. Also check the main switch (driver-side control) and the driver-side power window motor.\n- Repair or replace the faulty part, then continue.\n\nManual check, Step 2: Operate the passenger-side window from the main switch.\n- If it works, manual function is normal; go to the auto open check.\n- If it does not work, inspect: the harness between the main switch and passenger-side motor, the main switch (passenger-side control), and the passenger-side motor. Repair or replace the faulty part, then continue.\n\nAuto open check, Step 1: Ignition ON. Operate auto open on the driver-side and passenger-side windows.\n- If either fails, go to symptom chart NO.1 (auto open function on driver's and passenger's side power window is inoperative).\n\nAuto open check, Step 2: While a window is auto-opening, operate the main switch to the close position. The window should stop.\n- If it stops, auto open is normal.\n- If it does not stop, replace the power window main switch (control unit malfunction).\n\nSoft-top models do not have passenger-side power window auto open."
+    },
+    "hash": "c5ed79a3779bb287"
+   }
+  }
+ },
+ {
+  "slug": "no-1-the-auto-open-function-on-the-driver-s-and-passenger-s-side-power-window-is-inoperati",
+  "title": "NO.1 the Auto Open Function on the Driver's and Passenger's Side Power Window Is Inoperative [Power Window System]",
+  "group": "power-window-troubleshooting",
+  "system": "electrical",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_window_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO.1 the Auto Open Function on the Driver's and Passenger's Side Power Window Is Inoperative [Power Window System]",
+    "pageStart": 7,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "AUTO OPEN FUNCTION ON DRIVER'S AND PASSENGER'S SIDE POWER WINDOW INOPERATIVE[POWER WINDOW SYSTEM] POSSIBLE CAUSES",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "The auto open function on the driver's and passenger's side power window is 1inoperative.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• No power supply to power window main switch",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Power window main switch malfunction (power window control unit malfunction, auto switch malfunction)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE• Power window motor malfunction",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Malfunction in wiring harness between power window motor and power window main switch",
+      "page": 8
+     },
+     {
+      "kind": "note",
+      "text": "• The soft-top models do not have passenger's side power window auto open function.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "AUTO OPEN FUNCTION ON DRIVER'S AND PASSENGER'S SIDE POWER WINDOW INOPERATIVE[POWER WINDOW SYSTEM] DIAGNOSTIC PROCEDURE",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "1 • Turn the ignition switch to ONYes The power window system is normal.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "position.No Automatic open function does not operate both sides:",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Operate driver and passenger side power window using automatic",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Go to the next step. open function on the power window main switch. Automatic open function does not",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Do each side power window open operate one side: normally?",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Go to step 4.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "2 • Turn the ignition switch to ONYes Go to the next step. position.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the voltage between power window main switch following terminal and ground. No Repair or replace for open circuit.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal 1B (power retractable hardtop model)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal I (soft-top model)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage B+?",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "3 • Turn the ignition switch to LOCKYes Inspect the power window main switch. position.(See POWER WINDOW MAIN SWITCH INSPECTION .)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the power window (See POWER WINDOW MAIN main switch connector. SWITCH INSPECTION[POWER",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Verify that the continuity betweenRETRACTABLE HARDTOP] .)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "following power window mainReplace the power window main switch if switch terminal and ground.necessary.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal 1G (power retractable hardtop model)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal J (soft-top model)No Repair or replace for open circuit.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "4 • Turn the ignition switch to ONYes Replace the power window main switch. position.(power window control unit malfunction) (See POWER WINDOW MAIN",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Operate suspected side power SWITCH window using manual open REMOVAL/INSTALLATION .) function on the power window main switch.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Do suspected side power window No Go to the next step. open normally?",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "5 • Turn the ignition switch to LOCKYes Go to the next step. position.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Disconnect the power window main switch and suspected side power window motor connector. No Repair or replace malfunctioning part.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for poor connection (such as damaged/pulled-out pins, corrosion etc.)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Is there any malfunction?",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "6 • Inspect for open or short circuit inYes Repair or replace for open or short circuit.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "wiring harness between suspected side power window motor and power window main switch.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Power retractable hardtop model driver's side:",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal 1I (main switch)- terminal G (motor)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal 1J (main switch)- terminal A (motor)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Power retractable hardtop model passenger's side:",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal 1D (main switch)- terminal G (motor)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal 1F (main switch)- No Go to the next step. terminal A (motor)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Soft-top model driver's side:",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal G (main switch)- terminal G (motor)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal B (main switch)- terminal A (motor)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Soft-top model passenger's side:",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal A (main switch)- terminal G (motor)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Terminal D (main switch)- terminal A (motor)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Is the open or short circuit detected?",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "7 • Inspect suspected side powerYes Replace the power window main switch. window motor.(power window control unit malfunction, auto switch malfunction) (See POWER WINDOW MAIN (See POWER WINDOW SWITCH MOTOR INSPECTION .) REMOVAL/INSTALLATION .)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Is the power window motorNo Replace the power window motor. normal?(See POWER WINDOW REGULATOR REMOVAL/INSTALLATION .)",
+      "page": 10
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Power Window Main Switch Inspection",
+      "slug": "power-window-main-switch-inspection"
+     },
+     {
+      "text": "POWER WINDOW MAIN (See POWER WINDOW SWITCH MOTOR INSPECTION .) REMOVAL/INSTALLATION"
+     },
+     {
+      "text": "Power Window Regulator Removal/Installation",
+      "slug": "power-window-regulator-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for when the auto-open function of the driver's and/or passenger's power window does not work. Lists possible causes (main switch control unit or auto switch, power window motor, harness between motor and main switch) and a 7-step Yes/No troubleshooting table with terminal-level voltage and continuity checks for power retractable hardtop (PRHT) and soft-top models. Soft-top models have no passenger-side auto-open function.",
+     "removeFirst": [],
+     "specialTools": [
+      "Digital multimeter (voltage and continuity checks)"
+     ],
+     "steps": [],
+     "cautions": [],
+     "notes": "Diagnostic flow:\n1) Ignition ON. Operate both windows with auto-open on the main switch. Both work: system normal. Both fail: go to 2. One side fails: go to 4.\n2) Ignition ON. Measure voltage from main switch terminal 1B (PRHT) or I (soft-top) to ground. B+: go to 3. Not B+: repair open circuit.\n3) Ignition LOCK. Disconnect the main switch connector. Check continuity from terminal 1G (PRHT) or J (soft-top) to ground. Continuity: inspect the main switch (POWER WINDOW MAIN SWITCH INSPECTION, or the [POWER RETRACTABLE HARDTOP] version) and replace if necessary. No continuity: repair open circuit.\n4) Ignition ON. Operate the suspect window with manual open. Opens normally: replace the main switch (control unit malfunction). Does not open: go to 5.\n5) Ignition LOCK. Disconnect the main switch and suspect motor connectors and inspect for damaged or pulled-out pins and corrosion. The manual's printed Yes/No actions appear reversed: repair any connector fault found, otherwise go to 6.\n6) Check the harness between the suspect motor and the main switch for open or short.\n- PRHT driver: 1I to G, 1J to A.\n- PRHT passenger: 1D to G, 1F to A.\n- Soft-top driver: G to G, B to A.\n- Soft-top passenger: A to G, D to A.\n(Main switch terminal listed first, motor terminal second.) Fault found: repair. Otherwise go to 7.\n7) Inspect the motor (POWER WINDOW MOTOR INSPECTION). Motor normal: replace the main switch (control unit or auto switch malfunction). Motor faulty: replace the motor (POWER WINDOW REGULATOR REMOVAL/INSTALLATION)."
+    },
+    "hash": "24aae90b4aea0250"
+   }
+  }
+ },
+ {
+  "slug": "no-2-the-driver-s-side-power-window-is-inoperative-power-window-system",
+  "title": "NO.2 the Driver's Side Power Window Is Inoperative [Power Window System]",
+  "group": "power-window-troubleshooting",
+  "system": "electrical",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_window_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO.2 the Driver's Side Power Window Is Inoperative [Power Window System]",
+    "pageStart": 10,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "DRIVER'S SIDE POWER WINDOW INOPERATIVE[POWER WINDOW SYSTEM] POSSIBLE CAUSES",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "2 The driver's side power window is inoperative.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Power supply circuit or ground circuit malfunction",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Burnt fuse (B+)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in wiring harness between fuse (B+) and power window main switch",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in wiring harness between power window main POSSIBLE CAUSEswitch and power window motor",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in wiring harness between power window main switch and ground",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Power window main switch malfunction",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Power window motor malfunction",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Power window regulator malfunction",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "DRIVER'S SIDE POWER WINDOW INOPERATIVE[POWER WINDOW SYSTEM] DIAGNOSTIC PROCEDURE",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "1 • Turn the ignition switch to the ONYes Go to step 6. position.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Does the LED on the powerNo Go to the next step. window main switch illuminate?",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "2 • Operate the passenger's sideYes Go to the next step. power window using the powerNo Inspect for an open or short circuit in the window main switch.following wiring harnesses. Inspect the connector connections (damage/ pulled-out",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power window operate pins, corrosion): properly?",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• P.WIND 20 A fuse-Power window main switch terminal 1B (power retractable hardtop model)/I (soft-top model)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Power window main switch terminal 1G (power retractable hardtop model)/terminal J (soft-top model)- ground.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Repair or replace if necessary.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "3 • Is the P.WIND 20 A fuse normal? Yes Go to step 5. (power retractable hardtop model with exterior open function) Replace the power window main switch. (See POWER WINDOW MAIN SWITCH REMOVAL/INSTALLATION .) (power retractable hardtop model without exterior open function/soft-top model)",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "No Inspect the following:",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Short circuit in B+ power supply wiring harness",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Short circuit in power window motor",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Repair or replace if necessary. Replace with the appropriate standard fuse. Then, go to the next step.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "4 • Operate the power window Yes Troubleshooting is completed. system.No Re-confirm the symptom and go to step 1.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Do the power windows operate properly?",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "5 • Measure the voltage at the powerYes Replace the power window main switch.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "window main switch terminal 1A.(See POWER WINDOW MAIN SWITCH",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage B+? REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "No Inspect for an open or short circuit in the power window main switch wiring harness (battery power supply). Inspect the power window main switch connector connection. (damage/pulled-out pins, corrosion) Repair or replace if necessary.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "6 • Measure the voltage at the powerYes Go to the next step. window main switch. (power window motor output terminal) No Replace the power window main switch. while operating the power (See POWER WINDOW MAIN window using the power window SWITCH main switch. REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage B+?",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Power retractable hardtop model: Open: terminal 1 J/close: terminal 1ISoft-top model: Open: terminal B/close: terminal G",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "7 • Measure the voltage at the powerYes Go to the next step. window motor, (battery powerNo Inspect for an open or short circuit in the supply terminal) while operatingwiring harness between the power window the power window using themain switch and the power window motor. power window main switch.Inspect the power window main switch and power window motor connector",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage B+? connections, (damage/pulled-out pins, corrosion) (Open: terminal A/close: terminal Repair or replace if necessary. G)",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "8 • Operate the driver's side powerYes Go to the next step. window using the power window main switch.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power window motor No Replace the power window motor. operate (rotate)? (See POWER WINDOW REGULATOR REMOVAL/INSTALLATION .)",
+      "page": 12
+     },
+     {
+      "kind": "caution",
+      "text": "• If the power window motor temperature is high, the motor may not rotate due to the motor internal bimetal function.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Leave it untouched for about 3 min to cool it down, then reinspect.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "9 • Remove the door glass from theYes Replace the power window regulator. carrier plate.(See POWER WINDOW REGULATOR REMOVAL/INSTALLATION .)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Make sure that the door glass moves smoothly using your hand.No Inspect for a bent regulator guide or other possible malfunction. If normal, replace the",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Does the door glass move door glass run-channel. smoothly?",
+      "page": 13
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Power Window Main Switch Removal/Installation",
+      "slug": "power-window-main-switch-removal-installation"
+     },
+     {
+      "text": "POWER WINDOW MAIN window using the power window SWITCH main switch. REMOVAL/INSTALLATION"
+     },
+     {
+      "text": "Power Window Regulator Removal/Installation",
+      "slug": "power-window-regulator-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for a driver's side power window that does not work. It lists the possible causes and gives a 9-step yes/no flow covering the main switch LED, the P.WIND 20 A fuse, switch power and ground, switch output voltage, voltage at the motor, motor rotation, and glass/regulator binding.",
+     "removeFirst": [],
+     "specialTools": [
+      "Digital multimeter (voltage and continuity checks)"
+     ],
+     "steps": [],
+     "cautions": [
+      "If the power window motor is hot, its internal bimetal (thermal protector) may stop it from rotating. Leave it untouched for about 3 min to cool, then reinspect.",
+      "If the P.WIND 20 A fuse is blown, find and repair the short (B+ supply harness or power window motor) before fitting a replacement fuse of the specified rating."
+     ],
+     "notes": "Possible causes: burnt B+ fuse; open/short in the harness fuse-to-main switch, main switch-to-motor, or main switch-to-ground; main switch malfunction; motor malfunction; regulator malfunction.\n\nDiagnostic flow:\n1) Ignition ON. Does the LED on the main switch light? Yes: go to 6. No: go to 2.\n2) Run the passenger window from the main switch. Does it work? No: check the harness from the P.WIND 20 A fuse to main switch terminal 1B (PRHT) / I (soft top), and from terminal 1G (PRHT) / J (soft top) to ground, plus the connectors; repair as needed. Yes: go to 3.\n3) Is the P.WIND 20 A fuse OK?\n- Yes, PRHT with exterior open function: go to 5.\n- Yes, PRHT without exterior open function or soft top: replace the main switch.\n- No: check for a short in the B+ harness or motor, repair, fit the correct fuse, then go to 4.\n4) Do the windows now work? Yes: done. No: re-confirm the symptom and restart at 1.\n5) Is there B+ at main switch terminal 1A? Yes: replace the main switch. No: repair the battery supply harness or connector.\n6) Is there B+ at the main switch motor output while operating?\n- PRHT: open 1J / close 1I.\n- Soft top: open B / close G.\nNo: replace the main switch. Yes: go to 7.\n7) Is there B+ at the motor (open terminal A / close terminal G) while operating? No: repair the harness or connectors between the switch and motor. Yes: go to 8.\n8) Does the motor rotate? No: replace the motor (see Power Window Regulator Removal/Installation). Yes: go to 9.\n9) Remove the glass from the carrier plate and move it by hand. Moves smoothly: replace the regulator. Binds: check for a bent regulator guide; if the guide is OK, replace the door glass run-channel."
+    },
+    "hash": "0a60279dde4c21a8"
+   }
+  }
+ },
+ {
+  "slug": "no-3-the-passenger-s-side-power-window-is-inoperative-power-window-system",
+  "title": "NO.3 the Passenger's Side Power Window Is Inoperative [Power Window System]",
+  "group": "power-window-troubleshooting",
+  "system": "electrical",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_window_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO.3 the Passenger's Side Power Window Is Inoperative [Power Window System]",
+    "pageStart": 13,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "PASSENGER'S SIDE POWER WINDOW INOPERATIVE[POWER WINDOW SYSTEM] POSSIBLE CAUSES",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "3 The passenger's side power window is inoperative.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Power supply circuit malfunction",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in wiring harness between power window main switch and passenger's side power window motor POSSIBLE CAUSE",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Power window main switch malfunction",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• The passenger's side power window motor malfunction",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• The passenger's side power window regulator malfunction",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "PASSENGER'S SIDE POWER WINDOW INOPERATIVE[POWER WINDOW SYSTEM] DIAGNOSTIC PROCEDURE",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "1 • Turn the ignition switch to the ONYes Go to the next step. position. No Go to the No.4 ALL POWER",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Operate the driver's side power WINDOWS ARE INOPERATIVE window using the power window [POWER WINDOW SYSTEM] . main switch.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power window operate properly?",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "2 • Measure the voltage at the powerYes Go to the next step. window main switch (power window motor output terminal) while operating the passenger's side power window using theNo Replace the power window main switch. power window main switch.(See POWER WINDOW MAIN",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage B+?SWITCH REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Power retractable hardtop model:",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Open: terminal 1F/close: terminal 1D",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Soft-top model:",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Open: terminal D/close: terminal A",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "3 • Measure the voltage at the powerYes Go to the next step. window motor (battery powerNo Inspect for an open or short circuit in the supply terminal) while operatingwiring harness between the power window the passenger's side powermain switch and the power window motor. window using the power windowInspect the power window main switch and main switch.power window motor connector",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage B+?connections. (damage/pulled-out pins, corrosion)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "(Open: terminal A/close: terminalRepair or replace as necessary. G)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "4 • Operate the passenger's sideYes Go to the next step. power window using the power window main switch.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power window motor No Replace the power window motor. operate (rotate)? (See POWER WINDOW REGULATOR REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "caution",
+      "text": "• If the power window motor temperature is high, the motor may not rotate due to the motor internal bimetal function. Leave it untouched for about 3 min to cool it, then reinspect.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "5 • Remove the door glass fromYes Replace the power window regulator. carrier plate.(See POWER WINDOW REGULATOR REMOVAL/INSTALLATION .)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Make sure that the door glass No Inspect for a bent regulator guide or other moves smoothly using your hand. possible malfunction.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Does the door glass move If normal, replace the door glass run- smoothly? channel.",
+      "page": 14
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Power Window Regulator Removal/Installation",
+      "slug": "power-window-regulator-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting chart for when only the passenger's side power window does not work. It walks from confirming the driver's window works, through voltage checks at the main switch and motor, to motor and regulator/glass checks, pointing to the failed part (main switch, wiring, motor, regulator, or glass run-channel).",
+     "removeFirst": [],
+     "specialTools": [
+      "Digital multimeter (voltage checks)"
+     ],
+     "steps": [
+      "Step 1: Ignition ON. Operate the driver's side window from the power window main switch. If it does not work, go to No.4 ALL POWER WINDOWS ARE INOPERATIVE. If it works, go on.",
+      "Step 2: Measure voltage at the power window main switch motor output terminal while operating the passenger's window from the main switch. Expect B+. Retractable hardtop: open = terminal 1F, close = terminal 1D. Soft-top: open = terminal D, close = terminal A. If not B+, replace the power window main switch.",
+      "Step 3: Measure voltage at the passenger's power window motor power supply terminal while operating the switch. Expect B+ (open = terminal A, close = terminal G). If not B+, check the harness between the main switch and the motor for an open or short. Also check both connectors for damaged or pulled-out pins and corrosion. Repair or replace as needed.",
+      "Step 4: Operate the passenger's window and check whether the motor rotates. If it does not rotate (after a cool-down, see cautions), replace the power window motor (see POWER WINDOW REGULATOR REMOVAL/INSTALLATION).",
+      "Step 5: Remove the door glass from the carrier plate and move it by hand. If it moves smoothly, replace the power window regulator. If it binds, check for a bent regulator guide or other fault. If those are normal, replace the door glass run-channel."
+     ],
+     "cautions": [
+      "The motor has an internal bimetal (thermal) protector. If the motor is hot it may not rotate. Leave it untouched for about 3 min to cool, then reinspect before condemning it."
+     ],
+     "notes": "Pinouts differ between the power retractable hardtop and soft-top main switches at Step 2. Motor replacement is done through the POWER WINDOW REGULATOR REMOVAL/INSTALLATION procedure."
+    },
+    "hash": "673ec03da0ffcc27"
+   }
+  }
+ },
+ {
+  "slug": "no-4-all-power-windows-are-inoperative-power-window-system",
+  "title": "NO.4 All Power Windows Are Inoperative [Power Window System]",
+  "group": "power-window-troubleshooting",
+  "system": "electrical",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_window_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO.4 All Power Windows Are Inoperative [Power Window System]",
+    "pageStart": 15,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ALL POWER WINDOWS ARE INOPERATIVE[POWER WINDOW SYSTEM] POSSIBLE CAUSES",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "4 All power windows are inoperative.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Power supply circuit or ground circuit malfunction",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Burnt fuse (B+)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in wiring harness between ignition switch (IG1) and power window main switch",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in wiring harness between power window main POSSIBLE CAUSE switch and power window motor",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Open or short circuit in wiring harness between power window main switch and ground",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Power window main switch malfunction (switch malfunction)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Power window motor malfunction",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "ALL POWER WINDOWS ARE INOPERATIVE[POWER WINDOW SYSTEM] DIAGNOSTIC PROCEDURE",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION ACTION",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "1 • Operate the passenger's sideYes Go to step 5. power window using the power",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "window main switch.No Go to the next step.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Does any power window operate?",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "2 • Operate the driver's side powerYes Go to the next step. window using the power windowNo Inspect for an open circuit in the wiring main switch.harness between the power window main switch and the body ground.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power window operate? Inspect the power window main switch connector connection. (damage/pulled-out pins, corrosion) Repair or replace if necessary",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "3 • Is the P.WIND 20 A fuse normal? Yes Replace with the appropriate standard fuse. If the fuse is melted, inspect the wiring harness for a short to ground. Repair or replace the wiring harness, then replace the fuse.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "No Go to the next step. (power retractable hardtop model with exterior open function.)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Replace the power window main switch. (See POWER WINDOW MAIN SWITCH REMOVAL/INSTALLATION .) (power retractable hardtop model without exterior open function/soft-top model.)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "4 • Measure the voltage at the powerYes Replace the power window main switch.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "window main switch terminal 1A.(See POWER WINDOW MAIN SWITCH",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Is the voltage B+? REMOVAL/INSTALLATION .)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "No Inspect for an open or short circuit in the power window main switch wiring harness (battery power supply). Inspect the power window main switch connector connection. (damage/pulled-out pins, corrosion) Repair or replace if necessary.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "5 • Operate the power window usingYes Go to the next step. the power window main switch",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Does the power window motor operate (rotate)? No Replace the power window motor. (See POWER WINDOW REGULATOR",
+      "page": 16
+     },
+     {
+      "kind": "caution",
+      "text": "REMOVAL/INSTALLATION .)\n• If the power window motor temperature is high, the motor may not rotate due to the motor internal bimetal function. Leave it untouched for about 3 min to cool it down, then reinspect.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "6 • Remove the door glass from theYes Replace the power window regulator guide.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "carrier plate. No Inspect for a bent regulator guide or other",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Make sure that the door glass possible malfunction. If normal, replace the moves smoothly using your hand. glass run channel",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Does the door glass move smoothly?",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "7NOTE:Yes Go to the next step.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Do not operate the power",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "window main switch during theNo Replace the power window main switch. following inspection. (See POWER WINDOW MAIN SWITCH",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the continuity betweenREMOVAL/INSTALLATION .) power window main switch terminal (up-side 1I, 1D (power retractable hardtop model)/G, A (soft-top model) and ground.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "8NOTE:Yes Inspect the power window main switch connector connections. (damage/pulled-out",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Do not operate the power pins, corrosion) window main switch during the following inspection.Repair or replace if necessary.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the continuity between No Replace the power window main switch. power window main switch (See POWER WINDOW MAIN terminal (down-side 1J, 1F (power SWITCH retractable hardtop model)/B, D REMOVAL/INSTALLATION .) (soft-top model) and ground.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Is there continuity?",
+      "page": 17
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Power Window Main Switch Removal/Installation",
+      "slug": "power-window-main-switch-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Diagnostic chart for symptom No.4 on the NC MX-5: all power windows are inoperative. It lists possible causes (P.WIND 20 A fuse, IG1/B+ supply, ground and main-switch-to-motor wiring, power window main switch, power window motor) and gives an 8-step Yes/No troubleshooting table. The condensed flow is in the notes; this section has no repair procedure steps.",
+     "removeFirst": [],
+     "specialTools": [
+      "Digital multimeter (voltage and continuity checks)"
+     ],
+     "steps": [],
+     "cautions": [
+      "Step 5: a hot power window motor may not rotate because its internal bimetal protection has cut out. Leave it untouched for about 3 min to cool, then reinspect before condemning the motor.",
+      "Steps 7 and 8: do not operate the power window main switch during the continuity inspections."
+     ],
+     "notes": "Diagnostic flow (condensed):\n1) Operate the passenger window from the main switch. If any window works, go to step 5; if not, go to step 2.\n2) Operate the driver window from the main switch. If it works, go to step 3. If not, check for an open in the harness between the main switch and body ground, and check the main switch connector (damaged or pulled-out pins, corrosion). Repair or replace as needed.\n3) Check the P.WIND 20 A fuse. As printed, 'Yes (normal)' says to replace the fuse and, if it was melted, repair the short to ground first. This answer appears inverted in the manual: a blown fuse means repair the short, then replace the fuse. Otherwise: power retractable hardtop with exterior open function, go to step 4; PRHT without exterior open function or soft-top, replace the power window main switch.\n4) Measure voltage at main switch terminal 1A. If B+, replace the main switch. If not, repair the open or short in the battery supply harness and check the connector.\n5) Operate the window from the main switch. If the motor rotates, go to step 6. If not, replace the power window motor (see Power Window Regulator Removal/Installation).\n6) Remove the door glass from the carrier plate and move it by hand. If it moves smoothly, replace the power window regulator guide. If not, inspect for a bent regulator guide or other fault; if normal, replace the glass run channel.\n7) Check continuity between the main switch up-side terminals and ground: 1I, 1D on PRHT; G, A on soft-top. If continuity, go to step 8; if none, replace the main switch.\n8) Check continuity between the main switch down-side terminals and ground: 1J, 1F on PRHT; B, D on soft-top. If continuity, inspect the main switch connector connections and repair as needed; if none, replace the main switch.\nFor switch replacement, see Power Window Main Switch Removal/Installation."
+    },
+    "hash": "2051fcfe3a18ccdd"
+   }
+  }
+ },
+ {
+  "slug": "no-5-abnormal-noise-while-the-door-glass-is-openign-or-closing-power-window-system",
+  "title": "NO.5 Abnormal Noise While the Door Glass Is Openign or Closing [Power Window System]",
+  "group": "power-window-troubleshooting",
+  "system": "electrical",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/power_window_troubleshooting",
+    "sourceYears": "2006-2007",
+    "title": "NO.5 Abnormal Noise While the Door Glass Is Openign or Closing [Power Window System]",
+    "pageStart": 17,
+    "pageEnd": 18,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "ABNORMAL NOISE WHILE DOOR GLASS OPENIGN OR CLOSING[POWER WINDOW SYSTEM] POSSIBLE CAUSES",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "5 Abnormal noise while the door glass is opening or closing",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Installation screw is loose between the door glass and carrier plate.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Deformity in the power window regulator plastic part due to use.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• Scratching, wear marks to the power window regulator resin part due to twisting of the cable.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "POSSIBLE CAUSE• Gear deformity in the power window motor.",
+      "page": 17
+     },
+     {
+      "kind": "note",
+      "text": "• Identify the location of the noise using a stethoscope or similar device.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "DIAGNOSTIC PROCEDURE",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "ABNORMAL NOISE WHILE DOOR GLASS OPENIGN OR CLOSING[POWER WINDOW SYSTEM] DIAGNOSTIC PROCEDURE",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Time ofLocation of Noise type Possible cause Action occurrence noise",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Between Insufficiently tightened Door glassdoor glass Clankinginstallation screw begins tolower edgeSecurely tighten the installation screw. noisebetween the door glass moveand carrier and carrier plate. plate.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Vibration caused by wear on the resin part from cable twisting due to use of the power Groaningwindow regulator. Replace the power window regulator noisePower (See POWER WINDOW (SoundNOTE:window REGULATOR increasesregulator",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Noise does notREMOVAL/INSTALLATION .) due to use) While door occur if a roller glass isis equipped to operatingpower window regulator resin part.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Whining noise Gear in Gear inside powerReplace the power window motor (See Clickingpower window motor isPOWER WINDOW REGULATOR noisewindow deformed due to use.REMOVAL/INSTALLATION .) (Periodicmotor noise)",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Power Window Motor, Regulator And Carrier Plate",
+      "page": 18
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Power Window Motor, Regulator And Carrier Plate",
+      "page": 18
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Clickingpower window motor isPOWER WINDOW REGULATOR noisewindow deformed due to use.REMOVAL/INSTALLATION"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Symptom troubleshooting chart for abnormal noise while the door glass is opening or closing. It matches the noise type and when it occurs to a cause and a fix. Clanking as the glass begins to move means a loose door glass-to-carrier plate installation screw: tighten it. Groaning that gets worse with use means a worn regulator resin part: replace the regulator. Whining or periodic clicking means a deformed motor gear: replace the motor.",
+     "removeFirst": [],
+     "specialTools": [
+      "Stethoscope or similar device (to locate the noise)"
+     ],
+     "steps": [],
+     "cautions": [],
+     "notes": "Possible causes: loose installation screw between door glass and carrier plate; power window regulator plastic/resin part deformed or worn from cable twisting; deformed gear in the power window motor. Locate the noise with a stethoscope before acting. Chart: (1) Clanking noise as the door glass begins to move, located between the glass lower edge and the carrier plate. Cause is an insufficiently tightened installation screw; securely tighten it. (2) Groaning noise that increases with use while the glass is operating, located at the power window regulator. Cause is vibration from wear on the resin part due to cable twisting; replace the power window regulator (see POWER WINDOW REGULATOR REMOVAL/INSTALLATION). This noise does not occur if the regulator resin part has a roller. (3) Whining noise or periodic clicking noise while the glass is operating, located at the motor gear. Cause is the gear inside the power window motor deformed from use; replace the power window motor (see POWER WINDOW REGULATOR REMOVAL/INSTALLATION). Fig. 6 shows the locations of the motor, regulator, resin part and carrier plate. No torque value is given for the glass-to-carrier plate screw in this section."
+    },
+    "hash": "a1b9d0171b12f400"
+   }
+  }
+ }
+]

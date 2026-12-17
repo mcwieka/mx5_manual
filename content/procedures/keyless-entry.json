@@ -1,0 +1,1758 @@
+[
+ {
+  "slug": "power-door-lock-system-and-keyless-entry-system-location-index-keyless-entry-system",
+  "title": "Power Door Lock System and Keyless Entry System Location Index [Keyless Entry System]",
+  "group": "keyless-entry",
+  "system": "electrical",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/keyless_entry",
+    "sourceYears": "2006-2007",
+    "title": "Power Door Lock System and Keyless Entry System Location Index [Keyless Entry System]",
+    "pageStart": 1,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Power Door Lock System And Keyless Entry System Components Location",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Power Door Lock System And Keyless Entry System Components Location",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only (no procedure steps): Fig. 1 shows where the power door lock and keyless entry components sit on the NC MX-5 and cross-references each to its removal/installation and inspection procedures. Components: 1 Door key cylinder (09-14A-4 removal/installation); 2 Door latch and lock actuator (09-14A-5 removal/installation, 09-14A-6 door lock actuator inspection); 3 Trunk lid opener cancel switch (09-14A-38 removal/installation, 09-14A-39 inspection); 4 Keyless control module (09-14A-22 removal/installation, 09-14B-14 inspection); 5 Trunk lid latch and opener (09-14A-38 removal/installation, 09-14A-37 inspection); 6 Transmitter (09-14B-11 battery replacement, 09-14B-12 ID code registration); 7 Keyless receiver (09-14A-31 removal/installation, 09-14B-17 inspection); 8 Door lock switch (09-14A-5 removal/installation and inspection); 9 Trunk lid opener switch (09-14A-38 removal/installation, 09-14A-40 inspection).",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Most removal/installation and inspection cross-references point to the ADVANCED KEYLESS SYSTEM section (09-14A). Only transmitter battery replacement, transmitter ID code registration, keyless control module inspection and keyless receiver inspection are covered in the KEYLESS ENTRY SYSTEM section (09-14B). Locations per Fig. 1: door key cylinder and door latch/lock actuator in the door; trunk lid opener cancel switch, trunk lid latch/opener, and trunk lid opener switch at the trunk lid/cabin; keyless control module near the steering column/driver side under dash; keyless receiver on the passenger side of the dash; door lock switch on the door trim."
+    },
+    "hash": "a7992493f57ade8e"
+   }
+  }
+ },
+ {
+  "slug": "theft-deterrent-system-location-index-keyless-entry-system",
+  "title": "Theft-Deterrent System Location Index [Keyless Entry System]",
+  "group": "keyless-entry",
+  "system": "electrical",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/keyless_entry",
+    "sourceYears": "2006-2007",
+    "title": "Theft-Deterrent System Location Index [Keyless Entry System]",
+    "pageStart": 2,
+    "pageEnd": 2,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Identifying Hood Latch",
+      "page": 2
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Identifying Hood Latch",
+      "page": 2
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index for the theft-deterrent system on keyless-entry-equipped cars. Fig. 2 shows a single component, the hood latch (callout 1, front of the engine compartment), with cross-references to its service procedures. There are no work steps in this section.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Hood latch (callout 1): for removal/installation see 09-14A-19 HOOD LATCH AND RELEASE LEVER REMOVAL/INSTALLATION [ADVANCED KEYLESS SYSTEM]; for the latch switch check see 09-14A-20 HOOD LATCH SWITCH INSPECTION [ADVANCED KEYLESS SYSTEM]. The hood latch incorporates the hood latch switch used by the theft-deterrent system."
+    },
+    "hash": "924fe707578fcb6a"
+   }
+  }
+ },
+ {
+  "slug": "immobilizer-system-location-index-keyless-entry-system",
+  "title": "Immobilizer System Location Index [Keyless Entry System]",
+  "group": "keyless-entry",
+  "system": "electrical",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/keyless_entry",
+    "sourceYears": "2006-2007",
+    "title": "Immobilizer System Location Index [Keyless Entry System]",
+    "pageStart": 2,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Identifying Immobilizer System Components Location",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Identifying Immobilizer System Components Location",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index only (no procedure steps): Fig. 3 shows where the immobilizer system components sit in the cabin and points to the service sections for each. Components: 1) Coil antenna, around the steering lock/ignition switch on the steering column (see 09-14A-9 Coil Antenna Removal/Installation [Advanced Keyless System]); 2) Key (transponder); 3) PCM; 4) Instrument cluster. Items 2-4 are covered in 09-14B-5 Immobilizer System Component Replacement/Key Addition and Clearing [Keyless Entry System].",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Replacing the key, PCM or instrument cluster requires the immobilizer component replacement / key addition and clearing procedure (09-14B-5)."
+    },
+    "hash": "c5c738558feb06b3"
+   }
+  }
+ },
+ {
+  "slug": "coil-antenna-removal-installation-keyless-entry-system",
+  "title": "Coil Antenna Removal/Installation [Keyless Entry System]",
+  "group": "keyless-entry",
+  "system": "electrical",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/keyless_entry",
+    "sourceYears": "2006-2007",
+    "title": "Coil Antenna Removal/Installation [Keyless Entry System]",
+    "pageStart": 3,
+    "pageEnd": 4,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• Do not remove the coil antenna unless you are replacing it.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the following parts:",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Hood release lever (See HOOD LATCH AND RELEASE LEVER REMOVAL/INSTALLATION[ADVANCED KEYLESS SYSTEM] .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Scuff plate (Driver's side) (See SCUFF PLATE REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Front side trim (Driver's side) (See FRONT SIDE TRIM REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Lower panel (See LOWER PANEL REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Column cover (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Disconnect the coil antenna connector.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Detach the steering lock tabs from the holes on the coil antenna.",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install in the reverse order of removal.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Removal/Installation Of Coil Antenna",
+      "page": 4
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 4",
+      "caption": "Removal/Installation Of Coil Antenna",
+      "page": 4
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Hood Latch and Release Lever Removal/Installation [Advanced Keyless System]",
+      "slug": "hood-latch-and-release-lever-removal-installation-advanced-keyless-system"
+     },
+     {
+      "text": "Scuff Plate Removal/Installation",
+      "slug": "scuff-plate-removal-installation"
+     },
+     {
+      "text": "Front Side Trim Removal/Installation",
+      "slug": "front-side-trim-removal-installation"
+     },
+     {
+      "text": "Lower Panel Removal/Installation",
+      "slug": "lower-panel-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removes and installs the immobilizer coil antenna, the ring-shaped antenna that sits around the steering lock/ignition key cylinder and reads the transponder key. Only do this when the coil antenna is being replaced.",
+     "removeFirst": [
+      "Negative battery cable (disconnect)",
+      "Hood release lever (see HOOD LATCH AND RELEASE LEVER REMOVAL/INSTALLATION [ADVANCED KEYLESS SYSTEM])",
+      "Scuff plate (driver's side)",
+      "Front side trim (driver's side)",
+      "Lower panel",
+      "Column cover"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Remove, in this order: hood release lever, driver's side scuff plate, driver's side front side trim, lower panel, column cover.",
+      "Disconnect the coil antenna connector.",
+      "Detach the steering lock tabs from the holes in the coil antenna, then slide the antenna off the key cylinder (Fig. 4).",
+      "Install in the reverse order of removal. Engage the steering lock tabs fully in the coil antenna holes and reconnect the connector."
+     ],
+     "cautions": [
+      "Do not remove the coil antenna unless you are replacing it."
+     ],
+     "notes": "No torque specifications are given for this procedure. Once installed, confirm the engine starts with the registered key(s). The excerpt does not say whether a coil antenna replacement alone needs key re-registration. The immobilizer reset with the M-MDS is listed only for instrument cluster replacement, PCM replacement, joint cluster/PCM replacement and key ID clearing. If it won't start, see IMMOBILIZER SYSTEM COMPONENT REPLACEMENT/KEY ADDITION AND CLEARING."
+    },
+    "hash": "838d32f1d902581f"
+   }
+  }
+ },
+ {
+  "slug": "immobilizer-system-component-replacement-key-addition-and-clearing-keyless-entry-system",
+  "title": "Immobilizer System Component Replacement/Key Addition and Clearing [Keyless Entry System]",
+  "group": "keyless-entry",
+  "system": "electrical",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/keyless_entry",
+    "sourceYears": "2006-2007",
+    "title": "Immobilizer System Component Replacement/Key Addition and Clearing [Keyless Entry System]",
+    "pageStart": 4,
+    "pageEnd": 13,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "FOREWORD",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• When performing the following procedures, the immobilizer resetting procedure using the M-MDS must also always be performed: \"instrument cluster replacement\", \"PCM replacement\", \"instrument cluster and PCM joint replacement\", \"Key ID number clearing\". The engine will not start unless all work is performed using the M-MDS.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• There are two methods for registering an additional key: Using the M-MDS and using two keys that are able to start the engine.",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• When replacing any of the immobilizer system component parts, adding/erasing keys or performing other functions, refer to the following table and perform the applicable procedure (No.1 to 5).",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "IMMOBILIZER SYSTEM COMPONENT REPLACEMENT/KEY ADDITION AND CLEARING PROCEDURE [KEYLESS ENTRY SYSTEM]",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Reference number Situation Required items Cautionary notes",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Making a spare key when the• Registration key • If the additional key customer has two or more keysregistration method that can start the engine. Orhas been changed to registering an additional key.\"Customer spare key",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "programming disabled\" (inhibiting 1the method that uses two keys that are able to start the engine), the M-MDS is required when registering the additional key. In that case, perform procedure No.2",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "Making a spare key when the• Registration key customer has one key that can 2• M-MDS - start the engine or no keys. Or registering an additional key.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Clearing previously registered• Registration keys• All the key ID",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "key ID numbers. (two or more)numbers registered in",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• M-MDSthe vehicle will be cleared.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• Unless keys are re- registered after clearing the key ID numbers, the engine cannot be started. Before beginning the procedure, verify that the customer has turned in all of the keys for the vehicle.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "3• Unless two or more keys are registered after replacement, the engine cannot be started.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• The keys (two or more keys) readied before beginning the procedure do not have to be new keys. Any key that is capable of starting the engine before beginning the procedure can be used.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Replace all the keys. (Key• Registration keys• When replacing the cylinder replacement) (two or more)key cylinder, have",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "• M-MDStwo or more keys ready for registration 3 before beginning the procedure, since the previous keys will be invalid.",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "Changing the method for• M-MDS • After performing this registering additional keys. procedure it is not (Method for registering otherpossible to register keys using two keys that canadditional keys start the engine is disabled.)according to procedure No.1. The system can be",
+      "page": 5
+     },
+     {
+      "kind": "text",
+      "text": "4 returned to the original setting. The M-MDS must always be used to change the system setting.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Changing the method for• M-MDS • This is the default registering additional keys.setting on new 4(Method for registering othervehicles. keys using two keys that can start the engine is enabled.)",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Replacing the instrument cluster. • Replacement• Unless keys are",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "instrument clusterregistered after",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Registration keysreplacing the steering (two or more)lock, the engine cannot be started.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• M-MDS Before beginning the procedure, verify that the customer has turned in all of the keys for the vehicle.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Unless two or more keys are registered 5after replacement, the engine cannot be started.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• The keys (two or more keys) readied before beginning the procedure do not have to be new keys. Any key that is capable of starting the engine before beginning the procedure can be used.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Replacing the PCM. • Replacement PCM 5 -",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• M-MDS",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "Replacing the PCM and• Replacement PCM• Unless keys are instrument cluster. registered after",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Replacement instrument clusterreplacing the steering",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• Registration keyslock, the engine (two or more)cannot be started. Before beginning the",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• M-MDS procedure, verify that the customer has turned in all of the keys for the vehicle.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Unless two or more keys are registered after replacement, the engine cannot be 5 started.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• The keys (two or more keys) readied before beginning the procedure do not have to be new keys. Any key that is capable of starting the engine before beginning the procedure can be used.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Replacing the coil antenna. • New coil antenna • It is not necessary to",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "-reset the immobilizer system.",
+      "page": 7
+     },
+     {
+      "kind": "caution",
+      "text": "• If any of the following items are touching or near the key head, signal communication between the key and vehicle is negatively affected, resulting in the engine not starting or the key registration failure. Do not perform the procedure if any of the following items are touching or near the key head.\n• Any metallic object\n• Spare keys or keys for other vehicles equipped with an immobilizer system\n• Any electronic device, or any credit or other cards with magnetic strips",
+      "page": 7
+     },
+     {
+      "kind": "note",
+      "text": "• Within the following procedures, the term a \"valid key\" means a \"key that can start the engine\".\n• After adding/registering keys, clearing ID numbers or replacing any component part of the immobilizer system, verify that all keys can start the engine within 5 s .\n• When verifying that the keys can start the engine, wait at least 5 s or more between inserting them.\n• If the engine cannot be started using a registered key, repeat the procedure from the beginning.\n• Do not start the engine until the key registration procedure for all the necessary keys is completed. If the engine is started during the registration procedure, registration is stopped at that point. Repeat the procedure starting from the beginning if the engine is started before completion.\n• Two or more key ID numbers must be registered for the engine to start.\n• A maximum of eight key ID numbers can be registered for one vehicle. The",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "M-MDS can be used to verify the number of key ID numbers registered to a single vehicle.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Do not select screen menus of the M-MDS that are not indicated within the procedures.",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Caution For Key Registration Failure",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "NO.1 ADDITIONAL KEY REGISTRATION PROCEDURE (USING TWO VALID KEYS) CONDITIONS",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Customer has two or more valid keys.",
+      "page": 8
+     },
+     {
+      "kind": "note",
+      "text": "• A maximum of eight keys can be registered for any one vehicle. If key registration is not successful and DTC 15 appears even though the procedure was performed properly, use the PID/data monitor function of the M-MDS and verify the number of keys that have been registered.\n• If eight keys have already been registered, and it is necessary to register other keys, the previously registered key ID numbers must first be cleared.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "To clear the key ID numbers, refer to \"NO.3 KEY REPLACEMENT PROCEDURE (CLEARING PREVIOUSLY REGISTERED KEY ID NUMBERS, KEY RE-REGISTRATION)\".",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Procedure",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Identifying Valid Key And Key For Registration",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Have one key (key 3) ready for registration.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using key 1, turn the ignition switch to the ON position.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that the security light illuminates for approx. 3 s and then goes out.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Using key 1, turn the ignition switch to the LOCK position within approx. 4 s after the security light goes out.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove key 1",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Repeat Steps 2-5 using key 2.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Repeat Steps 2-5 using key 3.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "If additional keys need to be registered, repeat Steps 1-7 in the same manner as key 3.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "NO.2 ADDITIONAL KEY REGISTRATION PROCEDURE (USING THE M-MDS) CONDITIONS",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Customer has only one valid key. Or customer has no valid keys. (Can also be performed even if there are two or more valid keys)",
+      "page": 9
+     },
+     {
+      "kind": "note",
+      "text": "• A maximum of eight keys can be registered for any one vehicle. If key registration is not successful and DTC 15 appears even though the procedure was performed properly, use the PID/data monitor function of the M-MDS and verify the number of keys that have been registered.\n• If eight keys have already been registered, and it is necessary to register other keys, the previously registered key ID numbers must first be cleared.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "To clear the key ID numbers, refer to \"NO.3 KEY REPLACEMENT PROCEDURE (CLEARING PREVIOUSLY REGISTERED KEY ID NUMBERS, KEY RE-REGISTRATION)\".",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Procedure",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Have one key (key 1) ready for registration.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using key 1, turn the ignition switch to the ON position.",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• Although the security light flashes and DTC 15 is displayed, this does not indicate an improper procedure. Continue to perform the procedure as indicated.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Select \"Body/Security/PATS function\" from the M-MDS screen menu.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Perform security access as indicated on the M-MDS screen. (See NO.6 SECURITY ACCESS PROCEDURE.)",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Select \"Program Additional Ignition Key\" from the M-MDS screen menu.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "NO.3 KEY REPLACEMENT PROCEDURE (CLEARING PREVIOUSLY REGISTERED KEY ID NUMBERS, KEY RE-REGISTRATION)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Procedure",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Identifying Keys For Registration",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Have two or more keys (key 1, key 2) ready for registration after the clearing the key ID numbers.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using key 1, turn the ignition switch to the ON position.",
+      "page": 10
+     },
+     {
+      "kind": "note",
+      "text": "• Although the security light flashes and DTC 15 is displayed, this does not indicate an improper procedure. Continue to perform the procedure as indicated.",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Select \"Body/Security/PATS function\" from the M-MDS screen menu.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Perform security access as indicated on the M-MDS screen. (See NO.6 SECURITY ACCESS PROCEDURE.)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Select \"Ignition key ID number Erase\" from the M-MDS screen menu and perform the tasks according to the M-MDS screen.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "NO.4 CHANGING THE METHOD FOR REGISTERING ADDITIONAL KEYS",
+      "page": 11
+     },
+     {
+      "kind": "note",
+      "text": "• This procedure is for changing the enable/disable setting of the \"No.1 Additional Key Registration Procedure (Using Two Valid Keys)\".\n• The default setting for new vehicles and new instrument cluster replacement is \"Enabled\".\n• By disabling the \"No.1 Additional Key Registration Procedure (Using Two Valid Keys)\", only the M-MDS can be used to register additional keys, thereby preventing two valid keys from being used to create an unauthorized spare key. This function is for use by rental car or other companies with vehicle fleets.",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Procedure",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Using any key, turn the ignition switch to the ON position. (Either a valid or an unregistered key can be used.)",
+      "page": 11
+     },
+     {
+      "kind": "note",
+      "text": "• When using an unregistered key, although the security light flashes and DTC 15 is displayed, this does not indicate an improper procedure. Continue to perform the procedure as indicated.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select \"Body/Security/PATS function\" from the M-MDS screen menu.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Perform security access as indicated on the M-MDS screen. (See NO.6 SECURITY ACCESS PROCEDURE.)",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Select either \"Customer Spare Key Programming Enable\" or \"Customer Spare Key Programming Disable\" from the M-MDS screen menu. Depending on the selected menu, the additional key registration method is as shown below:",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "ADDITIONAL KEY REGISTRATION METHOD",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Additional key registration method",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "SettingProcedure using two validProcedure using the M- keysMDS",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Customer spare key programming enable x x",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "Customer spare key programming - x disable x: Procedure is possible",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "-: Procedure is not possible",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "After verifying that the PATS function menu is displayed again on the M-MDS screen, select \"Exit\" to complete the M-MDS function.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "After Step 6, wait 10 s or more and then turn the ignition switch to the LOCK position.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "NO.5 RESETTING PROCEDURE FOR THE IMMOBILIZER SYSTEM WHEN REPLACING THE PCM OR INSTRUMENT CLUSTER CONDITIONS",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• When replacing only the PCM: No conditions.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• When replacing only the instrument cluster: Customer has two or more valid keys after replacement tasks.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "• When replacing the PCM and the instrument cluster: Customer has two or more valid keys after replacement.",
+      "page": 12
+     },
+     {
+      "kind": "caution",
+      "text": "• When replacing the PCM and the instrument cluster at the same time, follow the same instructions described in the procedure for \"when replacing the instrument cluster\".\n• When replacing only the PCM, start from Step 2. Also, when key 1 is indicated within the procedure, any valid key can be used.\n• Before starting Step 1, complete the procedure for PCM and instrument cluster replacement.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Procedure",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Identifying Keys For Registration",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Have two or more keys (key 1, key 2) ready for registration.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using key 1, turn the ignition switch to the ON position.",
+      "page": 12
+     },
+     {
+      "kind": "note",
+      "text": "• When replacing only the PCM: The security light illuminates for 3 s and then goes out.\n• When replacing the instrument cluster: Although the security light flashes and DTC 15 is displayed, this does not indicate an improper procedure. Continue to perform the procedure as indicated.",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Select \"Body/Security/PATS function\" from the M-MDS screen menu.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Perform security access as indicated on the M-MDS screen. (See NO.6 SECURITY ACCESS PROCEDURE.)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Select \"Parameter Reset\" from the M-MDS screen menu.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Perform security access again as indicated on the M-MDS screen. (See NO.6 SECURITY ACCESS PROCEDURE.)",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Select the replaced part as indicated on the M-MDS screen.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• When replacing only the PCM: Select \"PCM\".",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• When replacing only the instrument cluster: Select \"HEC\".",
+      "page": 13
+     },
+     {
+      "kind": "note",
+      "text": "• At this time, do not select any other parts from the M-MDS screen menu.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "Perform the tasks according to the M-MDS screen.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "NO.6 SECURITY ACCESS PROCEDURE",
+      "page": 13
+     },
+     {
+      "kind": "note",
+      "text": "• Security access must be performed when performing the following functions: \"Program Additional Ignition Key\", \"Ignition Key ID Number Erase\", \"Customer Spare Key Programming Enable/Disable\" and \"Parameter Reset\".",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Procedure",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS to the DLC-2.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Body/Security/PATS function\" from the M-MDS screen menu.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Security access is started and the M-MDS displays \"Outcode\".",
+      "page": 13
+     },
+     {
+      "kind": "caution",
+      "text": "• After reading out the outcode, do not turn ignition switch from LOCK to ON position 5 times, otherwise the outcode value will be changed.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Input the corresponding \"Incode\" for the \"Outcode\" displayed on the M-MDS screen.",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "After successfully performing security access, \"Program Additional Ignition Key\", \"Ignition key ID number Erase\" or \"Customer Spare Key Programming Enable/Disable\" is displayed on the M-MDS screen. When performing \"Parameter Reset\", security access is requested two times and after successfully performing it the second time, \"Replacement Module\" is displayed.",
+      "page": 13
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Caution For Key Registration Failure",
+      "page": 8
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Identifying Valid Key And Key For Registration",
+      "page": 9
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Identifying Keys For Registration",
+      "page": 10
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Identifying Keys For Registration",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "NO.6 Security Access Procedure"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Covers the immobilizer (PATS) procedures needed when adding or registering keys, clearing key ID numbers, changing the spare-key registration method, or replacing the PCM, instrument cluster or coil antenna. Pick the procedure (No.1-5) from the situation table. No.6 covers M-MDS security access, which the M-MDS procedures require. Instrument cluster, PCM, cluster+PCM replacement and key ID clearing always need the M-MDS reset, or the engine will not start.",
+     "removeFirst": [
+      "For No.5: complete the PCM and/or instrument cluster replacement before starting the reset procedure",
+      "For key ID clearing, cluster replacement or cluster+PCM replacement: collect all of the vehicle's keys from the customer"
+     ],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected to DLC-2",
+      "Registration keys (two or more where required)"
+     ],
+     "steps": [
+      "Select the procedure. No.1: 2+ valid keys, adding a key. No.2: only one or no valid keys (M-MDS). No.3: clearing all key IDs or replacing all keys/key cylinder (M-MDS, 2+ keys). No.4: enable/disable customer spare-key programming (M-MDS). No.5: PCM and/or instrument cluster replacement (M-MDS). Coil antenna replacement needs no immobilizer reset.",
+      "No.1 (two valid keys 1 and 2, new key 3): insert key 1 and turn the ignition to ON.",
+      "No.1: Verify the security light comes on for approx. 3 s and goes out. Within approx. 4 s after it goes out, turn the ignition to LOCK and remove key 1.",
+      "No.1: Repeat the ON/light/LOCK/remove sequence with key 2, then with key 3. For further keys, repeat the whole sequence in the same way as key 3.",
+      "No.2: With the key to be registered (key 1), turn the ignition to ON. The flashing security light and DTC 15 are normal here.",
+      "No.2: Connect the M-MDS to DLC-2, select 'Body/Security/PATS function', perform security access (No.6), then select 'Program Additional Ignition Key'.",
+      "No.3: Have two or more keys ready for re-registration. Turn the ignition ON with key 1 (flashing light and DTC 15 are normal).",
+      "No.3: Connect the M-MDS to DLC-2, select 'Body/Security/PATS function', perform security access (No.6), then select 'Ignition key ID number Erase' and follow the screen.",
+      "No.4: Turn the ignition ON with any key; valid or unregistered both work, and flashing light/DTC 15 with an unregistered key is normal.",
+      "No.4: Connect the M-MDS to DLC-2, select 'Body/Security/PATS function', perform security access (No.6), then select 'Customer Spare Key Programming Enable' or 'Disable'. Enable allows both the two-valid-key and M-MDS methods; Disable allows the M-MDS method only.",
+      "No.4: When the PATS function menu reappears, select 'Exit'. Wait 10 s or more, then turn the ignition to LOCK.",
+      "No.5: Have two or more keys ready. If replacing only the PCM, start at the ignition-ON step and any valid key may be used. If replacing PCM and cluster together, follow the cluster instructions.",
+      "No.5: Turn the ignition ON with key 1. With a new PCM only, the security light shows for 3 s then goes out. With a new cluster, flashing light and DTC 15 are normal.",
+      "No.5: Connect the M-MDS to DLC-2, select 'Body/Security/PATS function', perform security access, select 'Parameter Reset', then perform security access a second time.",
+      "No.5: Select the replaced part ('PCM' for PCM only, 'HEC' for instrument cluster only) and select no other parts. Follow the M-MDS screen to complete.",
+      "No.6 security access: Connect the M-MDS to DLC-2, select 'Body/Security/PATS function'; the M-MDS displays an 'Outcode'. Enter the matching 'Incode'.",
+      "No.6: On success, the requested function menu appears. For Parameter Reset, access is requested twice, and 'Replacement Module' appears after the second success.",
+      "After any key addition, ID clearing or component replacement, verify every key starts the engine within 5 s, waiting at least 5 s between keys."
+     ],
+     "cautions": [
+      "Keep metallic objects, other immobilizer keys (spares or other vehicles), electronic devices and magnetic-stripe cards away from the key head. They disrupt key-to-vehicle communication and cause no-start or registration failure.",
+      "Do not start the engine until all keys are registered. Starting it mid-procedure stops registration, and you must restart from the beginning.",
+      "Clearing key IDs, or replacing the cluster or PCM+cluster, invalidates the old keys. Verify the customer has turned in all keys, and register at least two keys or the engine will not start.",
+      "After reading the outcode, do not cycle the ignition from LOCK to ON 5 times, or the outcode value will change.",
+      "Do not select M-MDS screen menus not called for in the procedure."
+     ],
+     "notes": "'Valid key' means a key that can start the engine. At least 2 and at most 8 key IDs can be registered per vehicle. If registration fails with DTC 15 despite a correct procedure, check the registered key count with the M-MDS PID/data monitor; if 8 are already registered, clear the IDs (No.3) first. Keys readied for re-registration need not be new, as long as they could start the engine. Spare-key programming defaults to 'Enabled' on new vehicles and new clusters; 'Disable' is meant for rental and fleet vehicles. If a registered key will not start the engine, repeat the procedure from the beginning. No torque specifications apply to this procedure."
+    },
+    "hash": "53fb080dfc5f35c6"
+   }
+  }
+ },
+ {
+  "slug": "transmitter-battery-replacement-keyless-entry-system",
+  "title": "Transmitter Battery Replacement [Keyless Entry System]",
+  "group": "keyless-entry",
+  "system": "electrical",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/keyless_entry",
+    "sourceYears": "2006-2007",
+    "title": "Transmitter Battery Replacement [Keyless Entry System]",
+    "pageStart": 13,
+    "pageEnd": 15,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "RETRACTABLE KEY TYPE",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Insert a small screwdriver into the slot and push the tab to remove the key from the transmitter.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Removing Key From Transmitter",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert a small screwdriver into the slot and gently pry open the transmitter.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Opening Transmitter",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the battery.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Removing Battery",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Put in the new battery (CR1620) with the positive pole (+) facing down.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Align the front and back covers and snap the transmitter shut.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Battery specification",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Lithium CR1620 x 1",
+      "page": 15
+     },
+     {
+      "kind": "note",
+      "text": "• The batteries will last about 2 years when used 10 times a day.",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Install the key to the transmitter.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Position Of Putting New Battery",
+      "page": 15
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Removing Key From Transmitter",
+      "page": 14
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Opening Transmitter",
+      "page": 14
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Removing Battery",
+      "page": 15
+     },
+     {
+      "label": "Fig. 12",
+      "caption": "Position Of Putting New Battery",
+      "page": 15
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Replacing the CR1620 coin-cell battery in the retractable-key keyless entry transmitter (key fob), e.g. when remote range drops or the transmitter stops working.",
+     "removeFirst": [
+      "Key blade from the transmitter (retractable key type)"
+     ],
+     "specialTools": [
+      "Small flat-blade screwdriver"
+     ],
+     "steps": [
+      "Insert a small screwdriver into the slot and push the tab to release and pull the key blade out of the transmitter.",
+      "Insert a small screwdriver into the case slot and gently pry the transmitter halves apart.",
+      "Pry out the old battery with the screwdriver.",
+      "Install a new lithium CR1620 battery (x1) with the positive (+) side facing down.",
+      "Align the front and back covers and snap the transmitter shut.",
+      "Reinstall the key blade into the transmitter.",
+      "Verify that the doors lock/unlock with the transmitter."
+     ],
+     "cautions": [
+      "Pry the case open gently to avoid breaking the case tabs or damaging the circuit board."
+     ],
+     "notes": "Battery: lithium CR1620 x 1, + side down. Normal battery life is about 2 years at 10 uses per day. The excerpt gives no ID code re-registration step for a battery swap; if the transmitter does not work afterward, see Transmitter ID Code Registration."
+    },
+    "hash": "d702586cc9ac3dd8"
+   }
+  }
+ },
+ {
+  "slug": "transmitter-id-code-registration-keyless-entry-system",
+  "title": "Transmitter ID Code Registration [Keyless Entry System]",
+  "group": "keyless-entry",
+  "system": "electrical",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/keyless_entry",
+    "sourceYears": "2006-2007",
+    "title": "Transmitter ID Code Registration [Keyless Entry System]",
+    "pageStart": 15,
+    "pageEnd": 16,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Always program three ID codes because the programming mode terminates if three ID codes are programmed. At this time, the same transmitter (programmed transmitter) can be programmed two or three times.",
+      "page": 15
+     },
+     {
+      "kind": "note",
+      "text": "• Always program three ID codes because all the ID codes programmed prior to activation are cleared when the programming mode is activated.\n• A maximum of three ID codes can be programmed.\n• When programming the ID code into a keyless control module, verify that other transmitters are not being operated in the vicinity.\n• After ID code programming, remove the key from the steering lock and verify that all doors lock/unlock normally using the transmitter.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Doors Lock/Unlock Program Flow Chart",
+      "page": 16
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 13",
+      "caption": "Doors Lock/Unlock Program Flow Chart",
+      "page": 16
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Programs (registers) keyless entry transmitter ID codes into the keyless control module using an ignition-switch/driver-door sequence. Needed when adding or replacing a transmitter or replacing the keyless control module; activating program mode clears all previously stored codes, so every transmitter must be re-registered.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Remove the key from the steering lock and close all doors and the liftgate. Make sure no other transmitters are being operated nearby.",
+      "Open the driver-side door.",
+      "Within 24 s complete the next two steps: insert the key into the steering lock and turn the ignition switch ON then back to LOCK three times (do not remove the key).",
+      "Then open and close the driver-side door three times, leaving it open at the end.",
+      "Verify the door lock actuators lock and then unlock (program mode entered). If not, wait 40 s and restart from the beginning.",
+      "Push any button on any single transmitter twice. Verify the actuators lock and then unlock. If not, close the driver door, confirm the actuators cycle lock/unlock twice, and restart.",
+      "Second code: with only one transmitter, push any button on it twice again. With two or three transmitters, push any button on another transmitter twice. Verify the actuators lock and then unlock (if not, restart as above).",
+      "Third code: with one or two transmitters, push any button on either transmitter twice. With three transmitters, push any button on the last transmitter twice.",
+      "Verify the actuators lock and then unlock twice. This confirms program mode has ended (if not, restart as above).",
+      "Remove the key from the steering lock and verify all doors lock and unlock normally with each transmitter."
+     ],
+     "cautions": [
+      "Always program three ID codes. Programming mode ends only after three codes are entered, so the same transmitter may be registered two or three times when fewer than three transmitters are used."
+     ],
+     "notes": "Entering program mode clears every ID code stored before activation, so register all transmitters in the same session. Maximum is three ID codes. The key-cycle and door open/close steps must be completed within 24 s."
+    },
+    "hash": "27a3b987eb99a4fe"
+   }
+  }
+ },
+ {
+  "slug": "keyless-control-module-removal-installation-keyless-entry-system",
+  "title": "Keyless Control Module Removal/Installation [Keyless Entry System]",
+  "group": "keyless-entry",
+  "system": "electrical",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/keyless_entry",
+    "sourceYears": "2006-2007",
+    "title": "Keyless Control Module Removal/Installation [Keyless Entry System]",
+    "pageStart": 16,
+    "pageEnd": 17,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Remove the side panel. (See SIDE PANEL REMOVAL/INSTALLATION .)",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the bolt and nut.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "While inclining the keyless control module along the body panel in the direction indicated by the arrow, disengage the bracket tab from the hole in the body panel.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Disconnect the keyless control module connector.",
+      "page": 16
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove the keyless control module.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Disengaging Bracket Tab",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Remove the screw, then remove the bracket.",
+      "page": 17
+     },
+     {
+      "kind": "note",
+      "text": "• The screw which fixes the keyless control module and bracket is for a body ground connection. Be sure to secure the screw when installing.",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "Install in the reverse order of removal.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Removing Bracket & Screw",
+      "page": 17
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 14",
+      "caption": "Disengaging Bracket Tab",
+      "page": 17
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Removing Bracket & Screw",
+      "page": 17
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Side Panel Removal/Installation",
+      "slug": "side-panel-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the keyless entry control module, which is mounted on the body panel behind the side panel at the front of the passenger compartment (driver's footwell area per figure). Needed when replacing the module or its bracket.",
+     "removeFirst": [
+      "Negative battery cable (see BATTERY REMOVAL/INSTALLATION [LF])",
+      "Side panel (see SIDE PANEL REMOVAL/INSTALLATION)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Remove the side panel.",
+      "Remove the module bolt and nut.",
+      "Tilt the keyless control module along the body panel in the direction of the arrow (Fig. 14) to disengage the bracket tab from the hole in the body panel.",
+      "Disconnect the keyless control module connector and remove the module.",
+      "If required, remove the screw and separate the bracket from the module.",
+      "Install in the reverse order of removal: tighten the bracket-to-module screw securely (it is the body ground connection), engage the bracket tab in the body panel hole, connect the connector, install bolt and nut, refit side panel and reconnect battery."
+     ],
+     "cautions": [
+      "The screw fixing the keyless control module to its bracket provides the body ground connection; it must be secured on installation or the module will not be grounded."
+     ],
+     "notes": "No torque values are specified. If the module is replaced, program the transmitters/doors lock-unlock functions as required (see the program flow chart preceding this procedure)."
+    },
+    "hash": "0de2742510017dff"
+   }
+  }
+ },
+ {
+  "slug": "keyless-control-module-inspection-keyless-entry-system",
+  "title": "Keyless Control Module Inspection [Keyless Entry System]",
+  "group": "keyless-entry",
+  "system": "electrical",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/keyless_entry",
+    "sourceYears": "2006-2007",
+    "title": "Keyless Control Module Inspection [Keyless Entry System]",
+    "pageStart": 17,
+    "pageEnd": 21,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the voltage or inspect for continuity according to the Terminal Voltage Table (Reference).",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified in the Terminal Voltage Table (Reference), inspect the parts under \"Inspection item(s)\" and related wiring harnesses.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "TERMINAL VOLTAGE TABLE (REFERENCE)",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Identifying Keyless Control Module Connector Terminals",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "KEYLESS CONTROL MODULE INSPECTION CHART",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Voltage (V)/ Terminal Signal name Connected to Measured condition Inspection item(s) Continuity",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less <--• Door lock Door lockDoor lock actuatoractuator Door unlockB+ <--1.0 or 1A actuatorunlockingless(driver's side) control (driver's side)• Related wiring",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Other 1.0 or lessharnesses",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: Continuity• Related wiring 1B GND GNDInspect for continuity detected harnesses to GND.",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less <--• Door lock Door lock actuator Door lockDoor lockB+ <-- 1.0 oractuator 1C locking controlactuatorless• Related wiring Other 1.0 or lessharnesses",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Door lock",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less <-- Door lockDoor lock actuatoractuator B+ <-- 1.0 or Door unlockactuatorunlocking(except driver's 1D less control(except driver'sside)",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "side)• Related wiring Other 1.0 or less harnesses",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• LOCK 20 A D.LOCK 20 A 1E Power supply Under any condition B+fuse fuse",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Battery",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "ROOM 15 A 1F Power supply Under any condition B+ • ROOM 15 A fuse fuse",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Battery",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Ignition switch is at ON B+ METER 15 Aposition 3B IG1 METER 15 A fuse fuseIgnition switch is at",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less LOCK or ACC position",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: Continuity 3C GND body groundInspect for continuityGND detected to ground.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: InstrumentContinuity 3F Security light Inspect for continuityInstrument cluster clusterdetected to instrument cluster.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Key reminder switch is Key reminderSteering lockB+ 3O ON Steering lock unit switchunit Other 1.0 or less",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: InstrumentContinuity 3R TPMS signal Inspect for continuityInstrument cluster clusterdetected to instrument cluster.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Power supplyKeyless 3S Under any condition B+ Keyless receiver (keyless receiver)receiver",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: CommunicationKeylessContinuity 3U Inspect for continuityKeyless receiver (keyless receiver)receiverdetected to keyless receiver.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Trunk lid open (trunk",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Trunk compartment light1.0 or less Trunkcompartment Trunk openswitch on) 3Z compartmentlight switch signalTrunk lid closed (trunk light switch• Related wiring compartment lightB+ harnesses switch off)",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Door lock Door lock switch is",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "5switch (driver- locked side)",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Door lock Lock/unlockDoor lock 4B switch inputswitchDoor lock switch is unlocked 1.0 or less(passenger-",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "side)",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Related wiring Other 5 harnesses",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Driver-side door is Continuity locked: Inspect for Door lock-linkdetected continuity to ground.Door lock-link 4E Lock signal inputswitch (driver- Driver-side door isswitch (driver-side) side) unlocked: Inspect forNo continuity continuity to ground.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "At the moment key cylinder is locked 2.5",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• Driver-side At the moment key Driver-side1.0 or lessdoor key Lock/unlockcylinder is unlocked 4G door keycylinder switch inputAt the moment key cylinder switch• Related wiring cylinder is neutral5 harnesses position",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Driver-side door is Continuity unlocked: Inspect for Door lock-linkdetected Unlock signalcontinuity to ground.Door lock-link 4I switch (driver- inputDriver-side door isswitch (driver-side) side) locked: Inspect forNo continuity continuity to ground.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "At the moment key",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less • Trunk key cylinder is unlocked Unlock inputTrunk keycylinder switch 4K At the moment key (trunk lid)cylinder switch• Related wiring cylinder is neutral5 harnesses position",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Press the LOCK buttonB+ <-- 1.0 or (transmitter)less<--B+",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Hazard B+ <-- 1.0 or Hazardwarning light 4N Hazard output Press the UNLOCKless<--B+<-- warning light• Related wiring button (transmitter)1.0 or less<-- B+harnesses",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Other B+",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Press the trunk open• Trunk opener",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less Trunk openTrunk openerswitch relay 4P outputrelay• Related wiring Other B+harnesses",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Door open (RH) (Door• Door switch Door switch1.0 or less switch on) (RH) 4Qsignal (RH)Door switch Door closed (RH) outputB+• Related wiring (Door switch off) harnesses",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Passenger-side door is Continuity Door lock-linkunlocked: Inspect for detected Door lock-link Unlock signalswitchcontinuity to ground. 4R switch (passenger- input(passenger-Passenger-side door is side) side)locked: Inspect forNo continuity continuity to ground.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Because this terminal is",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• Power window for communication, *1 SerialPower windowmain switch 4Sgood/no good judgment- communicationmain switch• Related wiring by terminal voltage is not possible.harnesses",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Door open (LH) (Door switch on) 1.0 or less • Door switch",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Door switch (LH) 4Tsignal (LH)Door switchDoor closed (LH) B+ output(Door switch off) • Related wiring harnesses",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Transmitter LOCK B+<--1.0 or• Horn relay button is pressed twice 4U Horn on/off Horn relayless<--B+• Related wiring within 5 s. harnesses Other B+",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Hood open (Hood latch• Hood latch B+ Hood switchswitch off) switch 4V Hood switch signal Hood closed (Hood• Related wiring",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "0 or less latch switch on) harnesses",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "*1: With exterior open function (Power window system)",
+      "page": 21
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 16",
+      "caption": "Identifying Keyless Control Module Connector Terminals",
+      "page": 18
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Checks the keyless control module by back-probing its harness-side connectors (1-, 3- and 4-series terminals) and comparing voltage or continuity against the Terminal Voltage Table (Reference). Use it when diagnosing keyless entry, power door lock, trunk opener, hazard/horn answer-back or related signal faults.",
+     "removeFirst": [],
+     "specialTools": [
+      "Digital multimeter (voltage and continuity)"
+     ],
+     "steps": [
+      "Measure voltage or check continuity at each keyless control module harness-side connector terminal (Fig. 16) according to the Terminal Voltage Table (Reference).",
+      "If a reading is not as specified, inspect the parts listed under 'Inspection item(s)' for that terminal and the related wiring harnesses."
+     ],
+     "cautions": [],
+     "notes": "Key reference values from the table:\n- Power and ground:\n  - 1E (D.LOCK 20 A fuse) and 1F (ROOM 15 A fuse): B+ at all times.\n  - 3B (IG1, METER 15 A fuse): B+ with ignition ON; 1.0 V or less at LOCK/ACC.\n  - 1B and 3C: continuity to ground at all times.\n- Door lock actuator outputs:\n  - 1A = driver-side unlock, 1C = lock, 1D = unlock for doors other than driver's.\n  - Each pulses 1.0 V or less → B+ → 1.0 V or less when operating; 1.0 V or less otherwise.\n- Keyless receiver: 3S (receiver power) is B+ at all times; 3U (communication) must have continuity to the keyless receiver.\n- Instrument cluster: 3F (security light) and 3R (TPMS) must have continuity to the instrument cluster.\n- Key reminder switch, 3O: B+ when the switch is ON; 1.0 V or less otherwise.\n- Trunk:\n  - 3Z (trunk open signal): 1.0 V or less with lid open; B+ with lid closed.\n  - 4P (trunk opener relay): 1.0 V or less while the trunk open switch is pressed; B+ otherwise.\n  - 4K (trunk key cylinder): 1.0 V or less at the moment of unlock; 5 V at neutral.\n- Door lock and key cylinder switch inputs:\n  - 4B (door lock switch): 2.5 V locked, 1.0 V or less unlocked, 5 V otherwise.\n  - 4G (driver key cylinder): 2.5 V at the moment of lock, 1.0 V or less at the moment of unlock, 5 V at neutral.\n- Door lock-link switch inputs (continuity to ground):\n  - 4E (driver): continuity when locked.\n  - 4I (driver): continuity when unlocked.\n  - 4R (passenger): continuity when unlocked.\n- Answer-back outputs:\n  - 4N (hazard): B+ → 1.0 V or less → B+ once on LOCK; twice on UNLOCK; B+ otherwise.\n  - 4U (horn relay): B+ → 1.0 V or less → B+ when LOCK is pressed twice within 5 s; B+ otherwise.\n- Door and hood switch signals:\n  - 4Q (RH door switch) and 4T (LH door switch): 1.0 V or less with door open; B+ with door closed.\n  - 4V (hood switch): B+ with hood open; 1.0 V or less with hood closed.\n- 4S (serial communication to the power window main switch, models with exterior open function only): cannot be judged by terminal voltage."
+    },
+    "hash": "80749c89c85d8604"
+   }
+  }
+ },
+ {
+  "slug": "keyless-receiver-inspection-keyless-entry-system",
+  "title": "Keyless Receiver Inspection [Keyless Entry System]",
+  "group": "keyless-entry",
+  "system": "electrical",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/keyless_entry",
+    "sourceYears": "2006-2007",
+    "title": "Keyless Receiver Inspection [Keyless Entry System]",
+    "pageStart": 21,
+    "pageEnd": 22,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the voltage or inspect for continuity according to the Terminal Voltage Table (Reference).",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified in the Terminal Voltage Table (Reference), inspect the parts under \"Inspection item(s)\" and related wiring harnesses.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "TERMINAL VOLTAGE TABLE (REFERENCE)",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Identifying Keyless Receiver Connector Terminals",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "KEYLESS RECEIVER CONNECTOR TERMINALS VOLTAGE TABLE (REFERENCE)",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "SignalVoltage (V)/ Terminal Connected to Measured condition Inspection item(s) name Continuity",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Keyless control Keyless Powermodule A controlUnder any condition B+ supply• Related module wiring harnesses",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Keyless Under any condition: Inspect thecontrol Keyless wiring harness between the keylessContinuitymodule C Datacontrol receiver and keyless control moduledetected module• Related terminal 3U for continuity.wiring",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "harnesses",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Under any condition: Inspect forContinuity E GND Body ground GND continuity to ground.detected",
+      "page": 22
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 17",
+      "caption": "Identifying Keyless Receiver Connector Terminals",
+      "page": 21
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Electrical check of the keyless receiver: measure voltage or check continuity at the keyless receiver wiring harness-side connector (terminals A, C, E) against the reference terminal voltage table. If a value is out of spec, inspect the listed inspection items and related wiring harnesses.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Measure the voltage or check continuity at the keyless receiver wiring harness-side connector, using the terminal identification in Fig. 17.",
+      "Terminal A (power supply, from keyless control module): should read B+ under any condition. If not, inspect the keyless control module and related wiring harnesses.",
+      "Terminal C (data, to keyless control module): check continuity between keyless receiver terminal C and keyless control module terminal 3U. Continuity should be detected. If not, inspect the keyless control module and related wiring harnesses.",
+      "Terminal E (GND, body ground): check for continuity to ground. Continuity should be detected. If not, inspect the ground circuit.",
+      "If any reading is out of spec, inspect the parts listed under 'Inspection item(s)' and the related wiring harnesses."
+     ],
+     "cautions": [],
+     "notes": "The terminal voltage table is a reference only. Terminals 4T/4U/4V at the top of page 1 belong to the preceding keyless control module table, not to this procedure."
+    },
+    "hash": "b8fc3bfbe60f14f3"
+   }
+  }
+ }
+]

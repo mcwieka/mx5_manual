@@ -1,0 +1,2440 @@
+[
+ {
+  "slug": "instrumentation-driver-info-location-index",
+  "title": "Instrumentation/Driver Info. Location Index",
+  "group": "instrumentation",
+  "system": "electrical",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrumentation",
+    "sourceYears": "2006-2007",
+    "title": "Instrumentation/Driver Info. Location Index",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Location Of Instrumentation/Driver Components",
+      "page": 1
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Location Of Instrumentation/Driver Components",
+      "page": 1
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Location index showing where the instrumentation/driver information components sit on the NC MX-5: (1) instrument cluster in the dash ahead of the driver, (2) horn at the front bumper area, (3) oil pressure switch on the engine, and (4) fuel gauge sender unit behind the passenger compartment (fuel tank area). No procedure steps; reference only (Fig. 1).",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [],
+     "cautions": [],
+     "notes": "Fig. 1 legend: 1 Instrument cluster, 2 Horn, 3 Oil pressure switch, 4 Fuel gauge sender unit. See the individual removal/installation procedures for each component."
+    },
+    "hash": "dbbe0718797039a7"
+   }
+  }
+ },
+ {
+  "slug": "instrument-cluster-removal-installation",
+  "title": "Instrument Cluster Removal/Installation",
+  "group": "instrumentation",
+  "system": "electrical",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrumentation",
+    "sourceYears": "2006-2007",
+    "title": "Instrument Cluster Removal/Installation",
+    "pageStart": 1,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• When replacing the instrument cluster, the configuration procedure must be performed before removing the instrument cluster. Replacing the instrument cluster without performing the configuration procedure will result in system malfunction.",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Perform the instrument cluster configuration when replacing it. (See INSTRUMENT CLUSTER CONFIGURATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the meter hood. (See METER HOOD REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the lower panel. (See LOWER PANEL REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Remove the column cover. (See COLUMN COVER REMOVAL/INSTALLATION .)",
+      "page": 1
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "Remove in the order indicated in Fig. 2 .",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Removing/Installing Instrument Cluster",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "Install in the reverse order of removal.",
+      "page": 2
+     },
+     {
+      "kind": "step",
+      "n": 8,
+      "text": "When replacing the instrument cluster of vehicles with the immobilizer system, perform the following procedure:",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• See IMMOBILIZER SYSTEM COMPONENT REPLACEMENT/KEY ADDITION AND CLEARING[ADVANCED KEYLESS SYSTEM] and IMMOBILIZER SYSTEM COMPONENT REPLACEMENT/KEY ADDITION AND CLEARING[KEYLESS ENTRY SYSTEM] )",
+      "page": 2
+     },
+     {
+      "kind": "caution",
+      "text": "• The removed instrument cluster should be placed with the display side up to prevent grease from leaking from the meters.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Position For Placing Instrument Cluster",
+      "page": 3
+     },
+     {
+      "kind": "heading",
+      "text": "INSTRUMENT CLUSTER REMOVAL NOTE",
+      "page": 3
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Rotate the instrument cluster in the direction of the arrow and remove the instrument cluster.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Removing Instrument Cluster",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "CLIP B REMOVAL NOTE",
+      "page": 4
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Rotate the clip B 90°, then remove the clip B from the instrument cluster.",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Rotating Clip B 90° & Removing Clip B From Instrument Cluster",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 2",
+      "caption": "Removing/Installing Instrument Cluster",
+      "page": 2
+     },
+     {
+      "label": "Fig. 3",
+      "caption": "Position For Placing Instrument Cluster",
+      "page": 3
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Removing Instrument Cluster",
+      "page": 4
+     },
+     {
+      "label": "Fig. 5",
+      "caption": "Rotating Clip B 90° & Removing Clip B From Instrument Cluster",
+      "page": 5
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Instrument Cluster Configuration",
+      "slug": "instrument-cluster-configuration"
+     },
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     },
+     {
+      "text": "Meter Hood Removal/Installation",
+      "slug": "meter-hood-removal-installation"
+     },
+     {
+      "text": "Lower Panel Removal/Installation",
+      "slug": "lower-panel-removal-installation"
+     },
+     {
+      "text": "Column Cover Removal/Installation",
+      "slug": "column-cover-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the instrument cluster from behind the meter hood. Needed for cluster replacement or access; a replacement cluster requires configuration beforehand (and immobilizer component replacement procedure on immobilizer-equipped cars).",
+     "removeFirst": [
+      "Instrument cluster configuration (only when replacing the cluster, done before removal)",
+      "Negative battery cable",
+      "Meter hood",
+      "Lower panel",
+      "Column cover"
+     ],
+     "specialTools": [
+      "M-MDS (Mazda Modular Diagnostic System) connected at DLC-2, for instrument cluster configuration when replacing the cluster"
+     ],
+     "steps": [
+      "If replacing the cluster, perform INSTRUMENT CLUSTER CONFIGURATION with M-MDS at DLC-2 BEFORE removing the old cluster.",
+      "Disconnect the negative battery cable.",
+      "Remove the meter hood, lower panel and column cover.",
+      "Remove the cluster screws (1).",
+      "Remove the instrument cluster (2): rotate the cluster in the direction of the arrow (Fig. 4) and lift it out.",
+      "Release clip A (3).",
+      "Disconnect the connectors (4).",
+      "Remove clip B (5): rotate clip B 90° and pull it off the back of the instrument cluster.",
+      "Set the removed cluster down with the display side facing up.",
+      "Install in the reverse order of removal.",
+      "On vehicles with the immobilizer system, after replacing the cluster perform IMMOBILIZER SYSTEM COMPONENT REPLACEMENT/KEY ADDITION AND CLEARING (advanced keyless or keyless entry system version as equipped)."
+     ],
+     "cautions": [
+      "When replacing the instrument cluster, the configuration procedure must be performed before removing the old cluster; skipping it causes system malfunction.",
+      "Place the removed instrument cluster display side up to prevent grease from leaking out of the meters."
+     ],
+     "notes": "Removal order per Fig. 2: screws, instrument cluster, clip A, connectors, clip B. Immobilizer-equipped cars need the immobilizer component replacement/key procedure after a cluster replacement. No torque values are given for this procedure."
+    },
+    "hash": "24b8acd565d839c2"
+   }
+  }
+ },
+ {
+  "slug": "instrument-cluster-configuration",
+  "title": "Instrument Cluster Configuration",
+  "group": "instrumentation",
+  "system": "electrical",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrumentation",
+    "sourceYears": "2006-2007",
+    "title": "Instrument Cluster Configuration",
+    "pageStart": 5,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS to the DLC-2 connector.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Locating DLC-2 Connector",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Module Programming\".",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Programming\".",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Module Programming\".",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select \"Programmable Module Installation\".",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Select \"IC\" and perform procedures according to directions on the M-MDS screen.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If odometer data is to be transferred to a new instrument cluster, perform the following procedure:",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Select \"Programmable Parameters\" from the menu.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Select \"Odometer Write\", and perform the procedure following the screen.",
+      "page": 6
+     },
+     {
+      "kind": "note",
+      "text": "During the odometer data writing procedure, As-Built Data (VIN and Vehicle Data) input is requested. Obtain the As-Built Sheet for the vehicle, and input the necessary data.",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Retrieve DTCs using the M-MDS and verify that there is no DTC present.",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "• If any DTC is present, perform applicable DTC inspection. See DTC TABLE [INSTRUMENT",
+      "page": 6
+     },
+     {
+      "kind": "text",
+      "text": "CLUSTER] .",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 6",
+      "caption": "Locating DLC-2 Connector",
+      "page": 6
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Programs (configures) the instrument cluster with the M-MDS after a cluster is replaced, and optionally transfers odometer data to a new cluster. Finish by confirming no DTCs are stored.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (IDS laptop PC or PDS Pocket PC)",
+      "As-Built Sheet for the vehicle (needed for odometer write)"
+     ],
+     "steps": [
+      "Connect the M-MDS to the DLC-2 connector, located under the dash to the left of the steering column (Fig. 6).",
+      "After the vehicle is identified, from the initial screen select \"Module Programming\" on the IDS (laptop PC). On the PDS (Pocket PC), select \"Programming\" then \"Module Programming\".",
+      "Select \"Programmable Module Installation\".",
+      "Select \"IC\" and follow the M-MDS on-screen directions.",
+      "If odometer data is to be transferred to a new instrument cluster, select \"Programmable Parameters\", then \"Odometer Write\", and follow the screen. Enter the As-Built Data (VIN and vehicle data) when requested.",
+      "Retrieve DTCs with the M-MDS and verify none are present. If any DTC is present, perform the applicable inspection per DTC TABLE [INSTRUMENT CLUSTER]."
+     ],
+     "cautions": [],
+     "notes": "Have the vehicle's As-Built Sheet on hand before starting. The odometer write procedure requests the As-Built Data (VIN and vehicle data)."
+    },
+    "hash": "64d8c33f7cef5b59"
+   }
+  }
+ },
+ {
+  "slug": "instrument-cluster-disassembly-assembly",
+  "title": "Instrument Cluster Disassembly/Assembly",
+  "group": "instrumentation",
+  "system": "electrical",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrumentation",
+    "sourceYears": "2006-2007",
+    "title": "Instrument Cluster Disassembly/Assembly",
+    "pageStart": 7,
+    "pageEnd": 7,
+    "blocks": [
+     {
+      "kind": "caution",
+      "text": "• Do not drop the instrument cluster or damage the printed board. This will lead to a system malfunction.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in Fig. 7 .",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Exploded View Of Instrument Cluster Components",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 7
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 7",
+      "caption": "Exploded View Of Instrument Cluster Components",
+      "page": 7
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench disassembly of the removed instrument cluster into its cover, instrument cluster unit and lens, and reassembly. Done when the cluster unit, lens or cover must be separated for replacement or service.",
+     "removeFirst": [
+      "Instrument cluster (removed from vehicle per Instrument Cluster Removal/Installation)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Remove the screws (1) from the back of the cluster.",
+      "Separate the cover (2) from the assembly.",
+      "Remove the instrument cluster unit (3).",
+      "Separate the lens (4).",
+      "Assemble in the reverse order of disassembly: lens, instrument cluster unit, cover, screws."
+     ],
+     "cautions": [
+      "Do not drop the instrument cluster or damage the printed circuit board; doing so will cause a system malfunction."
+     ],
+     "notes": "No torque values are given for the cluster screws."
+    },
+    "hash": "0f52a099318de55b"
+   }
+  }
+ },
+ {
+  "slug": "instrument-cluster-inspection",
+  "title": "Instrument Cluster Inspection",
+  "group": "instrumentation",
+  "system": "electrical",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrumentation",
+    "sourceYears": "2006-2007",
+    "title": "Instrument Cluster Inspection",
+    "pageStart": 7,
+    "pageEnd": 10,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "SPEEDOMETER",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Using the Input/Output Check Mode",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the speedometer by setting it to check code 12 of the input/output check mode. (See INSTRUMENT CLUSTER INPUT/OUTPUT CHECK MODE .)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Using a Speedometer Tester",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Adjust the tire pressure to the specification.",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Using a speedometer tester, verify that the tester reading is as indicated in SPEEDOMETER SPECIFICATION TABLE .",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "SPEEDOMETER SPECIFICATION TABLE (KM/H)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Speedometer tester indication (km/h) Allowable range (km/h)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "20 17-23",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "40 37-42",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "60 57-63",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "80 76-83",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "100 96-103",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "120 116-123",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "140 135-143",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "SPEEDOMETER SPECIFICATION TABLE (MPH)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Speedometer tester indication (mph) Allowable range (mph)",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "10 8-12",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "20 18-22",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "30 28-32",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "40 38-42",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "50 48-52",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "60 58-62",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "70 67-73",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "80 77-83",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Verify that the speedometer reading is within the range indicated in SPEEDOMETER SPECIFICATION TABLE .",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If the speedometer does not move or the indication is not within the allowable range, inspect the PCM and the related wiring harnesses.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• If the PCM and the related wiring harnesses are normal, replace the instrument cluster.",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "TACHOMETER",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "Using the Input/Output Check Mode",
+      "page": 8
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the tachometer by setting it to check code 13 of the input/output check mode. (See",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "INSTRUMENT CLUSTER INPUT/OUTPUT CHECK MODE .)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "Using M-MDS Or External Diagnostic Equipment",
+      "page": 9
+     },
+     {
+      "kind": "caution",
+      "text": "• If the engine speed exceeds the allowable range, the engine could be damaged. Therefore, when inspecting the tachometer, do not allow the engine speed to exceed the allowable range indication on the tachometer.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS to the DLC-2 connector.",
+      "page": 9
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Select the \"Toolbox\" tab.",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"DataLogger\".",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Module\".",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"IC\".",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Module Tests\".",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"IC\".",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"DataLogger\".",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Locating DLC-2 Connector",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Compare the data monitor item (IC_TACHO) with the tachometer indication.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If the tachometer does not operate properly, inspect the PCM and the related wiring harnesses.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• If the PCM and the related harnesses do not have any malfunction, replace the instrument cluster.",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "FUEL GAUGE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the fuel gauge by setting it to check code 23 of the input/output check mode. (See INSTRUMENT CLUSTER INPUT/OUTPUT CHECK MODE .)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "WATER TEMPERATURE GAUGE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the water temperature gauge by setting it to check code 25 of the input/output check mode. (See INSTRUMENT CLUSTER INPUT/OUTPUT CHECK MODE .)",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "OIL PRESSURE GAUGE",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the oil pressure gauge by setting it to check code 28 of the input/output check mode. (See INSTRUMENT CLUSTER INPUT/OUTPUT CHECK MODE .)",
+      "page": 10
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 8",
+      "caption": "Locating DLC-2 Connector",
+      "page": 10
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Instrument Cluster Input/Output Check Mode",
+      "slug": "instrument-cluster-input-output-check-mode"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Functional inspection of the instrument cluster gauges: speedometer (via input/output check mode code 12 or a speedometer tester), tachometer (check code 13 or M-MDS DataLogger PID IC_TACHO), fuel gauge (code 23), water temperature gauge (code 25) and oil pressure gauge (code 28). Used to decide whether a gauge fault lies in the PCM/wiring or the cluster itself.",
+     "removeFirst": [],
+     "specialTools": [
+      "Speedometer tester (chassis roller tester)",
+      "M-MDS (IDS laptop PC or PDS Pocket PC) or external diagnostic equipment connected to DLC-2"
+     ],
+     "steps": [
+      "Speedometer, check mode: put the cluster in INSTRUMENT CLUSTER INPUT/OUTPUT CHECK MODE and select check code 12.",
+      "Speedometer, tester: set tire pressures to specification and run the car on a speedometer tester.",
+      "At each tester speed, confirm the speedometer reads within range. km/h: 20→17-23, 40→37-42, 60→57-63, 80→76-83, 100→96-103, 120→116-123, 140→135-143.",
+      "mph: 10→8-12, 20→18-22, 30→28-32, 40→38-42, 50→48-52, 60→58-62, 70→67-73, 80→77-83.",
+      "If the speedometer does not move or reads out of range, inspect the PCM and related wiring harnesses. If those are normal, replace the instrument cluster.",
+      "Tachometer, check mode: select check code 13 in the input/output check mode.",
+      "Tachometer, M-MDS: connect the M-MDS to the DLC-2 connector, located under the dash to the left of the steering column.",
+      "After vehicle identification, open the DataLogger. IDS: Toolbox tab > DataLogger > Module > IC. PDS: Module Tests > IC > DataLogger.",
+      "Compare PID IC_TACHO with the tachometer reading. If the tachometer is wrong, inspect the PCM and related wiring harnesses. If those are normal, replace the instrument cluster.",
+      "Fuel gauge: inspect using check code 23.",
+      "Water temperature gauge: inspect using check code 25.",
+      "Oil pressure gauge: inspect using check code 28."
+     ],
+     "cautions": [
+      "Do not drop the instrument cluster or damage its printed circuit board; doing so causes a system malfunction.",
+      "When checking the tachometer with the engine running, do not let engine speed exceed the allowable range shown on the tachometer, or the engine may be damaged."
+     ],
+     "notes": "The check codes are listed in the INSTRUMENT CLUSTER INPUT/OUTPUT CHECK MODE section. Tire pressure must be at specification before the speedometer tester check, or the readings will be off."
+    },
+    "hash": "b826307bce97b274"
+   }
+  }
+ },
+ {
+  "slug": "instrument-cluster-input-output-check-mode",
+  "title": "Instrument Cluster Input/Output Check Mode",
+  "group": "instrumentation",
+  "system": "electrical",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrumentation",
+    "sourceYears": "2006-2007",
+    "title": "Instrument Cluster Input/Output Check Mode",
+    "pageStart": 10,
+    "pageEnd": 25,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• In this mode, it is possible to verify the items in INSTRUMENT CLUSTER INPUT/OUTPUT SPECIFICATION TABLE .",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE TABLE",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "INSTRUMENT CLUSTER INPUT/OUTPUT CHECK CODE TABLE",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Check code Check item Related items",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "01 SAS control module Seat belt warning alarm",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Lights-on reminder warning alarm 04 Door switch",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Key reminder warning alarm",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Lights-on reminder warning alarm 08 TNS relay",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "• Each illumination light",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "12 Speedometer Speedometer",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "13 Tachometer Tachometer",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "14 Buzzer Buzzer",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "16 Fuel-level warning light Fuel-level warning light",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "18 Ignition key illumination Ignition key illumination",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "22 Fuel gauge sender unit Fuel gauge",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "23 Fuel gauge Fuel gauge",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "25 Water temperature gauge Water temperature gauge",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Odometer/tripmeter (LCD)• Odometer/tripmeter (LCD) 26",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Warning and indicator light• Warning and indicator light",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "28 Oil pressure gauge Oil pressure gauge",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "31 Key reminder switch Key reminder warning alarm",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "57 Panel light control Illumination light bulb",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• CAN system• CAN system 59",
+      "page": 11
+     },
+     {
+      "kind": "text",
+      "text": "• Fuel gauge sender unit• Fuel system",
+      "page": 11
+     },
+     {
+      "kind": "note",
+      "text": "• Check codes which are not listed may be indicated, but they cannot be inspected.\n• The check codes are displayed in numerical order. (While performing the inspection, if you want to inspect a check code with a number smaller than the code number you are currently inspecting, terminate the check mode then repeat the inspection from the beginning.)\n• If a speed signal is input to the instrument cluster (the wheels are rotated), the input/output check mode will be cancelled.\n• The check codes can be fast-forwarded by pushing and holding the odometer/tripmeter switch for 1 s or more.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Instrument/Driver Check Code Diag. Flow Diagram",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "Checking Order",
+      "page": 12
+     },
+     {
+      "kind": "note",
+      "text": "• When inspecting more than two check codes, begin with the code with the highest ranking.",
+      "page": 12
+     },
+     {
+      "kind": "text",
+      "text": "IGNITION SWITCH POSITION SPECIFICATION",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Priority order ofIgnition switch Check code inspectionposition",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "122",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "ON01, 04, 08, 12, 13, 14, 16, 18, 23, 25, 26, 28, 57, 2 59",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "3 LOCK 31",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE INSPECTION",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 01",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 01",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Check code 01 Buckle switch and passenger sensing system",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION STEP DISPLAY ACTION CONDITION",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Go to the next step.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the following parts:",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Buckle switch (driver-side)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• SAS control module",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (Buckle switch (driver-side) - SAS control module)",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Unfasten driver-side seatUsing the DTC and PID of SAS control 1 belt. (Buckle switch ON)module, inspect the SAS control module, buckle switch and the related wiring harnesses.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no malfunction, inspect for continuity between SAS control module terminal 1X and instrument cluster terminal 2A (wiring harness- side).",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the instrument cluster.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Go to the next step.",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the following parts:",
+      "page": 13
+     },
+     {
+      "kind": "text",
+      "text": "• Buckle switch (driver-side)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• SAS control module",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (Buckle switch (driver-side)-SAS control module)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Using the DTC and PID of SAS control module, inspect the SAS control module, buckle switch and the related wiring Fasten driver-side seat 2 harnesses. belt. (Buckle switch OFF)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no malfunction, inspect for continuity between SAS control module terminal 1X and instrument cluster terminal 2A (wiring harness- side).",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the instrument cluster.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Go to the next step.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the following parts:",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Buckle switch (passenger-side)",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Seat weight sensor control module",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Seat weight sensor",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• SAS control module",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (Buckle switch Seat one person in the(passenger-side)-SAS control passenger's seat, andmodule, seat weight sensor-Seat unfasten passenger-sideweight sense control module-SAS 3 seat belt. (Seat weightcontrol module) sensor and buckle switch Using the DTC and PID of SAS control ON) module, inspect the SAS control module, buckle switch (driver-side, passenger- side), seat weight sensor control module, seat weight sensor and related wiring harnesses.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no malfunction, inspect for the continuity between SAS control module terminal 1X and instrument cluster terminal 2A (wiring harness-side).",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• If there is a continuity, replace the instrument cluster.",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "Input signal to the instrument cluster is normal.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the following parts:",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Buckle switch (passenger-side) Seat one person in the",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Seat weight sensor control module passenger's seat, and",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Seat weight sensor fasten passenger-side seat belt. (Seat weight sensor• SAS control module",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "ON and buckle switch• Wiring harness (Buckle switch OFF)(passenger-side)-SAS control Seat no person in themodule, seat weight sensor-Seat passenger's seat, andweight sense control module-SAS 4unfasten passenger-sidecontrol module) seat belt. (Seat weight Using the DTC and PID of SAS control sensor OFF and buckle module, inspect the SAS control module, switch ON) buckle switch (driver-side, passenger- Seat no person in the side), seat weight sensor control module, passenger's seat, and seat weight sensor and the related wiring fasten passenger-side seat harnesses. belt. (Seat weight sensor and buckle switch OFF)",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no malfunction, inspect for continuity between SAS control module terminal 1X and instrument cluster terminal 2A (wiring harness- side).",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• If there is continuity, replace the instrument cluster.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 04",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 04",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Check code 04 Door switch ON/OFF signal",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION STEP DISPLAY ACTION CONDITION",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Close the front driver-side door, then go to the next step.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Verify that the voltage of instrument 1 cluster terminal 2E is 1.0 V or less.",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "Open the front driver-side• If the voltage is as specified, door. (The door switch isreplace the instrument cluster. on.) • If the voltage is not as specified, inspect the following parts:",
+      "page": 15
+     },
+     {
+      "kind": "text",
+      "text": "• Door switch",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (Instrument cluster-door switch)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Verify that the voltage of instrument cluster terminal 2E is B+.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is as specified, replace the instrument cluster.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified, Close all doors. (Doorinspect the following parts: 2 switches are off.)• Door switch",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (Instrument cluster-door switch)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Input signal to the instrument cluster is normal.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 08",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 08",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Check code 08 TNS relay ON/OFF signal",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION STEP DISPLAY ACTION CONDITION",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Go to the next step.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Verify that the voltage of instrument cluster terminal 1B is B+.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Turn the headlight switch to• If the voltage is as specified, 1the TNS position. (TNS relayreplace the instrument cluster. ON)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified, inspect the following parts:",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• TNS relay",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (Battery- TNS relay-instrument cluster)",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "Verify that the voltage of the instrument cluster terminal 1B is 1.0 V or less.",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is as specified, replace the instrument cluster.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified, inspect the following parts:",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Turn the headlight switch off.• TNS relay 2 (TNS relay OFF)• Wiring harness (TNS relay-instrument cluster)",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Input signal to the instrument cluster is normal.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 12",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 12",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Check code 12 Speedometer display signal",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION DISPLAY ACTION CONDITION",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "The speedometer needle moves The speedometer full scale then returns to approx. is normal. 60 km/h or approx. 60 mph. After selecting check Except above code 12, wait for Replace the approx. 2 s. instrument - cluster.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 13",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 13",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Check code 13 Tachometer operation signal",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION DISPLAY ACTION CONDITION",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "The tachometer needle moves full The tachometer is scale then returns to approx. normal. 3,000 rpm. After selecting check code Except above 13, wait for approx. 2 s.Replace the",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "instrument - cluster.",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 14",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 14",
+      "page": 17
+     },
+     {
+      "kind": "text",
+      "text": "Check code 14 Buzzer operation signal",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION CONDITION DISPLAY ACTION",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "The buzzer sounds. The buzzer is normal. After selecting check code 14, wait The buzzer does notReplace the instrument approx. 2 s. sound.cluster.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 16",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 16",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Check code 16 Fuel-level warning light flashing signal",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION CONDITION DISPLAY ACTION",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Fuel-level warning lightThe fuel-level warning",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "After selecting check code 16,flashes three times.light is normal. wait approx. 2 s.Replace the instrument Except above cluster.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 18",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 18",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Check code 18 Ignition key illumination control signal",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION DISPLAY ACTION CONDITION",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Ignition key illuminationThe ignition key illumination is flashes threenormal. times.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Verify that the voltage of instrument cluster terminal 1K is B+.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is as specified, After selecting checkreplace the instrument code 18, waitcluster. approx. 2 s.",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as Except above specified, inspect the following parts:",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Ignition key illumination bulb",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (Battery-ignition key illumination- instrument cluster)",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 22",
+      "page": 18
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 22",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Check Fuel level signal code 22",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION CONDITION DISPLAY ACTION",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Go to the next Select check code 22 with the fuel gauge sender 1 step. unit connector disconnected.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Except above Go to the Step 6.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Go to the next Connect terminals 2R and 2T of the instrument 2 step. cluster.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Except above Go to the Step 6.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Using the SST (Fuel and thermometer checker)Go to the next 3or resistor, input 20 ohms between instrumentstep. cluster terminals 2R and 2T.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Except above Go to the Step 6.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Using the SST (Fuel and thermometer checker)Go to the next 4or resistor, input 60 ohms between instrumentstep. cluster terminals 2R and 2T.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Except above Go to the Step 6.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the fuel Using the SST (Fuel and thermometer checker)gauge sender 5or resistor, input 100 ohms between instrumentunit. cluster terminals 2R and 2T.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Go to the next Except above step.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the wiring harness and connector between instrument cluster and fuel gauge sender unit.",
+      "page": 19
+     },
+     {
+      "kind": "text",
+      "text": "• If there is any malfunction, repair or replace the wiring harness or connector. 6",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• If there is no malfunction, replace the instrument cluster.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 23",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 23",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Check code 23 Fuel gauge operation signal",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION DISPLAY ACTION CONDITION",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "The fuel gauge indicates status in the following order approx. every The fuel gauge is 2 s. normal.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "• F --> 1/2 --> E --> F (fixed) After selecting check code Replace the 23, wait approx. 2 s. Except aboveinstrument cluster.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Replace the instrument cluster.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 25",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 25",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Check code 25 Water temperature gauge operation signal",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION DISPLAY ACTION CONDITION",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "The water temperature gauge indicates status in the following The water order approx. every 2 s. temperature gauge is normal. After selecting check• H --> Center --> C --> H code 25, wait approx. 2(fixed)",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "s.Replace the Except above instrument cluster.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Replace the instrument cluster.",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 26",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 26",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "Check code 26 Odometer/tripmeter display signal",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "CONDITION DISPLAY ACTION",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Display is normal.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Warning and indicator light illuminated.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Generator warning light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• AT warning light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• DSC indicator light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• DSC OFF light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• ABS warning light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• The odometer/tripmeter",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Brake system is normal. warning light Select check code• Warning and indicator",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 26,
+      "text": "• Selector indicatoris normal. light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• MIL",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Cruise set indicator light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Cruise main indicator light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Security light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Keyless warning light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• Keyless indicator light",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Replace the instrument Except above cluster.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 28",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 28",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Check code 28 Oil pressure gauge operation signal",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION DISPLAY ACTION CONDITION",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "The oil pressure gauge indicates status in the following order approx. The oil pressure gauge is every 2 s. normal.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "• H --> Center --> L --> After selecting H (fixed) check code 28, wait approx. 2 s. Replace the instrument",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Except above cluster.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Replace the instrument cluster",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Go to the next step.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Verify that the voltage of instrument cluster terminal 2C is B+.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is as specified, replace the instrument cluster. Remove the key from the steering lock, then reinsert the• If the voltage is 1key into the steering lock afternot as specified, selecting check code 31. (Theinspect the key reminder switch is on.)following parts:",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Key reminder switch",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (Battery-key reminder switch- instrument cluster)",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Verify that the voltage of instrument cluster terminal 2C is 1.0 V or less.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Remove the key from the• If the voltage is as 2steering lock. (The keyspecified, replace reminder switch is off.)the instrument cluster.",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as specified, inspect the following parts:",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Key reminder switch",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (Key reminder switch- instrument cluster)",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Input signal to the instrument cluster is normal.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 57",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 57",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Check code 57 Panel light control signal",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "INSPECTION DISPLAY ACTION CONDITION",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Illumination light (hazard warning The panel light control signal is switch, center panel normal. module, etc.) flashes three times.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Verify that the voltage of instrument cluster terminal 1F is B+.",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Turn the headlight• If the voltage is as switch to the TNSspecified, replace the position.instrument cluster. After selecting",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• If the voltage is not as check code 57, wait specified, inspect the approx. 2 s.Except above following parts:",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Illumination light (hazard warning switch, center panel module, etc.)",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "• Wiring harness (Instrument cluster- illumination lights- TNS relay)",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "Check Code 59",
+      "page": 23
+     },
+     {
+      "kind": "text",
+      "text": "CHECK CODE 59",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Check CAN system/fuel system code 59",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "STEP INSPECTION INDICATION ACTION",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "The CAN system is normal. Go to next step.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "The DTC of CAN system is The three digits number isdetected. indicated after selecting checkPerform the DTC inspection. (See 1 code 59. Confirm the firstDTC TABLE[MULTIPLEX digit from the right.COMMUNICATION SYSTEM] .)",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• If the CAN system is normal, replace the instrument cluster.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Go to next step.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "The wiring harnesses between the fuel gauge sender unit and instrument cluster are normal. Go to next step.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Inspect following parts.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• Fuel gauge sender unit Confirm the second digit from 2 • Wiring harness (Fuel gauge the right. sender unit-instrument cluster)",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• If fuel gauge sender unit and wiring harness are normal, replace the instrument cluster.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Go to next step.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "The fuel pulse signal from the PCM is normal. Confirm the third digit from 3 the right.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Inspect the PCM. (See DTC TABLE [LF] and PCM INSPECTION [LF] )",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "• If the PCM is normal, replace the instrument cluster.",
+      "page": 25
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Instrument/Driver Check Code Diag. Flow Diagram",
+      "page": 12
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "1 code 59. Confirm the firstDTC TABLE [MULTIPLEX digit from the right.COMMUNICATION SYSTEM]"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Built-in self-test of the instrument cluster. Holding the odometer/tripmeter switch while turning the ignition ON puts the cluster into input/output check mode. Each check code then lets you test one cluster input (buckle switches, door switch, TNS relay, key reminder, fuel sender, CAN) or output (gauges, buzzer, lights, LCD). Use it to decide whether the cluster or the related switches, sensors and wiring are at fault.",
+     "removeFirst": [
+      "For check code 22 only: disconnect the negative battery cable and the fuel gauge sender unit connector, and connect the SST (Fuel and thermometer checker) to the instrument cluster"
+     ],
+     "specialTools": [
+      "SST (Fuel and thermometer checker), part number not given in the excerpt; a resistor can be used instead for check code 22",
+      "Digital voltmeter for the terminal voltage checks"
+     ],
+     "steps": [
+      "Preparation (check code 22 only):",
+      "Disconnect the negative battery cable.",
+      "Disconnect the instrument cluster and fuel gauge sender unit connectors and verify continuity of the harness between them. Repair the harness if needed.",
+      "Reconnect the instrument cluster connector, connect the SST (Fuel and thermometer checker) to the cluster, then reconnect the negative battery cable.",
+      "Skip this preparation for all other codes.",
+      "Enter check mode:",
+      "Press and hold the odometer/tripmeter switch and turn the ignition ON.",
+      "Keep holding for approx. 5 s until 'tESt' appears on the LCD, then release the switch within 3 s.",
+      "The odometer must now show check code 01. If it does not, turn the ignition to LOCK and repeat.",
+      "Push the odometer/tripmeter switch to step through the check codes (hold 1 s or more to fast-forward). Codes only advance upward. To return to a lower code, exit and restart the mode.",
+      "Inspection order: code 22 first (ignition ON), then 01, 04, 08, 12, 13, 14, 16, 18, 23, 25, 26, 28, 57, 59 (ignition ON), then 31 last (ignition LOCK).",
+      "Code 01 (buckle switch / passenger sensing):",
+      "Driver belt unfastened should show 'on d'; driver belt fastened should show 'oFF d'.",
+      "Passenger seated with belt unfastened should show 'on P'.",
+      "Passenger seated with belt fastened, seat empty with belt unfastened, and seat empty with belt fastened should all show 'oFF P'.",
+      "Wrong on/off reading: inspect the buckle switch, seat weight sensor, seat weight sensor control module, SAS control module and wiring.",
+      "'Err1' or 'Err2': inspect using the SAS DTCs/PIDs. If no fault is found, check continuity between SAS control module terminal 1X and cluster terminal 2A (harness side). If there is continuity, replace the cluster.",
+      "Code 04 (door switch): driver door open should show 'on'; all doors closed should show 'oFF'.",
+      "If wrong with the door open: check cluster terminal 2E is 1.0 V or less. If within spec, replace the cluster; if not, check the door switch and harness.",
+      "If wrong with doors closed: check 2E is B+. If within spec, replace the cluster; if not, check the door switch and harness.",
+      "Code 08 (TNS relay): headlight switch at TNS should show 'on'; switch off should show 'oFF'.",
+      "If wrong: terminal 1B should be B+ (TNS) or 1.0 V or less (off). If within spec, replace the cluster; if not, check the TNS relay and harness.",
+      "Code 12: after approx. 2 s the speedometer sweeps full scale and returns to approx. 60 km/h or 60 mph.",
+      "Code 13: the tachometer sweeps full scale and returns to approx. 3,000 rpm.",
+      "Code 14: the buzzer sounds.",
+      "Code 16: the fuel-level warning light flashes three times.",
+      "Codes 12, 13, 14 and 16: any other result or an 'Err' display means replace the cluster.",
+      "Code 18: the ignition key illumination flashes three times. If not, check terminal 1K is B+. If within spec, replace the cluster; if not, check the key illumination bulb and harness.",
+      "Code 22 (fuel level signal), with the sender connector disconnected; compare each display with the manual table:",
+      "Step 1: leave 2R-2T open and check the display.",
+      "Step 2: short cluster terminals 2R and 2T.",
+      "Steps 3-5: apply 20 ohms, then 60 ohms, then 100 ohms across 2R-2T using the SST or a resistor.",
+      "Any wrong display in steps 1-5: go to step 6. Inspect the harness and connector between the cluster and the sender; repair it, or replace the cluster if the harness is OK.",
+      "All displays correct through step 5: inspect the fuel gauge sender unit.",
+      "Code 23: the fuel gauge steps F > 1/2 > E > F (fixed), approx. every 2 s.",
+      "Code 25: the water temperature gauge steps H > Center > C > H (fixed).",
+      "Code 28: the oil pressure gauge steps H > Center > L > H (fixed).",
+      "Codes 23, 25 and 28: any other result or 'Err' means replace the cluster.",
+      "Code 26: all LCD segments display, and these lights illuminate: generator, AT, DSC, DSC OFF, ABS, brake system, selector indicator, MIL, cruise set/main, security, keyless warning and keyless indicator. Otherwise replace the cluster.",
+      "Code 57: with the headlight switch at TNS, the illumination lights (hazard switch, center panel module, etc.) flash three times. If not, check terminal 1F is B+. If within spec, replace the cluster; if not, check the illumination lights and the harness between cluster, lights and TNS relay.",
+      "Code 59: a three-digit number is shown; '1' in a digit flags a fault.",
+      "Right digit '1' = CAN DTC: run the multiplex DTC table. If CAN is OK, replace the cluster.",
+      "Middle digit '1' = fuel sender / harness fault: inspect them. If they are OK, replace the cluster.",
+      "Left digit '1' = PCM fuel pulse signal fault: inspect the PCM (DTC table [LF], PCM inspection). If the PCM is OK, replace the cluster.",
+      "Code 31 (key reminder, ignition LOCK): remove and reinsert the key, which should show 'on'; remove the key, which should show 'oFF'.",
+      "If wrong: terminal 2C should be B+ (key in) or 1.0 V or less (key out). If within spec, replace the cluster; if not, check the key reminder switch and harness.",
+      "Exit:",
+      "Turn the ignition to LOCK and disconnect the negative battery cable.",
+      "Remove the SST and reconnect the fuel gauge sender unit connector if it was disconnected.",
+      "Reconnect the negative battery cable."
+     ],
+     "cautions": [
+      "Do not let the wheels rotate during the test. Any speed signal input to the cluster cancels the check mode.",
+      "Disconnect the negative battery cable before connecting or disconnecting the SST or the fuel sender and cluster connectors for check code 22."
+     ],
+     "notes": "Check codes not listed may appear on the display but cannot be inspected. When testing more than one code, follow the priority order: 22, then the other ignition-ON codes, then 31. The check code 31 table header is missing in the excerpt; its steps appear on page 13. The expected numeric displays for code 22 appear only as images in the manual table; compare against the table."
+    },
+    "hash": "008c98138a2b8e96"
+   }
+  }
+ },
+ {
+  "slug": "data-monitoring-and-recording-procedure",
+  "title": "Data Monitoring and Recording Procedure",
+  "group": "instrumentation",
+  "system": "electrical",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrumentation",
+    "sourceYears": "2006-2007",
+    "title": "Data Monitoring and Recording Procedure",
+    "pageStart": 25,
+    "pageEnd": 26,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Connect the M-MDS to the DLC-2 connector.",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "After the vehicle is identified, select the following items from the initial screen of the M-MDS.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• When using the IDS (laptop PC)",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Select the \"Toolbox\" tab.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"DataLogger\".",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Modules\".",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"IC\".",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• When using the PDS (Pocket PC)",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"Module Tests\".",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"IC\".",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "• Select \"DataLogger\".",
+      "page": 25
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Locating DLC-2 Connector",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Select the applicable PID from the PID table.",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Verify the PID data according to the directions on the screen.",
+      "page": 26
+     },
+     {
+      "kind": "note",
+      "text": "The PID data screen function is used for monitoring the calculated value. Therefore, if the monitored value of the output parts is not within the specification, inspection of the monitored value of input parts corresponding to applicable output part control is necessary. In addition, because the system does not display output part malfunction as abnormality in the monitored value, it is necessary to inspect the output part individually.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "INDICATION ITEM TABLE",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "INDICATION ITEM TABLE",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "Monitor item Input-output signal/part name Unit/State Terminal",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "IC_DTC_CNT Number of continuous DTCs - -",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "IC_ECT Water temperature gauge °F °C 1J, 1L",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "IC_NUMKEYS Number of key ID numbers registered with the vehicle - -",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "IC_ODO_CNT Odometer m",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "IC_SPDMTR Speedometer MPH KPH1J, 1L",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "IC_TACHO Tachometer RPM",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "IC_VPWR Power supply voltage V 1C",
+      "page": 26
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 10",
+      "caption": "Locating DLC-2 Connector",
+      "page": 25
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Uses the M-MDS (IDS laptop or PDS Pocket PC) DataLogger function to monitor instrument cluster (IC) PIDs for diagnosis. The section includes an indication item table listing the available IC monitor items, units and related cluster terminals.",
+     "removeFirst": [],
+     "specialTools": [
+      "M-MDS (IDS laptop PC or PDS Pocket PC)"
+     ],
+     "steps": [
+      "Connect the M-MDS to the DLC-2 connector (under the dash, left of the steering column, Fig. 10).",
+      "After the vehicle is identified: IDS - select Toolbox tab > DataLogger > Modules > IC. PDS - select Module Tests > IC > DataLogger.",
+      "Select the applicable PID from the PID table: IC_DTC_CNT (number of continuous DTCs), IC_ECT (water temp gauge, °F/°C, terminals 1J, 1L), IC_NUMKEYS (number of registered key IDs), IC_ODO_CNT (odometer, m), IC_SPDMTR (speedometer, MPH/KPH), IC_TACHO (tachometer, RPM), IC_VPWR (power supply voltage, V, terminal 1C). Odometer, speedometer and tachometer are grouped with terminals 1J, 1L in the table.",
+      "Verify the PID data following the on-screen directions."
+     ],
+     "cautions": [],
+     "notes": "PID data shows calculated values. If an output-part value is out of spec, check the monitored values of the related input parts. Output-part malfunctions do not show up as abnormal monitored values, so inspect output parts individually."
+    },
+    "hash": "e3bac6f4234449fc"
+   }
+  }
+ },
+ {
+  "slug": "fuel-gauge-sender-unit-inspection",
+  "title": "Fuel Gauge Sender Unit Inspection",
+  "group": "instrumentation",
+  "system": "electrical",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrumentation",
+    "sourceYears": "2006-2007",
+    "title": "Fuel Gauge Sender Unit Inspection",
+    "pageStart": 26,
+    "pageEnd": 27,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Move the float to the topmost and bottommost positions, and verify that the resistance between terminals A and C of the unit and the position of the float are as indicated in Fig. 11 .",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Inspecting Fuel Gauge Sender Unit",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "• If they are not as indicated, replace the fuel gauge sender unit.",
+      "page": 27
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 11",
+      "caption": "Inspecting Fuel Gauge Sender Unit",
+      "page": 26
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "summary": {
+     "overview": "Bench check of the fuel gauge sender unit: measure resistance between terminals A and C while moving the float to its topmost and bottommost positions, and confirm float position heights. Used when the fuel gauge reads incorrectly.",
+     "removeFirst": [
+      "Fuel gauge sender unit (removed from vehicle / fuel pump unit for bench inspection)"
+     ],
+     "specialTools": [
+      "Ohmmeter",
+      "Ruler/scale for float height"
+     ],
+     "steps": [
+      "Connect an ohmmeter across sender unit connector terminals A and C (connector: A/C top row, B/D bottom row, per Fig. 11).",
+      "Move float to topmost position: resistance should be 9.0-11.0 ohms, with the float at 203.2-215.2 mm (8.00-8.47 in) measured as shown in Fig. 11.",
+      "Move float to bottommost position: resistance should be 200.5-205.5 ohms, with the float at 32.5-38.5 mm (1.28-1.51 in) measured as shown in Fig. 11.",
+      "If resistance or float position is not as specified, replace the fuel gauge sender unit."
+     ],
+     "cautions": [],
+     "notes": "Specs per Fig. 11: Top 9.0-11.0 Ω at 203.2-215.2 mm {8.00-8.47 in}; Bottom 200.5-205.5 Ω at 32.5-38.5 mm {1.28-1.51 in}. Measure across terminals A and C only."
+    },
+    "hash": "8f534c6bfe3484fa"
+   }
+  }
+ },
+ {
+  "slug": "oil-pressure-switch-inspection",
+  "title": "Oil Pressure Switch Inspection",
+  "group": "instrumentation",
+  "system": "electrical",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrumentation",
+    "sourceYears": "2006-2007",
+    "title": "Oil Pressure Switch Inspection",
+    "pageStart": 27,
+    "pageEnd": 27,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Turn the ignition switch to the ON position and verify that the oil pressure gauge reading indicates L or below.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Start the engine and verify that the oil pressure gauge operates.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• If the oil pressure gauge does not operate, inspect the related wiring harness.",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• If the related wiring harness is normal, inspect the oil pressure. (See OIL PRESSURE INSPECTION [LF] .)",
+      "page": 27
+     },
+     {
+      "kind": "text",
+      "text": "• If the oil pressure is normal, replace the oil pressure switch.",
+      "page": 27
+     }
+    ],
+    "figures": [],
+    "crossRefs": [
+     {
+      "text": "Oil Pressure Inspection [LF]",
+      "slug": "oil-pressure-inspection"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Functional check of the oil pressure switch using the instrument cluster oil pressure gauge, used to decide whether a non-working oil pressure gauge is due to wiring, actual engine oil pressure, or a faulty oil pressure switch.",
+     "removeFirst": [],
+     "specialTools": [],
+     "steps": [
+      "Turn the ignition switch ON (engine off) and verify the oil pressure gauge reads L or below.",
+      "Start the engine and verify the oil pressure gauge operates (needle moves up).",
+      "If the gauge does not operate, inspect the related wiring harness.",
+      "If the wiring harness is normal, inspect the actual engine oil pressure (see OIL PRESSURE INSPECTION [LF]).",
+      "If the oil pressure is normal, replace the oil pressure switch."
+     ],
+     "cautions": [],
+     "notes": "Diagnostic sequence only; no removal/installation steps or torque values are given in this section."
+    },
+    "hash": "59f46f18f36c995b"
+   }
+  }
+ },
+ {
+  "slug": "horn-removal-installation",
+  "title": "Horn Removal/Installation",
+  "group": "instrumentation",
+  "system": "electrical",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/instrumentation",
+    "sourceYears": "2006-2007",
+    "title": "Horn Removal/Installation",
+    "pageStart": 27,
+    "pageEnd": 28,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disconnect the negative battery cable. (See BATTERY REMOVAL/INSTALLATION [LF] .)",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Slightly bend back the under cover.",
+      "page": 27
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove in the order indicated in Fig. 12 .",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Removing/Installing Horn Components",
+      "page": 28
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install in the reverse order of removal.",
+      "page": 28
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Removing/Installing Horn Components",
+      "page": 28
+     }
+    ],
+    "crossRefs": [
+     {
+      "text": "Battery Removal/Installation [LF]",
+      "slug": "battery-removal-installation"
+     }
+    ],
+    "torque": [],
+    "summary": {
+     "overview": "Removal and installation of the horn, mounted to a bracket at the front of the car behind the under cover. Done when replacing a faulty horn or to access the area.",
+     "removeFirst": [
+      "Negative battery cable (See BATTERY REMOVAL/INSTALLATION [LF])",
+      "Under cover (slightly bend back for access, not removed)"
+     ],
+     "specialTools": [],
+     "steps": [
+      "Disconnect the negative battery cable.",
+      "Slightly bend back the under cover to gain access to the horn.",
+      "Disconnect the horn connector.",
+      "Remove the horn mounting bolt.",
+      "Remove the horn.",
+      "Install in the reverse order of removal: horn, bolt, connector; return the under cover to position and reconnect the negative battery cable."
+     ],
+     "cautions": [],
+     "notes": "No tightening torque is specified for the horn mounting bolt in this procedure."
+    },
+    "hash": "49ac975bd4667eac"
+   }
+  }
+ }
+]
