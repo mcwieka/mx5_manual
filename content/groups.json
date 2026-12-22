@@ -13,10 +13,157 @@
     "group": "manual-transmission-5-speed-overhaul",
     "system": "drivetrain",
     "coveredYears": "2001-2008",
-    "unavailable": true
+    "bytes": 3534411,
+    "blobUrl": "https://ozavffgwawzqwlfw.public.blob.vercel-storage.com/manuals/2006-2007/2001_2008_manual_trans_5_Spd_overhaul.pdf",
+    "pages": 73
    }
   },
-  "procedures": []
+  "procedures": [
+   {
+    "slug": "manual-transmission-applications",
+    "title": "Manual Transmission Applications",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "general-procedures-manual-transmission",
+    "title": "General Procedures (Manual Transmission)",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "housing-components-disassembly",
+    "title": "Housing Components Disassembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "housing-components-assembly",
+    "title": "Housing Components Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 1
+   },
+   {
+    "slug": "shift-fork-and-shift-rod-parts-disassembly-assembly",
+    "title": "Shift Fork and Shift Rod Parts Disassembly/Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 1
+   },
+   {
+    "slug": "shift-fork-and-shift-rod-parts-inspection",
+    "title": "Shift Fork and Shift Rod Parts Inspection",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "mainshaft-and-countershaft-parts-disassembly",
+    "title": "Mainshaft and Countershaft Parts Disassembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "mainshaft-and-countershaft-parts-assembly",
+    "title": "Mainshaft and Countershaft Parts Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 2
+   },
+   {
+    "slug": "mainshaft-and-countershaft-parts-inspection",
+    "title": "Mainshaft and Countershaft Parts Inspection",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "mainshaft-parts-disassembly-assembly",
+    "title": "Mainshaft Parts Disassembly/Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "mainshaft-parts-inspection",
+    "title": "Mainshaft Parts Inspection",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "bearing-housing-component-disassembly-assembly",
+    "title": "Bearing Housing Component Disassembly/Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 3
+   },
+   {
+    "slug": "bearing-housing-component-inspection",
+    "title": "Bearing Housing Component Inspection",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "extension-housing-parts-disassembly-assembly",
+    "title": "Extension Housing Parts Disassembly/Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "technical-data",
+    "title": "Technical Data",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "transmission-transaxle-sst",
+    "title": "Transmission/Transaxle SST",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   }
+  ]
  },
  {
   "slug": "engine-overhaul",
@@ -374,10 +521,139 @@
     "group": "manual-transmission-6-speed-overhaul",
     "system": "drivetrain",
     "coveredYears": "2006-2008",
-    "unavailable": true
+    "bytes": 5254185,
+    "blobUrl": "https://ozavffgwawzqwlfw.public.blob.vercel-storage.com/manuals/2006-2007/2006_2008_manual_trans_6_Spd_overhaul.pdf",
+    "pages": 107
    }
   },
-  "procedures": []
+  "procedures": [
+   {
+    "slug": "precaution-manual-transmission-6-speed-overhaul",
+    "title": "Precaution",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "top-cover-component-and-extension-housing-disassembly",
+    "title": "Top Cover Component and Extension Housing Disassembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "reverse-gear-component-and-3rd-4th-gear-component-disassembly",
+    "title": "Reverse Gear Component and 3RD/4TH Gear Component Disassembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "mainshaft-component-countershaft-component-and-transmission-case-disassembly",
+    "title": "Mainshaft Component, Countershaft Component and Transmission Case Disassembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "1st-2nd-gear-component-5th-6th-gear-component-and-countershaft-disassembly",
+    "title": "1ST/2ND Gear Component, 5TH/6TH Gear Component and Countershaft Disassembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "shift-component-disassembly",
+    "title": "Shift Component Disassembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "manual-transmission-parts-inspection",
+    "title": "Manual Transmission Parts Inspection",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "shift-component-assembly",
+    "title": "Shift Component Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "1st-2nd-gear-component-5th-6th-gear-component-and-countershaft-assembly",
+    "title": "1ST/2ND Gear Component, 5TH/6TH Gear Component and Countershaft Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "mainshaft-component-countershaft-component-and-transmission-case-assembly",
+    "title": "Mainshaft Component, Countershaft Component and Transmission Case Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 2
+   },
+   {
+    "slug": "reverse-gear-component-and-3rd-4th-gear-component-assembly",
+    "title": "Reverse Gear Component and 3RD/4TH Gear Component Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 5
+   },
+   {
+    "slug": "top-cover-component-and-extension-housing-assembly",
+    "title": "Top Cover Component and Extension Housing Assembly",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 3
+   },
+   {
+    "slug": "transmission-transaxle",
+    "title": "Transmission/Transaxle",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   },
+   {
+    "slug": "service-tools",
+    "title": "Service Tools",
+    "status": "single",
+    "years": [
+     "2006-2007"
+    ],
+    "torqueCount": 0
+   }
+  ]
  },
  {
   "slug": "owners-manual",

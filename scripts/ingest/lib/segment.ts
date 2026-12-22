@@ -34,10 +34,23 @@ const isCapsHeading = (l: Line) =>
   !l.sans &&
   l.size === 12 &&
   !l.bullet &&
-  /^[A-Z][A-Z0-9 ,/&()\-'.\[\]]{4,90}$/.test(l.text) &&
+  /^(?:[A-Z]|\d(?:ST|ND|RD|TH)\b)[A-Z0-9 ,/&()\-'.\[\]]{4,90}$/.test(l.text) && // "1ST/2ND GEAR ..." too
   !/\.$/.test(l.text) &&
   /[A-Z]{3}/.test(l.text) &&
   !/(REFERENCE|THICKNESS|CHART|SPECIFICATION|IDENTIFICATION CODE|SERVICE WARNING)$/.test(l.text);
+
+/** A caps line directly above a table header ("Thickness (mm {in})") is the table's caption, not a section. */
+const TABLE_HEADER = /^(Thickness|Size|Mark|Identification|Part number)\b|\(mm\b|\{in\}/i;
+function isTableCaption(lines: Line[], i: number) {
+  const l = lines[i];
+  for (let j = i + 1; j < lines.length && j < i + 4; j++) {
+    const n = lines[j];
+    if (n.page !== l.page || l.y - n.y > 20) return false;
+    if (isBoilerplate(n.text)) continue;
+    return TABLE_HEADER.test(n.text);
+  }
+  return false;
+}
 
 export interface SegmentOptions {
   capsHeadings?: boolean;
@@ -90,10 +103,11 @@ export function segment(lines: Line[], opts: SegmentOptions = {}): RawProcedure[
     cur!.pageEnd = Math.max(cur!.pageEnd, b.page);
   };
 
-  for (const l of lines) {
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i];
     if (l.y >= HEADER_Y || isBoilerplate(l.text)) continue;
 
-    if (isHeading(l) || (opts.capsHeadings && isCapsHeading(l))) {
+    if (isHeading(l) || (opts.capsHeadings && isCapsHeading(l) && !isTableCaption(lines, i))) {
       if (cur && prevHeading && prevHeading.page === l.page && prevHeading.y - l.y < 25 && cur.blocks.length === 0) {
         cur.title = normalizeTitle(`${cur.title} ${l.text}`);
       } else {

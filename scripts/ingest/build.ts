@@ -92,6 +92,10 @@ function main() {
   // ---- pair variants into procedures
   const procsByGroup = new Map<string, Procedure[]>();
   const usedSlugs = new Set<string>();
+  // Keep published URLs stable: a slug stays with the group that owned it in the previous build.
+  const indexFile = path.join(CONTENT, "procedure-index.json");
+  const prevOwner: Record<string, string> = fs.existsSync(indexFile) ? readJson(indexFile) : {};
+  const taken = (slug: string, group: string) => usedSlugs.has(slug) || (!!prevOwner[slug] && prevOwner[slug] !== group);
   for (const g of groups.values()) {
     const ordered: { key: string; variants: Partial<Record<SourceYears, ProcedureVariant>> }[] = [];
     for (const years of SOURCE_YEARS) {
@@ -119,9 +123,9 @@ function main() {
       const vs = Object.values(o.variants) as ProcedureVariant[];
       const title = vs[0].title;
       let slug = slugify(title) || `${g.slug}-${i + 1}`;
-      if (usedSlugs.has(slug)) slug = `${slug}-${g.slug}`.slice(0, 120);
+      if (taken(slug, g.slug)) slug = `${slug}-${g.slug}`.slice(0, 120);
       let k = 2;
-      while (usedSlugs.has(slug)) slug = `${slugify(title)}-${g.slug}-${k++}`;
+      while (taken(slug, g.slug)) slug = `${slugify(title)}-${g.slug}-${k++}`;
       usedSlugs.add(slug);
       const status =
         vs.length === 1

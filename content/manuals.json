@@ -8,7 +8,9 @@
   "group": "manual-transmission-5-speed-overhaul",
   "system": "drivetrain",
   "coveredYears": "2001-2008",
-  "unavailable": true
+  "bytes": 3534411,
+  "blobUrl": "https://ozavffgwawzqwlfw.public.blob.vercel-storage.com/manuals/2006-2007/2001_2008_manual_trans_5_Spd_overhaul.pdf",
+  "pages": 73
  },
  {
   "id": "2006-2007/2006_2008_manual_trans_6_Spd_overhaul",
@@ -19,7 +21,9 @@
   "group": "manual-transmission-6-speed-overhaul",
   "system": "drivetrain",
   "coveredYears": "2006-2008",
-  "unavailable": true
+  "bytes": 5254185,
+  "blobUrl": "https://ozavffgwawzqwlfw.public.blob.vercel-storage.com/manuals/2006-2007/2006_2008_manual_trans_6_Spd_overhaul.pdf",
+  "pages": 107
  },
  {
   "id": "2006-2007/2006_2008_engine_overhaul",

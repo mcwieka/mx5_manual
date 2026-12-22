@@ -12,7 +12,12 @@ import { segment, type RawProcedure } from "./lib/segment";
 /** Documents that are not Mitchell procedure printouts: shown as PDFs only. */
 const DOCUMENT_ONLY = new Set(["owners-manual", "wiring"]);
 /** Overhaul manuals: sections are 12pt ALL-CAPS lines rather than 15pt headings. */
-const CAPS_HEADINGS = new Set(["engine-overhaul", "automatic-transmission-overhaul"]);
+const CAPS_HEADINGS = new Set([
+  "engine-overhaul",
+  "automatic-transmission-overhaul",
+  "manual-transmission-5-speed-overhaul",
+  "manual-transmission-6-speed-overhaul",
+]);
 
 export function variantsPath(m: Manual) {
   return path.join(DATA, "variants", m.sourceYears, m.file.replace(/\.pdf$/, ".json"));

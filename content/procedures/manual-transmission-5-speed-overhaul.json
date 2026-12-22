@@ -1,0 +1,2958 @@
+[
+ {
+  "slug": "manual-transmission-applications",
+  "title": "Manual Transmission Applications",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 0,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Manual Transmission Applications",
+    "pageStart": 1,
+    "pageEnd": 1,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Application Transmission Model",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "MX-5 Miata M15M-D",
+      "page": 1
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "968101fa64e6e14f"
+   }
+  }
+ },
+ {
+  "slug": "general-procedures-manual-transmission",
+  "title": "General Procedures (Manual Transmission)",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 1,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "General Procedures (Manual Transmission)",
+    "pageStart": 1,
+    "pageEnd": 3,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Precaution Transmission Disassembly/Assembly",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Clean the transmission exterior thoroughly with a steam cleaner or cleaning solvent before disassembly.",
+      "page": 1
+     },
+     {
+      "kind": "warning",
+      "text": "• Using compressed air can cause dirt and other particles to fly out, causing injury to the eyes. Wear protective eye wear whenever using compressed air.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Clean the removed parts (except sealed bearings) and all sealing surfaces with cleaning solvent, and dry with compressed air. Clean out all holes and passages with compressed air, and verify that there are no obstructions.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• All O-rings and gaskets must be replaced with the new ones included in the overhaul kit.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Before assembly, make sure all parts are completely clean.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• Assemble the parts within 10 minutes after applying sealant. Allow all sealant to cure at least 30 minutes after assembly before filling the transmission with transmission oil.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "Clutch Hub",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• For the synchronizer components, align the synchronizer ring grooves and synchronizer keys.",
+      "page": 1
+     },
+     {
+      "kind": "text",
+      "text": "• The synchronizer rings can be distinguished as shown in the figure. The inner diameter of the 2nd synchronizer ring is larger than the 1st.",
+      "page": 1
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 1: Identifying Synchronizer Rings",
+      "page": 2
+     },
+     {
+      "kind": "text",
+      "text": "• When installing the gears and clutch hub components in the following procedure, make sure that they are installed in the direction shown in the figure.",
+      "page": 2
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 2: Gear & Clutch Hub Component Installation Direction",
+      "page": 3
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 1",
+      "caption": "Identifying Synchronizer Rings",
+      "page": 2
+     },
+     {
+      "label": "Fig. 2",
+      "caption": "Gear & Clutch Hub Component Installation Direction",
+      "page": 3
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "335cc5bf5db73e9b"
+   }
+  }
+ },
+ {
+  "slug": "housing-components-disassembly",
+  "title": "Housing Components Disassembly",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 2,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Housing Components Disassembly",
+    "pageStart": 3,
+    "pageEnd": 5,
+    "blocks": [
+     {
+      "kind": "note",
+      "text": "• The front and rear oil seals do not need to be removed unless you are replacing them.",
+      "page": 3
+     },
+     {
+      "kind": "text",
+      "text": "• Disassemble in the order indicated in the figure.",
+      "page": 3
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 3: Disassembling Transmission Housing",
+      "page": 4
+     },
+     {
+      "kind": "heading",
+      "text": "Transmission Case Disassembly Note",
+      "page": 4
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the transmission case from the intermediate housing and gear component by using the SST .",
+      "page": 4
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 4: Removing Transmission Case",
+      "page": 5
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 3",
+      "caption": "Disassembling Transmission Housing",
+      "page": 4
+     },
+     {
+      "label": "Fig. 4",
+      "caption": "Removing Transmission Case",
+      "page": 5
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "63ca0367f757d2ce"
+   }
+  }
+ },
+ {
+  "slug": "housing-components-assembly",
+  "title": "Housing Components Assembly",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 3,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Housing Components Assembly",
+    "pageStart": 5,
+    "pageEnd": 12,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Assemble in the order indicated in the figure.",
+      "page": 5
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 5: Assembling Transmission Housing",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect the gearshift lever operation.",
+      "page": 6
+     },
+     {
+      "kind": "heading",
+      "text": "Oil Seal (Rear) Assembly Note",
+      "page": 6
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply transmission oil to the outer periphery.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install a new oil seal with the SST .",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 6: Installing Oil Seal",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "Extension Housing Assembly Note",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply sealant to the contact surfaces of the bearing housing and extension housing.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the extension housing.",
+      "page": 7
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Apply sealant to the bolt threads, and install the bolts.",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "Tightening Torque",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "22-30 N.m {2.2-3.1 kgf.m, 16-22 ft.lbf}",
+      "page": 7
+     },
+     {
+      "kind": "heading",
+      "text": "Main Drive Gear Bearing Assembly Note",
+      "page": 7
+     },
+     {
+      "kind": "text",
+      "text": "• Install the main drive gear bearing by using the SST , and secure it with a new snap ring.",
+      "page": 7
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 7: Installing Main Drive Gear Bearing",
+      "page": 8
+     },
+     {
+      "kind": "heading",
+      "text": "Countershaft Front Bearing Assembly Note",
+      "page": 8
+     },
+     {
+      "kind": "text",
+      "text": "• Install the countershaft front bearing by using the SST .",
+      "page": 8
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 8: Installing Countershaft Front Bearing",
+      "page": 9
+     },
+     {
+      "kind": "heading",
+      "text": "Adjustment Shim Assembly Note",
+      "page": 9
+     },
+     {
+      "kind": "text",
+      "text": "• After measuring dimensions A and B show in the figure, use the adjustment shim(s) of the thickness corresponding to the value of A minus B, so that bearing end play will be within the specification.",
+      "page": 9
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 9: Identifying Dimensions A & B",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Bearing End Play",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "0-0.1 mm {0-0.004 in}",
+      "page": 10
+     },
+     {
+      "kind": "text",
+      "text": "Adjustment Shim Thickness",
+      "page": 10
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "10 mm {0.004 in}, 0.30 mm {0.012 in}",
+      "page": 10
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 10: Installing Adjustment Shim",
+      "page": 11
+     },
+     {
+      "kind": "heading",
+      "text": "Front Cover Assembly Note",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the oil seal (front) onto the front cover.",
+      "page": 11
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Apply grease to shaded area of the front cover.",
+      "page": 11
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 11: Applying Grease To Shaded Area Of Front Cover",
+      "page": 12
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the front cover.",
+      "page": 12
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 5",
+      "caption": "Assembling Transmission Housing",
+      "page": 6
+     },
+     {
+      "label": "Fig. 6",
+      "caption": "Installing Oil Seal",
+      "page": 7
+     },
+     {
+      "label": "Fig. 7",
+      "caption": "Installing Main Drive Gear Bearing",
+      "page": 8
+     },
+     {
+      "label": "Fig. 8",
+      "caption": "Installing Countershaft Front Bearing",
+      "page": 9
+     },
+     {
+      "label": "Fig. 9",
+      "caption": "Identifying Dimensions A & B",
+      "page": 10
+     },
+     {
+      "label": "Fig. 10",
+      "caption": "Installing Adjustment Shim",
+      "page": 11
+     },
+     {
+      "label": "Fig. 11",
+      "caption": "Applying Grease To Shaded Area Of Front Cover",
+      "page": 12
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Extension Housing Assembly",
+      "nm": "22-30",
+      "kgf": "2.2-3.1 kgf.m",
+      "ftlbf": "16-22 ft.lbf",
+      "nmMin": 22,
+      "nmMax": 30,
+      "source": "text",
+      "page": 7
+     }
+    ],
+    "hash": "50a6d6d8772b192d"
+   }
+  }
+ },
+ {
+  "slug": "shift-fork-and-shift-rod-parts-disassembly-assembly",
+  "title": "Shift Fork and Shift Rod Parts Disassembly/Assembly",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 4,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Shift Fork and Shift Rod Parts Disassembly/Assembly",
+    "pageStart": 12,
+    "pageEnd": 23,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in the figure.",
+      "page": 12
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 12: Disassembling/Assembling Shift Fork & Shift Rod Parts",
+      "page": 13
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 13
+     },
+     {
+      "kind": "heading",
+      "text": "Clip Disassembly Note",
+      "page": 14
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the clip and spring from the 5th/reverse shift rod.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 13: Removing 5th/Reverse Shift Rod Clip",
+      "page": 14
+     },
+     {
+      "kind": "heading",
+      "text": "Spring & Ball Assembly Note",
+      "page": 14
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Insert the spring and ball (5th/reverse) into the bearing housing.",
+      "page": 14
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 14: Identifying 5th/Reverse Shift Rod Spring",
+      "page": 15
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Press down the spring and ball (5th/reverse) by using the SST and a screwdriver, and install the shift rod.",
+      "page": 15
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 15: Installing Shift Rod",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "5th/Reverse Shift Fork & Rod Assembly Note",
+      "page": 16
+     },
+     {
+      "kind": "text",
+      "text": "• Install the 5th/reverse shift fork and 5th/reverse shift rod into the bearing housing.",
+      "page": 16
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 16: Installing 5th/Reverse Shift Fork & 5th/Reverse Shift rod",
+      "page": 17
+     },
+     {
+      "kind": "heading",
+      "text": "Spring, Clip Assembly Note",
+      "page": 17
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Slide the spring onto the 5th/reverse shift rod. While pressing the spring, install a new clip.",
+      "page": 17
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 17: Installing 5th/Reverse Shift Rod Spring & Clip",
+      "page": 18
+     },
+     {
+      "kind": "heading",
+      "text": "Interlock Pin Assembly Note",
+      "page": 18
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Position the interlock pin into the bearing housing by using the SSTs .",
+      "page": 18
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 18: Installing Interlock Pin",
+      "page": 19
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Verify that the interlock pin is correctly installed.",
+      "page": 19
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 19: Verifying Interlock Pin Correct Installation",
+      "page": 20
+     },
+     {
+      "kind": "text",
+      "text": "1st/2nd Shift Fork & Rod, 3rd/4th Shift Fork & Rod, & Interlock Pin Assembly Note",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the 1st/2nd shift fork onto the 1st/2nd clutch hub component.",
+      "page": 20
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the 3rd/4th shift fork and 3rd/4th shift rod, and install the interlock pin into the bearing housing as described in the interlock pin assembly note. (Refer to INTERLOCK PIN ASSEMBLY NOTE.)",
+      "page": 20
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 20: Installing Interlock Pin Into Bearing Housing",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the spring, ball and new washer, then tighten the cap plug.",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "Tightening Torque",
+      "page": 21
+     },
+     {
+      "kind": "text",
+      "text": "19-25 N.m {1.9-2.6 kgf.m, 14-18 ft.lbf}",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the Roll pin.",
+      "page": 21
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that the centers of the shift fork and clutch hub sleeve are aligned properly. If they are not, select the proper washer to install between 1st gear and the mainshaft front bearing, and between reverse gear and the mainshaft front bearing.",
+      "page": 21
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 21: Verifying Centers Of Shift Fork & Clutch Hub Sleeve Are Aligned Properly",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "The following washer thicknesses are available. The total thickness of the front and rear washers should be as follows:",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Total Thickness",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "9-6.0 mm {0.232-0.236 in}",
+      "page": 22
+     },
+     {
+      "kind": "text",
+      "text": "Washer Thickness",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "2 mm {0.087 in}",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "7 mm {0.106 in}",
+      "page": 22
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "0 mm {0.118 in}",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "2 mm {0.126 in}",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "7 mm {0.146 in}",
+      "page": 23
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 22: Installing Spacer Washers",
+      "page": 23
+     },
+     {
+      "kind": "heading",
+      "text": "Intermediate Housing Assembly Note",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Apply sealant to the contact surfaces of the intermediate housing and bearing housing.",
+      "page": 23
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Mount the intermediate housing to the bearing housing by tapping it lightly with a plastic hammer.",
+      "page": 23
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 12",
+      "caption": "Disassembling/Assembling Shift Fork & Shift Rod Parts",
+      "page": 13
+     },
+     {
+      "label": "Fig. 13",
+      "caption": "Removing 5th/Reverse Shift Rod Clip",
+      "page": 14
+     },
+     {
+      "label": "Fig. 14",
+      "caption": "Identifying 5th/Reverse Shift Rod Spring",
+      "page": 15
+     },
+     {
+      "label": "Fig. 15",
+      "caption": "Installing Shift Rod",
+      "page": 16
+     },
+     {
+      "label": "Fig. 16",
+      "caption": "Installing 5th/Reverse Shift Fork & 5th/Reverse Shift rod",
+      "page": 17
+     },
+     {
+      "label": "Fig. 17",
+      "caption": "Installing 5th/Reverse Shift Rod Spring & Clip",
+      "page": 18
+     },
+     {
+      "label": "Fig. 18",
+      "caption": "Installing Interlock Pin",
+      "page": 19
+     },
+     {
+      "label": "Fig. 19",
+      "caption": "Verifying Interlock Pin Correct Installation",
+      "page": 20
+     },
+     {
+      "label": "Fig. 20",
+      "caption": "Installing Interlock Pin Into Bearing Housing",
+      "page": 21
+     },
+     {
+      "label": "Fig. 21",
+      "caption": "Verifying Centers Of Shift Fork & Clutch Hub Sleeve Are Aligned Properly",
+      "page": 22
+     },
+     {
+      "label": "Fig. 22",
+      "caption": "Installing Spacer Washers",
+      "page": 23
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Interlock Pin Assembly",
+      "nm": "19-25",
+      "kgf": "1.9-2.6 kgf.m",
+      "ftlbf": "14-18 ft.lbf",
+      "nmMin": 19,
+      "nmMax": 25,
+      "source": "text",
+      "page": 21
+     }
+    ],
+    "hash": "96a2fb520c96a4d5"
+   }
+  }
+ },
+ {
+  "slug": "shift-fork-and-shift-rod-parts-inspection",
+  "title": "Shift Fork and Shift Rod Parts Inspection",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 5,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Shift Fork and Shift Rod Parts Inspection",
+    "pageStart": 23,
+    "pageEnd": 26,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Springs Inspection",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the free length of the springs.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Standard Free Length",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Shift Rod (5th/Reverse) Spring:",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 76,
+      "text": "5 mm {3.012 in}",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Detent Ball Spring (1st/2nd, 3rd/4th):",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 22,
+      "text": "5 mm {0.886 in}",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Detent Ball Spring (5th/Reverse):",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 17,
+      "text": "0 mm {0.669 in}",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 23: Measuring Spring Free Length",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "If not as specified, replace the springs.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Intermediate Housing Inspection",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the intermediate housing pin height.",
+      "page": 24
+     },
+     {
+      "kind": "text",
+      "text": "Standard Height",
+      "page": 24
+     },
+     {
+      "kind": "step",
+      "n": 9,
+      "text": "0-10.0 mm {0.354-0.394 in}",
+      "page": 24
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 24: Measuring Intermediate Housing Pin Height",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "If not as specified, replace the intermediate housing.",
+      "page": 25
+     },
+     {
+      "kind": "text",
+      "text": "1st/2nd, 3rd/4th & 5th/Reverse Shift Fork Inspection",
+      "page": 25
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the clearance between the hub sleeve and shift fork.",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "Standard Clearance",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "2-0.3 mm {0.008-0.012 in}",
+      "page": 26
+     },
+     {
+      "kind": "text",
+      "text": "Maximum",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "5 mm {0.020 in}",
+      "page": 26
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 25: Measuring Clearance Between Hub Sleeve & Shift Fork",
+      "page": 26
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "If not as specified, replace the hub sleeve and shift fork.",
+      "page": 26
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 23",
+      "caption": "Measuring Spring Free Length",
+      "page": 24
+     },
+     {
+      "label": "Fig. 24",
+      "caption": "Measuring Intermediate Housing Pin Height",
+      "page": 25
+     },
+     {
+      "label": "Fig. 25",
+      "caption": "Measuring Clearance Between Hub Sleeve & Shift Fork",
+      "page": 26
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "c2217bec9e876071"
+   }
+  }
+ },
+ {
+  "slug": "mainshaft-and-countershaft-parts-disassembly",
+  "title": "Mainshaft and Countershaft Parts Disassembly",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 6,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Mainshaft and Countershaft Parts Disassembly",
+    "pageStart": 26,
+    "pageEnd": 36,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "• Disassemble in the order indicated in the figure.",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 26: Disassembling Mainshaft & Countershaft (1 Of 2)",
+      "page": 27
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 27: Disassembling Mainshaft & Countershaft - Legend Cont. (2 Of 2)",
+      "page": 28
+     },
+     {
+      "kind": "heading",
+      "text": "Mainshaft Rear Bearing Disassembly Note",
+      "page": 28
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the mainshaft rear bearing by using the SSTs .",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 28: Removing Mainshaft Rear Bearing",
+      "page": 29
+     },
+     {
+      "kind": "heading",
+      "text": "Locknut (Countershaft) Disassembly Note",
+      "page": 29
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Shift the clutch hub sleeves into 1st and reverse gears to lock the rotation of the mainshaft.",
+      "page": 29
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 29: Shifting Clutch Hub Sleeves Into 1st & Reverse Gears",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Use a suitable tool to uncrimp the tabs of the locknut.",
+      "page": 30
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Connect the SST to the mainshaft and secure it in a vise.",
+      "page": 30
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 30: Securing SST & Mainshaft In Vise",
+      "page": 31
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the locknut.",
+      "page": 31
+     },
+     {
+      "kind": "heading",
+      "text": "Countershaft Rear Bearing Disassembly Note",
+      "page": 31
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the countershaft rear bearing by using the SST .",
+      "page": 31
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 31: Removing Countershaft Rear Bearing",
+      "page": 32
+     },
+     {
+      "kind": "heading",
+      "text": "Locknut (Mainshaft) Disassembly Note",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Shift the clutch hub sleeves into 1st and reverse gears to lock the rotation of the mainshaft.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Use a suitable tool to uncrimp the tabs of the locknut.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Secure the bearing housing in a vise.",
+      "page": 32
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Remove the locknut by using the SST",
+      "page": 32
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 32: Removing Mainshaft Locknut",
+      "page": 33
+     },
+     {
+      "kind": "heading",
+      "text": "Main Drive Gear Bearing Disassembly Note",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the main drive gear bearing with a pipe and a hammer.",
+      "page": 33
+     },
+     {
+      "kind": "text",
+      "text": "Outer Diameter Of Pipe",
+      "page": 33
+     },
+     {
+      "kind": "step",
+      "n": 70,
+      "text": "0 mm {2.76 in}",
+      "page": 33
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 33: Removing Main Drive Gear Bearing",
+      "page": 34
+     },
+     {
+      "kind": "heading",
+      "text": "Countershaft Front Bearing Disassembly Note",
+      "page": 34
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the countershaft front bearing by using the SST .",
+      "page": 34
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 34: Removing Countershaft Front Bearing",
+      "page": 35
+     },
+     {
+      "kind": "heading",
+      "text": "Bearing Housing Component Disassembly Note",
+      "page": 35
+     },
+     {
+      "kind": "text",
+      "text": "• Remove the bearing housing by lightly tapping the countershaft with a copper hammer.",
+      "page": 35
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 35: Removing Bearing Housing",
+      "page": 36
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 26",
+      "caption": "Disassembling Mainshaft & Countershaft (1 Of 2)",
+      "page": 27
+     },
+     {
+      "label": "Fig. 27",
+      "caption": "Disassembling Mainshaft & Countershaft - Legend Cont. (2 Of 2)",
+      "page": 28
+     },
+     {
+      "label": "Fig. 28",
+      "caption": "Removing Mainshaft Rear Bearing",
+      "page": 29
+     },
+     {
+      "label": "Fig. 29",
+      "caption": "Shifting Clutch Hub Sleeves Into 1st & Reverse Gears",
+      "page": 30
+     },
+     {
+      "label": "Fig. 30",
+      "caption": "Securing SST & Mainshaft In Vise",
+      "page": 31
+     },
+     {
+      "label": "Fig. 31",
+      "caption": "Removing Countershaft Rear Bearing",
+      "page": 32
+     },
+     {
+      "label": "Fig. 32",
+      "caption": "Removing Mainshaft Locknut",
+      "page": 33
+     },
+     {
+      "label": "Fig. 33",
+      "caption": "Removing Main Drive Gear Bearing",
+      "page": 34
+     },
+     {
+      "label": "Fig. 34",
+      "caption": "Removing Countershaft Front Bearing",
+      "page": 35
+     },
+     {
+      "label": "Fig. 35",
+      "caption": "Removing Bearing Housing",
+      "page": 36
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "ee1cae746ab3a12e"
+   }
+  }
+ },
+ {
+  "slug": "mainshaft-and-countershaft-parts-assembly",
+  "title": "Mainshaft and Countershaft Parts Assembly",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 7,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Mainshaft and Countershaft Parts Assembly",
+    "pageStart": 36,
+    "pageEnd": 47,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "• Assemble in the order indicated in the figure.",
+      "page": 36
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 36: Assembling Mainshaft & Countershaft (1 Of 2)",
+      "page": 37
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 37: Assembling Mainshaft & Countershaft - Legend Cont. (2 Of 2)",
+      "page": 38
+     },
+     {
+      "kind": "heading",
+      "text": "Mainshaft Gear Component & Countershaft Assembly Note",
+      "page": 38
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Place the mainshaft gear component and the countershaft on the bearing housing.",
+      "page": 39
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Use a bar to press in the countershaft.",
+      "page": 39
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 38: Installing Countershaft On Bearing Housing",
+      "page": 39
+     },
+     {
+      "kind": "heading",
+      "text": "Locknut (Mainshaft) Assembly Note",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Secure the bearing housing component in a vise.",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Shift the clutch hub sleeves into 1st and reverse gears to lock the rotation of the mainshaft.",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 39: Shifting Clutch Hub Sleeves Into 1st & Reverse Gears",
+      "page": 40
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install a new locknut and tighten it by using the SST .",
+      "page": 40
+     },
+     {
+      "kind": "text",
+      "text": "Tightening Torque",
+      "page": 40
+     },
+     {
+      "kind": "text",
+      "text": "128-205 N.m {13-21 kgf.m, 95-151 ft.lbf}",
+      "page": 40
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 40: Tightening Locknut",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Use a chisel to stake the locknut.",
+      "page": 41
+     },
+     {
+      "kind": "heading",
+      "text": "Thrust Lock Washer Assembly Note",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the synchronizer ring and 5th gear.",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Insert the steel ball and thrust lock washer.",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install two 3.0 mm {0.118 in} thick C-washers in the front mainshaft groove.",
+      "page": 41
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Push the C-washers fully toward 5th gear and measure the clearance between the thrust lock washer and C-washers. If the clearance in not as specified, select the proper thrust lock washer.",
+      "page": 41
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 41: Measuring Clearance Between Thrust Lock Washer & C-Washers",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "Standard Clearance",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "1-0.3 mm {0.004-0.012 in}",
+      "page": 42
+     },
+     {
+      "kind": "text",
+      "text": "Thrust Lock Washer Thickness",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "2 mm {0.244 in}",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "4 mm {0.252 in}",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "5 mm {0.256 in}",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "6 mm {0.260 in}",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Install the retaining ring.",
+      "page": 42
+     },
+     {
+      "kind": "heading",
+      "text": "Mainshaft Rear Bearing Assembly Note",
+      "page": 42
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the mainshaft rear bearing by using the SST , and fully seat it against the front C-washers.",
+      "page": 42
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 42: Installing Mainshaft Rear Bearing",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install the original C-washers and hold them with the retaining ring.",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install the washer and new snap ring.",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "If the C-washers do not fit into the rear mainshaft groove, select the proper thickness C-washers.",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "Verify that C-washers installed at one position are of the same thickness.",
+      "page": 43
+     },
+     {
+      "kind": "step",
+      "n": 6,
+      "text": "With points A through C pressed tightly together, measure the clearance between the washer and snap ring. If the clearance is not as specified, select the proper C-washers.",
+      "page": 43
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 43: Measuring Clearance Between Washer & Snap Ring",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "Standard Clearance",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "0-0.1 mm {0-0.004 in}",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "C-Washer Thickness",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "9 mm {0.114 in}",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "0 mm {0.118 in}",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "1 mm {0.122 in}",
+      "page": 44
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "2 mm {0.126 in}",
+      "page": 44
+     },
+     {
+      "kind": "heading",
+      "text": "Countershaft Rear Bearing Assembly Note",
+      "page": 44
+     },
+     {
+      "kind": "text",
+      "text": "• Install the countershaft rear bearing onto the countershaft by using the SST .",
+      "page": 44
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 44: Installing Countershaft Rear Bearing",
+      "page": 45
+     },
+     {
+      "kind": "heading",
+      "text": "Locknut (Countershaft) Assembly Note",
+      "page": 45
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Shift the clutch hub sleeves into 1st and reverse gears to lock the rotation of the mainshaft.",
+      "page": 45
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 45: Shifting Clutch Hub Sleeves Into 1st & Reverse Gears",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Connect the SST to the mainshaft and secure it in a vise.",
+      "page": 46
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install a new locknut and tighten it.",
+      "page": 46
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 46: Tightening Locknut",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "Tightening Torque",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "128-196 N.m {13-20 kgf.m, 95-144 ft.lbf}",
+      "page": 47
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Use a chisel to stake the locknut.",
+      "page": 47
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 36",
+      "caption": "Assembling Mainshaft & Countershaft (1 Of 2)",
+      "page": 37
+     },
+     {
+      "label": "Fig. 37",
+      "caption": "Assembling Mainshaft & Countershaft - Legend Cont. (2 Of 2)",
+      "page": 38
+     },
+     {
+      "label": "Fig. 38",
+      "caption": "Installing Countershaft On Bearing Housing",
+      "page": 39
+     },
+     {
+      "label": "Fig. 39",
+      "caption": "Shifting Clutch Hub Sleeves Into 1st & Reverse Gears",
+      "page": 40
+     },
+     {
+      "label": "Fig. 40",
+      "caption": "Tightening Locknut",
+      "page": 41
+     },
+     {
+      "label": "Fig. 41",
+      "caption": "Measuring Clearance Between Thrust Lock Washer & C-Washers",
+      "page": 42
+     },
+     {
+      "label": "Fig. 42",
+      "caption": "Installing Mainshaft Rear Bearing",
+      "page": 43
+     },
+     {
+      "label": "Fig. 43",
+      "caption": "Measuring Clearance Between Washer & Snap Ring",
+      "page": 44
+     },
+     {
+      "label": "Fig. 44",
+      "caption": "Installing Countershaft Rear Bearing",
+      "page": 45
+     },
+     {
+      "label": "Fig. 45",
+      "caption": "Shifting Clutch Hub Sleeves Into 1st & Reverse Gears",
+      "page": 46
+     },
+     {
+      "label": "Fig. 46",
+      "caption": "Tightening Locknut",
+      "page": 47
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Locknut (Mainshaft) Assembly",
+      "nm": "128-205",
+      "kgf": "13-21 kgf.m",
+      "ftlbf": "95-151 ft.lbf",
+      "nmMin": 128,
+      "nmMax": 205,
+      "source": "text",
+      "page": 40
+     },
+     {
+      "fastener": "Locknut (Countershaft) Assembly",
+      "nm": "128-196",
+      "kgf": "13-20 kgf.m",
+      "ftlbf": "95-144 ft.lbf",
+      "nmMin": 128,
+      "nmMax": 196,
+      "source": "text",
+      "page": 47
+     }
+    ],
+    "hash": "5089c2dda800c1ef"
+   }
+  }
+ },
+ {
+  "slug": "mainshaft-and-countershaft-parts-inspection",
+  "title": "Mainshaft and Countershaft Parts Inspection",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 8,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Mainshaft and Countershaft Parts Inspection",
+    "pageStart": 47,
+    "pageEnd": 50,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Bearing Inspection",
+      "page": 47
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for damage and rough rotation.",
+      "page": 47
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 47: Inspecting Bearing For Damage & Rough Rotation",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "Each Gear and Main Drive Gear Inspection",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the following, and replace the each gear and main drive gear as necessary:",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Synchronizer cones for wear.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Individual gear teeth for damage, wear, and cracks.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Synchronizer ring matching teeth for damage and wear.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Main drive gear splines for damage and wear.",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "Clutch Hub Component Inspection",
+      "page": 48
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the following, and replace the clutch hub component as necessary:",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Clutch hub sleeve and hub operation.",
+      "page": 48
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Individual gear teeth for damage, wear, and cracks.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Synchronizer keys for damage, wear, and cracks.",
+      "page": 49
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 48: Inspecting Clutch Hub Component",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "Synchronizer Ring Inspection",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following, and replace the synchronizer ring as necessary.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Individual synchronizer ring teeth for wear and cracks.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "The tapered surface for wear and cracks.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Set the synchronizer ring squarely in the gear.",
+      "page": 49
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Measure the clearance between the synchronizer ring and flank surface of gear all around the circumference.",
+      "page": 49
+     },
+     {
+      "kind": "text",
+      "text": "Standard Clearance",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "5 mm {0.059 in}",
+      "page": 50
+     },
+     {
+      "kind": "text",
+      "text": "Minimum",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "8 mm {0.031 in}",
+      "page": 50
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 49: Measuring Clearance Between Synchronizer Ring & Flank Surface Of Gear",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "If not as specified, replace the synchronizer ring.",
+      "page": 50
+     },
+     {
+      "kind": "text",
+      "text": "Countershaft Inspection",
+      "page": 50
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the following, and replace the countershaft as necessary.",
+      "page": 50
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Gear teeth for damage, wear, and cracks.",
+      "page": 50
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 47",
+      "caption": "Inspecting Bearing For Damage & Rough Rotation",
+      "page": 48
+     },
+     {
+      "label": "Fig. 48",
+      "caption": "Inspecting Clutch Hub Component",
+      "page": 49
+     },
+     {
+      "label": "Fig. 49",
+      "caption": "Measuring Clearance Between Synchronizer Ring & Flank Surface Of Gear",
+      "page": 50
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "2dba9a6e0d7c8ae5"
+   }
+  }
+ },
+ {
+  "slug": "mainshaft-parts-disassembly-assembly",
+  "title": "Mainshaft Parts Disassembly/Assembly",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 9,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Mainshaft Parts Disassembly/Assembly",
+    "pageStart": 51,
+    "pageEnd": 54,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in the figure.",
+      "page": 51
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 50: Disassembling/Assembling Mainshaft",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 52
+     },
+     {
+      "kind": "text",
+      "text": "3rd/4th Clutch Hub Component Disassembly Note",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Position the SST between 2nd and 3rd gears, and hold the mainshaft from underneath.",
+      "page": 52
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 51: Installing SST Between 2nd & 3rd Gears",
+      "page": 52
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Press the mainshaft out of the 3rd/4th clutch hub component and 3rd gear.",
+      "page": 52
+     },
+     {
+      "kind": "text",
+      "text": "1st/2nd Clutch Hub Component Disassembly Note",
+      "page": 52
+     },
+     {
+      "kind": "text",
+      "text": "• Hold the mainshaft, and press the 1st/2nd clutch hub component, 2nd synchronizer component, and 2nd gear from the mainshaft.",
+      "page": 52
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 52: Removing 1st/2nd Clutch Hub Component, 2nd Synchronizer Component & 2nd Gear",
+      "page": 53
+     },
+     {
+      "kind": "text",
+      "text": "1st/2nd & 3rd/4th Clutch Hub Component Assembly Note",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Set the 2nd gear, 2nd synchronizer component, and 1st/2nd clutch hub component on the mainshaft, then press in the mainshaft.",
+      "page": 53
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Set the 3rd gear, 3rd synchronizer ring, and 3rd/4th clutch hub component on the mainshaft, then press them onto the mainshaft by using the SST .",
+      "page": 53
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 53: Installing 2nd Gear, 2nd Synchronizer, 1st/2nd Clutch Hub, 3rd Gear/Synchronizer Ring",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "& 3rd/4th Clutch Hub",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Install a new snap ring on the front of the mainshaft.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Install the bearing race, bearing, and 1st gear.",
+      "page": 54
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 50",
+      "caption": "Disassembling/Assembling Mainshaft",
+      "page": 52
+     },
+     {
+      "label": "Fig. 51",
+      "caption": "Installing SST Between 2nd & 3rd Gears",
+      "page": 52
+     },
+     {
+      "label": "Fig. 52",
+      "caption": "Removing 1st/2nd Clutch Hub Component, 2nd Synchronizer Component & 2nd Gear",
+      "page": 53
+     },
+     {
+      "label": "Fig. 53",
+      "caption": "Installing 2nd Gear, 2nd Synchronizer, 1st/2nd Clutch Hub, 3rd Gear/Synchronizer Ring",
+      "page": 54
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "fbc56c802ac08427"
+   }
+  }
+ },
+ {
+  "slug": "mainshaft-parts-inspection",
+  "title": "Mainshaft Parts Inspection",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 10,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Mainshaft Parts Inspection",
+    "pageStart": 54,
+    "pageEnd": 58,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Each Gear Inspection",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the following, and replace each gear as necessary:",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Synchronizer cones for wear.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Individual gear teeth for damage, wear, and cracks.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Synchronizer ring matching teeth for damage and wear.",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Main drive gear splines for damage and wear.",
+      "page": 54
+     },
+     {
+      "kind": "text",
+      "text": "Synchronizer Ring Inspection",
+      "page": 54
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect the following, and replace the synchronizer ring as necessary.",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Individual synchronizer ring teeth for wear and cracks.",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "The tapered surface for wear and cracks.",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Set the synchronizer ring squarely in the gear.",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Measure the clearance between the synchronizer ring and flank surface of gear all around the circumference.",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "Standard Clearance",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "5 mm {0.059 in}",
+      "page": 55
+     },
+     {
+      "kind": "text",
+      "text": "Minimum",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "8 mm {0.031 in}",
+      "page": 55
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 54: Measuring Clearance Between Synchronizer Ring & Flank Surface Of Gear",
+      "page": 55
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "If not as specified, replace the synchronizer ring.",
+      "page": 56
+     },
+     {
+      "kind": "text",
+      "text": "Clutch Hub Component Inspection",
+      "page": 56
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect the following, and replace the clutch hub component as necessary:",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Clutch hub operation.",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Individual gear teeth for damage, wear, and cracks.",
+      "page": 56
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 55: Inspecting Clutch Hub Operation",
+      "page": 56
+     },
+     {
+      "kind": "text",
+      "text": "Synchronizer Component (2nd) Inspection",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect individual synchronizer ring gear teeth for damage, wear, and cracks. Replace the synchronizer component if any such damage is found.",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Inspect for wear and damage to the tapered surfaces of the inner cone, double cone, and synchronizer ring. Replace the synchronizer component if any such damage is found.",
+      "page": 56
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Set the synchronizer ring squarely in the gear.",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the clearance between the synchronizer ring and the flank surface of gear all around the circumference.",
+      "page": 57
+     },
+     {
+      "kind": "text",
+      "text": "Clearance",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "5 mm {0.059 in}",
+      "page": 57
+     },
+     {
+      "kind": "text",
+      "text": "Minimum",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "8 mm {0.031 in}",
+      "page": 57
+     },
+     {
+      "kind": "text",
+      "text": "Mainshaft Inspection",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Measure the mainshaft runout as shown.",
+      "page": 57
+     },
+     {
+      "kind": "text",
+      "text": "Maximum runout",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "03 mm {0.0012 in}",
+      "page": 57
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 56: Measuring Mainshaft Runout",
+      "page": 57
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "If not as specified, replace the mainshaft.",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Inspect splines for damage or wear. Replace the main shaft if any such damage is found.",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 4,
+      "text": "Measure the clearance between mainshaft and gear (or bushing).",
+      "page": 58
+     },
+     {
+      "kind": "text",
+      "text": "Maximum Clearance",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "15 mm {0.006 in}",
+      "page": 58
+     },
+     {
+      "kind": "step",
+      "n": 5,
+      "text": "If not as specified, replace the mainshaft",
+      "page": 58
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 54",
+      "caption": "Measuring Clearance Between Synchronizer Ring & Flank Surface Of Gear",
+      "page": 55
+     },
+     {
+      "label": "Fig. 55",
+      "caption": "Inspecting Clutch Hub Operation",
+      "page": 56
+     },
+     {
+      "label": "Fig. 56",
+      "caption": "Measuring Mainshaft Runout",
+      "page": 57
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "de658ed0888992da"
+   }
+  }
+ },
+ {
+  "slug": "bearing-housing-component-disassembly-assembly",
+  "title": "Bearing Housing Component Disassembly/Assembly",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 11,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Bearing Housing Component Disassembly/Assembly",
+    "pageStart": 58,
+    "pageEnd": 65,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in the figure.",
+      "page": 58
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 57: Disassembling/Assembling Bearing Housing",
+      "page": 59
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 59
+     },
+     {
+      "kind": "heading",
+      "text": "Reverse Idler Gear Shaft Disassembly Note",
+      "page": 59
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Remove the reverse idler gear shaft installation bolt.",
+      "page": 59
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Support the reverse idler gear shaft, and press it out from the bearing housing.",
+      "page": 59
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 58: Removing Reverse Idler Gear Shaft",
+      "page": 60
+     },
+     {
+      "kind": "heading",
+      "text": "Mainshaft Front Bearing Disassembly Note",
+      "page": 60
+     },
+     {
+      "kind": "text",
+      "text": "• Support the mainshaft front bearing, and press it out from the bearing housing by using the SST .",
+      "page": 60
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 59: Removing Mainshaft Front Bearing",
+      "page": 61
+     },
+     {
+      "kind": "heading",
+      "text": "Countershaft Center Bearing Disassembly Note",
+      "page": 61
+     },
+     {
+      "kind": "note",
+      "text": "• If countershaft center bearing is replaced, replace the spacer also.",
+      "page": 61
+     },
+     {
+      "kind": "text",
+      "text": "• Support the countershaft center bearing, and press it out from the bearing housing by using the SST.",
+      "page": 61
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 60: Removing Countershaft Center Bearing",
+      "page": 62
+     },
+     {
+      "kind": "heading",
+      "text": "Countershaft Center Bearing Adjustment Shim Assembly Note",
+      "page": 62
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the clearance between the countershaft center bearing and the bearing housing. If not within the specification, adjust the clearance by installing the correct adjustment shim(s)",
+      "page": 62
+     },
+     {
+      "kind": "text",
+      "text": "Standard Clearance",
+      "page": 62
+     },
+     {
+      "kind": "text",
+      "text": "0-0.1 mm {0-0.004 in}",
+      "page": 62
+     },
+     {
+      "kind": "text",
+      "text": "Adjustment Shim",
+      "page": 62
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "1 mm {0.004 in}, 0.3 mm {0.012 in}",
+      "page": 62
+     },
+     {
+      "kind": "heading",
+      "text": "Countershaft Center Bearing Assembly Note",
+      "page": 62
+     },
+     {
+      "kind": "text",
+      "text": "• Press the countershaft center bearing into the bearing housing by using the SST .",
+      "page": 62
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 61: Installing Countershaft Center Bearing",
+      "page": 63
+     },
+     {
+      "kind": "heading",
+      "text": "Mainshaft Front Bearing Adjustment Shim Assembly Note",
+      "page": 63
+     },
+     {
+      "kind": "text",
+      "text": "• Measure the clearance between the mainshaft front bearing and the bearing housing. If not within the specification, adjust the clearance by installing the correct adjustment shim(s).",
+      "page": 63
+     },
+     {
+      "kind": "text",
+      "text": "Standard Clearance",
+      "page": 63
+     },
+     {
+      "kind": "text",
+      "text": "0-0.1 mm {0-0.004 in}",
+      "page": 63
+     },
+     {
+      "kind": "text",
+      "text": "Adjustment Shim",
+      "page": 63
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "1 mm {0.004 in}, 0.3 mm {0.012 in}",
+      "page": 63
+     },
+     {
+      "kind": "heading",
+      "text": "Mainshaft Front Bearing Assembly Note",
+      "page": 63
+     },
+     {
+      "kind": "text",
+      "text": "• Press the mainshaft front bearing into the bearing housing by using the SST .",
+      "page": 63
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 62: Installing Mainshaft Front Bearing",
+      "page": 64
+     },
+     {
+      "kind": "heading",
+      "text": "Reverse Idler Gear Shaft Assembly Note",
+      "page": 64
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Press the reverse idler gear shaft into the bearing housing.",
+      "page": 64
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Install and tighten the reverse idler gear shaft installation bolt.",
+      "page": 64
+     },
+     {
+      "kind": "text",
+      "text": "Tightening Torque",
+      "page": 64
+     },
+     {
+      "kind": "step",
+      "n": 7,
+      "text": "9-11.7 N.m {80-120 kgf.cm, 70-104 in.lbf}",
+      "page": 64
+     },
+     {
+      "kind": "heading",
+      "text": "Reverse Idler Gear Assembly Note",
+      "page": 64
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Install the reverse idler gear, end washer, and bearing cover.",
+      "page": 64
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Tighten the bearing cover installation bolts.",
+      "page": 64
+     },
+     {
+      "kind": "text",
+      "text": "Tightening Torque",
+      "page": 64
+     },
+     {
+      "kind": "text",
+      "text": "A: 20-26 N.m {2.0-2.7 kgf.m, 15-19 ft.lbf}",
+      "page": 64
+     },
+     {
+      "kind": "text",
+      "text": "B: 37-53 N.m {3.7-5.5 kgf.m, 27-39 ft.lbf}",
+      "page": 65
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 63: Identifying Bearing Cover Installation Bolts",
+      "page": 65
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 57",
+      "caption": "Disassembling/Assembling Bearing Housing",
+      "page": 59
+     },
+     {
+      "label": "Fig. 58",
+      "caption": "Removing Reverse Idler Gear Shaft",
+      "page": 60
+     },
+     {
+      "label": "Fig. 59",
+      "caption": "Removing Mainshaft Front Bearing",
+      "page": 61
+     },
+     {
+      "label": "Fig. 60",
+      "caption": "Removing Countershaft Center Bearing",
+      "page": 62
+     },
+     {
+      "label": "Fig. 61",
+      "caption": "Installing Countershaft Center Bearing",
+      "page": 63
+     },
+     {
+      "label": "Fig. 62",
+      "caption": "Installing Mainshaft Front Bearing",
+      "page": 64
+     },
+     {
+      "label": "Fig. 63",
+      "caption": "Identifying Bearing Cover Installation Bolts",
+      "page": 65
+     }
+    ],
+    "crossRefs": [],
+    "torque": [
+     {
+      "fastener": "Reverse Idler Gear Shaft Assembly",
+      "nm": "9-11.7",
+      "kgf": "80-120 kgf.cm",
+      "inlbf": "70-104 in.lbf",
+      "nmMin": 9,
+      "nmMax": 11.7,
+      "source": "text",
+      "page": 64
+     },
+     {
+      "fastener": "Reverse Idler Gear Assembly",
+      "nm": "20-26",
+      "kgf": "2.0-2.7 kgf.m",
+      "ftlbf": "15-19 ft.lbf",
+      "nmMin": 20,
+      "nmMax": 26,
+      "source": "text",
+      "page": 64
+     },
+     {
+      "fastener": "Reverse Idler Gear Assembly",
+      "nm": "37-53",
+      "kgf": "3.7-5.5 kgf.m",
+      "ftlbf": "27-39 ft.lbf",
+      "nmMin": 37,
+      "nmMax": 53,
+      "source": "text",
+      "page": 65
+     }
+    ],
+    "hash": "d47c601897d17382"
+   }
+  }
+ },
+ {
+  "slug": "bearing-housing-component-inspection",
+  "title": "Bearing Housing Component Inspection",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 12,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Bearing Housing Component Inspection",
+    "pageStart": 65,
+    "pageEnd": 67,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Reverse Idler Gear & Shaft Inspection",
+      "page": 65
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Inspect gear teeth for wear and cracks. Replace the reverse idler gear as necessary.",
+      "page": 65
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Measure the clearance between the reverse idler gear bushing and shaft.",
+      "page": 65
+     },
+     {
+      "kind": "text",
+      "text": "Standard Clearance",
+      "page": 65
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "02-0.05 mm {0.0008-0.0020 in}",
+      "page": 65
+     },
+     {
+      "kind": "text",
+      "text": "Maximum",
+      "page": 65
+     },
+     {
+      "kind": "step",
+      "n": 0,
+      "text": "15 mm {0.006 in}",
+      "page": 65
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 64: Measuring Clearance Between Reverse Idler Gear Bushing & Shaft",
+      "page": 66
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "If not as specified, replace the reverse idler gear and shaft.",
+      "page": 66
+     },
+     {
+      "kind": "text",
+      "text": "Bearing Inspection",
+      "page": 66
+     },
+     {
+      "kind": "text",
+      "text": "• Inspect for damage and rough rotation. Replace the bearing as necessary.",
+      "page": 66
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 65: Inspecting Bearing For Damage & Rough Rotation",
+      "page": 67
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 64",
+      "caption": "Measuring Clearance Between Reverse Idler Gear Bushing & Shaft",
+      "page": 66
+     },
+     {
+      "label": "Fig. 65",
+      "caption": "Inspecting Bearing For Damage & Rough Rotation",
+      "page": 67
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "b298fe367f978f92"
+   }
+  }
+ },
+ {
+  "slug": "extension-housing-parts-disassembly-assembly",
+  "title": "Extension Housing Parts Disassembly/Assembly",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 13,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Extension Housing Parts Disassembly/Assembly",
+    "pageStart": 67,
+    "pageEnd": 70,
+    "blocks": [
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Disassemble in the order indicated in the figure.",
+      "page": 67
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 66: Disassembling/Assembling Extension Housing",
+      "page": 68
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Assemble in the reverse order of disassembly.",
+      "page": 68
+     },
+     {
+      "kind": "heading",
+      "text": "Roll Pin Disassembly Note",
+      "page": 68
+     },
+     {
+      "kind": "step",
+      "n": 1,
+      "text": "Slide the control rod end to the point where the roll pin is directly above the recess in the extension housing.",
+      "page": 68
+     },
+     {
+      "kind": "step",
+      "n": 2,
+      "text": "Disassemble the roll pin from the control rod end by using a pin punch and a hammer.",
+      "page": 68
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 67: Removing Control Rod End Roll Pin",
+      "page": 69
+     },
+     {
+      "kind": "step",
+      "n": 3,
+      "text": "Remove the roll pin from the selector by using a pin punch and a hammer.",
+      "page": 69
+     },
+     {
+      "kind": "figure",
+      "text": "Fig. 68: Removing Selector Roll Pin",
+      "page": 70
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 66",
+      "caption": "Disassembling/Assembling Extension Housing",
+      "page": 68
+     },
+     {
+      "label": "Fig. 67",
+      "caption": "Removing Control Rod End Roll Pin",
+      "page": 69
+     },
+     {
+      "label": "Fig. 68",
+      "caption": "Removing Selector Roll Pin",
+      "page": 70
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "cc4297e1ab2ece85"
+   }
+  }
+ },
+ {
+  "slug": "technical-data",
+  "title": "Technical Data",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 14,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Technical Data",
+    "pageStart": 70,
+    "pageEnd": 72,
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Item Specification",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Transmission Type M15M-D",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Shift Fork & Shift Rod",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Clearance Between Shift Fork & Clutch Sleeve (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Standard 0.2-0.3 {0.008-0.012}",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Wear Limit 0.5 {0.020}",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Shift Rod76.5 {3.012} (5th/Reverse) Spring Free Length (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Detent Ball Spring22.5 {0.886} (1st/2nd, 3rd/4th) Free Length (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Detent Ball Spring17.0 {0.669} (5th/Reverse) Free Length (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Clearance Between Thrust Lock Washer & C-Washer (mm0.1--0.3 {0.004--0.012} {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Thrust Lock Washer Thickness (mm {in}) 6.2 {0.244}, 6.4 {0.252} 6.5 {0.256}, 6.6 {0.260}",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Clearance0-0.1 {0-0.004} Between Washer & Snap Ring (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "C-Washer Thickness (mm {in}) 2.9 {0.114}, 3.0 {0.118} 3.1 {0.122}, 3.2 {0.126}",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Mainshaft Runout (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Maximum 0.03 {0.0012}",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Clearance Between Mainshaft & Gear (or Bushing) (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Wear Limit 0.15 {0.006}",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Clearance Between Countershaft Center Bearing & Bearing0-0.1 {0-0.004} Housing (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Countershaft Center Bearing Adjustment Shim Thickness0.1 {0.004}, 0.3 {0.012} (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Clearance Between Mainshaft Front Bearing & Bearing0-0.1 {0-0.004} Housing (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Mainshaft & Countershaft",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Mainshaft Front Bearing Adjustment Shim Thickness (mm0.1 {0.004}, 0.3 {0.012} {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Synchronizer Ring",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Clearance Between Synchronizer Ring & Side Of Gear When Fitted (mm {in})",
+      "page": 71
+     },
+     {
+      "kind": "text",
+      "text": "Standard 1.5 {0.059}",
+      "page": 72
+     },
+     {
+      "kind": "text",
+      "text": "Wear Limit 0.8 {0.031}",
+      "page": 72
+     },
+     {
+      "kind": "text",
+      "text": "Reverse Idler Gear",
+      "page": 72
+     },
+     {
+      "kind": "text",
+      "text": "Clearance Between Reverse Idler Gear Bush & Shaft (mm {in})",
+      "page": 72
+     },
+     {
+      "kind": "text",
+      "text": "Standard 0.02-0.05 {0.0008-0.0020}",
+      "page": 72
+     },
+     {
+      "kind": "text",
+      "text": "Wear0.15 Limit{0.006}",
+      "page": 72
+     }
+    ],
+    "figures": [],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "c7fffc71cf7f08cb"
+   }
+  }
+ },
+ {
+  "slug": "transmission-transaxle-sst",
+  "title": "Transmission/Transaxle SST",
+  "group": "manual-transmission-5-speed-overhaul",
+  "system": "drivetrain",
+  "order": 15,
+  "status": "single",
+  "variants": {
+   "2006-2007": {
+    "manualId": "2006-2007/2001_2008_manual_trans_5_Spd_overhaul",
+    "sourceYears": "2006-2007",
+    "title": "Transmission/Transaxle SST",
+    "pageStart": 72,
+    "pageEnd": 73,
+    "blocks": [
+     {
+      "kind": "figure",
+      "text": "Fig. 69: Identifying Transmission/Transaxle SSTs",
+      "page": 73
+     }
+    ],
+    "figures": [
+     {
+      "label": "Fig. 69",
+      "caption": "Identifying Transmission/Transaxle SSTs",
+      "page": 73
+     }
+    ],
+    "crossRefs": [],
+    "torque": [],
+    "hash": "8d7f57fe51e8a945"
+   }
+  }
+ }
+]

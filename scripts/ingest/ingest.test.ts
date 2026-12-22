@@ -121,3 +121,32 @@ describe("titles", () => {
     expect(titleKey("HOOD STRIKER[ADVANCED KEYLESS SYSTEM]")).toBe(titleKey("HOOD STRIKER [ADVANCED KEYLESS  SYSTEM]"));
   });
 });
+
+describe("overhaul (caps-heading) manuals", () => {
+  it("accepts ordinal headings and merges a two-line heading", () => {
+    const procs = segment(
+      [
+        L(27, 309, "1ST/2ND GEAR COMPONENT, 5TH/6TH GEAR COMPONENT AND COUNTERSHAFT"),
+        L(27, 295, "DISASSEMBLY"),
+        L(27, 260, "1. Remove the countershaft."),
+      ],
+      { capsHeadings: true },
+    );
+    expect(procs.map((p) => p.title)).toEqual(["1ST/2ND GEAR COMPONENT, 5TH/6TH GEAR COMPONENT AND COUNTERSHAFT DISASSEMBLY"]);
+  });
+
+  it("treats a caps line above a table header as a caption, not a section", () => {
+    const procs = segment(
+      [
+        L(85, 500, "REVERSE GEAR COMPONENT ASSEMBLY"),
+        L(85, 470, "1. Install the retaining ring."),
+        L(85, 285, "REVERSE IDLER GEAR RETAINING RING"),
+        L(85, 270, "Thickness (mm {in})"),
+        L(85, 254, "1.5 {0.059}"),
+      ],
+      { capsHeadings: true },
+    );
+    expect(procs).toHaveLength(1);
+    expect(procs[0].blocks.some((b) => b.text.includes("REVERSE IDLER GEAR RETAINING RING"))).toBe(true);
+  });
+});
